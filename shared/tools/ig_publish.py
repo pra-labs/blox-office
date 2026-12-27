@@ -23,7 +23,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-FFPROBE = "/opt/homebrew/opt/ffmpeg-full/bin/ffprobe"
+import shutil
+FFPROBE = next((p for p in ("/opt/homebrew/opt/ffmpeg-full/bin/ffprobe",) if Path(p).exists()),
+               shutil.which("ffprobe") or "ffprobe")
 RECEIPTS = Path(__file__).resolve().parents[2] / "publish" / "publish-receipts.jsonl"
 MAX_CAPTION = 2200
 MAX_BYTES = 300 * 1024 * 1024
