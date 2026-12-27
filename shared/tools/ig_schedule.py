@@ -27,6 +27,7 @@ QUEUE = ROOT / "publish" / "queue.json"
 EPISODES = ROOT / "episodes" / "sdet_reels"
 PACKS = ROOT / "staging-packs"
 PUBLISHER = ROOT / "shared" / "tools" / "ig_publish.py"
+MEDIA_DIR = Path("/var/www/blox-media/reels")  # OCI: finished mp4s served to Instagram
 FIRST, LAST = "ep02", "ep20"  # ep01 is already posted (slot ep01-friday-deploy-v2)
 
 
@@ -77,7 +78,13 @@ def run():
         print(f"{utc_iso(now)} {item['slot_id']} missed (late > 60 min)")
         return 0
     folder = item["slot_id"]
-    video = EPISODES / folder / f"{folder[:4]}_final.mp4"
+    name = f"{folder[:4]}_final.mp4"
+    video = next((p for p in (EPISODES / folder / name, MEDIA_DIR / name) if p.exists()), None)
+    if video is None:
+        item["status"] = "FAILED"
+        save(items)
+        print(f"{utc_iso(now)} {folder} video not found")
+        return 1
     social = PACKS / folder / "social_publish.txt"
     proc = subprocess.run([sys.executable, str(PUBLISHER), str(video), "--slot-id", folder,
                            "--social-file", str(social), "--live", "--confirm"],
