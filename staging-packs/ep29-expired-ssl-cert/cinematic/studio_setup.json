@@ -1,5 +1,9 @@
 {
   "episode": "ep29-expired-ssl-cert",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "server_room",
+  "secondary_zone": "pantry",
+  "lighting_preset": "alert_red",
   "script_file": "cinematic/Ep29Cinematic.lua",
   "remove_base_counters": true,
   "runtime_cinefx_props": [

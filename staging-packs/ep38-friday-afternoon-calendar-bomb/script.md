@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Glowing weekend-freedom fuel gauge above each head (99% full sky-blue, plunges to blinking 0% orange on late invites)
 - **End Card:** Respect the Friday finish line.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

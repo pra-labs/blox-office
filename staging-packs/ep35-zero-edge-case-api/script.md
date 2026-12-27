@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating glowing boundary arch above the head that stays solid steel when validated or shatters into coin rain when unchecked.
 - **End Card:** Never trust raw client inputs.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

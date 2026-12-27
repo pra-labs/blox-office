@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating radar screen above the head with blinking red bug blips that vanish whenever a debugger gets close.
 - **End Card:** Inspecting timing changes timing bugs.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

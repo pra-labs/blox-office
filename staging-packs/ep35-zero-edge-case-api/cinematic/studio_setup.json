@@ -1,0 +1,20 @@
+{
+  "episode": "ep35-zero-edge-case-api",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "script_file": "cinematic/Ep35Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "BoundaryArchBeacon",
+    "Minus500TerminalProp",
+    "CoffeeMachineProp",
+    "WalletDrainWallProp",
+    "GoldCoinRainBurst",
+    "ServerLockBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 53.178,
+  "luac_syntax_ok": true
+}

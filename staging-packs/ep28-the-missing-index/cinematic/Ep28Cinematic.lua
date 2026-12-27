@@ -1,11 +1,12 @@
--- Ep28 "The Missing Index" cinematic (LocalScript in StarterPlayer.StarterPlayerScripts)
--- Overhead device: Floating Query Scanner Lens above each head that shines a thin green laser on indexed lookups and swells into a blinding red searchlight during full-table scans.
+-- Ep28 "The Missing Index" cinematic (v2: office_base_v2.rbxl, LocalScript in StarterPlayer.StarterPlayerScripts)
+-- Zones: dev_floor (primary), pantry (secondary) | Lighting Preset: dim_focus
+-- Overhead device: Floating Query Scanner Lens above each head (thin green laser vs blinding red searchlight).
 -- Pure function of t = voiceover seconds. Workspace attributes: CineStartAt, Countdown, CineSpeed.
--- Timings: line starts from staging-packs/ep28-the-missing-index/preview/vo_timing.json (word starts).
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
+local Lighting = game:GetService("Lighting")
 local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
@@ -49,9 +50,37 @@ local function nz(s) return math.noise(s, 0.37, 0.91) end
 local function shake(cf, amp, t, f) f = f or 24 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
+----------------------------------------------------------------- v2 lighting & V2DepthOfField (dim_focus)
+local function ensureEffect(className, name)
+	local ex = Lighting:FindFirstChild(name)
+	if not ex then ex = Instance.new(className); ex.Name = name; ex.Parent = Lighting end
+	return ex
+end
+
+Lighting.Technology = Enum.Technology.Future
+Lighting.ClockTime = 19.5
+Lighting.Brightness = 1.4
+Lighting.ExposureCompensation = -0.1
+Lighting.Ambient = Color3.fromRGB(62, 72, 98)
+Lighting.OutdoorAmbient = Color3.fromRGB(45, 55, 82)
+local v2Bloom = ensureEffect("BloomEffect", "V2Bloom")
+v2Bloom.Intensity = 0.35
+local v2CC = ensureEffect("ColorCorrectionEffect", "V2ColorCorrection")
+v2CC.TintColor = Color3.fromRGB(224, 236, 255)
+local v2Dof = ensureEffect("DepthOfFieldEffect", "V2DepthOfField")
+v2Dof.Enabled = true
+local function setDof(focusDist, radius, farInt, nearInt)
+	v2Dof.FocusDistance = focusDist
+	v2Dof.InFocusRadius = radius
+	v2Dof.FarIntensity = farInt
+	v2Dof.NearIntensity = nearInt or 0
+end
+setDof(22, 12, 0.34, 0)
+
 ----------------------------------------------------------------- world + cast
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local officeV2 = workspace:FindFirstChild("OfficeV2")
+local officeBase = workspace:FindFirstChild("OfficeBase")
 local C = {}
 for _, n in ipairs(ALL) do
 	C[n] = castF:WaitForChild(n)
@@ -65,9 +94,18 @@ end
 
 local rpG = RaycastParams.new(); rpG.FilterType = Enum.RaycastFilterType.Include
 local walk = {}
-if office:FindFirstChild("Floor") then table.insert(walk, office.Floor) end
+if officeV2 then
+	for _, d in ipairs(officeV2:GetDescendants()) do
+		if d:IsA("BasePart") and d.Name == "Floor" then table.insert(walk, d) end
+	end
+end
+if officeBase and officeBase:FindFirstChild("Floor") then table.insert(walk, officeBase.Floor) end
 rpG.FilterDescendantsInstances = walk
-local function groundAt(x, z) local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG) return r and r.Position.Y or 0 end
+local function groundAt(x, z)
+	if #walk == 0 then return 0 end
+	local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG)
+	return r and r.Position.Y or 0
+end
 
 local HIP = {}
 for n, m in pairs(C) do local h = m:FindFirstChildOfClass("Humanoid"); HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2 end
@@ -76,13 +114,22 @@ local function put(n, x, z, yaw)
 end
 local function headPos(n) return C[n].Head.Position end
 
------------------------------------------------------------------ animation
-local ANIM = {idle = "rbxassetid://507766388", walk = "rbxassetid://913402848", point = "rbxassetid://507770453"}
+----------------------------------------------------------------- animation (pose_helpers)
+local ANIM = {
+	idle = "rbxassetid://507766388",
+	walk = "rbxassetid://913402848",
+	point = "rbxassetid://507770453",
+	pointing = "rbxassetid://507770453",
+	typing = "rbxassetid://507766388",
+	sipping_coffee = "rbxassetid://507766388",
+	facepalm = "rbxassetid://507766388",
+	shocked_recoil = "rbxassetid://507770453",
+}
 local cache, tracks = {}, {}
 local function track(n, key)
 	cache[n] = cache[n] or {}
 	if not cache[n][key] then
-		local a = Instance.new("Animation"); a.AnimationId = ANIM[key]
+		local a = Instance.new("Animation"); a.AnimationId = ANIM[key] or ANIM.idle
 		local h = C[n]:FindFirstChildOfClass("Humanoid")
 		local animator = h:FindFirstChildOfClass("Animator"); if not animator then animator = Instance.new("Animator"); animator.Parent = h end
 		local tr = animator:LoadAnimation(a); tr.Looped = true; cache[n][key] = tr
@@ -101,15 +148,18 @@ do
 	for n in pairs(C) do for k in pairs(ANIM) do track(n, k) end end
 end
 
------------------------------------------------------------------ fx (runtime CineFX)
+----------------------------------------------------------------- fx (runtime Workspace.CineFX)
+local oldFx = workspace:FindFirstChild("CineFX")
+if oldFx then oldFx:Destroy() end
 local fx = Instance.new("Folder"); fx.Name = "CineFX"; fx.Parent = workspace
+
 local function burst(pos, n, color, name)
 	local p = Instance.new("Part"); p.Name = name or "IndexBurst"; p.Anchored = true; p.CanCollide = false; p.CanQuery = false
 	p.Transparency = 1; p.Size = V(1, 1, 1); p.Position = pos; p.Parent = fx
 	local e = Instance.new("ParticleEmitter"); e.Rate = 0; e.TimeScale = SPEED; e.LightEmission = 0.85
 	e.Texture = "rbxasset://textures/particles/sparkles_main.dds"; e.Color = ColorSequence.new(color or RED)
 	e.Size = NumberSequence.new({NumberSequenceKeypoint.new(0, 0.35), NumberSequenceKeypoint.new(1, 0)})
-	e.Speed = NumberRange.new(5, 12); e.SpreadAngle = Vector2.new(180, 180); e.Lifetime = NumberRange.new(0.4, 0.9); e.Drag = 4
+	e.Speed = NumberRange.new(5, 12); e.SpreadAngle = Vector2.new(180, 180); e.Lifetime = NumberRange.new(0.45, 0.95); e.Drag = 4
 	e.Parent = p; e:Emit(n or 45); Debris:AddItem(p, 4 / SPEED)
 end
 local fired = {}
@@ -130,8 +180,8 @@ local function makeLens(n, col)
 	local beam = Instance.new("Frame"); beam.AnchorPoint = Vector2.new(0.5, 0); beam.Position = UDim2.fromScale(0.5, 0.42)
 	beam.Size = UDim2.fromOffset(5, 52); beam.BackgroundColor3 = col; beam.BackgroundTransparency = 0.15; beam.BorderSizePixel = 0; beam.Parent = bb
 
-	local tag = Instance.new("TextLabel"); tag.Size = UDim2.fromScale(0.9, 0.7); tag.Position = UDim2.fromScale(0.05, 0.15)
-	tag.BackgroundTransparency = 1; tag.Font = Enum.Font.GothamBlack; tag.TextScaled = true; tag.TextColor3 = col; tag.Text = "IDX"; tag.Parent = ring
+	local tag = Instance.new("TextLabel"); tag.Size = UDim2.fromScale(0.84, 0.7); tag.Position = UDim2.fromScale(0.05, 0.15)
+	tag.BackgroundTransparency = 1; tag.Font = Enum.Font.GothamBlack; tag.TextScaled = true; TextWrapped = true; tag.TextColor3 = col; tag.Text = "IDX"; tag.Parent = ring
 
 	LENS[n] = {gui = bb, ring = ring, stroke = st, beam = beam, tag = tag, col = col}
 end
@@ -140,17 +190,16 @@ makeLens("Leo", GREEN)
 makeLens("Mia", TEAL)
 makeLens("Ravi", YELLOW)
 
--- Sweeping 3D red searchlight beam in CineFX for Leo's full-table scan
 local sweepOrigin = Instance.new("Part"); sweepOrigin.Name = "RedSearchlightBeam"; sweepOrigin.Anchored = true; sweepOrigin.CanCollide = false; sweepOrigin.CanQuery = false
-sweepOrigin.Size = V(2.2, 2.2, 42); sweepOrigin.Material = Enum.Material.Neon; sweepOrigin.Color = RED; sweepOrigin.Transparency = 1; sweepOrigin.Parent = fx
+sweepOrigin.Size = V(2.2, 2.2, 38); sweepOrigin.Material = Enum.Material.Neon; sweepOrigin.Color = RED; sweepOrigin.Transparency = 1; sweepOrigin.Parent = fx
 
 local idxNoteProp = Instance.new("Part"); idxNoteProp.Name = "CreateIndexTapeProp"; idxNoteProp.Anchored = true; idxNoteProp.CanCollide = false; idxNoteProp.CanQuery = false
 idxNoteProp.Size = V(3.2, 1.4, 0.15); idxNoteProp.Material = Enum.Material.SmoothPlastic; idxNoteProp.Color = Color3.fromRGB(255, 224, 90); idxNoteProp.Transparency = 1; idxNoteProp.Parent = fx
 local idxNoteSG = Instance.new("SurfaceGui"); idxNoteSG.Face = Enum.NormalId.Front; idxNoteSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; idxNoteSG.PixelsPerStud = 60; idxNoteSG.Enabled = false; idxNoteSG.Parent = idxNoteProp
 local idxNoteLbl = Instance.new("TextLabel"); idxNoteLbl.Size = UDim2.fromScale(1, 1); idxNoteLbl.BackgroundColor3 = Color3.fromRGB(255, 224, 90)
-idxNoteLbl.Font = Enum.Font.GothamBlack; idxNoteLbl.TextScaled = true; idxNoteLbl.TextColor3 = DARK; idxNoteLbl.Text = "CREATE INDEX\nON users(email);"; idxNoteLbl.Parent = idxNoteSG
+idxNoteLbl.Font = Enum.Font.GothamBlack; idxNoteLbl.TextScaled = true; TextWrapped = true; idxNoteLbl.TextColor3 = DARK; idxNoteLbl.Text = "CREATE INDEX\nON users(email);"; idxNoteLbl.Parent = idxNoteSG
 
------------------------------------------------------------------ office props & monitor wall
+----------------------------------------------------------------- office props & monitor wall (enclosed v2 shell)
 local LEO_CUBE = workspace:FindFirstChild("Cubicle_Leo", true)
 local SCREEN = LEO_CUBE and LEO_CUBE:FindFirstChild("MonScreen", true)
 local LEO_GUIS = {}
@@ -158,7 +207,7 @@ if SCREEN then
 	for _, face in ipairs({Enum.NormalId.Front, Enum.NormalId.Back}) do
 		local sg = Instance.new("SurfaceGui"); sg.Face = face; sg.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; sg.PixelsPerStud = 60; sg.Enabled = false; sg.Parent = SCREEN
 		local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(1, 1); t.BackgroundColor3 = DARK; t.Font = Enum.Font.GothamBlack
-		t.TextScaled = true; t.TextColor3 = GREEN; t.Text = "SEARCH /users\n80M ROWS"; t.Parent = sg
+		t.TextScaled = true; TextWrapped = true; t.TextColor3 = GREEN; t.Text = "SEARCH /users\n80M ROWS"; t.Parent = sg
 		table.insert(LEO_GUIS, {sg = sg, lbl = t})
 	end
 end
@@ -170,19 +219,19 @@ for i = 1, 4 do
 		table.insert(STATUS, s); STATUS_COL[s] = s.Color
 		local sg = Instance.new("SurfaceGui"); sg.Face = Enum.NormalId.Front; sg.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; sg.PixelsPerStud = 50; sg.Enabled = false; sg.Parent = s
 		local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(1, 1); t.BackgroundColor3 = Color3.fromRGB(48, 8, 12); t.Font = Enum.Font.GothamBlack
-		t.TextScaled = true; t.TextColor3 = Color3.fromRGB(255, 115, 120); t.Text = "CPU 100%\nSEQ SCAN 80M"; t.Parent = sg
+		t.TextScaled = true; TextWrapped = true; t.TextColor3 = Color3.fromRGB(255, 115, 120); t.Text = "CPU 100%\nSEQ SCAN 80M"; t.Parent = sg
 		table.insert(WALL_GUIS, sg)
 	end
 end
 
-local wallFallback = Instance.new("Part"); wallFallback.Name = "CpuPeggedWallProp"; wallFallback.Anchored = true; wallFallback.CanCollide = false
-wallFallback.Size = V(10, 5, 0.4); wallFallback.Position = V(-12, 8, -16); wallFallback.Color = RED; wallFallback.Material = Enum.Material.Neon
+local wallFallback = Instance.new("Part"); wallFallback.Name = "CpuPeggedWallProp"; wallFallback.Anchored = true; wallFallback.CanCollide = false; wallFallback.CanQuery = false
+wallFallback.Size = V(10, 5, 0.4); wallFallback.Position = V(0, 6.2, -14); wallFallback.Color = RED; wallFallback.Material = Enum.Material.Neon
 wallFallback.Transparency = 1; wallFallback.Parent = fx
 local wallSG = Instance.new("SurfaceGui"); wallSG.Face = Enum.NormalId.Front; wallSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; wallSG.PixelsPerStud = 45; wallSG.Enabled = false; wallSG.Parent = wallFallback
 local wallLbl = Instance.new("TextLabel"); wallLbl.Size = UDim2.fromScale(1, 1); wallLbl.BackgroundColor3 = Color3.fromRGB(46, 8, 12); wallLbl.Font = Enum.Font.GothamBlack
-wallLbl.TextScaled = true; wallLbl.TextColor3 = Color3.fromRGB(255, 115, 120); wallLbl.Text = "CPU: 100%  |  FULL TABLE SCAN (80M ROWS)"; wallLbl.Parent = wallSG
+wallLbl.TextScaled = true; TextWrapped = true; wallLbl.TextColor3 = Color3.fromRGB(255, 115, 120); wallLbl.Text = "CPU: 100%  |  FULL TABLE SCAN (80M ROWS)"; wallLbl.Parent = wallSG
 
------------------------------------------------------------------ GUI (9:16 stage, centred)
+----------------------------------------------------------------- GUI (9:16 stage, upper-middle end-card safe band)
 local gui = Instance.new("ScreenGui"); gui.IgnoreGuiInset = true; gui.ResetOnSpawn = false; gui.DisplayOrder = 10
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling; gui.Parent = player.PlayerGui
 
@@ -196,21 +245,21 @@ local stage = Instance.new("Frame"); stage.AnchorPoint = Vector2.new(0.5, 0.5); 
 stage.Size = UDim2.fromScale(1, 1); stage.BackgroundTransparency = 1; stage.ZIndex = 3; stage.Parent = gui
 local ar = Instance.new("UIAspectRatioConstraint"); ar.AspectRatio = 9 / 16; ar.Parent = stage
 
-local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.9, 0.2); endLabel.Position = UDim2.fromScale(0.05, 0.2); endLabel.BackgroundTransparency = 1
-endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextColor3 = Color3.new(1, 1, 1); endLabel.Text = "ALWAYS INDEX BEFORE YOU QUERY."; endLabel.Visible = false; endLabel.Parent = stage
+local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.84, 0.2); endLabel.Position = UDim2.fromScale(0.08, 0.22); endLabel.BackgroundTransparency = 1
+endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; TextWrapped = true; endLabel.TextColor3 = Color3.new(1, 1, 1); endLabel.Text = "ALWAYS INDEX BEFORE YOU QUERY."; endLabel.Visible = false; endLabel.Parent = stage
 
 local banner = Instance.new("TextLabel"); banner.AnchorPoint = Vector2.new(0.5, 0); banner.Position = UDim2.fromScale(0.5, 0.08); banner.Size = UDim2.fromScale(0.84, 0.07)
-banner.BackgroundColor3 = RED; banner.Font = Enum.Font.GothamBlack; banner.TextScaled = true; banner.TextColor3 = Color3.new(1, 1, 1); banner.Text = "CPU 100% — NO INDEX"; banner.Visible = false; banner.Parent = stage
+banner.BackgroundColor3 = RED; banner.Font = Enum.Font.GothamBlack; banner.TextScaled = true; TextWrapped = true; banner.TextColor3 = Color3.new(1, 1, 1); banner.Text = "CPU 100% — NO INDEX"; banner.Visible = false; banner.Parent = stage
 Instance.new("UICorner", banner).CornerRadius = UDim.new(0.2, 0)
 
 local badge = Instance.new("TextLabel"); badge.AnchorPoint = Vector2.new(0.5, 0.5); badge.Position = UDim2.fromScale(0.5, 0.22); badge.Size = UDim2.fromScale(0.76, 0.075)
-badge.BackgroundColor3 = Color3.fromRGB(20, 44, 40); badge.Font = Enum.Font.GothamBlack; badge.TextScaled = true; badge.TextColor3 = GREEN
+badge.BackgroundColor3 = Color3.fromRGB(20, 44, 40); badge.Font = Enum.Font.GothamBlack; badge.TextScaled = true; TextWrapped = true; badge.TextColor3 = GREEN
 badge.Text = "B-TREE INDEX ACTIVE"; badge.Visible = false; badge.Parent = stage
 Instance.new("UICorner", badge).CornerRadius = UDim.new(0.2, 0)
 
 local black = Instance.new("Frame"); black.Size = UDim2.fromScale(1, 1); black.BackgroundColor3 = Color3.new(0, 0, 0); black.BorderSizePixel = 0; black.ZIndex = 10; black.Visible = false; black.Parent = gui
 local cd = Instance.new("TextLabel"); cd.Size = UDim2.fromScale(1, 0.25); cd.Position = UDim2.fromScale(0, 0.375); cd.BackgroundTransparency = 1; cd.Font = Enum.Font.GothamBlack
-cd.TextScaled = true; cd.TextColor3 = Color3.new(1, 1, 1); cd.Text = ""; cd.Parent = black
+cd.TextScaled = true; TextWrapped = true; cd.TextColor3 = Color3.new(1, 1, 1); cd.Text = ""; cd.Parent = black
 
 ----------------------------------------------------------------- state (pure functions of t)
 local function lensState(t)
@@ -224,51 +273,30 @@ local function lensState(t)
 		if n == "Ravi" then
 			local flick = (math.sin(t * 21) + math.sin(t * 35)) > 0.1
 			local alpha = (t >= L[4] and not flick) and 0.7 or 0.15
-			l.stroke.Color = YELLOW
-			l.beam.BackgroundColor3 = YELLOW
-			l.beam.BackgroundTransparency = alpha
-			l.tag.Text = "SCAN?"
-			l.tag.TextColor3 = YELLOW
+			l.stroke.Color = YELLOW; l.beam.BackgroundColor3 = YELLOW; l.beam.BackgroundTransparency = alpha
+			l.tag.Text = "SCAN?"; l.tag.TextColor3 = YELLOW
 		elseif n == "Leo" then
 			if leoRed then
-				l.stroke.Color = RED
-				l.beam.BackgroundColor3 = RED
-				l.beam.BackgroundTransparency = 0.05
+				l.stroke.Color = RED; l.beam.BackgroundColor3 = RED; l.beam.BackgroundTransparency = 0.05
 				l.ring.Size = UDim2.fromOffset(lerp(66, 124, swellU), lerp(32, 54, swellU))
 				l.beam.Size = UDim2.fromOffset(lerp(5, 42, swellU), 58)
-				l.tag.Text = "80M!"
-				l.tag.TextColor3 = RED
+				l.tag.Text = "80M!"; l.tag.TextColor3 = RED
 			elseif leoFixed then
-				l.stroke.Color = GREEN
-				l.beam.BackgroundColor3 = GREEN
-				l.beam.BackgroundTransparency = 0.15
-				l.ring.Size = UDim2.fromOffset(66, 32)
-				l.beam.Size = UDim2.fromOffset(5, 52)
-				l.tag.Text = "B-TREE"
-				l.tag.TextColor3 = GREEN
+				l.stroke.Color = GREEN; l.beam.BackgroundColor3 = GREEN; l.beam.BackgroundTransparency = 0.15
+				l.ring.Size = UDim2.fromOffset(66, 32); l.beam.Size = UDim2.fromOffset(5, 52)
+				l.tag.Text = "B-TREE"; l.tag.TextColor3 = GREEN
 			else
-				l.stroke.Color = GREEN
-				l.beam.BackgroundColor3 = GREEN
-				l.beam.BackgroundTransparency = 0.15
-				l.ring.Size = UDim2.fromOffset(66, 32)
-				l.beam.Size = UDim2.fromOffset(5, 52)
-				l.tag.Text = "10 ROWS"
-				l.tag.TextColor3 = GREEN
+				l.stroke.Color = GREEN; l.beam.BackgroundColor3 = GREEN; l.beam.BackgroundTransparency = 0.15
+				l.ring.Size = UDim2.fromOffset(66, 32); l.beam.Size = UDim2.fromOffset(5, 52)
+				l.tag.Text = "10 ROWS"; l.tag.TextColor3 = GREEN
 			end
 		elseif n == "Mia" then
-			l.stroke.Color = TEAL
-			l.beam.BackgroundColor3 = TEAL
-			l.tag.Text = "TEAL"
-			l.tag.TextColor3 = TEAL
+			l.stroke.Color = TEAL; l.beam.BackgroundColor3 = TEAL; l.tag.Text = "TEAL"; l.tag.TextColor3 = TEAL
 		else
-			l.stroke.Color = GREEN
-			l.beam.BackgroundColor3 = GREEN
-			l.tag.Text = "SQL"
-			l.tag.TextColor3 = GREEN
+			l.stroke.Color = GREEN; l.beam.BackgroundColor3 = GREEN; l.tag.Text = "SQL"; l.tag.TextColor3 = GREEN
 		end
 	end
 
-	-- 3D sweeping red searchlight beam in Workspace.CineFX
 	local leoHead = headPos("Leo") + V(0, 2.8, 0)
 	local sweepActive = t >= SEARCHLIGHT and t < VANISH
 	sweepOrigin.Transparency = sweepActive and 0.35 or 1
@@ -276,36 +304,34 @@ local function lensState(t)
 		local yaw = math.sin((t - SEARCHLIGHT) * 3.1) * 1.35
 		local pitch = -0.18 + math.sin(t * 2.2) * 0.08
 		local rot = CFrame.Angles(0, yaw, 0) * CFrame.Angles(pitch, 0, 0)
-		sweepOrigin.CFrame = CFrame.new(leoHead) * rot * CFrame.new(0, 0, -21)
+		sweepOrigin.CFrame = CFrame.new(leoHead) * rot * CFrame.new(0, 0, -19)
 	end
 end
 
 local function events(t)
-	lensState(t)
+	-- Exact office_v2_zones.json cast_slots (dev_floor primary + pantry secondary)
 	local miaStep = smooth((t - CREATE_IDX) / 1.4)
-	local miaX = (t < CREATE_IDX) and -26 or lerp(-26, -12, miaStep)
-	local miaZ = (t < CREATE_IDX) and 14 or lerp(14, -8, miaStep)
+	local miaX = (t < CREATE_IDX) and -10 or lerp(-10, 6, miaStep)
+	local miaZ = (t < CREATE_IDX) and 6 or lerp(6, -2, miaStep)
 
-	put("Sam", -22, -2, 180)
-	put("Leo", -8, -10, 180)
+	put("Sam", -10, -4, 0)
+	put("Leo", 10, -4, 0)
 	put("Mia", miaX, miaZ, (t >= CREATE_IDX) and 130 or 180)
-	put("Ravi", 32, -20, 180)
+	put("Ravi", 6, 36, 180)
+
+	lensState(t)
 
 	local cpuOn = t >= CPU_RED and t < VANISH
 	for _, item in ipairs(LEO_GUIS) do
 		item.sg.Enabled = t >= FULL_SCAN and t < END_CARD
 		if t >= VANISH then
-			item.lbl.Text = "B-TREE INDEX\n0.4 ms OK"
-			item.lbl.TextColor3 = GREEN
+			item.lbl.Text = "B-TREE INDEX\n0.4 ms OK"; item.lbl.TextColor3 = GREEN
 		elseif t >= CREATE_IDX then
-			item.lbl.Text = "CREATE INDEX\nBUILDING..."
-			item.lbl.TextColor3 = YELLOW
+			item.lbl.Text = "CREATE INDEX\nBUILDING..."; item.lbl.TextColor3 = YELLOW
 		elseif t >= SEARCHLIGHT then
-			item.lbl.Text = "CHECKOUT\nFROZEN!"
-			item.lbl.TextColor3 = RED
+			item.lbl.Text = "CHECKOUT\nFROZEN!"; item.lbl.TextColor3 = RED
 		else
-			item.lbl.Text = "QUERY 80M\nNO INDEX"
-			item.lbl.TextColor3 = Color3.fromRGB(255, 190, 80)
+			item.lbl.Text = "QUERY 80M\nNO INDEX"; item.lbl.TextColor3 = Color3.fromRGB(255, 190, 80)
 		end
 	end
 
@@ -315,7 +341,7 @@ local function events(t)
 	if SCREEN then
 		idxNoteProp.CFrame = SCREEN.CFrame * CFrame.new(0, 0, 0.35)
 	else
-		idxNoteProp.CFrame = CFrame.new(-8, groundAt(-8, -10) + 4.5, -13)
+		idxNoteProp.CFrame = CFrame.new(10, groundAt(10, -4) + 4.5, -7)
 	end
 
 	for _, s in ipairs(STATUS) do s.Color = cpuOn and RED or STATUS_COL[s] end
@@ -323,99 +349,113 @@ local function events(t)
 	wallFallback.Transparency = (#STATUS == 0 and cpuOn) and 0.15 or 1
 	wallSG.Enabled = (#STATUS == 0 and cpuOn)
 
-	flash.BackgroundTransparency = (t >= SEARCHLIGHT and t < VANISH) and (0.72 + 0.2 * math.sin((t - SEARCHLIGHT) * 10) ^ 2) or 1
-	banner.Visible = (t >= SEARCHLIGHT and t < VANISH)
+	local alertActive = t >= SEARCHLIGHT and t < VANISH
+	v2Bloom.Intensity = alertActive and 0.55 or 0.35
+	v2CC.TintColor = alertActive and Color3.fromRGB(255, 200, 208) or Color3.fromRGB(224, 236, 255)
+
+	flash.BackgroundTransparency = alertActive and (0.72 + 0.2 * math.sin((t - SEARCHLIGHT) * 10) ^ 2) or 1
+	banner.Visible = alertActive
 	badge.Visible = t >= VANISH and t < END_CARD
 
 	card.BackgroundTransparency = t >= END_CARD and (1 - 0.88 * easeOut((t - END_CARD) / 0.5)) or 1
 	endLabel.Visible = t >= END_CARD
 end
 
------------------------------------------------------------------ SHOTS
+----------------------------------------------------------------- SHOTS (8 tight 9:16 v2 shots)
 local shots = {}
 local function shot(t0, enter, update) table.insert(shots, {t0 = t0, enter = enter, update = update}) end
-local function idleAll() for _, n in ipairs(ALL) do play(n, "idle") end end
 
-shot(L[1], idleAll, function(t, lt, d)
+-- Shot 1: 01_HOOK (L1-L3) dev_floor.wide -> dev_floor.medium_sam
+shot(L[1], function()
+	play("Sam", "typing"); play("Leo", "typing"); play("Mia", "idle"); play("Ravi", "idle")
+end, function(t, lt, d)
+	local u = smooth(lt / d)
+	cam.FieldOfView = lerp(54, 46, u)
+	cam.CFrame = camPath(V(0, 6.2, 14), V(-10, 5.2, 6), V(0, 4.2, -4), V(-10, 4.2, -6), u)
+	setDof(lerp(22, 11, u), lerp(12, 7, u), 0.34)
+end)
+
+-- Shot 2: 02_RULE (L4) pantry.wide -> pantry.reaction_cu (Ravi flickering yellow)
+shot(L[4], function()
+	play("Ravi", "idle")
+end, function(t, lt, d)
+	local u = smooth(lt / d)
+	cam.FieldOfView = lerp(52, 48, u)
+	cam.CFrame = camPath(V(-12, 6.0, 41), V(6, 5.0, 31), V(6, 4.2, 36), V(6, 4.2, 36), u)
+	setDof(lerp(18, 7, u), 7, 0.40)
+end)
+
+-- Shot 3: 03_INCITING (L5-L8) dev_floor.medium_leo -> dev_floor.closeup_monitor
+shot(L[5], function()
+	play("Mia", "idle"); play("Leo", "typing")
+end, function(t, lt, d)
+	local u = smooth(lt / d)
+	cam.FieldOfView = lerp(48, 46, u)
+	cam.CFrame = camPath(V(10, 5.2, 6), V(0, 4.8, -1), V(10, 4.2, -6), V(0, 4.6, -12), u)
+	setDof(lerp(11, 10, u), 6, 0.40)
+end)
+
+-- Shot 4: 04_ESCALATE_A (L9-L11) searchlight sweep + CPU 100% wall
+shot(L[9], function()
+	play("Leo", "shocked_recoil"); play("Sam", "facepalm")
+end, function(t, lt, d)
+	local lp = headPos("Leo")
+	if t >= SEARCHLIGHT then once("searchlight_burst", function() burst(lp + V(0, 3, 0), 50, RED, "SearchlightBurst") end) end
+	local amp = (t < SWEEP) and (0.24 * (1 - smooth(lt / 0.7))) or 0
+	if t < SWEEP then
+		cam.FieldOfView = 52
+		cam.CFrame = shake(camPath(V(10, 5.2, 6), V(7, 5.0, 4), V(10, 4.6, -4), V(10, 4.6, -4), smooth(lt / (SWEEP - SEARCHLIGHT))), amp, t)
+		setDof(11, 8, 0.36)
+	elseif t < CPU_RED then
+		cam.FieldOfView = 58
+		cam.CFrame = camPath(V(10, 5.2, 6), V(0, 6.2, 14), V(10, 4.4, -4), V(0, 4.2, -4), smooth((t - SWEEP) / (CPU_RED - SWEEP)))
+		setDof(20, 10, 0.36)
+	else
+		cam.FieldOfView = 48
+		cam.CFrame = camPath(V(0, 4.8, -1), V(0, 5.2, 2), V(0, 4.6, -12), V(0, 5.6, -14), smooth((t - CPU_RED) / (L[12] - CPU_RED)))
+		setDof(11, 8, 0.36)
+	end
+end)
+
+-- Shot 5: 04_ESCALATE_B (L12) pantry.reaction_cu -> pantry.wide (Ravi locks pantry)
+shot(L[12], function()
+	play("Ravi", "shocked_recoil")
+end, function(t, lt, d)
+	local u = smooth(lt / d)
+	cam.FieldOfView = lerp(48, 54, u)
+	cam.CFrame = camPath(V(6, 5.0, 31), V(-12, 6.0, 41), V(6, 4.2, 36), V(4, 4.2, 30), u)
+	setDof(lerp(7, 18, u), 8, 0.38)
+end)
+
+-- Shot 6: 05_CLIMAX_A (L13-L14) dev_floor.medium_leo -> tight monitor CREATE INDEX
+shot(L[13], function()
+	play("Leo", "pointing"); play("Mia", "pointing")
+end, function(t, lt, d)
+	local u = smooth(lt / d)
+	cam.FieldOfView = lerp(48, 46, u)
+	cam.CFrame = camPath(V(10, 5.2, 6), V(6, 4.9, 2), V(10, 4.4, -4), V(10, 4.4, -4), u)
+	setDof(lerp(9, 6.5, u), 5, 0.42)
+end)
+
+-- Shot 7: 05_CLIMAX_B (L15) dev_floor.medium_leo -> dev_floor.wide (B-tree fix)
+shot(L[15], function()
+	play("Leo", "idle"); play("Mia", "idle")
+end, function(t, lt, d)
+	local u = smooth(lt / d)
+	cam.FieldOfView = lerp(48, 54, u)
+	cam.CFrame = camPath(V(10, 5.2, 6), V(0, 6.2, 14), V(10, 4.4, -4), V(0, 4.2, -4), u)
+	setDof(lerp(10, 22, u), 10, 0.34)
+	if t >= VANISH then once("index_fixed", function() burst(headPos("Leo") + V(0, 3, 0), 55, GREEN, "BTreeFixBurst") end) end
+end)
+
+-- Shot 8: 06_ENDCARD (L16) dev_floor.wide centered lockoff
+shot(L[16], function()
+	for _, n in ipairs(ALL) do play(n, "idle") end
+end, function(t, lt, d)
+	local u = smooth(lt / d)
 	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(-42, 52, 70), V(-38, 48, 64), V(-10, 1, 2), V(-10, 1, 2), smooth(lt / d))
-end)
-shot(L[2], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4.2, 1.4, 8.5), hp + V(2.4, 1.6, 5.5), hp + V(0, 1.2, 0), hp + V(0, 1.4, 0), smooth(lt / d))
-end)
-shot(L[3], function() play("Sam", "idle") end, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 46
-	cam.CFrame = camPath(hp + V(-4, 1.2, 8), hp + V(-2.2, 1.4, 5.8), hp + V(0, 1.0, 0), hp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[4], function() play("Ravi", "idle") end, function(t, lt, d)
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(16, 9, -4), V(22, 7, -12), rp + V(0, 1, 0), rp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[5], function() play("Mia", "idle") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.5, 1.4, 8.5), hp + V(-2, 1.5, 6), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
-end)
-shot(L[6], function() play("Leo", "idle") end, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 52
-	cam.CFrame = camPath(hp + V(5.5, 1.2, 8.5), hp + V(3.8, 1.3, 6), hp + V(0, 0.8, 0), hp + V(0, 1.0, 0), smooth(lt / d))
-end)
-shot(L[7], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -3)
-	cam.FieldOfView = 46
-	cam.CFrame = camPath(mp + V(6.5, 2.2, 11), mp + V(4.2, 1.5, 8.5), mp, mp, smooth(lt / d))
-end)
-shot(L[8], function() play("Leo", "idle") end, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(6.5, 1.2, 2.6), hp + V(5.2, 1.4, 2.0), hp + V(0, 1.0, 0), hp + V(0, 1.1, 0), smooth(lt / d))
-end)
-shot(L[9], function() play("Leo", "idle") end, function(t, lt, d)
-	local hp = headPos("Leo")
-	local amp = 0.24 * (1 - smooth(lt / 0.7))
-	cam.FieldOfView = 52
-	cam.CFrame = shake(camPath(hp + V(4.5, 1.8, 8.5), hp + V(3.2, 2.2, 6.2), hp + V(0, 1.5, 0), hp + V(0, 1.8, 0), smooth(lt / d)), amp, t)
-	if t >= SEARCHLIGHT then once("searchlight_burst", function() burst(hp + V(0, 3, 0), 50, RED, "SearchlightBurst") end) end
-end)
-shot(L[10], idleAll, function(t, lt, d)
-	cam.FieldOfView = 62
-	cam.CFrame = camPath(V(8, 12, 12), V(-30, 16, 20), V(-8, 3, -6), V(-18, 3, 0), smooth(lt / d))
-end)
-shot(L[11], idleAll, function(t, lt, d)
-	local a = lerp(-0.45, 0.45, smooth(lt / d))
-	cam.FieldOfView = 62
-	cam.CFrame = look(V(-12, 4, -6) + V(math.sin(a) * 44, 14, math.cos(a) * 44), V(-12, 6, -14))
-end)
-shot(L[12], function() play("Sam", "idle") end, function(t, lt, d)
-	local rp = headPos("Ravi")
-	local sp = headPos("Sam")
-	cam.FieldOfView = 54
-	cam.CFrame = camPath(sp + V(4, 1.4, 8), rp + V(-6, 2, 9), sp + V(0, 1, 0), rp + V(0, 1, 0), smooth(lt / d))
-end)
-shot(L[13], function() play("Leo", "point") end, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-6.5, 1.4, 4.5), hp + V(-4.5, 1.5, 3.2), hp + V(0, 1.1, 0), hp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[14], function() play("Mia", "point") end, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -3)
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(mp + V(5, 1.8, 9), mp + V(3.2, 1.5, 6.5), mp, mp, smooth(lt / d))
-end)
-shot(L[15], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 54
-	cam.CFrame = camPath(hp + V(4, 2.2, 10), hp + V(6, 3.4, 13), hp + V(0, 1.8, 0), hp + V(0, 2.0, 0), smooth(lt / d))
-	if t >= VANISH then once("index_fixed", function() burst(hp + V(0, 3, 0), 55, GREEN, "BTreeFixBurst") end) end
-end)
-shot(L[16], idleAll, function(t, lt, d)
-	cam.FieldOfView = 58
-	cam.CFrame = camPath(V(-14, 8, 6), V(-40, 42, 56), V(-14, 4, -12), V(-4, 3, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 8.2, 22), V(0, 4.2, -4), V(0, 4.2, -4), u)
+	setDof(24, 16, 0.32)
 end)
 
 ----------------------------------------------------------------- main loop

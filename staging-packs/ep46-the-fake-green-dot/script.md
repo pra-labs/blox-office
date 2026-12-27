@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Slack status orb above each head (green active, yellow away, glitching rainbow when faked).
 - **End Card:** Fake green orbs always betray you.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

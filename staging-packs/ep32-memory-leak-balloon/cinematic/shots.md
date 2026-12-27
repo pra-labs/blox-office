@@ -1,13 +1,16 @@
-# EP32-MEMORY-LEAK-BALLOON — Shot & Beat Sheet
+# EP32-MEMORY-LEAK-BALLOON — v2 Shot & Beat Sheet
 
 - **Duration:** 51.47s (9:16, 1080x1920)
-- **Overhead Device:** Floating RAM balloon above the head that stays cup-sized with proper cleanup and swells to room-filling size during leaks.
+- **Base Map:** `base-map/office_base_v2.rbxl` (`normal` lighting preset)
+- **Zones:** `conference_room` (primary), `dev_floor` (secondary)
+- **Overhead Device:** Floating RAM balloon (`RamBalloon`) above each head that stays teacup-sized with proper cleanup and swells into a room-filling purple sphere (`PurpleLeakSphere`) during leaks.
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 9.26 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 18.53 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 29.85 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 40.15 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 48.87 | Centered lockoff | Freeze + crisp motto: `Always clean up open listeners.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L3) | 0.00–9.90 | `dev_floor.wide` `[0, 6.2, 14]` → `dev_floor.medium_sam` `[-10, 5.2, 6]`, look_at `[0, 4.2, -4]` → `[-10, 4.2, 6]` | Establishing push across `dev_floor` showing teacup `RamBalloon`s and Mia's 50x popup test, FOV 54→48 | Mia & teacup `RamBalloon` (`FocusDistance` 22→10, `InFocusRadius` 12→7, `FarIntensity` 0.22) | Mia `typing` at `[-10, 0, 6, 180]`, Sam `typing` at `[-10, 0, -4, 0]`, Ravi `typing` at `[10, 0, 6, 180]` |
+| 2 | `02_RULE` (L4–L7) | 9.90–22.88 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `[-12, 4.9, 2]`, look_at `[-10, 4.2, -4]` | Smooth push-in on Sam adding live settings chart without closing stream above blue `Fabric` floor, FOV 48→46 | Sam & `SettingsChartMonitorProp` (`FocusDistance` 10→7, `InFocusRadius` 6, `FarIntensity` 0.30) | Sam `typing` then smug `idle` at `[-10, 0, -4, 0]` |
+| 3 | `03_INCITING` (L8–L9) | 22.88–29.14 | `dev_floor.closeup_monitor` `[0, 4.8, -1]` → `dev_floor.medium_sam` `[-10, 5.2, 6]`, look_at `[-10, 4.8, -4]` | Track 20-click automated stress test as `PurpleLeakSphere` swells bigger and darker (`BalloonSwellBurst`), FOV 48→52 | `PurpleLeakSphere` above Sam (`FocusDistance` 11, `InFocusRadius` 7, `FarIntensity` 0.32) | Mia `pointing` at `[-10, 0, 6, 180]`; Sam `shocked_recoil` |
+| 4 | `04_ESCALATE_A` (L10–L11) | 29.14–35.08 | `conference_room.wide` `[-32, 6.2, 10]` → `conference_room.over_shoulder` `[-33, 5.0, -4]`, look_at `[-26, 4.2, -2]` | Whip inside `conference_room` showing `PurpleLeakSphere` blocking the hallway and squishing Leo against `GlassPartition_East` (`x=-26`), FOV 54→48 | Leo pressed against `GlassPartition_East` (`FocusDistance` 15→8, `InFocusRadius` 6, `FarIntensity` 0.34) | Leo `facepalm` pressed at `[-28, 0, -2, 90]` |
+| 5 | `04_ESCALATE_B` (L12–L13) | 35.08–42.92 | `dev_floor.closeup_monitor` `[0, 4.8, -1]` → `dev_floor.medium_leo` `[10, 5.2, 6]`, look_at `[0, 4.6, -12]` → `[10, 4.2, 6]` | Cut to `FrozenTabsWallProp`, then snap shake onto Ravi's desk as the balloon pops (`ConfettiPopBurst`), FOV 50 | `FrozenTabsWallProp` → Ravi (`FocusDistance` 11→8, `InFocusRadius` 7, `FarIntensity` 0.34) | Ravi `shocked_recoil` at `[10, 0, 6, 180]` under falling confetti primitives |
+| 6 | `05_CLIMAX` (L14–L15) | 42.92–49.42 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[-10, 4.2, -4]` → `[0, 4.2, -4]` | Sam blinks through confetti and opens code; Mia adds teardown hook firing `TeardownCleanBurst`, FOV 48→54 | Sam & Mia (`FocusDistance` 10→20, `InFocusRadius` 10, `FarIntensity` 0.28) | Sam `typing`; Mia `pointing` verifying zero leaks |
+| 7 | `06_ENDCARD` (L16) | 49.42–51.47 | `conference_room.wide` `[-32, 6.2, 10]` → `[-31, 7.4, 14]`, look_at `[-44, 4.2, -2]` | Centered lockoff (`Y=0.20` upper-middle safe band), FOV 54 | `conference_room` glass & table (`FocusDistance` 20, `InFocusRadius` 14, `FarIntensity` 0.24) | All cast `idle`; end-card motto: `Always clean up open listeners.` |

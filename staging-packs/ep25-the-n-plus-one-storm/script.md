@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Query Drone Swarm above each head that hums as one calm blue orb on a JOIN and multiplies into hundreds of buzzing red wasps on N+1 loops.
 - **End Card:** Join once, never loop queries.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

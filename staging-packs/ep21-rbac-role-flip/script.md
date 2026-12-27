@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating access rank badge displaying humble gray GUEST tags that explodes into blinding gold SUPERUSER crowns across all users.
 - **End Card:** Default fallbacks should never grant crowns.
+- **v2 Zones:** `dev_floor` (primary), `conference_room` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Glowing attendance orb above each head (solid single sphere normally, splits and flickers violently when double-booked)
 - **End Card:** Never accept two overlapping calls.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

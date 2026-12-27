@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating warning triangle above the head that dims cleanly when tuned or explodes into a strobe disco ball when muted.
 - **End Card:** Fix noisy alerts, don't mute.
+- **v2 Zones:** `dev_floor` (primary), `server_room` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

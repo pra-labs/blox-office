@@ -1,0 +1,20 @@
+{
+  "episode": "ep48-ccd-the-boss",
+  "script_file": "cinematic/Ep48Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "pantry",
+  "secondary_zone": "dev_floor",
+  "lighting_preset": "dim_focus",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "HaloSpotlightBeacon",
+    "StageSpotlightCone",
+    "OfficePrinterProp",
+    "StolenDonutProp",
+    "SpotlightSlamBurst",
+    "CCAlertWallProp"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.77,
+  "luac_syntax_ok": true
+}

@@ -1,0 +1,21 @@
+{
+  "episode": "ep43-focus-time-forcefield",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
+  "script_file": "cinematic/Ep43Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "FocusDomeGui",
+    "FocusDomeSphere",
+    "ChatPingBall_1..8",
+    "CoffeeCupProp",
+    "EmailNoteProp",
+    "PingBounceBurst",
+    "DomeShatterBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 47.823,
+  "luac_syntax_ok": true
+}

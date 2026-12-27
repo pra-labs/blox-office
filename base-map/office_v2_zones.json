@@ -1,0 +1,528 @@
+{
+  "version": "2.0",
+  "base_place_target": "base-map/office_base_v2.rbxl",
+  "source_base_place": "base-map/office_base.rbxl",
+  "lighting_presets": {
+    "normal": {
+      "clock_time": 14.5,
+      "brightness": 2.4,
+      "exposure_compensation": 0.1,
+      "ambient": [
+        90,
+        96,
+        110
+      ],
+      "outdoor_ambient": [
+        110,
+        120,
+        140
+      ],
+      "tint": [
+        255,
+        252,
+        246
+      ],
+      "bloom_intensity": 0.25,
+      "dof_far_intensity": 0.22
+    },
+    "alert_red": {
+      "clock_time": 21.0,
+      "brightness": 1.6,
+      "exposure_compensation": -0.05,
+      "ambient": [
+        120,
+        42,
+        42
+      ],
+      "outdoor_ambient": [
+        60,
+        20,
+        25
+      ],
+      "tint": [
+        255,
+        196,
+        196
+      ],
+      "bloom_intensity": 0.55,
+      "dof_far_intensity": 0.3
+    },
+    "dim_focus": {
+      "clock_time": 19.5,
+      "brightness": 1.4,
+      "exposure_compensation": -0.1,
+      "ambient": [
+        62,
+        72,
+        98
+      ],
+      "outdoor_ambient": [
+        45,
+        55,
+        82
+      ],
+      "tint": [
+        224,
+        236,
+        255
+      ],
+      "bloom_intensity": 0.35,
+      "dof_far_intensity": 0.38
+    }
+  },
+  "zones": {
+    "dev_floor": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "bounds_min": [
+        -28,
+        0,
+        -24
+      ],
+      "bounds_max": [
+        28,
+        14,
+        18
+      ],
+      "floor_material": "Fabric",
+      "camera_anchors": {
+        "wide": {
+          "pos": [
+            0,
+            6.2,
+            14
+          ],
+          "look_at": [
+            0,
+            4.2,
+            -4
+          ]
+        },
+        "medium_sam": {
+          "pos": [
+            -10,
+            5.2,
+            5
+          ],
+          "look_at": [
+            -10,
+            4.2,
+            -4
+          ]
+        },
+        "medium_leo": {
+          "pos": [
+            10,
+            5.2,
+            5
+          ],
+          "look_at": [
+            10,
+            4.2,
+            -4
+          ]
+        },
+        "closeup_monitor": {
+          "pos": [
+            0,
+            4.8,
+            2
+          ],
+          "look_at": [
+            0,
+            4.6,
+            -10
+          ]
+        }
+      },
+      "cast_slots": {
+        "Sam": [
+          -10,
+          0,
+          -4,
+          0
+        ],
+        "Leo": [
+          10,
+          0,
+          -4,
+          0
+        ],
+        "Mia": [
+          -10,
+          0,
+          6,
+          180
+        ],
+        "Ravi": [
+          10,
+          0,
+          6,
+          180
+        ]
+      },
+      "props": [
+        "dual_monitors",
+        "keyboards",
+        "ergonomic_chairs",
+        "coffee_mugs",
+        "sticky_notes",
+        "desk_plants"
+      ]
+    },
+    "conference_room": {
+      "origin": [
+        -42,
+        0,
+        0
+      ],
+      "bounds_min": [
+        -58,
+        0,
+        -16
+      ],
+      "bounds_max": [
+        -26,
+        14,
+        16
+      ],
+      "floor_material": "WoodPlanks",
+      "camera_anchors": {
+        "wide": {
+          "pos": [
+            -32,
+            6.2,
+            10
+          ],
+          "look_at": [
+            -43,
+            4.2,
+            -2
+          ]
+        },
+        "medium_presenter": {
+          "pos": [
+            -36,
+            5.2,
+            4
+          ],
+          "look_at": [
+            -47,
+            4.4,
+            -7
+          ]
+        },
+        "closeup_table": {
+          "pos": [
+            -42,
+            4.8,
+            8
+          ],
+          "look_at": [
+            -42,
+            3.8,
+            -2
+          ]
+        },
+        "over_shoulder": {
+          "pos": [
+            -35,
+            5.0,
+            -3
+          ],
+          "look_at": [
+            -47,
+            4.3,
+            -7
+          ]
+        }
+      },
+      "cast_slots": {
+        "Sam": [
+          -42,
+          0,
+          -2,
+          0
+        ],
+        "Leo": [
+          -48,
+          0,
+          -8,
+          180
+        ],
+        "Mia": [
+          -38,
+          0,
+          4,
+          -90
+        ],
+        "Ravi": [
+          -46,
+          0,
+          4,
+          90
+        ]
+      },
+      "props": [
+        "glass_partition_walls",
+        "conference_table",
+        "chairs",
+        "whiteboard",
+        "projector_wall"
+      ]
+    },
+    "server_room": {
+      "origin": [
+        42,
+        0,
+        0
+      ],
+      "bounds_min": [
+        28,
+        0,
+        -18
+      ],
+      "bounds_max": [
+        56,
+        14,
+        18
+      ],
+      "floor_material": "Metal",
+      "camera_anchors": {
+        "wide": {
+          "pos": [
+            42,
+            5.8,
+            12
+          ],
+          "look_at": [
+            42,
+            4.2,
+            -4
+          ]
+        },
+        "aisle_push": {
+          "pos": [
+            42,
+            4.8,
+            7
+          ],
+          "look_at": [
+            42,
+            4.4,
+            -8
+          ]
+        },
+        "rack_closeup": {
+          "pos": [
+            37,
+            4.8,
+            0
+          ],
+          "look_at": [
+            47,
+            4.5,
+            -5
+          ]
+        },
+        "low_hero": {
+          "pos": [
+            42,
+            3.2,
+            9
+          ],
+          "look_at": [
+            42,
+            5.0,
+            -5
+          ]
+        }
+      },
+      "cast_slots": {
+        "Sam": [
+          40,
+          0,
+          -2,
+          0
+        ],
+        "Leo": [
+          44,
+          0,
+          -2,
+          0
+        ],
+        "Mia": [
+          39,
+          0,
+          6,
+          180
+        ],
+        "Ravi": [
+          45,
+          0,
+          6,
+          180
+        ]
+      },
+      "props": [
+        "server_racks",
+        "blinking_leds",
+        "cable_trays",
+        "emergency_strobes"
+      ]
+    },
+    "pantry": {
+      "origin": [
+        0,
+        0,
+        34
+      ],
+      "bounds_min": [
+        -20,
+        0,
+        22
+      ],
+      "bounds_max": [
+        20,
+        14,
+        46
+      ],
+      "floor_material": "WoodPlanks",
+      "camera_anchors": {
+        "wide": {
+          "pos": [
+            -12,
+            6.0,
+            41
+          ],
+          "look_at": [
+            2,
+            4.2,
+            30
+          ]
+        },
+        "espresso_counter": {
+          "pos": [
+            0,
+            4.8,
+            38
+          ],
+          "look_at": [
+            0,
+            4.2,
+            26
+          ]
+        },
+        "table_chat": {
+          "pos": [
+            -9,
+            4.8,
+            36
+          ],
+          "look_at": [
+            5,
+            4.2,
+            33
+          ]
+        },
+        "reaction_cu": {
+          "pos": [
+            5,
+            5.0,
+            31
+          ],
+          "look_at": [
+            -1,
+            4.5,
+            35
+          ]
+        }
+      },
+      "cast_slots": {
+        "Sam": [
+          -4,
+          0,
+          30,
+          0
+        ],
+        "Leo": [
+          4,
+          0,
+          30,
+          0
+        ],
+        "Mia": [
+          -6,
+          0,
+          36,
+          180
+        ],
+        "Ravi": [
+          6,
+          0,
+          36,
+          180
+        ]
+      },
+      "props": [
+        "espresso_counter",
+        "fridge",
+        "snack_shelf",
+        "pendant_lamps"
+      ]
+    }
+  },
+  "cast_upgrades": {
+    "Sam": {
+      "outfit": "navy_hoodie",
+      "color": [
+        34,
+        64,
+        128
+      ],
+      "accessory": "matte_glasses",
+      "role": "Senior Dev"
+    },
+    "Leo": {
+      "outfit": "mustard_blazer",
+      "color": [
+        214,
+        158,
+        46
+      ],
+      "accessory": "side_part_hair",
+      "role": "PM / Optimist"
+    },
+    "Mia": {
+      "outfit": "teal_cardigan",
+      "color": [
+        28,
+        156,
+        152
+      ],
+      "accessory": "studio_headphones",
+      "role": "SDET / QA Lead"
+    },
+    "Ravi": {
+      "outfit": "burgundy_sweater",
+      "color": [
+        156,
+        46,
+        68
+      ],
+      "accessory": "round_frames",
+      "role": "Backend / Intern"
+    }
+  },
+  "pose_helpers": [
+    "typing",
+    "sipping_coffee",
+    "facepalm",
+    "shocked_recoil",
+    "pointing",
+    "idle"
+  ]
+}

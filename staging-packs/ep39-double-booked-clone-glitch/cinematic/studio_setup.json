@@ -1,0 +1,21 @@
+{
+  "episode": "ep39-double-booked-clone-glitch",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "alert_red",
+  "script_file": "cinematic/Ep39Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "AttendanceOrbGui",
+    "SplitOrbLeft",
+    "SplitOrbRight",
+    "SamAfterimageGhost",
+    "MonitorWallCalendarProp",
+    "StaticZapBurst",
+    "PlugPullBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.189,
+  "luac_syntax_ok": true
+}

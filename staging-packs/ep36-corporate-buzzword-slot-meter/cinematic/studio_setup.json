@@ -1,0 +1,20 @@
+{
+  "episode": "ep36-corporate-buzzword-slot-meter",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "conference_room",
+  "secondary_zone": "dev_floor",
+  "lighting_preset": "normal",
+  "script_file": "cinematic/Ep36Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "BuzzwordSlotBeacon",
+    "GoldSirenSpinners",
+    "ConfettiBlastEmitter",
+    "BreakerBoxProp",
+    "JackpotSirenBurst",
+    "BreakerTripBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 47.354,
+  "luac_syntax_ok": true
+}

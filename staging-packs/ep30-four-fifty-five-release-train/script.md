@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Locomotive Pressure Gauge above each head puffing calm white steam for small scheduled trains until piled-up commits turn it into a screaming red boiler.
 - **End Card:** Small trains arrive; giant trains derail.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

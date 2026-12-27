@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Payload Crate above each head that hovers light as a paper envelope for lean projections and swells into a crushing concrete container on SELECT *.
 - **End Card:** Select only what you need.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

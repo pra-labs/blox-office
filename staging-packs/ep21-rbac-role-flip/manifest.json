@@ -4,6 +4,11 @@
   "title": "Everyone Is Admin",
   "category": "security_auth_ops",
   "status": "STAGED_READY_FOR_STUDIO",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "v2_zone": "dev_floor",
+  "v2_secondary_zone": "conference_room",
+  "lighting_preset": "normal",
+  "skeleton_ready": true,
   "duration_sec": 53.05,
   "word_count": 128,
   "line_count": 16,
@@ -13,7 +18,7 @@
   },
   "cue_count": 6,
   "studio_notes": [
-    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording."
+    "WARNING: References character 'Mia' — verify Mia rig exists in base-map or swap/import before recording."
   ],
   "handoff_checklist": [
     "Build/sync overhead device in Roblox Studio",

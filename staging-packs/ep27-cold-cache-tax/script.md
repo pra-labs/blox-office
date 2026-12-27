@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Build Hourglass above each head that trickles cyan sand for fast cache hits and freezes into a giant blinking red ice block on cache misses.
 - **End Card:** Respect the cache key, keep lunch.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

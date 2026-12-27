@@ -1,6 +1,10 @@
 {
   "episode": "ep21-rbac-role-flip",
   "script_file": "cinematic/Ep21Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "conference_room",
+  "lighting_preset": "normal",
   "remove_base_counters": true,
   "runtime_cinefx_props": [
     "RoleBadge",

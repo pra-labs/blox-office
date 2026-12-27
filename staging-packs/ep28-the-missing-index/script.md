@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Query Scanner Lens above each head that shines a thin green laser on indexed lookups and swells into a blinding red searchlight during full-table scans.
 - **End Card:** Always index before you query.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

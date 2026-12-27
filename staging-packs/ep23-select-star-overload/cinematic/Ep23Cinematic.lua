@@ -1,11 +1,12 @@
--- Ep23 "Select Star Overload" cinematic (LocalScript in StarterPlayer.StarterPlayerScripts)
--- Overhead device: floating Payload Crate above each head that hovers light as a paper envelope for lean projections and swells into a crushing concrete container on SELECT *.
+-- Ep23 "Select Star Overload" cinematic (v2 — OfficeV2 enclosed zones + V2DepthOfField)
+-- Primary zone: dev_floor | Secondary zone: pantry | Lighting preset: normal
 -- Pure function of t = voiceover seconds. Workspace attributes: CineStartAt, Countdown, CineSpeed.
--- Timings: line starts from staging-packs/ep23-select-star-overload/preview/vo_timing.json (word starts).
+-- Timings: line starts & END_T from staging-packs/ep23-select-star-overload/preview/vo_timing.json.
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
+local Lighting = game:GetService("Lighting")
 local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
@@ -50,9 +51,44 @@ local function nz(s) return math.noise(s, 0.37, 0.91) end
 local function shake(cf, amp, t, f) f = f or 22 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
------------------------------------------------------------------ world + cast
+----------------------------------------------------------------- v2 lighting preset ("normal") + V2DepthOfField
+Lighting.Technology = Enum.Technology.Future
+Lighting.ClockTime = 14.5
+Lighting.Brightness = 2.4
+Lighting.ExposureCompensation = 0.1
+Lighting.Ambient = Color3.fromRGB(90, 96, 110)
+Lighting.OutdoorAmbient = Color3.fromRGB(110, 120, 140)
+
+local bloom = Lighting:FindFirstChild("V2Bloom") or Instance.new("BloomEffect", Lighting)
+bloom.Name = "V2Bloom"; bloom.Intensity = 0.25; bloom.Size = 24; bloom.Threshold = 1.6
+
+local cc = Lighting:FindFirstChild("V2ColorCorrection") or Instance.new("ColorCorrectionEffect", Lighting)
+cc.Name = "V2ColorCorrection"; cc.TintColor = Color3.fromRGB(255, 252, 246)
+
+local dof = Lighting:FindFirstChild("V2DepthOfField")
+if not dof then
+	dof = Instance.new("DepthOfFieldEffect")
+	dof.Name = "V2DepthOfField"
+	dof.Parent = Lighting
+end
+dof.Enabled = true
+dof.FocusDistance = 14
+dof.InFocusRadius = 12
+dof.FarIntensity = 0.22
+dof.NearIntensity = 0.0
+
+local function setDof(targetPos, radius, farInt, nearInt)
+	local dist = math.clamp((cam.CFrame.Position - targetPos).Magnitude, 3, 90)
+	dof.FocusDistance = lerp(dof.FocusDistance, dist, 0.28)
+	dof.InFocusRadius = lerp(dof.InFocusRadius, radius or 10, 0.25)
+	dof.FarIntensity = lerp(dof.FarIntensity, farInt or 0.22, 0.25)
+	dof.NearIntensity = lerp(dof.NearIntensity, nearInt or 0.0, 0.25)
+end
+
+----------------------------------------------------------------- world + cast (OfficeV2 zones)
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local officeV2 = workspace:FindFirstChild("OfficeV2")
+local officeBase = workspace:FindFirstChild("OfficeBase")
 local C = {}
 for _, n in ipairs(ALL) do
 	C[n] = castF:WaitForChild(n)
@@ -63,52 +99,88 @@ for _, n in ipairs(ALL) do
 		end
 	end)
 end
-pcall(function()
-	for _, d in ipairs(office:GetDescendants()) do
-		if d.Name == "BugCounter" then d:Destroy() end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		pcall(function()
+			for _, d in ipairs(root:GetDescendants()) do
+				if d.Name == "BugCounter" then d:Destroy() end
+			end
+		end)
 	end
-end)
+end
 
 local rpG = RaycastParams.new(); rpG.FilterType = Enum.RaycastFilterType.Include
 local walk = {}
-if office:FindFirstChild("Floor") then table.insert(walk, office.Floor) end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		for _, d in ipairs(root:GetDescendants()) do
+			if d:IsA("BasePart") and d.Name == "Floor" then
+				table.insert(walk, d)
+			end
+		end
+	end
+end
 rpG.FilterDescendantsInstances = walk
-local function groundAt(x, z) local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG) return r and r.Position.Y or 0 end
+local function groundAt(x, z)
+	local r = workspace:Raycast(V(x, 12, z), V(0, -40, 0), rpG)
+	return r and r.Position.Y or 0
+end
 
 local HIP = {}
-for n, m in pairs(C) do local h = m:FindFirstChildOfClass("Humanoid"); HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2 end
+for n, m in pairs(C) do
+	local h = m:FindFirstChildOfClass("Humanoid")
+	HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2
+end
 local function put(n, x, z, yaw)
 	C[n]:PivotTo(CFrame.new(x, groundAt(x, z) + HIP[n], z) * CFrame.Angles(0, math.rad(yaw or 0), 0))
 end
 local function headPos(n) return C[n].Head.Position end
 
------------------------------------------------------------------ animation
-local ANIM = {idle = "rbxassetid://507766388", walk = "rbxassetid://913402848", point = "rbxassetid://507770453"}
+----------------------------------------------------------------- animation (v2 pose_helpers)
+local ANIM = {
+	idle = "rbxassetid://507766388",
+	walk = "rbxassetid://913402848",
+	pointing = "rbxassetid://507770453",
+	typing = "rbxassetid://2506281703",
+	sipping_coffee = "rbxassetid://507770239",
+	facepalm = "rbxassetid://507770677",
+	shocked_recoil = "rbxassetid://507770818",
+}
 local cache, tracks = {}, {}
 local function track(n, key)
 	cache[n] = cache[n] or {}
 	if not cache[n][key] then
-		local a = Instance.new("Animation"); a.AnimationId = ANIM[key]
-		local h = C[n]:FindFirstChildOfClass("Humanoid")
-		local animator = h:FindFirstChildOfClass("Animator"); if not animator then animator = Instance.new("Animator"); animator.Parent = h end
-		local tr = animator:LoadAnimation(a); tr.Looped = true; cache[n][key] = tr
+		local ok, tr = pcall(function()
+			local a = Instance.new("Animation"); a.AnimationId = ANIM[key] or ANIM.idle
+			local h = C[n]:FindFirstChildOfClass("Humanoid")
+			local animator = h:FindFirstChildOfClass("Animator") or Instance.new("Animator", h)
+			local t = animator:LoadAnimation(a); t.Looped = true
+			return t
+		end)
+		if ok then cache[n][key] = tr end
 	end
 	return cache[n][key]
 end
 local function play(n, key, speed)
+	key = ANIM[key] and key or "idle"
 	local cur = tracks[n]
 	if cur and cur.key == key then return end
-	if cur then cur.tr:Stop(0.15) end
+	if cur and cur.tr then pcall(function() cur.tr:Stop(0.15) end) end
 	local tr = track(n, key)
-	tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED)
-	tracks[n] = {key = key, tr = tr}
+	if tr then
+		pcall(function() tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED) end)
+		tracks[n] = {key = key, tr = tr}
+	end
 end
 do
 	for n in pairs(C) do for k in pairs(ANIM) do track(n, k) end end
 end
 
------------------------------------------------------------------ fx (runtime CineFX)
+----------------------------------------------------------------- fx (runtime Workspace.CineFX)
+local oldFx = workspace:FindFirstChild("CineFX")
+if oldFx then oldFx:Destroy() end
 local fx = Instance.new("Folder"); fx.Name = "CineFX"; fx.Parent = workspace
+
 local function burst(pos, n, color, name)
 	local p = Instance.new("Part"); p.Name = name or "PayloadBurst"; p.Anchored = true; p.CanCollide = false; p.CanQuery = false
 	p.Transparency = 1; p.Size = V(1, 1, 1); p.Position = pos; p.Parent = fx
@@ -125,6 +197,7 @@ local function once(key, fn) if not fired[key] then fired[key] = true; fn() end 
 local CRATES = {}
 local function makeCrateGui(n, col, text, w, h)
 	local head = C[n]:WaitForChild("Head")
+	local old = head:FindFirstChild("PayloadCrate"); if old then old:Destroy() end
 	local bb = Instance.new("BillboardGui"); bb.Name = "PayloadCrate"; bb.Adornee = head; bb.Size = UDim2.fromOffset(w or 108, h or 64)
 	bb.StudsOffset = V(0, 2.9, 0); bb.AlwaysOnTop = true; bb.Parent = head
 
@@ -144,27 +217,27 @@ makeCrateGui("Leo", BLUE, "2 KB", 104, 58)
 makeCrateGui("Mia", TEAL, "2 COLS", 104, 58)
 makeCrateGui("Ravi", CARDBOARD, "64 KB", 112, 62)
 
------------------------------------------------------------------ runtime CineFX 3D props
+----------------------------------------------------------------- runtime CineFX 3D props (OfficeV2 coords)
 local concreteCrate = Instance.new("Part"); concreteCrate.Name = "ConcreteContainerProp"; concreteCrate.Anchored = true; concreteCrate.CanCollide = false
 concreteCrate.Size = V(1.4, 0.3, 1.0); concreteCrate.Material = Enum.Material.Concrete; concreteCrate.Color = BLUE
-concreteCrate.Position = V(-8, 6.2, -10); concreteCrate.Transparency = 1; concreteCrate.Parent = fx
+concreteCrate.Position = V(10, 6.2, -4); concreteCrate.Transparency = 1; concreteCrate.Parent = fx
 
 local WIRES = {}
 for i = 1, 4 do
 	local w = Instance.new("Part"); w.Name = "NetworkWire_" .. i; w.Anchored = true; w.CanCollide = false
 	w.Size = V(0.28, 0.28, 18); w.Material = Enum.Material.Neon; w.Color = BLUE
-	w.Position = V(-18 + i * 4.5, 6.5, -2); w.Transparency = 0.35; w.Parent = fx
+	w.Position = V(-10 + i * 4.5, 6.5, -2); w.Transparency = 0.35; w.Parent = fx
 	WIRES[i] = w
 end
 
 local existingFridge = workspace:FindFirstChild("Fridge", true)
 local fridgeProp = Instance.new("Part"); fridgeProp.Name = "PantryFridgeProp"; fridgeProp.Anchored = true; fridgeProp.CanCollide = false
-fridgeProp.Size = V(3.0, 6.2, 2.8); fridgeProp.Material = Enum.Material.SmoothPlastic; fridgeProp.Color = Color3.fromRGB(225, 232, 240)
-fridgeProp.Position = V(33, 3.1, -21); fridgeProp.Transparency = existingFridge and 1 or 0; fridgeProp.Parent = fx
+fridgeProp.Size = V(4.0, 7.5, 3.5); fridgeProp.Material = Enum.Material.Metal; fridgeProp.Color = Color3.fromRGB(205, 212, 220)
+fridgeProp.Position = V(14, 3.75, 24.5); fridgeProp.Transparency = existingFridge and 1 or 0; fridgeProp.Parent = fx
 
 local snackProp = Instance.new("Part"); snackProp.Name = "RaviSnackBoxProp"; snackProp.Anchored = true; snackProp.CanCollide = false
 snackProp.Size = V(1.2, 0.8, 1.0); snackProp.Material = Enum.Material.SmoothPlastic; snackProp.Color = CARDBOARD
-snackProp.Position = V(29.5, 3.5, -18); snackProp.Transparency = 0; snackProp.Parent = fx
+snackProp.Position = V(7.2, 3.5, 35.5); snackProp.Transparency = 0; snackProp.Parent = fx
 
 ----------------------------------------------------------------- office props & monitor wall
 local LEO_CUBE = workspace:FindFirstChild("Cubicle_Leo", true)
@@ -192,13 +265,13 @@ for i = 1, 4 do
 end
 
 local wallFallback = Instance.new("Part"); wallFallback.Name = "ApiMemoryWallProp"; wallFallback.Anchored = true; wallFallback.CanCollide = false
-wallFallback.Size = V(11, 5, 0.4); wallFallback.Position = V(-12, 8, -16); wallFallback.Color = RED; wallFallback.Material = Enum.Material.Neon
+wallFallback.Size = V(14, 5.5, 0.4); wallFallback.Position = V(0, 7.2, -16); wallFallback.Color = RED; wallFallback.Material = Enum.Material.Neon
 wallFallback.Transparency = 1; wallFallback.Parent = fx
 local wallSG = Instance.new("SurfaceGui"); wallSG.Face = Enum.NormalId.Front; wallSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; wallSG.PixelsPerStud = 45; wallSG.Enabled = false; wallSG.Parent = wallFallback
 local wallLbl = Instance.new("TextLabel"); wallLbl.Size = UDim2.fromScale(1, 1); wallLbl.BackgroundColor3 = Color3.fromRGB(46, 8, 12); wallLbl.Font = Enum.Font.GothamBlack
 wallLbl.TextScaled = true; wallLbl.TextColor3 = Color3.fromRGB(255, 115, 125); wallLbl.Text = "API MEMORY SPIKE  |  SELECT *"; wallLbl.Parent = wallSG
 
------------------------------------------------------------------ GUI (9:16 stage, centred)
+----------------------------------------------------------------- GUI (9:16 stage, upper-middle end-card safe band)
 local gui = Instance.new("ScreenGui"); gui.IgnoreGuiInset = true; gui.ResetOnSpawn = false; gui.DisplayOrder = 10
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling; gui.Parent = player.PlayerGui
 
@@ -212,8 +285,8 @@ local stage = Instance.new("Frame"); stage.AnchorPoint = Vector2.new(0.5, 0.5); 
 stage.Size = UDim2.fromScale(1, 1); stage.BackgroundTransparency = 1; stage.ZIndex = 3; stage.Parent = gui
 local ar = Instance.new("UIAspectRatioConstraint"); ar.AspectRatio = 9 / 16; ar.Parent = stage
 
-local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.9, 0.2); endLabel.Position = UDim2.fromScale(0.05, 0.2); endLabel.BackgroundTransparency = 1
-endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
+local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.90, 0.20); endLabel.Position = UDim2.fromScale(0.05, 0.20); endLabel.BackgroundTransparency = 1
+endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextWrapped = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
 endLabel.Text = "SELECT ONLY WHAT YOU NEED."; endLabel.Visible = false; endLabel.Parent = stage
 
 local banner = Instance.new("TextLabel"); banner.AnchorPoint = Vector2.new(0.5, 0); banner.Position = UDim2.fromScale(0.5, 0.08); banner.Size = UDim2.fromScale(0.84, 0.07)
@@ -232,9 +305,12 @@ cd.TextScaled = true; cd.TextColor3 = Color3.new(1, 1, 1); cd.Text = ""; cd.Pare
 
 ----------------------------------------------------------------- state (pure functions of t)
 local function crateState(t)
-	local growU = t >= INFLATE and smooth((t - INFLATE) / 1.1) or 0
-	local shrinkU = t >= SHRINK and smooth((t - SHRINK) / 1.1) or 0
-	local heavyFactor = clamp01(growU - shrinkU)
+	local heavyFactor = 0
+	if t >= INFLATE and t < SHRINK then
+		heavyFactor = smooth((t - INFLATE) / 1.2)
+	elseif t >= SHRINK then
+		heavyFactor = 1 - smooth((t - SHRINK) / 1.0)
+	end
 
 	for _, n in ipairs(ALL) do
 		local c = CRATES[n]
@@ -261,39 +337,71 @@ local function crateState(t)
 		end
 	end
 
-	-- 3D concrete container over Leo
 	concreteCrate.Transparency = (heavyFactor > 0.05 and t < END_CARD) and 0.05 or 1
 	concreteCrate.Size = V(lerp(1.4, 7.6, heavyFactor), lerp(0.3, 4.6, heavyFactor), lerp(1.0, 4.6, heavyFactor))
 	concreteCrate.Color = heavyFactor > 0.2 and CONCRETE or BLUE
 	concreteCrate.Material = heavyFactor > 0.2 and Enum.Material.Concrete or Enum.Material.Neon
-	concreteCrate.Position = V(-8, groundAt(-8, -10) + 6.4 - heavyFactor * 1.4, -10)
+	concreteCrate.Position = V(10, groundAt(10, -4) + 6.4 - heavyFactor * 1.4, -4)
 end
 
 local function events(t)
 	crateState(t)
 	local samDuck = (t >= DUCK_SNACKS and t < CLEAN_TWO) and 1 or 0
-	put("Sam", -24, -10 - samDuck * 1.2, 180)
-	put("Leo", -8, -10, 180)
-	put("Mia", -26, 14, 180)
-	put("Ravi", 28, -18, 180)
+	-- Exact office_v2_zones.json cast_slots: Sam, Leo, Mia in dev_floor; Ravi in pantry near Fridge
+	put("Sam", -10, -4 - samDuck * 1.2, 0)
+	put("Leo", 10, -4, 0)
+	put("Mia", -10, 6, 180)
+	put("Ravi", 6, 36, 180)
 
-	-- Pantry fridge & snack drop
-	fridgeProp.Position = V(33, groundAt(33, -21) + 3.1, -21)
+	-- Poses synced to narration
+	if t >= CLEAN_TWO then
+		play("Mia", "pointing")
+		play("Leo", t >= SHRINK and "idle" or "facepalm")
+		play("Sam", "idle")
+		play("Ravi", "idle")
+	elseif t >= DUCK_SNACKS then
+		play("Sam", "shocked_recoil")
+		play("Ravi", "shocked_recoil")
+		play("Leo", "facepalm")
+		play("Mia", "typing")
+	elseif t >= INFLATE then
+		play("Leo", "shocked_recoil")
+		play("Sam", "shocked_recoil")
+		play("Mia", "typing")
+		play("Ravi", "idle")
+	elseif t >= L[5] and t < SELECT_STAR then
+		play("Mia", "pointing")
+		play("Sam", "typing")
+		play("Leo", "typing")
+		play("Ravi", "idle")
+	else
+		play("Sam", "typing")
+		play("Leo", "typing")
+		play("Mia", "typing")
+		play("Ravi", "idle")
+	end
+
+	if t >= INFLATE then once("crate_inflate", function() burst(headPos("Leo") + V(0, 3, 0), 55, CONCRETE, "CrateInflateBurst") end) end
+	if t >= WIRE_SNAP then once("wire_snap", function() burst(V(0, 5.5, -2), 55, RED, "WireSnapBurst") end) end
+	if t >= SHRINK then once("shrink_clean", function() burst(headPos("Leo") + V(0, 2.8, 0), 50, TEAL, "ShrinkCleanBurst") end) end
+
+	-- Pantry fridge & snack drop at pantry zone
+	fridgeProp.Position = V(14, groundAt(14, 24.5) + 3.75, 24.5)
 	local dropU = t >= DUCK_SNACKS and clamp01((t - DUCK_SNACKS) / 0.45) or 0
-	local floorY = groundAt(29.5, -18) + 0.4
+	local floorY = groundAt(7.2, 35.5) + 0.4
 	snackProp.Transparency = t < END_CARD and 0 or 1
-	snackProp.CFrame = CFrame.new(29.5, lerp(3.4, floorY, dropU * dropU), -18) * CFrame.Angles(0, 0, math.rad(lerp(0, 35, dropU)))
+	snackProp.CFrame = CFrame.new(7.2, lerp(3.4, floorY, dropU * dropU), 35.5) * CFrame.Angles(0, 0, math.rad(lerp(0, 35, dropU)))
 
-	-- Network wires strain and snap at L10
+	-- Network wires strain and snap at L10 across dev_floor
 	local snapped = t >= WIRE_SNAP and t < SHRINK
 	for i, w in ipairs(WIRES) do
 		w.Transparency = t < END_CARD and 0.25 or 1
 		if snapped then
 			w.Color = RED
-			w.CFrame = CFrame.new(-18 + i * 4.5, 5.2 - (i % 2) * 1.1, -2 + math.sin(t * 20 + i) * 0.15) * CFrame.Angles(math.rad(28 * (i % 2 == 0 and 1 or -1)), 0, 0)
+			w.CFrame = CFrame.new(-10 + i * 4.5, 5.2 - (i % 2) * 1.1, -2 + math.sin(t * 20 + i) * 0.15) * CFrame.Angles(math.rad(28 * (i % 2 == 0 and 1 or -1)), 0, 0)
 		else
 			w.Color = BLUE
-			w.CFrame = CFrame.new(-18 + i * 4.5, 6.5, -2)
+			w.CFrame = CFrame.new(-10 + i * 4.5, 6.5, -2)
 		end
 	end
 
@@ -337,93 +445,76 @@ local function events(t)
 	endLabel.Visible = t >= END_CARD
 end
 
------------------------------------------------------------------ SHOTS
+----------------------------------------------------------------- 8 TIGHT 9:16 SHOTS (office_v2_zones.json anchors + V2DepthOfField)
 local shots = {}
 local function shot(t0, enter, update) table.insert(shots, {t0 = t0, enter = enter, update = update}) end
-local function idleAll() for _, n in ipairs(ALL) do play(n, "idle") end end
+local function noop() end
 
-shot(L[1], idleAll, function(t, lt, d)
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(-42, 52, 70), V(-38, 48, 64), V(-10, 1, 2), V(-10, 1, 2), smooth(lt / d))
-end)
-shot(L[2], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.8, 8.5), hp + V(2.4, 2.0, 5.5), hp + V(0, 2.0, 0), hp + V(0, 2.2, 0), smooth(lt / d))
-end)
-shot(L[3], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-4, 1.4, 7.8), hp + V(-2.4, 1.5, 5.5), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
-end)
-shot(L[4], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 52
-	cam.CFrame = camPath(rp + V(-6, 2, 9), rp + V(-3.5, 1.5, 6.2), rp + V(2, 0, -1), rp + V(2, 0, -1), smooth(lt / d))
-end)
-shot(L[5], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.8, 1.2, 8.5), hp + V(-2, 1.4, 6), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
-end)
-shot(L[6], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(5, 1.4, 8), hp + V(3.4, 1.5, 5.6), hp + V(0, 1.0, 0), hp + V(0, 1.1, 0), smooth(lt / d))
-end)
-shot(L[7], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -2)
-	cam.FieldOfView = 44
-	cam.CFrame = camPath(mp + V(5.5, 1.8, 9.5), mp + V(3.2, 1.3, 6.5), mp, mp, smooth(lt / d))
-end)
-shot(L[8], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -2)
-	cam.FieldOfView = 46
-	cam.CFrame = camPath(mp + V(-5, 1.6, 8.5), mp + V(-3, 1.4, 6), mp, mp, smooth(lt / d))
-end)
-shot(L[9], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	local amp = 0.25 * (1 - smooth(lt / 0.8))
+-- 01_HOOK: dev_floor.wide push-in
+shot(L[1], noop, function(t, lt, d)
 	cam.FieldOfView = 54
-	cam.CFrame = shake(camPath(hp + V(4, 2.2, 10), hp + V(5.5, 3.2, 14), hp + V(0, 2.5, 0), hp + V(0, 3.0, 0), smooth(lt / d)), amp, t)
-	if t >= INFLATE then once("crate_inflate", function() burst(hp + V(0, 3.5, 0), 50, CONCRETE, "CrateInflateBurst") end) end
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 16, 0.18, 0)
 end)
-shot(L[10], idleAll, function(t, lt, d)
-	local wp = V(-10, 5.5, -2)
-	local amp = 0.18 * (1 - smooth(lt / 0.7))
-	cam.FieldOfView = 58
-	cam.CFrame = shake(camPath(wp + V(10, 3, 16), wp + V(4, 2, 12), wp, wp, smooth(lt / d)), amp, t)
-	if t >= WIRE_SNAP then once("wire_snap", function() burst(wp, 55, RED, "WireSnapBurst") end) end
+
+-- 02_RULE (9.54): pantry.wide framing Ravi near Fridge -> dev_floor.medium_sam framing Mia
+shot(9.54, noop, function(t, lt, d)
+	cam.FieldOfView = 48
+	if t < L[5] then
+		cam.CFrame = camPath(V(-12, 6.0, 41), V(-4, 5.2, 38), V(4, 4.2, 30), headPos("Ravi"), smooth((t - 9.54) / (L[5] - 9.54)))
+		setDof(headPos("Ravi"), 8, 0.28, 0)
+	else
+		cam.CFrame = camPath(V(-10, 5.2, 14), V(-10, 5.0, 11), headPos("Mia"), headPos("Mia") + V(0, 0.4, 0), smooth((t - L[5]) / (19.08 - L[5])))
+		setDof(headPos("Mia"), 7, 0.28, 0)
+	end
 end)
-shot(L[11], idleAll, function(t, lt, d)
-	local a = lerp(-0.45, 0.45, smooth(lt / d))
-	cam.FieldOfView = 62
-	cam.CFrame = look(V(-12, 4, -6) + V(math.sin(a) * 44, 14, math.cos(a) * 44), V(-12, 6, -14))
+
+-- 03_INCITING (19.08): dev_floor.medium_leo tight push-in
+shot(19.08, noop, function(t, lt, d)
+	cam.FieldOfView = 44
+	cam.CFrame = camPath(V(10, 5.2, 6), V(12.5, 4.8, 2), V(10, 4.2, -6), headPos("Leo"), smooth(lt / d))
+	setDof(headPos("Leo"), 6, 0.34, 0)
 end)
-shot(L[12], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
+
+-- 04_INFLATE (27.10): ConcreteContainerProp crushes Leo + NetworkWire_1..4 snap
+shot(INFLATE, noop, function(t, lt, d)
+	local amp = 0.24 * (1 - smooth(lt / 1.0))
+	cam.FieldOfView = 56
+	cam.CFrame = shake(camPath(V(10, 5.2, 6), V(0, 6.0, 12), concreteCrate.Position, V(4, 5.5, -2), smooth(lt / d)), amp, t)
+	setDof(concreteCrate.Position, 8, 0.30, 0)
+end)
+
+-- 05_ESCALATE (30.74): dev_floor.closeup_monitor -> ApiMemoryWallProp
+shot(30.74, noop, function(t, lt, d)
 	cam.FieldOfView = 52
-	cam.CFrame = camPath(rp + V(-6, 1.8, 8.5), rp + V(-3.8, 1.0, 5.8), rp + V(0.5, -1.6, 0), rp + V(0.5, -2.2, 0), smooth(lt / d))
+	cam.CFrame = camPath(V(0, 4.8, -1), V(0, 5.6, 5), V(0, 4.6, -12), wallFallback.Position, smooth(lt / d))
+	setDof(wallFallback.Position, 12, 0.25, 0)
 end)
-shot(L[13], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
+
+-- 06_PANTRY_DROP (38.28): pantry.reaction_cu -> table_chat as Ravi drops snack box
+shot(DUCK_SNACKS, noop, function(t, lt, d)
 	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(5, 1.2, 8.5), hp + V(3.4, 1.0, 6.2), hp + V(0, 1.4, 0), hp + V(0, 1.6, 0), smooth(lt / d))
+	cam.CFrame = camPath(V(6, 5.0, 31), V(-10, 4.8, 36), V(0, 4.6, 35), snackProp.Position, smooth(lt / d))
+	setDof(headPos("Ravi"), 7, 0.34, 0)
 end)
-shot(L[14], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.2, 8.2), hp + V(2.4, 1.4, 5.8), hp + V(0, 1.0, 0), hp + V(0, 1.2, 0), smooth(lt / d))
+
+-- 07_CLIMAX (41.35): Leo crushed -> Mia rewriting 2 columns & ShrinkCleanBurst
+shot(41.35, noop, function(t, lt, d)
+	cam.FieldOfView = 46
+	if t < CLEAN_TWO then
+		cam.CFrame = camPath(V(10, 5.2, 6), V(11.5, 4.6, 3), concreteCrate.Position, headPos("Leo"), smooth((t - 41.35) / (CLEAN_TWO - 41.35)))
+		setDof(headPos("Leo"), 6, 0.36, 0)
+	else
+		cam.CFrame = camPath(V(-10, 5.2, 14), V(0, 5.4, 12), headPos("Mia"), headPos("Leo") + V(0, 1.5, 0), smooth((t - CLEAN_TWO) / (50.41 - CLEAN_TWO)))
+		setDof(headPos("Mia"), 7, 0.34, 0)
+	end
 end)
-shot(L[15], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(hp + V(5, 2.8, 12), hp + V(3.2, 2.0, 8), hp + V(0, 2.4, 0), hp + V(0, 2.2, 0), smooth(lt / d))
-	if t >= SHRINK then once("crate_shrink", function() burst(hp + V(0, 3.0, 0), 50, TEAL, "ShrinkCleanBurst") end) end
-end)
-shot(L[16], idleAll, function(t, lt, d)
-	cam.FieldOfView = 58
-	cam.CFrame = camPath(V(-14, 8, 6), V(-40, 42, 56), V(-14, 4, -12), V(-4, 3, -4), smooth(lt / d))
+
+-- 08_ENDCARD (50.41): dev_floor.wide lockoff with upper-middle end card
+shot(50.41, noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 7.8, 22), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 12, 0.36, 0)
 end)
 
 ----------------------------------------------------------------- main loop

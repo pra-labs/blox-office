@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating pale green skull calendar icon above each head (stays dormant until a canceled series resurrects every week)
 - **End Card:** Delete the series, not just today.
+- **v2 Zones:** `conference_room` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

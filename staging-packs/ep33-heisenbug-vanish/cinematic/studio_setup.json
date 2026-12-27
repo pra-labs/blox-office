@@ -1,0 +1,20 @@
+{
+  "episode": "ep33-heisenbug-vanish",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
+  "script_file": "cinematic/Ep33Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "RadarBeacon",
+    "DebuggerTetherProp",
+    "PaymentCrashMonitorProp",
+    "TimestampLogBadgeProp",
+    "RadarBlipExplodeBurst",
+    "TimestampRevealBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 52.175,
+  "luac_syntax_ok": true
+}

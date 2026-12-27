@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating dim halo above each head that turns into a blinding vertical stage beam when a manager is CC'd.
 - **End Card:** One CC turns whispers into spotlights.
+- **v2 Zones:** `pantry` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

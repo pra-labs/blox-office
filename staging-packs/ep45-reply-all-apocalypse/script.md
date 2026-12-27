@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating inbox envelope stack above each head that grows taller with every Reply-All message.
 - **End Card:** Never reply all to stop reply all.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

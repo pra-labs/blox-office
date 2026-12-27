@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating agenda weight orb above each head (clear light glass when detailed, collapses into a pulling black hole when blank)
 - **End Card:** No agenda, no attendance.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

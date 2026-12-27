@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating stack of glowing green task clipboards above each head (grows heavier and tilts as tasks pile on)
 - **End Card:** Assign owners, not just ideas.
+- **v2 Zones:** `conference_room` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

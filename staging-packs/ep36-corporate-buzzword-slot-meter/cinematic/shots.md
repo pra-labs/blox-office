@@ -1,13 +1,16 @@
-# EP36-CORPORATE-BUZZWORD-SLOT-METER — Shot & Beat Sheet
+# EP36-CORPORATE-BUZZWORD-SLOT-METER — v2 Shot & Beat Sheet
 
 - **Duration:** 47.35s (9:16, 1080x1920)
-- **Overhead Device:** Spinning slot-machine reel counter above each head (ticks up per buzzword and flashes sirens at 10)
+- **Base Map:** `base-map/office_base_v2.rbxl` (`normal` lighting preset)
+- **Zones:** `conference_room` (primary), `dev_floor` (secondary)
+- **Overhead Device:** Spinning slot-machine reel counter (`BuzzwordSlotBeacon`) above each head (ticks up per buzzword and flashes sirens at 10, trips breaker at 99).
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 8.52 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 17.05 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 27.47 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 36.94 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 44.75 | Centered lockoff | Freeze + crisp motto: `Say what you actually mean.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L5) | 0.00–15.26 | `conference_room.wide` `[-32, 6.2, 10]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[-44, 4.2, -2]` → `[0, 4.2, -4]` | Smooth establishing pan from `conference_room` glass partition across `dev_floor` & `pantry` edge, FOV 54 | Mia at `00`, Sam at `01` (`FocusDistance` 18, `InFocusRadius` 12, `FarIntensity` 0.24) | Mia `idle` at `[-38, 0, 4, -90]`, Sam `typing` at `[-10, 0, -4, 0]`, Ravi `typing` at `[10, 0, 6, 180]` |
+| 2 | `02_RULE` (L6–L8) | 15.26–24.00 | `conference_room.medium_presenter` `[-35, 5.2, 4]`, look_at Leo `[-48, 4.5, -8]` | Push-in on Leo pacing before Whiteboard & projector wall, FOV 48→44 | Leo & `BuzzwordSlotBeacon` (`FocusDistance` 16→12, `InFocusRadius` 7, `FarIntensity` 0.34) | Leo `pointing` pitching synergy roadmap as dial clicks `01` → `03` |
+| 3 | `03_INCITING` (L9–L10) | 24.00–29.70 | `conference_room.over_shoulder` `[-33, 5.0, -4]` → `[-40, 4.9, -4]`, look_at Leo `[-48, 4.8, -8]` | Tight over-shoulder push as dial slams `07` → `08` → `09`, FOV 44 | Leo's spinning reel (`FocusDistance` 11→8, `InFocusRadius` 5, `FarIntensity` 0.42) | Leo `pointing` rapidly; Mia `facepalm` in foreground `[-38, 0, 4, -90]` |
+| 4 | `04_ESCALATE_A` (L11–L12) | 29.70–36.68 | `conference_room.medium_presenter` `[-35, 5.2, 4]` whip-pan → `dev_floor.medium_leo` `[10, 5.2, 6]`, look_at Ravi `[10, 4.4, 6]` | Impact shake on `GoldSirenSpinners` → whip-pan to `dev_floor` as `ConfettiBlastEmitter` blasts Ravi's monitor, FOV 52 | `GoldSirenSpinners` → Ravi's confetti-covered monitor (`FocusDistance` 10, `InFocusRadius` 6, `FarIntensity` 0.34) | Leo `idle` glowing gold; Ravi `shocked_recoil` at `[10, 0, 6, 180]` |
+| 5 | `04_ESCALATE_B` (L13) | 36.68–39.40 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `[-12, 4.8, 2]`, look_at Sam `[-10, 4.4, -4]` | Quick tight cut onto Sam covering ears inside cubicle, FOV 46 | Sam in cubicle (`FocusDistance` 8, `InFocusRadius` 5, `FarIntensity` 0.38) | Sam `facepalm` covering ears |
+| 6 | `05_CLIMAX` (L14–L15) | 39.40–45.94 | `conference_room.closeup_table` `[-42, 4.6, 8]` → `[-44, 4.8, 1]`, look_at Leo `[-48, 4.6, -8]` & `BreakerBoxProp` | Dramatic push-in as reel hits `99` and `BreakerBoxProp` sparks & blacks out lights (`BreakerTripBurst`), FOV 48 | Leo & `BreakerBoxProp` (`FocusDistance` 10, `InFocusRadius` 6, `FarIntensity` 0.42) | Leo `shocked_recoil` after yelling "paradigm shift!" |
+| 7 | `06_ENDCARD` (L16) | 45.94–47.35 | `conference_room.wide` `[-32, 6.2, 10]`, look_at `[-44, 4.2, -2]` | Locked dark room silhouette (`Y=0.24` upper-middle safe band), FOV 54 | `conference_room` ensemble (`FocusDistance` 20, `InFocusRadius` 14, `FarIntensity` 0.25) | All cast `idle`; end-card motto: `Say what you actually mean.` |

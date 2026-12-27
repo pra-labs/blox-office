@@ -1,11 +1,12 @@
--- Ep21 "Everyone Is Admin" cinematic (LocalScript in StarterPlayer.StarterPlayerScripts)
--- Overhead device: floating access rank badge displaying humble gray GUEST tags that explodes into blinding gold SUPERUSER crowns across all users.
+-- Ep21 "Everyone Is Admin" cinematic (v2 — OfficeV2 enclosed zones + V2DepthOfField)
+-- Primary zone: dev_floor | Secondary zone: conference_room | Lighting preset: normal
 -- Pure function of t = voiceover seconds. Workspace attributes: CineStartAt, Countdown, CineSpeed.
--- Timings: line starts from staging-packs/ep21-rbac-role-flip/preview/vo_timing.json (word starts).
+-- Timings: line starts & END_T from staging-packs/ep21-rbac-role-flip/preview/vo_timing.json.
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
+local Lighting = game:GetService("Lighting")
 local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
@@ -51,9 +52,44 @@ local function nz(s) return math.noise(s, 0.37, 0.91) end
 local function shake(cf, amp, t, f) f = f or 22 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
------------------------------------------------------------------ world + cast
+----------------------------------------------------------------- v2 lighting preset ("normal") + V2DepthOfField
+Lighting.Technology = Enum.Technology.Future
+Lighting.ClockTime = 14.5
+Lighting.Brightness = 2.4
+Lighting.ExposureCompensation = 0.1
+Lighting.Ambient = Color3.fromRGB(90, 96, 110)
+Lighting.OutdoorAmbient = Color3.fromRGB(110, 120, 140)
+
+local bloom = Lighting:FindFirstChild("V2Bloom") or Instance.new("BloomEffect", Lighting)
+bloom.Name = "V2Bloom"; bloom.Intensity = 0.25; bloom.Size = 24; bloom.Threshold = 1.6
+
+local cc = Lighting:FindFirstChild("V2ColorCorrection") or Instance.new("ColorCorrectionEffect", Lighting)
+cc.Name = "V2ColorCorrection"; cc.TintColor = Color3.fromRGB(255, 252, 246)
+
+local dof = Lighting:FindFirstChild("V2DepthOfField")
+if not dof then
+	dof = Instance.new("DepthOfFieldEffect")
+	dof.Name = "V2DepthOfField"
+	dof.Parent = Lighting
+end
+dof.Enabled = true
+dof.FocusDistance = 14
+dof.InFocusRadius = 12
+dof.FarIntensity = 0.22
+dof.NearIntensity = 0.0
+
+local function setDof(targetPos, radius, farInt, nearInt)
+	local dist = math.clamp((cam.CFrame.Position - targetPos).Magnitude, 3, 90)
+	dof.FocusDistance = lerp(dof.FocusDistance, dist, 0.28)
+	dof.InFocusRadius = lerp(dof.InFocusRadius, radius or 10, 0.25)
+	dof.FarIntensity = lerp(dof.FarIntensity, farInt or 0.22, 0.25)
+	dof.NearIntensity = lerp(dof.NearIntensity, nearInt or 0.0, 0.25)
+end
+
+----------------------------------------------------------------- world + cast (OfficeV2 zones)
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local officeV2 = workspace:FindFirstChild("OfficeV2")
+local officeBase = workspace:FindFirstChild("OfficeBase")
 local C = {}
 for _, n in ipairs(ALL) do
 	C[n] = castF:WaitForChild(n)
@@ -64,52 +100,88 @@ for _, n in ipairs(ALL) do
 		end
 	end)
 end
-pcall(function()
-	for _, d in ipairs(office:GetDescendants()) do
-		if d.Name == "BugCounter" then d:Destroy() end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		pcall(function()
+			for _, d in ipairs(root:GetDescendants()) do
+				if d.Name == "BugCounter" then d:Destroy() end
+			end
+		end)
 	end
-end)
+end
 
 local rpG = RaycastParams.new(); rpG.FilterType = Enum.RaycastFilterType.Include
 local walk = {}
-if office:FindFirstChild("Floor") then table.insert(walk, office.Floor) end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		for _, d in ipairs(root:GetDescendants()) do
+			if d:IsA("BasePart") and d.Name == "Floor" then
+				table.insert(walk, d)
+			end
+		end
+	end
+end
 rpG.FilterDescendantsInstances = walk
-local function groundAt(x, z) local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG) return r and r.Position.Y or 0 end
+local function groundAt(x, z)
+	local r = workspace:Raycast(V(x, 12, z), V(0, -40, 0), rpG)
+	return r and r.Position.Y or 0
+end
 
 local HIP = {}
-for n, m in pairs(C) do local h = m:FindFirstChildOfClass("Humanoid"); HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2 end
+for n, m in pairs(C) do
+	local h = m:FindFirstChildOfClass("Humanoid")
+	HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2
+end
 local function put(n, x, z, yaw)
 	C[n]:PivotTo(CFrame.new(x, groundAt(x, z) + HIP[n], z) * CFrame.Angles(0, math.rad(yaw or 0), 0))
 end
 local function headPos(n) return C[n].Head.Position end
 
------------------------------------------------------------------ animation
-local ANIM = {idle = "rbxassetid://507766388", walk = "rbxassetid://913402848", point = "rbxassetid://507770453"}
+----------------------------------------------------------------- animation (v2 pose_helpers)
+local ANIM = {
+	idle = "rbxassetid://507766388",
+	walk = "rbxassetid://913402848",
+	pointing = "rbxassetid://507770453",
+	typing = "rbxassetid://2506281703",
+	sipping_coffee = "rbxassetid://507770239",
+	facepalm = "rbxassetid://507770677",
+	shocked_recoil = "rbxassetid://507770818",
+}
 local cache, tracks = {}, {}
 local function track(n, key)
 	cache[n] = cache[n] or {}
 	if not cache[n][key] then
-		local a = Instance.new("Animation"); a.AnimationId = ANIM[key]
-		local h = C[n]:FindFirstChildOfClass("Humanoid")
-		local animator = h:FindFirstChildOfClass("Animator"); if not animator then animator = Instance.new("Animator"); animator.Parent = h end
-		local tr = animator:LoadAnimation(a); tr.Looped = true; cache[n][key] = tr
+		local ok, tr = pcall(function()
+			local a = Instance.new("Animation"); a.AnimationId = ANIM[key] or ANIM.idle
+			local h = C[n]:FindFirstChildOfClass("Humanoid")
+			local animator = h:FindFirstChildOfClass("Animator") or Instance.new("Animator", h)
+			local t = animator:LoadAnimation(a); t.Looped = true
+			return t
+		end)
+		if ok then cache[n][key] = tr end
 	end
 	return cache[n][key]
 end
 local function play(n, key, speed)
+	key = ANIM[key] and key or "idle"
 	local cur = tracks[n]
 	if cur and cur.key == key then return end
-	if cur then cur.tr:Stop(0.15) end
+	if cur and cur.tr then pcall(function() cur.tr:Stop(0.15) end) end
 	local tr = track(n, key)
-	tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED)
-	tracks[n] = {key = key, tr = tr}
+	if tr then
+		pcall(function() tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED) end)
+		tracks[n] = {key = key, tr = tr}
+	end
 end
 do
 	for n in pairs(C) do for k in pairs(ANIM) do track(n, k) end end
 end
 
------------------------------------------------------------------ fx (runtime CineFX)
+----------------------------------------------------------------- fx (runtime Workspace.CineFX)
+local oldFx = workspace:FindFirstChild("CineFX")
+if oldFx then oldFx:Destroy() end
 local fx = Instance.new("Folder"); fx.Name = "CineFX"; fx.Parent = workspace
+
 local function burst(pos, n, color, name)
 	local p = Instance.new("Part"); p.Name = name or "RoleBurst"; p.Anchored = true; p.CanCollide = false; p.CanQuery = false
 	p.Transparency = 1; p.Size = V(1, 1, 1); p.Position = pos; p.Parent = fx
@@ -126,6 +198,7 @@ local function once(key, fn) if not fired[key] then fired[key] = true; fn() end 
 local BADGE = {}
 local function makeRoleBadge(n, col, text)
 	local head = C[n]:WaitForChild("Head")
+	local old = head:FindFirstChild("RoleBadge"); if old then old:Destroy() end
 	local bb = Instance.new("BillboardGui"); bb.Name = "RoleBadge"; bb.Adornee = head; bb.Size = UDim2.fromOffset(156, 68)
 	bb.StudsOffset = V(0, 2.9, 0); bb.AlwaysOnTop = true; bb.Parent = head
 
@@ -145,7 +218,7 @@ makeRoleBadge("Leo", GRAY, "GUEST")
 makeRoleBadge("Mia", TEAL, "TESTER")
 makeRoleBadge("Ravi", GRAY, "GUEST")
 
------------------------------------------------------------------ runtime CineFX 3D props
+----------------------------------------------------------------- runtime CineFX 3D props (OfficeV2 coords)
 local CROWNS = {}
 for i = 1, 6 do
 	local m = Instance.new("Model"); m.Name = "FloatingCrown_" .. i; m.Parent = fx
@@ -159,16 +232,17 @@ for i = 1, 6 do
 	local ctxt = Instance.new("TextLabel"); ctxt.Size = UDim2.fromScale(1, 1); ctxt.BackgroundColor3 = Color3.fromRGB(48, 36, 8)
 	ctxt.Font = Enum.Font.GothamBlack; ctxt.TextScaled = true; ctxt.TextColor3 = GOLD; ctxt.Text = "SUPERUSER"; ctxt.Parent = cbb
 	Instance.new("UICorner", ctxt).CornerRadius = UDim.new(0.25, 0)
-	CROWNS[i] = {model = m, base = base, spire = spire, bb = cbb, x = lerp(-24, 0, (i - 1) / 5), z = -12 + (i % 2) * 3}
+	-- Spread across dev_floor monitor wall (-14..14, Z=-12..-9)
+	CROWNS[i] = {model = m, base = base, spire = spire, bb = cbb, x = lerp(-14, 14, (i - 1) / 5), z = -12 + (i % 2) * 3}
 end
 
 local forkProp = Instance.new("Part"); forkProp.Name = "PantryForkProp"; forkProp.Anchored = true; forkProp.CanCollide = false
 forkProp.Size = V(0.25, 1.1, 0.25); forkProp.Material = Enum.Material.Metal; forkProp.Color = Color3.fromRGB(210, 215, 225)
-forkProp.Position = V(30.5, 4.0, -18.5); forkProp.Transparency = 1; forkProp.Parent = fx
+forkProp.Position = V(6.6, 3.8, 35.5); forkProp.Transparency = 1; forkProp.Parent = fx
 
 local catProp = Instance.new("Part"); catProp.Name = "CatAdminBadgeProp"; catProp.Anchored = true; catProp.CanCollide = false
 catProp.Size = V(1.6, 1.2, 1.4); catProp.Material = Enum.Material.Neon; catProp.Color = GOLD
-catProp.Position = V(-18, 3.6, 6); catProp.Transparency = 1; catProp.Parent = fx
+catProp.Position = V(-45, 3.6, -5); catProp.Transparency = 1; catProp.Parent = fx
 local catBB = Instance.new("BillboardGui"); catBB.Adornee = catProp; catBB.Size = UDim2.fromOffset(170, 54)
 catBB.StudsOffset = V(0, 1.6, 0); catBB.AlwaysOnTop = true; catBB.Enabled = false; catBB.Parent = catProp
 local catTxt = Instance.new("TextLabel"); catTxt.Size = UDim2.fromScale(1, 1); catTxt.BackgroundColor3 = Color3.fromRGB(48, 32, 8)
@@ -201,13 +275,13 @@ for i = 1, 4 do
 end
 
 local wallFallback = Instance.new("Part"); wallFallback.Name = "DeleteDbWallProp"; wallFallback.Anchored = true; wallFallback.CanCollide = false
-wallFallback.Size = V(11, 5, 0.4); wallFallback.Position = V(-12, 8, -16); wallFallback.Color = GOLD; wallFallback.Material = Enum.Material.Neon
+wallFallback.Size = V(14, 5.5, 0.4); wallFallback.Position = V(0, 7.2, -16); wallFallback.Color = GOLD; wallFallback.Material = Enum.Material.Neon
 wallFallback.Transparency = 1; wallFallback.Parent = fx
 local wallSG = Instance.new("SurfaceGui"); wallSG.Face = Enum.NormalId.Front; wallSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; wallSG.PixelsPerStud = 45; wallSG.Enabled = false; wallSG.Parent = wallFallback
 local wallLbl = Instance.new("TextLabel"); wallLbl.Size = UDim2.fromScale(1, 1); wallLbl.BackgroundColor3 = Color3.fromRGB(46, 30, 8); wallLbl.Font = Enum.Font.GothamBlack
 wallLbl.TextScaled = true; wallLbl.TextColor3 = GOLD; wallLbl.Text = "10,000 SUPERADMINS  |  DELETE DB"; wallLbl.Parent = wallSG
 
------------------------------------------------------------------ GUI (9:16 stage, centred)
+----------------------------------------------------------------- GUI (9:16 stage, upper-middle end-card safe band)
 local gui = Instance.new("ScreenGui"); gui.IgnoreGuiInset = true; gui.ResetOnSpawn = false; gui.DisplayOrder = 10
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling; gui.Parent = player.PlayerGui
 
@@ -221,8 +295,8 @@ local stage = Instance.new("Frame"); stage.AnchorPoint = Vector2.new(0.5, 0.5); 
 stage.Size = UDim2.fromScale(1, 1); stage.BackgroundTransparency = 1; stage.ZIndex = 3; stage.Parent = gui
 local ar = Instance.new("UIAspectRatioConstraint"); ar.AspectRatio = 9 / 16; ar.Parent = stage
 
-local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.9, 0.2); endLabel.Position = UDim2.fromScale(0.05, 0.2); endLabel.BackgroundTransparency = 1
-endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
+local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.90, 0.20); endLabel.Position = UDim2.fromScale(0.05, 0.20); endLabel.BackgroundTransparency = 1
+endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextWrapped = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
 endLabel.Text = "DEFAULT FALLBACKS SHOULD NEVER GRANT CROWNS."; endLabel.Visible = false; endLabel.Parent = stage
 
 local banner = Instance.new("TextLabel"); banner.AnchorPoint = Vector2.new(0.5, 0); banner.Position = UDim2.fromScale(0.5, 0.08); banner.Size = UDim2.fromScale(0.84, 0.07)
@@ -266,7 +340,7 @@ local function badgeState(t)
 
 	local crownsOn = t >= ROYAL_CROWNS and t < FREEZE_SIGNUP
 	for i, cr in ipairs(CROWNS) do
-		local y = 7.8 + math.sin(t * 2.5 + i) * 0.45
+		local y = 7.6 + math.sin(t * 2.5 + i) * 0.45
 		local cf = CFrame.new(cr.x, y, cr.z) * CFrame.Angles(0, t * (i % 2 == 0 and 1.1 or -1.1), 0)
 		cr.base.CFrame = cf
 		cr.spire.CFrame = cf * CFrame.new(0, 1.0, 0)
@@ -278,10 +352,46 @@ end
 
 local function events(t)
 	badgeState(t)
-	put("Sam", -24, -10, 180)
-	put("Leo", -8, -10, 180)
-	put("Mia", -26, 14, 180)
-	put("Ravi", 30, -18, 180)
+	-- Exact office_v2_zones.json cast_slots: Sam in conference_room; Leo, Mia, Ravi in dev_floor (Ravi moves to pantry slot on L12)
+	put("Sam", -42, -2, 0)
+	put("Leo", 10, -4, 0)
+	put("Mia", -10, 6, 180)
+	if t >= RAVI_FORK and t < CAT_ADMIN then
+		put("Ravi", 6, 36, 180)
+	else
+		put("Ravi", 10, 6, 180)
+	end
+
+	-- Poses synced to narration
+	if t >= FREEZE_SIGNUP then
+		play("Mia", "pointing")
+		play("Leo", "facepalm")
+		play("Sam", "idle")
+		play("Ravi", "idle")
+	elseif t >= CAT_ADMIN then
+		play("Sam", "pointing")
+		play("Leo", "facepalm")
+		play("Mia", "typing")
+		play("Ravi", "shocked_recoil")
+	elseif t >= GOLD_FLIP then
+		play("Leo", "shocked_recoil")
+		play("Sam", "shocked_recoil")
+		play("Mia", "typing")
+		play("Ravi", "shocked_recoil")
+	elseif t >= L[8] then
+		play("Leo", "pointing")
+		play("Sam", "idle")
+		play("Mia", "typing")
+		play("Ravi", "idle")
+	else
+		play("Leo", "typing")
+		play("Mia", "typing")
+		play("Sam", "idle")
+		play("Ravi", "idle")
+	end
+
+	if t >= GOLD_FLIP then once("crown_explode", function() burst(headPos("Leo") + V(0, 3, 0), 60, GOLD, "CrownExplosionBurst") end) end
+	if t >= FREEZE_SIGNUP then once("freeze_signup", function() burst(headPos("Mia") + V(0, 2.8, 0), 50, CYAN, "SignupFreezeBurst") end) end
 
 	for _, item in ipairs(LEO_GUIS) do
 		item.sg.Enabled = t >= SIGNUP_EDIT and t < END_CARD
@@ -297,14 +407,14 @@ local function events(t)
 		end
 	end
 
-	-- Pantry fork drops at L12
+	-- Pantry fork drops at L12 in pantry zone
 	local dropU = t >= RAVI_FORK and clamp01((t - RAVI_FORK) / 0.45) or 0
-	local floorY = groundAt(30.5, -18.5) + 0.15
+	local floorY = groundAt(6.6, 35.5) + 0.15
 	local forkOn = t >= RAVI_FORK and t < END_CARD
 	forkProp.Transparency = forkOn and 0 or 1
-	forkProp.CFrame = CFrame.new(30.5, lerp(4.0, floorY, dropU * dropU), -18.5) * CFrame.Angles(math.rad(lerp(0, 82, dropU)), 0, math.rad(lerp(0, 45, dropU)))
+	forkProp.CFrame = CFrame.new(6.6, lerp(4.0, floorY, dropU * dropU), 35.5) * CFrame.Angles(math.rad(lerp(0, 82, dropU)), 0, math.rad(lerp(0, 45, dropU)))
 
-	-- Intern's cat superadmin badge
+	-- Intern's cat superadmin badge near Sam in conference_room
 	local catOn = t >= CAT_ADMIN and t < END_CARD
 	catProp.Transparency = catOn and 0.15 or 1
 	catBB.Enabled = catOn
@@ -343,91 +453,66 @@ local function events(t)
 	endLabel.Visible = t >= END_CARD
 end
 
------------------------------------------------------------------ SHOTS
+----------------------------------------------------------------- 8 TIGHT 9:16 SHOTS (office_v2_zones.json anchors + V2DepthOfField)
 local shots = {}
 local function shot(t0, enter, update) table.insert(shots, {t0 = t0, enter = enter, update = update}) end
-local function idleAll() for _, n in ipairs(ALL) do play(n, "idle") end end
+local function noop() end
 
-shot(L[1], idleAll, function(t, lt, d)
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(-42, 52, 70), V(-38, 48, 64), V(-10, 1, 2), V(-10, 1, 2), smooth(lt / d))
+-- 01_HOOK: dev_floor.wide -> push-in
+shot(L[1], noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 16, 0.18, 0)
 end)
-shot(L[2], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.8, 8.5), hp + V(2.4, 2.0, 5.5), hp + V(0, 1.8, 0), hp + V(0, 2.0, 0), smooth(lt / d))
-end)
-shot(L[3], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.8, 1.2, 8.5), hp + V(-2, 1.4, 6), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
-end)
-shot(L[4], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4.5, 1.4, 8), hp + V(2.8, 1.6, 5.8), hp + V(0, 1.6, 0), hp + V(0, 1.8, 0), smooth(lt / d))
-end)
-shot(L[5], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(hp + V(5, 1.2, 8.5), hp + V(3.4, 1.3, 6), hp + V(0, 0.9, 0), hp + V(0, 1.1, 0), smooth(lt / d))
-end)
-shot(L[6], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -2)
+
+-- 02_RULE (9.55): conference_room.wide -> medium_presenter (Sam guarding locked admin crown behind glass)
+shot(9.55, noop, function(t, lt, d)
 	cam.FieldOfView = 46
-	cam.CFrame = camPath(mp + V(6, 2, 10), mp + V(3.8, 1.4, 7.5), mp, mp, smooth(lt / d))
+	cam.CFrame = camPath(V(-32, 6.2, 10), V(-35, 5.2, 4), V(-44, 4.2, -2), V(-42, 4.5, -2), smooth(lt / d))
+	setDof(headPos("Sam"), 8, 0.28, 0)
 end)
-shot(L[7], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -2)
+
+-- 03_INCITING (19.10): dev_floor.medium_leo tight push-in
+shot(19.10, noop, function(t, lt, d)
 	cam.FieldOfView = 44
-	cam.CFrame = camPath(mp + V(-4.5, 1.6, 8), mp + V(-2.5, 1.4, 5.5), mp, mp, smooth(lt / d))
+	cam.CFrame = camPath(V(10, 5.2, 6), V(12.5, 4.8, 2), V(10, 4.2, -6), V(10, 4.4, -4), smooth(lt / d))
+	setDof(headPos("Leo"), 6, 0.34, 0)
 end)
-shot(L[8], function() idleAll(); play("Leo", "point") end, function(t, lt, d)
-	local hp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(5, 1.4, 7), hp + V(3.5, 1.5, 5.2), hp + V(0, 1.1, 0), hp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[9], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
-	local amp = 0.22 * (1 - smooth(lt / 0.8))
+
+-- 04_CROWN_FLIP (26.76): whip pull-back + trauma shake as 10,000 crowns explode
+shot(GOLD_FLIP, noop, function(t, lt, d)
+	local amp = 0.24 * (1 - smooth(lt / 0.9))
 	cam.FieldOfView = 56
-	cam.CFrame = shake(camPath(hp + V(2, 3, 12), hp + V(6, 5, 18), hp + V(0, 2, 0), hp + V(-4, 2, 0), smooth(lt / d)), amp, t)
-	if t >= GOLD_FLIP then once("crown_explode", function() burst(hp + V(0, 3, 0), 60, GOLD, "CrownExplosionBurst") end) end
+	cam.CFrame = shake(camPath(V(10, 5.2, 6), V(0, 6.2, 14), headPos("Leo") + V(0, 1.5, 0), V(0, 6.0, -8), smooth(lt / d)), amp, t)
+	setDof(V(0, 6.0, -8), 10, 0.25, 0)
 end)
-shot(L[10], idleAll, function(t, lt, d)
-	local a = lerp(-0.45, 0.45, smooth(lt / d))
-	cam.FieldOfView = 62
-	cam.CFrame = look(V(-12, 4, -6) + V(math.sin(a) * 42, 14, math.cos(a) * 42), V(-12, 7, -14))
+
+-- 05_ESCALATE (30.77): dev_floor.closeup_monitor -> DeleteDbWallProp + floating crowns
+shot(30.77, noop, function(t, lt, d)
+	cam.FieldOfView = 52
+	cam.CFrame = camPath(V(0, 4.8, -1), V(0, 5.6, 5), V(0, 4.6, -12), V(0, 7.2, -16), smooth(lt / d))
+	setDof(wallFallback.Position, 12, 0.24, 0)
 end)
-shot(L[11], idleAll, function(t, lt, d)
-	local wp = wallFallback.Position
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(wp + V(8, 1, 16), wp + V(4, 0.5, 12), wp, wp, smooth(lt / d))
-end)
-shot(L[12], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(rp + V(-6, 2, 8), rp + V(-3.5, 1.2, 5.5), rp + V(0.5, -1.5, -0.5), rp + V(0.5, -2.2, -0.5), smooth(lt / d))
-end)
-shot(L[13], function() play("Sam", "point") end, function(t, lt, d)
-	local p = catProp.Position
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(p + V(6, 2, 9), p + V(3.8, 1.6, 6.2), p, p, smooth(lt / d))
-end)
-shot(L[14], idleAll, function(t, lt, d)
-	local hp = headPos("Leo")
+
+-- 06_CLIMAX (41.38): conference_room.over_shoulder framing Sam + CatAdminBadgeProp
+shot(41.38, noop, function(t, lt, d)
 	cam.FieldOfView = 46
-	cam.CFrame = camPath(hp + V(-5, 1.4, 6.5), hp + V(-3.2, 1.5, 4.6), hp + V(0, 1.1, 0), hp + V(0, 1.2, 0), smooth(lt / d))
+	cam.CFrame = camPath(V(-33, 5.0, -4), V(-35, 5.2, 4), V(-48, 4.4, -8), headPos("Sam") + V(-1.5, 0.4, -1.5), smooth(lt / d))
+	setDof(headPos("Sam"), 6, 0.36, 0)
 end)
-shot(L[15], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(hp + V(4.5, 1.2, 8.8), hp + V(2.8, 1.4, 6.2), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
-	if t >= FREEZE_SIGNUP then once("freeze_signup", function() burst(hp + V(0, 2.8, 0), 50, CYAN, "SignupFreezeBurst") end) end
+
+-- 07_RESOLVE (47.54): dev_floor.medium_sam framing Mia freezing signups
+shot(FREEZE_SIGNUP, noop, function(t, lt, d)
+	cam.FieldOfView = 46
+	cam.CFrame = camPath(V(-10, 5.2, 14), V(-10, 5.0, 11), headPos("Mia"), headPos("Mia") + V(0, 0.4, 0), smooth(lt / d))
+	setDof(headPos("Mia"), 7, 0.32, 0)
 end)
-shot(L[16], idleAll, function(t, lt, d)
-	cam.FieldOfView = 58
-	cam.CFrame = camPath(V(-14, 8, 6), V(-40, 42, 56), V(-14, 4, -12), V(-4, 3, -4), smooth(lt / d))
+
+-- 08_ENDCARD (50.45): dev_floor.wide lockoff with upper-middle end card
+shot(50.45, noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 7.8, 22), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 12, 0.38, 0)
 end)
 
 ----------------------------------------------------------------- main loop

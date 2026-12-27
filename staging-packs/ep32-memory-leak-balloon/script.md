@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating RAM balloon above the head that stays cup-sized with proper cleanup and swells to room-filling size during leaks.
 - **End Card:** Always clean up open listeners.
+- **v2 Zones:** `conference_room` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

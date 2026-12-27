@@ -1,0 +1,20 @@
+{
+  "episode": "ep34-unread-error-log",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "server_room",
+  "lighting_preset": "alert_red",
+  "script_file": "cinematic/Ep34Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "WarningTriangleBeacon",
+    "DiscoStrobeBall",
+    "MutedChannelBadgeProp",
+    "PaymentDiskGaugeProp",
+    "DiscoExplodeBurst",
+    "AlertRestoreBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.13,
+  "luac_syntax_ok": true
+}

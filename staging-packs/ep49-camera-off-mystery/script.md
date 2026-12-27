@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating resolution badge above each head (4K to 144p) that degrades the character into a blocky grey cube.
 - **End Card:** Stay off camera, become a cube.
+- **v2 Zones:** `conference_room` (primary), `pantry` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

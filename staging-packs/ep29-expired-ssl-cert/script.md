@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating SSL padlock seal that glows emerald green when valid and snaps into a spinning crimson NOT SECURE siren upon expiry.
 - **End Card:** Certs expire faster than sticky notes.
+- **v2 Zones:** `server_room` (primary), `pantry` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

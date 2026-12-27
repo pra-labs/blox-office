@@ -1,13 +1,17 @@
-# EP27-COLD-CACHE-TAX — Shot & Beat Sheet
+# EP27-COLD-CACHE-TAX — v2 Shot & Beat Sheet
 
 - **Duration:** 49.23s (9:16, 1080x1920)
-- **Overhead Device:** Floating Build Hourglass above each head that trickles cyan sand for fast cache hits and freezes into a giant blinking red ice block on cache misses.
+- **Base Map:** `base-map/office_base_v2.rbxl` (`normal` lighting preset)
+- **Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Overhead Device:** Floating Build Hourglass (`BuildHourglass`) above each head that trickles cyan sand for fast cache hits and freezes into a giant blinking red ice block (`RedIcebergProp`) on cache misses.
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 8.86 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 17.72 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 28.55 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 38.40 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 46.63 | Centered lockoff | Freeze + crisp motto: `Respect the cache key, keep lunch.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L3) | 0.00–10.58 | `dev_floor.wide` `[0, 6.2, 14]` → `dev_floor.medium_sam` `[-10, 5.2, 6]`, look_at `[0, 4.2, -4]` → `[-10, 4.2, -6]` | Establishing push-in across `dev_floor` into Sam's cubicle build, FOV 54→48 | Cyan `BuildHourglass` row & Sam (`FocusDistance` 22→11, `InFocusRadius` 12→7, `FarIntensity` 0.22→0.30) | Sam `typing` at `[-10, 0, -4, 0]`, Leo `typing` at `[10, 0, -4, 0]`, Mia `idle` at `[-10, 0, 6, 180]` |
+| 2 | `02_RULE` (L4) | 10.58–13.54 | `pantry.wide` `[-14, 6.5, 42]` → `pantry.reaction_cu` `[6, 5.0, 31]`, look_at `[6, 4.2, 36]` | Smooth drift across `pantry` onto Ravi napping while builds fly, FOV 52→48 | Ravi under `BuildHourglass` (`FocusDistance` 18→7, `InFocusRadius` 8, `FarIntensity` 0.32) | Ravi `idle` / `sipping_coffee` at `[6, 0, 36, 180]` |
+| 3 | `03_INCITING` (L5–L8) | 13.54–24.68 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.closeup_monitor` `[0, 4.8, -1]`, look_at `[10, 4.2, -6]` → `[0, 4.6, -12]` | Tight push-in on Mia & Leo renaming the global cache key before simultaneous merge, FOV 48→46 | Leo + monitor (`FocusDistance` 11→10, `InFocusRadius` 6, `FarIntensity` 0.36) | Mia `pointing` at `[-10, 0, 6, 180]`; Leo `typing` at `[10, 0, -4, 0]` |
+| 4 | `04_ESCALATE_A` (L9–L11) | 24.68–35.24 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.closeup_monitor` `[0, 4.8, -1]` → `dev_floor.medium_sam` `[-10, 5.2, 6]`, look_at `[10, 4.6, -4]` → `[0, 4.6, -12]` → `[-10, 4.0, -4]` | Impact shake on `RedIcebergProp` freeze, whip-pan to `ColdCacheWallProp` 45:00 timer, cut to `FrostKeyboardProp`, FOV 52→48 | `RedIcebergProp` & `FrostKeyboardProp` (`FocusDistance` 11→10, `InFocusRadius` 7, `FarIntensity` 0.38) | Leo `shocked_recoil` under `IcebergFreezeBurst`; Sam `facepalm` at `FrostKeyboardBurst` |
+| 5 | `04_ESCALATE_B` (L12) | 35.24–38.20 | `pantry.reaction_cu` `[6, 5.0, 31]` → `pantry.espresso_counter` `[0, 4.8, 39]`, look_at `[6, 4.2, 36]` | Snap reaction move onto Ravi clutching `FrozenCoffeeMug`, FOV 48 | Ravi + `FrozenCoffeeMug` (`FocusDistance` 7, `InFocusRadius` 5, `FarIntensity` 0.40) | Ravi `shocked_recoil` / `sipping_coffee` at `[6, 0, 36, 180]` |
+| 6 | `05_CLIMAX_A` (L13–L14) | 38.20–44.74 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[10, 4.2, -6]` → `[0, 4.2, -4]` | Leo shrug close-up pulling out to `dev_floor.wide` as 16 runners scream, FOV 48→56 | Leo → `dev_floor` cast (`FocusDistance` 11→22, `InFocusRadius` 10, `FarIntensity` 0.28) | Leo `idle` shrugging; Sam & Mia `facepalm` |
+| 7 | `05_CLIMAX_B` (L15) | 44.74–47.36 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `[7, 4.9, 1.5]`, look_at `[10, 4.4, -4]` | Tight punch-in as Mia tapes `LeoKeyTape` (`CACHE_V1`) to Leo's forehead, FOV 46 | Leo forehead & `LeoKeyTape` (`FocusDistance` 6.5, `InFocusRadius` 5, `FarIntensity` 0.42) | Mia `pointing` firing `CacheRestoreBurst`; Leo `shocked_recoil` |
+| 8 | `06_ENDCARD` (L16) | 47.36–49.23 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 8.2, 22]`, look_at `[0, 4.2, -4]` | Calm centered lockoff (`Y=0.20` upper-middle safe band), FOV 56 | Whole `dev_floor` cast (`FocusDistance` 24, `InFocusRadius` 16, `FarIntensity` 0.24) | All cast `idle`; end-card motto: `Respect the cache key, keep lunch.` |

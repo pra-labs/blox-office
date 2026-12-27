@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating pager crown above each head (cool blue circle off-duty, screaming spinning crimson siren when paged).
 - **End Card:** Quiet shifts never stay quiet.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

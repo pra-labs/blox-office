@@ -1,11 +1,12 @@
--- Ep25 "The N+1 Query Storm" cinematic (LocalScript in StarterPlayer.StarterPlayerScripts)
--- Overhead device: Floating Query Drone Swarm above each head (calm blue orb on a JOIN; 500 buzzing red wasps on N+1 loops).
+-- Ep25 "The N+1 Query Storm" cinematic (v2 — OfficeV2 enclosed zones + V2DepthOfField)
+-- Primary zone: dev_floor | Secondary zone: pantry | Lighting preset: dim_focus
 -- Pure function of t = voiceover seconds. Workspace attributes: CineStartAt, Countdown, CineSpeed.
--- Timings: line starts from staging-packs/ep25-the-n-plus-one-storm/preview/vo_timing.json (word starts).
+-- Timings: line starts & END_T from staging-packs/ep25-the-n-plus-one-storm/preview/vo_timing.json.
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
+local Lighting = game:GetService("Lighting")
 local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
@@ -47,12 +48,47 @@ local function lerp(a, b, u) return a + (b - a) * u end
 local function V(x, y, z) return Vector3.new(x, y, z) end
 local function look(from, at) return CFrame.lookAt(from, at) end
 local function nz(s) return math.noise(s, 0.37, 0.91) end
-local function shake(cf, amp, t, f) f = f or 24 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
+local function shake(cf, amp, t, f) f = f or 22 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
------------------------------------------------------------------ world + cast
+----------------------------------------------------------------- v2 lighting preset ("dim_focus") + V2DepthOfField
+Lighting.Technology = Enum.Technology.Future
+Lighting.ClockTime = 19.5
+Lighting.Brightness = 1.4
+Lighting.ExposureCompensation = -0.1
+Lighting.Ambient = Color3.fromRGB(62, 72, 98)
+Lighting.OutdoorAmbient = Color3.fromRGB(45, 55, 82)
+
+local bloom = Lighting:FindFirstChild("V2Bloom") or Instance.new("BloomEffect", Lighting)
+bloom.Name = "V2Bloom"; bloom.Intensity = 0.35; bloom.Size = 24; bloom.Threshold = 1.6
+
+local cc = Lighting:FindFirstChild("V2ColorCorrection") or Instance.new("ColorCorrectionEffect", Lighting)
+cc.Name = "V2ColorCorrection"; cc.TintColor = Color3.fromRGB(224, 236, 255)
+
+local dof = Lighting:FindFirstChild("V2DepthOfField")
+if not dof then
+	dof = Instance.new("DepthOfFieldEffect")
+	dof.Name = "V2DepthOfField"
+	dof.Parent = Lighting
+end
+dof.Enabled = true
+dof.FocusDistance = 14
+dof.InFocusRadius = 10
+dof.FarIntensity = 0.38
+dof.NearIntensity = 0.0
+
+local function setDof(targetPos, radius, farInt, nearInt)
+	local dist = math.clamp((cam.CFrame.Position - targetPos).Magnitude, 3, 90)
+	dof.FocusDistance = lerp(dof.FocusDistance, dist, 0.28)
+	dof.InFocusRadius = lerp(dof.InFocusRadius, radius or 10, 0.25)
+	dof.FarIntensity = lerp(dof.FarIntensity, farInt or 0.38, 0.25)
+	dof.NearIntensity = lerp(dof.NearIntensity, nearInt or 0.0, 0.25)
+end
+
+----------------------------------------------------------------- world + cast (OfficeV2 zones)
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local officeV2 = workspace:FindFirstChild("OfficeV2")
+local officeBase = workspace:FindFirstChild("OfficeBase")
 local C = {}
 for _, n in ipairs(ALL) do
 	C[n] = castF:WaitForChild(n)
@@ -63,47 +99,88 @@ for _, n in ipairs(ALL) do
 		end
 	end)
 end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		pcall(function()
+			for _, d in ipairs(root:GetDescendants()) do
+				if d.Name == "BugCounter" then d:Destroy() end
+			end
+		end)
+	end
+end
 
 local rpG = RaycastParams.new(); rpG.FilterType = Enum.RaycastFilterType.Include
 local walk = {}
-if office:FindFirstChild("Floor") then table.insert(walk, office.Floor) end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		for _, d in ipairs(root:GetDescendants()) do
+			if d:IsA("BasePart") and d.Name == "Floor" then
+				table.insert(walk, d)
+			end
+		end
+	end
+end
 rpG.FilterDescendantsInstances = walk
-local function groundAt(x, z) local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG) return r and r.Position.Y or 0 end
+local function groundAt(x, z)
+	local r = workspace:Raycast(V(x, 12, z), V(0, -40, 0), rpG)
+	return r and r.Position.Y or 0
+end
 
 local HIP = {}
-for n, m in pairs(C) do local h = m:FindFirstChildOfClass("Humanoid"); HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2 end
+for n, m in pairs(C) do
+	local h = m:FindFirstChildOfClass("Humanoid")
+	HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2
+end
 local function put(n, x, z, yaw)
 	C[n]:PivotTo(CFrame.new(x, groundAt(x, z) + HIP[n], z) * CFrame.Angles(0, math.rad(yaw or 0), 0))
 end
 local function headPos(n) return C[n].Head.Position end
 
------------------------------------------------------------------ animation
-local ANIM = {idle = "rbxassetid://507766388", walk = "rbxassetid://913402848", point = "rbxassetid://507770453"}
+----------------------------------------------------------------- animation (v2 pose_helpers)
+local ANIM = {
+	idle = "rbxassetid://507766388",
+	walk = "rbxassetid://913402848",
+	pointing = "rbxassetid://507770453",
+	typing = "rbxassetid://2506281703",
+	sipping_coffee = "rbxassetid://507770239",
+	facepalm = "rbxassetid://507770677",
+	shocked_recoil = "rbxassetid://507770818",
+}
 local cache, tracks = {}, {}
 local function track(n, key)
 	cache[n] = cache[n] or {}
 	if not cache[n][key] then
-		local a = Instance.new("Animation"); a.AnimationId = ANIM[key]
-		local h = C[n]:FindFirstChildOfClass("Humanoid")
-		local animator = h:FindFirstChildOfClass("Animator"); if not animator then animator = Instance.new("Animator"); animator.Parent = h end
-		local tr = animator:LoadAnimation(a); tr.Looped = true; cache[n][key] = tr
+		local ok, tr = pcall(function()
+			local a = Instance.new("Animation"); a.AnimationId = ANIM[key] or ANIM.idle
+			local h = C[n]:FindFirstChildOfClass("Humanoid")
+			local animator = h:FindFirstChildOfClass("Animator") or Instance.new("Animator", h)
+			local t = animator:LoadAnimation(a); t.Looped = true
+			return t
+		end)
+		if ok then cache[n][key] = tr end
 	end
 	return cache[n][key]
 end
 local function play(n, key, speed)
+	key = ANIM[key] and key or "idle"
 	local cur = tracks[n]
 	if cur and cur.key == key then return end
-	if cur then cur.tr:Stop(0.15) end
+	if cur and cur.tr then pcall(function() cur.tr:Stop(0.15) end) end
 	local tr = track(n, key)
-	tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED)
-	tracks[n] = {key = key, tr = tr}
+	if tr then
+		pcall(function() tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED) end)
+		tracks[n] = {key = key, tr = tr}
+	end
 end
 do
 	for n in pairs(C) do for k in pairs(ANIM) do track(n, k) end end
 end
 
------------------------------------------------------------------ fx (runtime CineFX)
+----------------------------------------------------------------- fx (runtime Workspace.CineFX)
+local oldFx = workspace:FindFirstChild("CineFX")
+if oldFx then oldFx:Destroy() end
 local fx = Instance.new("Folder"); fx.Name = "CineFX"; fx.Parent = workspace
+
 local function burst(pos, n, color, name)
 	local p = Instance.new("Part"); p.Name = name or "QueryBurst"; p.Anchored = true; p.CanCollide = false; p.CanQuery = false
 	p.Transparency = 1; p.Size = V(1, 1, 1); p.Position = pos; p.Parent = fx
@@ -120,6 +197,7 @@ local function once(key, fn) if not fired[key] then fired[key] = true; fn() end 
 local DRONE_GUI = {}
 local function makeDroneGui(n, col, label)
 	local head = C[n]:WaitForChild("Head")
+	local old = head:FindFirstChild("QueryDrone"); if old then old:Destroy() end
 	local bb = Instance.new("BillboardGui"); bb.Name = "QueryDrone"; bb.Adornee = head; bb.Size = UDim2.fromOffset(118, 96)
 	bb.StudsOffset = V(0, 2.9, 0); bb.AlwaysOnTop = true; bb.Parent = head
 
@@ -128,7 +206,7 @@ local function makeDroneGui(n, col, label)
 	Instance.new("UICorner", orb).CornerRadius = UDim.new(0.5, 0)
 	local st = Instance.new("UIStroke"); st.Thickness = 4; st.Color = col; st.Parent = orb
 
-	local lbl = Instance.new("TextLabel"); lbl.Size = UDim2.fromScale(0.9, 0.6); lbl.Position = UDim2.fromScale(0.05, 0.2)
+	local lbl = Instance.new("TextLabel"); lbl.Size = UDim2.fromScale(0.84, 0.6); lbl.Position = UDim2.fromScale(0.08, 0.22)
 	lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBlack; lbl.TextScaled = true; lbl.TextColor3 = Color3.new(1, 1, 1)
 	lbl.Text = label; lbl.Parent = orb
 
@@ -139,7 +217,7 @@ makeDroneGui("Leo", BLUE, "1 ORB")
 makeDroneGui("Mia", TEAL, "SQL: 1")
 makeDroneGui("Ravi", YELLOW, "3x Q")
 
------------------------------------------------------------------ 3D Query Drones + 500-Wasp Swarm + Espresso Stack in CineFX
+----------------------------------------------------------------- 3D Query Drones + 500-Wasp Swarm + Espresso Stack in CineFX (OfficeV2 coords)
 local YELLOW_DRONES = {}
 for i = 1, 3 do
 	local d = Instance.new("Part"); d.Name = "YellowDrone_" .. i; d.Shape = Enum.PartType.Ball
@@ -157,7 +235,8 @@ for i = 1, 24 do
 	WASPS[i] = w
 	local row = ((i - 1) % 6) - 2.5
 	local col = math.floor((i - 1) / 6)
-	WASP_TARGETS[i] = V(-4 - col * 8, 4.5 + (i % 3) * 1.4, -10 + row * 4.2)
+	-- Spread across dev_floor aisles (-12..12, Z=-12..8)
+	WASP_TARGETS[i] = V(lerp(-12, 12, col / 3), 4.5 + (i % 3) * 1.4, -4 + row * 3.0)
 end
 
 local espressoStack = Instance.new("Model"); espressoStack.Name = "EspressoBagStack"; espressoStack.Parent = fx
@@ -165,7 +244,7 @@ for i = 1, 3 do
 	local bag = Instance.new("Part"); bag.Name = "EspressoBag_" .. i; bag.Anchored = true; bag.CanCollide = false; bag.CanQuery = false
 	bag.Size = V(2.0, 2.2, 1.2); bag.Material = Enum.Material.SmoothPlastic
 	bag.Color = (i == 2) and Color3.fromRGB(92, 54, 34) or Color3.fromRGB(64, 38, 24)
-	bag.Position = V(30.2 + (i - 2) * 1.5, groundAt(30, -18) + 1.1 + (i == 2 and 1.8 or 0), -17.5)
+	bag.Position = V(3.5 + (i - 2) * 1.5, groundAt(4, 32) + 1.1 + (i == 2 and 1.8 or 0), 32.5)
 	bag.Parent = espressoStack
 end
 
@@ -195,13 +274,13 @@ for i = 1, 4 do
 end
 
 local dbWall = Instance.new("Part"); dbWall.Name = "DbSpikeWallProp"; dbWall.Anchored = true; dbWall.CanCollide = false; dbWall.CanQuery = false
-dbWall.Size = V(11, 5.5, 0.4); dbWall.Position = V(-12, 8.5, -16); dbWall.Color = CRIMSON; dbWall.Material = Enum.Material.Neon
+dbWall.Size = V(14, 5.5, 0.4); dbWall.Position = V(0, 7.2, -16); dbWall.Color = CRIMSON; dbWall.Material = Enum.Material.Neon
 dbWall.Transparency = 1; dbWall.Parent = fx
 local dbSG = Instance.new("SurfaceGui"); dbSG.Face = Enum.NormalId.Front; dbSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; dbSG.PixelsPerStud = 45; dbSG.Enabled = false; dbSG.Parent = dbWall
 local dbLbl = Instance.new("TextLabel"); dbLbl.Size = UDim2.fromScale(1, 1); dbLbl.BackgroundColor3 = Color3.fromRGB(42, 8, 14); dbLbl.Font = Enum.Font.GothamBlack
 dbLbl.TextScaled = true; dbLbl.TextColor3 = Color3.fromRGB(255, 100, 115); dbLbl.Text = "N+1 STORM: 501 QUERIES\nDB CONNECTIONS MAXED"; dbLbl.Parent = dbSG
 
------------------------------------------------------------------ GUI (9:16 stage, centred)
+----------------------------------------------------------------- GUI (9:16 stage, upper-middle end-card safe band)
 local gui = Instance.new("ScreenGui"); gui.IgnoreGuiInset = true; gui.ResetOnSpawn = false; gui.DisplayOrder = 10
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling; gui.Parent = player.PlayerGui
 
@@ -215,8 +294,8 @@ local stage = Instance.new("Frame"); stage.AnchorPoint = Vector2.new(0.5, 0.5); 
 stage.Size = UDim2.fromScale(1, 1); stage.BackgroundTransparency = 1; stage.ZIndex = 3; stage.Parent = gui
 local ar = Instance.new("UIAspectRatioConstraint"); ar.AspectRatio = 9 / 16; ar.Parent = stage
 
-local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.9, 0.2); endLabel.Position = UDim2.fromScale(0.05, 0.2); endLabel.BackgroundTransparency = 1
-endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
+local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.90, 0.20); endLabel.Position = UDim2.fromScale(0.05, 0.20); endLabel.BackgroundTransparency = 1
+endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextWrapped = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
 endLabel.Text = "JOIN ONCE, NEVER LOOP QUERIES."; endLabel.Visible = false; endLabel.Parent = stage
 
 local banner = Instance.new("TextLabel"); banner.AnchorPoint = Vector2.new(0.5, 0); banner.Position = UDim2.fromScale(0.5, 0.08); banner.Size = UDim2.fromScale(0.84, 0.07)
@@ -225,8 +304,8 @@ banner.Text = "500 WASPS: DB CONNECTIONS SPIKE"; banner.Visible = false; banner.
 Instance.new("UICorner", banner).CornerRadius = UDim.new(0.2, 0)
 
 local badge = Instance.new("TextLabel"); badge.AnchorPoint = Vector2.new(0.5, 0.5); badge.Position = UDim2.fromScale(0.5, 0.22); badge.Size = UDim2.fromScale(0.76, 0.075)
-badge.BackgroundColor3 = Color3.fromRGB(16, 40, 52); badge.Font = Enum.Font.GothamBlack; badge.TextScaled = true; badge.TextColor3 = BLUE
-badge.Text = "1 EAGER JOIN -> 1 QUERY"; badge.Visible = false; badge.Parent = stage
+badge.BackgroundColor3 = Color3.fromRGB(16, 42, 56); badge.Font = Enum.Font.GothamBlack; badge.TextScaled = true; badge.TextColor3 = BLUE
+badge.Text = "1 EAGER JOIN: 1 QUERY"; badge.Visible = false; badge.Parent = stage
 Instance.new("UICorner", badge).CornerRadius = UDim.new(0.2, 0)
 
 local black = Instance.new("Frame"); black.Size = UDim2.fromScale(1, 1); black.BackgroundColor3 = Color3.new(0, 0, 0); black.BorderSizePixel = 0; black.ZIndex = 10; black.Visible = false; black.Parent = gui
@@ -239,6 +318,7 @@ local function droneState(t)
 	local leoFixed = t >= COLLAPSE
 	for _, n in ipairs(ALL) do
 		local g = DRONE_GUI[n]
+		g.gui.Enabled = t < END_CARD
 		g.gui.StudsOffset = V(0, 2.9 + math.sin(t * 3.8) * 0.16, 0)
 		if n == "Leo" then
 			if leoStorm then
@@ -258,16 +338,16 @@ local function droneState(t)
 		end
 	end
 
-	-- 3 yellow drones orbiting Ravi near the pantry
-	local raviBase = V(32, groundAt(32, -20) + 5.8, -20)
+	-- 3 yellow drones orbiting Ravi in pantry
+	local raviBase = V(6, groundAt(6, 36) + 5.8, 36)
 	for i, d in ipairs(YELLOW_DRONES) do
 		local a = t * 2.4 + (i - 1) * (math.pi * 2 / 3)
 		d.Position = raviBase + V(math.cos(a) * 2.4, math.sin(t * 4 + i) * 0.45, math.sin(a) * 2.4)
 		d.Transparency = (t >= END_CARD) and 1 or 0.1
 	end
 
-	-- 3D red wasps bursting from Leo and flooding aisles
-	local leoTop = V(-8, groundAt(-8, -10) + 6.2, -10)
+	-- 3D red wasps bursting from Leo [10, 0, -4] and flooding dev_floor aisles
+	local leoTop = V(10, groundAt(10, -4) + 6.2, -4)
 	local floodU = (t >= SWARM_FLOOD) and smooth((t - SWARM_FLOOD) / 2.2) or 0
 	local collapseU = (t >= EAGER_JOIN) and smooth((t - EAGER_JOIN) / 1.8) or 0
 	for i, w in ipairs(WASPS) do
@@ -284,11 +364,49 @@ end
 
 local function events(t)
 	droneState(t)
-	local hideU = smooth((t - PANTRY_HIDE) / 1.0)
-	put("Sam", -26, -2, 180)
-	put("Leo", -8, -10, 180)
-	put("Mia", -26, 14, 180)
-	put("Ravi", lerp(32, 30.2, hideU), lerp(-20, -19.5, hideU), 180)
+	local hideU = (t >= PANTRY_HIDE) and smooth((t - PANTRY_HIDE) / 1.0) or 0
+	-- Exact office_v2_zones.json cast_slots: Sam, Leo, Mia in dev_floor; Ravi in pantry near EspressoBagStack
+	put("Sam", -10, -4, 0)
+	put("Leo", 10, -4, 0)
+	put("Mia", -10, 6, 180)
+	put("Ravi", lerp(6, 4.0, hideU), lerp(36, 33.8, hideU), 180)
+
+	-- Poses synced to narration
+	if t >= COLLAPSE then
+		play("Mia", "pointing")
+		play("Leo", "idle")
+		play("Sam", "idle")
+		play("Ravi", "idle")
+	elseif t >= EAGER_JOIN then
+		play("Mia", "pointing")
+		play("Leo", "pointing")
+		play("Sam", "shocked_recoil")
+		play("Ravi", "facepalm")
+	elseif t >= PANTRY_HIDE then
+		play("Sam", "shocked_recoil")
+		play("Ravi", "facepalm")
+		play("Leo", "pointing")
+		play("Mia", "typing")
+	elseif t >= WASP_SPLIT then
+		play("Leo", "shocked_recoil")
+		play("Sam", "shocked_recoil")
+		play("Mia", "typing")
+		play("Ravi", "shocked_recoil")
+	elseif t >= L[5] and t < LOOP_START then
+		play("Mia", "pointing")
+		play("Sam", "typing")
+		play("Leo", "typing")
+		play("Ravi", "shocked_recoil")
+	else
+		play("Sam", "typing")
+		play("Leo", "typing")
+		play("Mia", "typing")
+		play("Ravi", "shocked_recoil")
+	end
+
+	if t >= WASP_SPLIT then once("wasp_split", function() burst(headPos("Leo") + V(0, 3, 0), 60, RED, "WaspSplitBurst") end) end
+	if t >= DB_SPIKE then once("db_spike", function() burst(dbWall.Position, 55, RED, "DbSpikeBurst") end) end
+	if t >= COLLAPSE then once("wasp_collapse", function() burst(headPos("Leo") + V(0, 3, 0), 55, BLUE, "WaspCollapseBurst") end) end
 
 	for _, item in ipairs(LEO_GUIS) do
 		item.sg.Enabled = t >= LOOP_START and t < END_CARD
@@ -310,8 +428,8 @@ local function events(t)
 	local dbAlert = t >= DB_SPIKE and t < COLLAPSE
 	for _, s in ipairs(STATUS) do s.Color = dbAlert and RED or STATUS_COL[s] end
 	for _, sg in ipairs(WALL_GUIS) do sg.Enabled = dbAlert end
-	dbWall.Transparency = (#STATUS == 0 and dbAlert) and 0.15 or 1
-	dbSG.Enabled = (#STATUS == 0 and dbAlert)
+	dbWall.Transparency = dbAlert and 0.15 or 1
+	dbSG.Enabled = dbAlert
 
 	flash.BackgroundTransparency = (t >= WASP_SPLIT and t < COLLAPSE) and (0.72 + 0.2 * math.sin((t - WASP_SPLIT) * 11) ^ 2) or 1
 	banner.Visible = dbAlert and t < END_CARD
@@ -321,92 +439,81 @@ local function events(t)
 	endLabel.Visible = t >= END_CARD
 end
 
------------------------------------------------------------------ SHOTS
+----------------------------------------------------------------- 8 TIGHT 9:16 SHOTS (office_v2_zones.json anchors + V2DepthOfField)
 local shots = {}
 local function shot(t0, enter, update) table.insert(shots, {t0 = t0, enter = enter, update = update}) end
-local function idleAll() for _, n in ipairs(ALL) do play(n, "idle") end end
+local function noop() end
 
-shot(L[1], idleAll, function(t, lt, d)
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(-42, 52, 70), V(-38, 48, 64), V(-10, 1, 2), V(-10, 1, 2), smooth(lt / d))
-end)
-shot(L[2], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.4, 8.5), hp + V(2, 1.6, 5.5), hp + V(0, 1.8, 0), hp + V(0, 2.0, 0), smooth(lt / d))
-end)
-shot(L[3], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.8, 1.2, 8.5), hp + V(-2, 1.4, 6), hp + V(0, 1.2, 0), hp + V(0, 1.4, 0), smooth(lt / d))
-end)
-shot(L[4], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(18, 9, -6), V(23, 7, -12), rp, rp + V(0, 1, 0), smooth(lt / d))
-end)
-shot(L[5], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.8, 1.2, 8.5), hp + V(-2, 1.4, 6), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
-end)
-shot(L[6], function() play("Leo", "idle") end, function(t, lt, d)
-	local lp = headPos("Leo")
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(lp + V(5, 1.4, 8), lp + V(3.2, 1.5, 5.8), lp + V(0, 0.9, 0), lp + V(0, 1.1, 0), smooth(lt / d))
-end)
-shot(L[7], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -3)
-	cam.FieldOfView = 46
-	cam.CFrame = camPath(mp + V(6, 2, 10), mp + V(4, 1.5, 8), mp, mp, smooth(lt / d))
-end)
-shot(L[8], idleAll, function(t, lt, d)
-	local lp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(lp + V(-5, 1.4, 7), lp + V(-3.5, 1.5, 5.2), lp + V(0, 0.9, 0), lp + V(0, 1.1, 0), smooth(lt / d))
-end)
-shot(L[9], idleAll, function(t, lt, d)
-	local lp = headPos("Leo")
-	local amp = 0.22 * (1 - smooth(lt / 0.8))
-	cam.FieldOfView = 56
-	cam.CFrame = shake(camPath(lp + V(3, 2.6, 11), lp + V(5, 3.6, 15), lp + V(0, 2, 0), lp + V(0, 2, 0), smooth(lt / d)), amp, t)
-	if t >= WASP_SPLIT then once("wasp_split", function() burst(lp + V(0, 2.8, 0), 55, RED, "WaspSplitBurst") end) end
-end)
-shot(L[10], idleAll, function(t, lt, d)
-	cam.FieldOfView = 62
-	cam.CFrame = camPath(V(8, 12, 14), V(-32, 16, 22), V(-8, 2, -2), V(-16, 2, 2), smooth(lt / d))
-end)
-shot(L[11], idleAll, function(t, lt, d)
-	local a = lerp(-0.45, 0.45, smooth(lt / d))
-	cam.FieldOfView = 62
-	cam.CFrame = look(V(-12, 4, -6) + V(math.sin(a) * 44, 14, math.cos(a) * 44), V(-12, 6, -14))
-	if t >= DB_SPIKE then once("db_spike", function() burst(V(-12, 8, -14), 45, RED, "DbSpikeBurst") end) end
-end)
-shot(L[12], function() play("Sam", "point"); play("Ravi", "idle") end, function(t, lt, d)
-	local hp = headPos("Sam")
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(hp + V(4, 1.5, 9), rp + V(-6, 1.8, 8), hp + V(0, 1, 0), rp + V(0, 0.8, 0), smooth(lt / d))
-end)
-shot(L[13], function() idleAll(); play("Leo", "point") end, function(t, lt, d)
-	local lp = headPos("Leo")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(lp + V(4.8, 1.4, 7.5), lp + V(3.2, 1.5, 5.4), lp + V(0, 1.1, 0), lp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[14], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.2, 8.2), hp + V(2.4, 1.4, 5.8), hp + V(0, 1.0, 0), hp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[15], idleAll, function(t, lt, d)
-	local lp = headPos("Leo")
+-- 01_HOOK: dev_floor.wide push-in
+shot(L[1], noop, function(t, lt, d)
 	cam.FieldOfView = 54
-	cam.CFrame = camPath(lp + V(5, 3, 14), lp + V(3, 2.2, 9), lp + V(0, 2, 0), lp + V(0, 2.2, 0), smooth(lt / d))
-	if t >= COLLAPSE then once("wasp_collapse", function() burst(lp + V(0, 2.8, 0), 65, BLUE, "WaspCollapseBurst") end) end
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 15, 0.28, 0)
 end)
-shot(L[16], idleAll, function(t, lt, d)
-	cam.FieldOfView = 58
-	cam.CFrame = camPath(V(-14, 8, 6), V(-40, 42, 56), V(-14, 4, -12), V(-4, 3, -4), smooth(lt / d))
+
+-- 02_RULE (9.35): pantry.table_chat (Ravi + YellowDrones) -> dev_floor.medium_sam (Mia)
+shot(9.35, noop, function(t, lt, d)
+	cam.FieldOfView = 48
+	if t < L[5] then
+		cam.CFrame = camPath(V(-10, 4.8, 36), V(-3, 5.0, 38), V(6, 4.2, 34), headPos("Ravi") + V(0, 1.2, 0), smooth((t - 9.35) / (L[5] - 9.35)))
+		setDof(headPos("Ravi"), 7, 0.38, 0)
+	else
+		cam.CFrame = camPath(V(-10, 5.2, 14), V(-10, 5.0, 11), headPos("Mia"), headPos("Mia") + V(0, 0.4, 0), smooth((t - L[5]) / (18.69 - L[5])))
+		setDof(headPos("Mia"), 7, 0.38, 0)
+	end
+end)
+
+-- 03_INCITING (18.69): dev_floor.medium_leo tight push-in on N+1 loop
+shot(18.69, noop, function(t, lt, d)
+	cam.FieldOfView = 44
+	cam.CFrame = camPath(V(10, 5.2, 6), V(12.5, 4.8, 2), V(10, 4.2, -6), headPos("Leo"), smooth(lt / d))
+	setDof(headPos("Leo"), 6, 0.42, 0)
+end)
+
+-- 04_WASP_SPLIT (26.32): whip pull-back + trauma shake as 500 red wasps erupt
+shot(WASP_SPLIT, noop, function(t, lt, d)
+	local amp = 0.24 * (1 - smooth(lt / 0.9))
+	cam.FieldOfView = 56
+	cam.CFrame = shake(camPath(V(10, 5.2, 6), V(0, 6.0, 12), headPos("Leo") + V(0, 1.5, 0), V(4, 5.5, -4), smooth(lt / d)), amp, t)
+	setDof(headPos("Leo") + V(0, 1.5, 0), 8, 0.36, 0)
+end)
+
+-- 05_ESCALATE (30.11): dev_floor.closeup_monitor -> DbSpikeWallProp through wasp flood
+shot(30.11, noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 4.8, -1), V(0, 5.8, 6), V(0, 4.6, -12), dbWall.Position, smooth(lt / d))
+	setDof(dbWall.Position, 12, 0.30, 0)
+end)
+
+-- 06_CLIMAX (40.50): pantry.espresso_counter (Ravi behind espresso bags) -> Leo shouting through wings
+shot(40.50, noop, function(t, lt, d)
+	cam.FieldOfView = 48
+	if t < L[13] then
+		cam.CFrame = camPath(V(0, 4.8, 39), V(2, 4.4, 37), V(0, 4.2, 26), headPos("Ravi"), smooth((t - 40.50) / (L[13] - 40.50)))
+		setDof(headPos("Ravi"), 6, 0.40, 0)
+	else
+		cam.CFrame = camPath(V(10, 5.2, 6), V(12, 4.9, 3), V(10, 4.2, -6), headPos("Leo"), smooth((t - L[13]) / (EAGER_JOIN - L[13])))
+		setDof(headPos("Leo"), 6, 0.40, 0)
+	end
+end)
+
+-- 07_COLLAPSE (44.16): Mia eager JOIN -> wasps implode into 1 blue orb
+shot(EAGER_JOIN, noop, function(t, lt, d)
+	cam.FieldOfView = 50
+	if t < COLLAPSE then
+		cam.CFrame = camPath(V(-10, 5.2, 14), V(-10, 5.0, 11), headPos("Mia"), headPos("Mia") + V(0, 0.4, 0), smooth((t - EAGER_JOIN) / (COLLAPSE - EAGER_JOIN)))
+		setDof(headPos("Mia"), 7, 0.36, 0)
+	else
+		cam.CFrame = camPath(V(10, 5.2, 6), V(0, 6.2, 14), headPos("Leo") + V(0, 2, 0), V(0, 4.5, -4), smooth((t - COLLAPSE) / (49.32 - COLLAPSE)))
+		setDof(headPos("Leo") + V(0, 2, 0), 9, 0.36, 0)
+	end
+end)
+
+-- 08_ENDCARD (49.32): dev_floor.wide lockoff with upper-middle end card
+shot(49.32, noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 7.8, 22), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 12, 0.42, 0)
 end)
 
 ----------------------------------------------------------------- main loop

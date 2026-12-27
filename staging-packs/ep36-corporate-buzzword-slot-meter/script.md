@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Spinning slot-machine reel counter above each head (ticks up per buzzword and flashes sirens at 10)
 - **End Card:** Say what you actually mean.
+- **v2 Zones:** `conference_room` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

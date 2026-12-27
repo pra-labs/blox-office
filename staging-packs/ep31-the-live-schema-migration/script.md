@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating Migration Hardhat Beacon above each head that glows steady amber during safe online steps and explodes into spinning red sirens on blocking table rewrites.
 - **End Card:** Migrate safely in small steps.
+- **v2 Zones:** `server_room` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

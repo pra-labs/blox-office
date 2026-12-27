@@ -1,6 +1,10 @@
 {
   "episode": "ep26-the-three-am-pager-crown",
   "script_file": "cinematic/Ep26Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
   "remove_base_counters": true,
   "runtime_cinefx_props": [
     "PagerCrown",

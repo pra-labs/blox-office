@@ -1,13 +1,17 @@
-# EP30-FOUR-FIFTY-FIVE-RELEASE-TRAIN — Shot & Beat Sheet
+# EP30-FOUR-FIFTY-FIVE-RELEASE-TRAIN — v2 Shot & Beat Sheet
 
-- **Duration:** 54.24s (9:16, 1080x1920)
-- **Overhead Device:** Floating Locomotive Pressure Gauge above each head puffing calm white steam for small scheduled trains until piled-up commits turn it into a screaming red boiler.
+- **Duration:** 54.25s (9:16, 1080x1920)
+- **Base Map:** `base-map/office_base_v2.rbxl` (`dim_focus` lighting preset)
+- **Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Overhead Device:** Floating Locomotive Pressure Gauge (`SteamGauge`) above each head puffing calm white mist for small scheduled trains until piled-up commits turn it into a screaming red boiler.
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 9.76 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 19.53 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 31.46 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 42.31 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 51.64 | Centered lockoff | Freeze + crisp motto: `Small trains arrive; giant trains derail.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L4) | 0.00–13.94 | `dev_floor.wide` `[0, 6.2, 14]` → `dev_floor.medium_sam` `[-10, 5.2, 6]`, look_at `[0, 4.2, -4]` → `[-10, 4.2, -6]` | Establishing push-in across `dev_floor` as Mia stamps boarding passes and Sam boards early, FOV 54→48 | `SteamGauge` dials & Sam (`FocusDistance` 22→11, `InFocusRadius` 12→7, `FarIntensity` 0.34) | Mia `pointing` at `[-10, 0, 6, 180]`; Sam `typing` at `[-10, 0, -4, 0]`; Leo `idle` at `[10, 0, -4, 0]` |
+| 2 | `02_RULE` (L5) | 13.94–17.08 | `pantry.wide` `[-14, 6.5, 42]` → `pantry.reaction_cu` `[6, 5.0, 31]`, look_at `[6, 4.2, 36]` | Drift into `pantry` where Ravi stalls until closing time, FOV 52→48 | Ravi in `pantry` (`FocusDistance` 18→7, `InFocusRadius` 7, `FarIntensity` 0.38) | Ravi `sipping_coffee` at `[6, 0, 36, 180]` |
+| 3 | `03_INCITING` (L6–L8) | 17.08–28.44 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.closeup_monitor` `[0, 4.8, -1]`, look_at `[10, 4.2, -6]` → `[0, 4.6, -12]` | Tight push into `ReleaseTrainProp` loading 12 unmerged branches + sneaky schema change, FOV 50→46 | `ReleaseTrainProp` & gauges (`FocusDistance` 12→9, `InFocusRadius` 6, `FarIntensity` 0.38) | Leo `typing`; Ravi sneaking at `[6, 0, 36, 180]` |
+| 4 | `04_ESCALATE` (L9–L12) | 28.44–42.32 | `dev_floor.closeup_monitor` `[0, 4.8, -1]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[0, 4.6, -12]` → `[0, 4.2, -4]` | Boiler overload shake (`RedBoilerBurst`), `BlackSteamCloud` & `DerailedTrainWallProp`, pull-back as `ReleaseTrainProp` derails through cubicles (`TrainDerailBurst`), FOV 52→58 | `ReleaseTrainProp` & `BlackSteamCloud` (`FocusDistance` 11→20, `InFocusRadius` 10, `FarIntensity` 0.34) | Leo `shocked_recoil`, Sam `facepalm`, Mia `shocked_recoil` |
+| 5 | `05_CLIMAX_A` (L13) | 42.32–45.22 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `[8, 5.0, 3]`, look_at `[10, 4.2, -4]` | Tight reaction push onto soot-covered Leo ("Who pushed last?"), FOV 48 | Leo (`FocusDistance` 10→7.5, `InFocusRadius` 5, `FarIntensity` 0.42) | Leo `facepalm` at `[10, 0, -4, 0]` |
+| 6 | `05_CLIMAX_B` (L14) | 45.22–48.20 | `pantry.wide` `[-14, 6.5, 42]` → `pantry.reaction_cu` `[6, 5.0, 31]`, look_at `[6, 4.2, 36]` | Whip cut to `pantry` door exposing guilty Ravi as twelve fingers point, FOV 52→46 | Ravi at `pantry` (`FocusDistance` 18→7, `InFocusRadius` 6, `FarIntensity` 0.40) | Ravi `shocked_recoil` at `[6, 0, 36, 180]`; Sam/Leo/Mia `pointing` |
+| 7 | `05_CLIMAX_C` (L15) | 48.20–51.48 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[-10, 4.2, 6]` → `[0, 4.2, -4]` | Pull-back from Mia pulling the emergency brake (`BrakeSplitBurst`) to stabilize gauges, FOV 48→54 | Mia & split `ReleaseTrainProp` (`FocusDistance` 10→20, `InFocusRadius` 10, `FarIntensity` 0.34) | Mia `pointing` pulling brake; Sam `idle` |
+| 8 | `06_ENDCARD` (L16) | 51.48–54.25 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 8.2, 22]`, look_at `[0, 4.2, -4]` | Centered lockoff (`Y=0.20` upper-middle safe band), FOV 56 | Whole `dev_floor` cast (`FocusDistance` 24, `InFocusRadius` 16, `FarIntensity` 0.32) | All cast `idle`; end-card motto: `Small trains arrive; giant trains derail.` |

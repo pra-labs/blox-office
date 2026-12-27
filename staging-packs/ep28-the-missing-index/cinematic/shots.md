@@ -1,13 +1,17 @@
-# EP28-THE-MISSING-INDEX — Shot & Beat Sheet
+# EP28-THE-MISSING-INDEX — v2 Shot & Beat Sheet
 
 - **Duration:** 51.36s (9:16, 1080x1920)
-- **Overhead Device:** Floating Query Scanner Lens above each head that shines a thin green laser on indexed lookups and swells into a blinding red searchlight during full-table scans.
+- **Base Map:** `base-map/office_base_v2.rbxl` (`dim_focus` lighting preset)
+- **Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Overhead Device:** Floating Query Scanner Lens (`QueryLens`) above each head that shines a thin green laser on indexed lookups and swells into a blinding red searchlight (`RedSearchlightBeam`) during full-table scans.
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 9.25 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 18.49 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 29.79 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 40.06 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 48.76 | Centered lockoff | Freeze + crisp motto: `Always index before you query.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L3) | 0.00–10.24 | `dev_floor.wide` `[0, 6.2, 14]` → `dev_floor.medium_sam` `[-10, 5.2, 6]`, look_at `[0, 4.2, -4]` → `[-10, 4.2, -6]` | Establishing push-in across `dev_floor` onto Sam's sharp green SQL laser, FOV 54→46 | Sam & green `QueryLens` (`FocusDistance` 22→11, `InFocusRadius` 12→7, `FarIntensity` 0.34) | Sam `typing` at `[-10, 0, -4, 0]`, Leo `typing` at `[10, 0, -4, 0]`, Mia `idle` at `[-10, 0, 6, 180]` |
+| 2 | `02_RULE` (L4) | 10.24–13.04 | `pantry.wide` `[-14, 6.5, 42]` → `pantry.reaction_cu` `[6, 5.0, 31]`, look_at `[6, 4.2, 36]` | Drift into `pantry` catching Ravi under his flickering yellow lens, FOV 52→48 | Ravi's flickering `QueryLens` (`FocusDistance` 18→7, `InFocusRadius` 7, `FarIntensity` 0.40) | Ravi `idle` hiding at `[6, 0, 36, 180]` |
+| 3 | `03_INCITING` (L5–L8) | 13.04–26.26 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.closeup_monitor` `[0, 4.8, -1]`, look_at `[10, 4.2, -6]` → `[0, 4.6, -12]` | Focus Mia's teal lens, push into Leo shipping the 80M-row unindexed search endpoint, FOV 48→46 | Leo + `MonScreen` (`FocusDistance` 11→10, `InFocusRadius` 6, `FarIntensity` 0.40) | Mia `idle` at `[-10, 0, 6, 180]`; Leo `typing` then shrugging `idle` at `[10, 0, -4, 0]` |
+| 4 | `04_ESCALATE_A` (L9–L11) | 26.26–36.66 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.wide` `[0, 6.2, 14]` → `dev_floor.closeup_monitor` `[0, 4.8, -1]`, look_at `[10, 4.6, -4]` → `[0, 4.6, -12]` | Impact shake as `RedSearchlightBeam` swells and sweeps cubicles, whip to `CpuPeggedWallProp` 100%, FOV 52→58→48 | `RedSearchlightBeam` → `CpuPeggedWallProp` (`FocusDistance` 11→20→11, `InFocusRadius` 8, `FarIntensity` 0.36) | Leo `shocked_recoil` under `SearchlightBurst`; Sam `facepalm` |
+| 5 | `04_ESCALATE_B` (L12) | 36.66–40.00 | `pantry.reaction_cu` `[6, 5.0, 31]` → `pantry.wide` `[-14, 6.5, 42]`, look_at `[6, 4.2, 36]` | Pull-back as Ravi locks the `pantry` while red light sweeps past, FOV 48→54 | Ravi in `pantry` (`FocusDistance` 7→18, `InFocusRadius` 8, `FarIntensity` 0.38) | Ravi `shocked_recoil` at `[6, 0, 36, 180]` |
+| 6 | `05_CLIMAX_A` (L13–L14) | 40.00–45.92 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `[6, 4.9, 2]`, look_at `[10, 4.4, -4]` | Tight two-shot push-in as Leo yells and Mia steps in to tape `CreateIndexTapeProp`, FOV 48→46 | Leo's monitor & `CreateIndexTapeProp` (`FocusDistance` 9→6.5, `InFocusRadius` 5, `FarIntensity` 0.42) | Leo `pointing`; Mia stepping to `[6, 0, -2, 130]` `pointing` |
+| 7 | `05_CLIMAX_B` (L15) | 45.92–49.36 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[10, 4.4, -4]` → `[0, 4.2, -4]` | Pull-back relief shot as `BTreeFixBurst` clears the red searchlight, FOV 48→54 | Leo & cleared `dev_floor` (`FocusDistance` 10→22, `InFocusRadius` 10, `FarIntensity` 0.34) | Leo & Mia `idle` under green `B-TREE` lens |
+| 8 | `06_ENDCARD` (L16) | 49.36–51.36 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 8.2, 22]`, look_at `[0, 4.2, -4]` | Centered lockoff (`Y=0.20` upper-middle safe band), FOV 56 | Whole `dev_floor` cast (`FocusDistance` 24, `InFocusRadius` 16, `FarIntensity` 0.32) | All cast `idle`; end-card motto: `Always index before you query.` |

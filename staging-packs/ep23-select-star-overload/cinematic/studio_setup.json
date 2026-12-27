@@ -1,6 +1,10 @@
 {
   "episode": "ep23-select-star-overload",
   "script_file": "cinematic/Ep23Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "normal",
   "remove_base_counters": true,
   "runtime_cinefx_props": [
     "PayloadCrate",

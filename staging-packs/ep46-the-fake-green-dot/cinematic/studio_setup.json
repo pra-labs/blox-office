@@ -1,0 +1,19 @@
+{
+  "episode": "ep46-the-fake-green-dot",
+  "script_file": "cinematic/Ep46Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "StatusOrbBeacon",
+    "VibratingCoffeeMugProp",
+    "SevenHundredSpacesWall",
+    "RainbowGlitchBurst",
+    "PhoneCameraFlash"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.935,
+  "luac_syntax_ok": true
+}

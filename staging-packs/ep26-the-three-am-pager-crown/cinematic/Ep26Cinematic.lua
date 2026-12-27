@@ -1,11 +1,12 @@
--- Ep26 "The 3 AM Pager Crown" cinematic (LocalScript in StarterPlayer.StarterPlayerScripts)
--- Overhead device: Floating Pager Crown above each head (peaceful blue halo off-duty, screaming spinning crimson siren when paged at 3:02 AM).
+-- Ep26 "The 3 AM Pager Crown" cinematic (v2 — OfficeV2 enclosed zones + V2DepthOfField)
+-- Primary zone: dev_floor | Secondary zone: pantry | Lighting preset: dim_focus
 -- Pure function of t = voiceover seconds. Workspace attributes: CineStartAt, Countdown, CineSpeed.
--- Timings: line starts from staging-packs/ep26-the-three-am-pager-crown/preview/vo_timing.json (word starts).
+-- Timings: line starts & END_T from staging-packs/ep26-the-three-am-pager-crown/preview/vo_timing.json.
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
+local Lighting = game:GetService("Lighting")
 local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
@@ -33,8 +34,8 @@ local BLUE = Color3.fromRGB(72, 175, 255)
 local DIM_BLUE = Color3.fromRGB(48, 96, 145)
 local TEAL = Color3.fromRGB(40, 200, 200)
 local GOLD = Color3.fromRGB(255, 208, 66)
-local RED = Color3.fromRGB(245, 36, 56)
-local CRIMSON = Color3.fromRGB(168, 16, 32)
+local RED = Color3.fromRGB(242, 40, 56)
+local CRIMSON = Color3.fromRGB(168, 18, 34)
 local ALL = {"Sam", "Leo", "Mia", "Ravi"}
 
 pcall(function() StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false) end)
@@ -50,12 +51,47 @@ local function lerp(a, b, u) return a + (b - a) * u end
 local function V(x, y, z) return Vector3.new(x, y, z) end
 local function look(from, at) return CFrame.lookAt(from, at) end
 local function nz(s) return math.noise(s, 0.37, 0.91) end
-local function shake(cf, amp, t, f) f = f or 26 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
+local function shake(cf, amp, t, f) f = f or 22 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
------------------------------------------------------------------ world + cast
+----------------------------------------------------------------- v2 lighting preset ("dim_focus") + V2DepthOfField
+Lighting.Technology = Enum.Technology.Future
+Lighting.ClockTime = 19.5
+Lighting.Brightness = 1.4
+Lighting.ExposureCompensation = -0.1
+Lighting.Ambient = Color3.fromRGB(62, 72, 98)
+Lighting.OutdoorAmbient = Color3.fromRGB(45, 55, 82)
+
+local bloom = Lighting:FindFirstChild("V2Bloom") or Instance.new("BloomEffect", Lighting)
+bloom.Name = "V2Bloom"; bloom.Intensity = 0.35; bloom.Size = 24; bloom.Threshold = 1.6
+
+local cc = Lighting:FindFirstChild("V2ColorCorrection") or Instance.new("ColorCorrectionEffect", Lighting)
+cc.Name = "V2ColorCorrection"; cc.TintColor = Color3.fromRGB(224, 236, 255)
+
+local dof = Lighting:FindFirstChild("V2DepthOfField")
+if not dof then
+	dof = Instance.new("DepthOfFieldEffect")
+	dof.Name = "V2DepthOfField"
+	dof.Parent = Lighting
+end
+dof.Enabled = true
+dof.FocusDistance = 14
+dof.InFocusRadius = 10
+dof.FarIntensity = 0.38
+dof.NearIntensity = 0.0
+
+local function setDof(targetPos, radius, farInt, nearInt)
+	local dist = math.clamp((cam.CFrame.Position - targetPos).Magnitude, 3, 90)
+	dof.FocusDistance = lerp(dof.FocusDistance, dist, 0.28)
+	dof.InFocusRadius = lerp(dof.InFocusRadius, radius or 10, 0.25)
+	dof.FarIntensity = lerp(dof.FarIntensity, farInt or 0.38, 0.25)
+	dof.NearIntensity = lerp(dof.NearIntensity, nearInt or 0.0, 0.25)
+end
+
+----------------------------------------------------------------- world + cast (OfficeV2 zones)
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local officeV2 = workspace:FindFirstChild("OfficeV2")
+local officeBase = workspace:FindFirstChild("OfficeBase")
 local C = {}
 for _, n in ipairs(ALL) do
 	C[n] = castF:WaitForChild(n)
@@ -66,47 +102,88 @@ for _, n in ipairs(ALL) do
 		end
 	end)
 end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		pcall(function()
+			for _, d in ipairs(root:GetDescendants()) do
+				if d.Name == "BugCounter" then d:Destroy() end
+			end
+		end)
+	end
+end
 
 local rpG = RaycastParams.new(); rpG.FilterType = Enum.RaycastFilterType.Include
 local walk = {}
-if office:FindFirstChild("Floor") then table.insert(walk, office.Floor) end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		for _, d in ipairs(root:GetDescendants()) do
+			if d:IsA("BasePart") and d.Name == "Floor" then
+				table.insert(walk, d)
+			end
+		end
+	end
+end
 rpG.FilterDescendantsInstances = walk
-local function groundAt(x, z) local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG) return r and r.Position.Y or 0 end
+local function groundAt(x, z)
+	local r = workspace:Raycast(V(x, 12, z), V(0, -40, 0), rpG)
+	return r and r.Position.Y or 0
+end
 
 local HIP = {}
-for n, m in pairs(C) do local h = m:FindFirstChildOfClass("Humanoid"); HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2 end
+for n, m in pairs(C) do
+	local h = m:FindFirstChildOfClass("Humanoid")
+	HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2
+end
 local function put(n, x, z, yaw)
 	C[n]:PivotTo(CFrame.new(x, groundAt(x, z) + HIP[n], z) * CFrame.Angles(0, math.rad(yaw or 0), 0))
 end
 local function headPos(n) return C[n].Head.Position end
 
------------------------------------------------------------------ animation
-local ANIM = {idle = "rbxassetid://507766388", walk = "rbxassetid://913402848", point = "rbxassetid://507770453"}
+----------------------------------------------------------------- animation (v2 pose_helpers)
+local ANIM = {
+	idle = "rbxassetid://507766388",
+	walk = "rbxassetid://913402848",
+	pointing = "rbxassetid://507770453",
+	typing = "rbxassetid://2506281703",
+	sipping_coffee = "rbxassetid://507770239",
+	facepalm = "rbxassetid://507770677",
+	shocked_recoil = "rbxassetid://507770818",
+}
 local cache, tracks = {}, {}
 local function track(n, key)
 	cache[n] = cache[n] or {}
 	if not cache[n][key] then
-		local a = Instance.new("Animation"); a.AnimationId = ANIM[key]
-		local h = C[n]:FindFirstChildOfClass("Humanoid")
-		local animator = h:FindFirstChildOfClass("Animator"); if not animator then animator = Instance.new("Animator"); animator.Parent = h end
-		local tr = animator:LoadAnimation(a); tr.Looped = true; cache[n][key] = tr
+		local ok, tr = pcall(function()
+			local a = Instance.new("Animation"); a.AnimationId = ANIM[key] or ANIM.idle
+			local h = C[n]:FindFirstChildOfClass("Humanoid")
+			local animator = h:FindFirstChildOfClass("Animator") or Instance.new("Animator", h)
+			local t = animator:LoadAnimation(a); t.Looped = true
+			return t
+		end)
+		if ok then cache[n][key] = tr end
 	end
 	return cache[n][key]
 end
 local function play(n, key, speed)
+	key = ANIM[key] and key or "idle"
 	local cur = tracks[n]
 	if cur and cur.key == key then return end
-	if cur then cur.tr:Stop(0.15) end
+	if cur and cur.tr then pcall(function() cur.tr:Stop(0.15) end) end
 	local tr = track(n, key)
-	tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED)
-	tracks[n] = {key = key, tr = tr}
+	if tr then
+		pcall(function() tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED) end)
+		tracks[n] = {key = key, tr = tr}
+	end
 end
 do
 	for n in pairs(C) do for k in pairs(ANIM) do track(n, k) end end
 end
 
------------------------------------------------------------------ fx (runtime CineFX)
+----------------------------------------------------------------- fx (runtime Workspace.CineFX)
+local oldFx = workspace:FindFirstChild("CineFX")
+if oldFx then oldFx:Destroy() end
 local fx = Instance.new("Folder"); fx.Name = "CineFX"; fx.Parent = workspace
+
 local function burst(pos, n, color, name)
 	local p = Instance.new("Part"); p.Name = name or "PagerBurst"; p.Anchored = true; p.CanCollide = false; p.CanQuery = false
 	p.Transparency = 1; p.Size = V(1, 1, 1); p.Position = pos; p.Parent = fx
@@ -123,6 +200,7 @@ local function once(key, fn) if not fired[key] then fired[key] = true; fn() end 
 local CROWN = {}
 local function makeCrown(n, col)
 	local head = C[n]:WaitForChild("Head")
+	local old = head:FindFirstChild("PagerCrown"); if old then old:Destroy() end
 	local bb = Instance.new("BillboardGui"); bb.Name = "PagerCrown"; bb.Adornee = head; bb.Size = UDim2.fromOffset(146, 60)
 	bb.StudsOffset = V(0, 2.85, 0); bb.AlwaysOnTop = true; bb.Parent = head
 
@@ -131,7 +209,7 @@ local function makeCrown(n, col)
 	Instance.new("UICorner", ring).CornerRadius = UDim.new(0.5, 0)
 	local st = Instance.new("UIStroke"); st.Thickness = 7; st.Color = col; st.Parent = ring
 
-	local lbl = Instance.new("TextLabel"); lbl.Size = UDim2.fromScale(0.9, 0.72); lbl.Position = UDim2.fromScale(0.05, 0.14)
+	local lbl = Instance.new("TextLabel"); lbl.Size = UDim2.fromScale(0.84, 0.72); lbl.Position = UDim2.fromScale(0.05, 0.14)
 	lbl.BackgroundTransparency = 1; lbl.Font = Enum.Font.GothamBlack; lbl.TextScaled = true; lbl.TextColor3 = col
 	lbl.Text = "OFF-DUTY"; lbl.Parent = ring
 
@@ -142,7 +220,7 @@ makeCrown("Leo", GOLD)
 makeCrown("Mia", BLUE)
 makeCrown("Ravi", BLUE)
 
------------------------------------------------------------------ 3D Crimson Siren Beacon + Cold Coffee + Bag in CineFX
+----------------------------------------------------------------- 3D Crimson Siren Beacon + Cold Coffee in CineFX (OfficeV2 coords)
 local sirenBeacon = Instance.new("Part"); sirenBeacon.Name = "PagerSirenBeacon"; sirenBeacon.Shape = Enum.PartType.Cylinder
 sirenBeacon.Anchored = true; sirenBeacon.CanCollide = false; sirenBeacon.CanQuery = false
 sirenBeacon.Size = V(1.6, 2.2, 2.2); sirenBeacon.Material = Enum.Material.Neon; sirenBeacon.Color = RED
@@ -183,13 +261,13 @@ for i = 1, 4 do
 end
 
 local pagerWall = Instance.new("Part"); pagerWall.Name = "PagerWallBleedProp"; pagerWall.Anchored = true; pagerWall.CanCollide = false; pagerWall.CanQuery = false
-pagerWall.Size = V(11, 5.5, 0.4); pagerWall.Position = V(-12, 8.5, -16); pagerWall.Color = CRIMSON; pagerWall.Material = Enum.Material.Neon
+pagerWall.Size = V(14, 5.5, 0.4); pagerWall.Position = V(0, 7.2, -16); pagerWall.Color = CRIMSON; pagerWall.Material = Enum.Material.Neon
 pagerWall.Transparency = 1; pagerWall.Parent = fx
 local wallSG = Instance.new("SurfaceGui"); wallSG.Face = Enum.NormalId.Front; wallSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; wallSG.PixelsPerStud = 45; wallSG.Enabled = false; wallSG.Parent = pagerWall
 local wallLbl = Instance.new("TextLabel"); wallLbl.Size = UDim2.fromScale(1, 1); wallLbl.BackgroundColor3 = Color3.fromRGB(40, 6, 12); wallLbl.Font = Enum.Font.GothamBlack
 wallLbl.TextScaled = true; wallLbl.TextColor3 = Color3.fromRGB(255, 100, 115); wallLbl.Text = "03:02 AM PAGER STORM\nCHECKOUT TABLES LOCKED"; wallLbl.Parent = wallSG
 
------------------------------------------------------------------ GUI (9:16 stage, centred)
+----------------------------------------------------------------- GUI (9:16 stage, upper-middle end-card safe band)
 local gui = Instance.new("ScreenGui"); gui.IgnoreGuiInset = true; gui.ResetOnSpawn = false; gui.DisplayOrder = 10
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling; gui.Parent = player.PlayerGui
 
@@ -203,8 +281,8 @@ local stage = Instance.new("Frame"); stage.AnchorPoint = Vector2.new(0.5, 0.5); 
 stage.Size = UDim2.fromScale(1, 1); stage.BackgroundTransparency = 1; stage.ZIndex = 3; stage.Parent = gui
 local ar = Instance.new("UIAspectRatioConstraint"); ar.AspectRatio = 9 / 16; ar.Parent = stage
 
-local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.9, 0.2); endLabel.Position = UDim2.fromScale(0.05, 0.2); endLabel.BackgroundTransparency = 1
-endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
+local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.90, 0.20); endLabel.Position = UDim2.fromScale(0.05, 0.20); endLabel.BackgroundTransparency = 1
+endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextWrapped = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
 endLabel.Text = "QUIET SHIFTS NEVER STAY QUIET."; endLabel.Visible = false; endLabel.Parent = stage
 
 local banner = Instance.new("TextLabel"); banner.AnchorPoint = Vector2.new(0.5, 0); banner.Position = UDim2.fromScale(0.5, 0.08); banner.Size = UDim2.fromScale(0.84, 0.07)
@@ -228,7 +306,10 @@ local function crownState(t)
 	local sirenOn = t >= SIREN_ERUPT
 	local doubled = t >= SIREN_DOUBLE
 
-	-- Sam dim blue; Mia calm blue; Leo hands off gold crown at 5 PM
+	for _, n in ipairs(ALL) do
+		CROWN[n].gui.Enabled = t < END_CARD
+	end
+
 	CROWN.Sam.stroke.Color = DIM_BLUE
 	CROWN.Sam.lbl.TextColor3 = DIM_BLUE
 	CROWN.Sam.lbl.Text = "DIM"
@@ -241,7 +322,6 @@ local function crownState(t)
 	CROWN.Leo.lbl.TextColor3 = handed and BLUE or GOLD
 	CROWN.Leo.lbl.Text = handed and "OFF-DUTY" or "ON-CALL"
 
-	-- Ravi gets crown at handoff, ring snaps at 3:02 AM, crimson siren erupts & doubles
 	local r = CROWN.Ravi
 	if sirenOn then
 		local sz = doubled and UDim2.fromOffset(220, 88) or UDim2.fromOffset(172, 72)
@@ -268,7 +348,6 @@ local function crownState(t)
 		r.lbl.Text = "OFF-DUTY"
 	end
 
-	-- 3D spinning siren beacon above Ravi
 	local rp = headPos("Ravi")
 	local showSiren = sirenOn and t < END_CARD
 	local scale = doubled and 1.65 or 1.0
@@ -282,17 +361,54 @@ local function crownState(t)
 end
 
 local function events(t)
-	-- Positions: Leo walks off after handoff; Ravi heads out then sprints back at 3:02 AM
-	local leoLeave = smooth((t - HANDOFF) / 2.0)
+	-- Exact office_v2_zones.json cast_slots: Sam & Leo & Ravi in dev_floor; Mia in pantry
+	local leoLeave = (t >= HANDOFF) and smooth((t - HANDOFF) / 2.0) or 0
 	local raviOut = (t >= RAVI_HOME and t < RAVI_SPRINT) and smooth((t - RAVI_HOME) / 1.8) or 0
 	local raviBack = (t >= RAVI_SPRINT) and smooth((t - RAVI_SPRINT) / 1.6) or 0
-	local raviX = t < RAVI_SPRINT and lerp(6, 24, raviOut) or lerp(24, 6, raviBack)
-	local raviZ = t < RAVI_SPRINT and lerp(-12, 8, raviOut) or lerp(8, -12, raviBack)
+	local raviX = 10
+	local raviZ = t < RAVI_SPRINT and lerp(6, 16, raviOut) or lerp(16, 6, raviBack)
 
-	put("Sam", -24, -10, 180)
-	put("Mia", 32, -20, 180)
-	put("Leo", lerp(-8, -28, leoLeave), lerp(-10, 12, leoLeave), leoLeave > 0.1 and 220 or 180)
-	put("Ravi", raviX, raviZ, (t >= RAVI_SPRINT and raviBack < 1) and 180 or 180)
+	put("Sam", -10, -4, 0)
+	put("Mia", -6, 36, 180)
+	put("Leo", lerp(10, -18, leoLeave), lerp(-4, 14, leoLeave), leoLeave > 0.1 and 220 or 0)
+	put("Ravi", raviX, raviZ, 180)
+
+	-- Poses synced to narration
+	if t >= GIT_BLAME then
+		play("Mia", "pointing")
+		play("Ravi", "facepalm")
+		play("Sam", "idle")
+		play("Leo", "idle")
+	elseif t >= SIREN_DOUBLE then
+		play("Ravi", "facepalm")
+		play("Sam", "shocked_recoil")
+		play("Mia", "typing")
+		play("Leo", "idle")
+	elseif t >= RAVI_SPRINT then
+		play("Ravi", raviBack < 0.92 and "walk" or "shocked_recoil", 1.8)
+		play("Sam", "shocked_recoil")
+		play("Mia", "typing")
+		play("Leo", "idle")
+	elseif t >= RING_SNAP then
+		play("Ravi", "shocked_recoil")
+		play("Sam", "shocked_recoil")
+		play("Mia", "sipping_coffee")
+		play("Leo", "idle")
+	elseif t >= HANDOFF then
+		play("Leo", leoLeave < 0.92 and "walk" or "idle")
+		play("Ravi", raviOut > 0.05 and raviOut < 0.92 and "walk" or "idle")
+		play("Mia", "sipping_coffee")
+		play("Sam", "idle")
+	else
+		play("Mia", "sipping_coffee")
+		play("Sam", "idle")
+		play("Leo", "pointing")
+		play("Ravi", "idle")
+	end
+
+	if t >= RING_SNAP then once("crown_snap", function() burst(headPos("Ravi") + V(0, 3, 0), 45, BLUE, "CrownSnapBurst") end) end
+	if t >= SIREN_ERUPT then once("siren_erupt", function() burst(headPos("Ravi") + V(0, 3.6, 0), 60, RED, "SirenEruptBurst") end) end
+	if t >= SIREN_DOUBLE then once("siren_double", function() burst(headPos("Ravi") + V(0, 4.0, 0), 65, RED, "SirenDoubleBurst") end) end
 
 	coffeeCup.CFrame = CFrame.new(C.Ravi.HumanoidRootPart.Position + V(1.1, 0.4, -0.8)) * CFrame.Angles(0, 0, math.rad(90))
 	coffeeCup.Transparency = (t >= RAVI_SPRINT and t < END_CARD) and 0 or 1
@@ -319,8 +435,8 @@ local function events(t)
 	local wallAlert = t >= WALL_BLEED and t < END_CARD
 	for _, s in ipairs(STATUS) do s.Color = wallAlert and RED or STATUS_COL[s] end
 	for _, sg in ipairs(WALL_GUIS) do sg.Enabled = wallAlert end
-	pagerWall.Transparency = (#STATUS == 0 and wallAlert) and 0.15 or 1
-	wallSG.Enabled = (#STATUS == 0 and wallAlert)
+	pagerWall.Transparency = wallAlert and 0.15 or 1
+	wallSG.Enabled = wallAlert
 
 	flash.BackgroundTransparency = (t >= SIREN_ERUPT and t < END_CARD) and (0.7 + 0.22 * math.sin((t - SIREN_ERUPT) * (t >= SIREN_DOUBLE and 15 or 9)) ^ 2) or 1
 	banner.Visible = (t >= TABLE_LOCK and t < END_CARD)
@@ -330,95 +446,72 @@ local function events(t)
 	endLabel.Visible = t >= END_CARD
 end
 
------------------------------------------------------------------ SHOTS
+----------------------------------------------------------------- 8 TIGHT 9:16 SHOTS (office_v2_zones.json anchors + V2DepthOfField)
 local shots = {}
 local function shot(t0, enter, update) table.insert(shots, {t0 = t0, enter = enter, update = update}) end
-local function idleAll() for _, n in ipairs(ALL) do play(n, "idle") end end
+local function noop() end
 
-shot(L[1], idleAll, function(t, lt, d)
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(-42, 52, 70), V(-38, 48, 64), V(-10, 1, 2), V(-10, 1, 2), smooth(lt / d))
+-- 01_HOOK: dev_floor.wide push-in
+shot(L[1], noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 15, 0.30, 0)
 end)
-shot(L[2], idleAll, function(t, lt, d)
-	local hp = headPos("Ravi")
+
+-- 02_RULE (8.93): pantry.table_chat (Mia sipping tea) -> dev_floor.medium_leo (5 PM handoff)
+shot(8.93, noop, function(t, lt, d)
 	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.4, 8.5), hp + V(2, 1.6, 5.5), hp + V(0, 1.6, 0), hp + V(0, 1.8, 0), smooth(lt / d))
+	if t < HANDOFF then
+		cam.CFrame = camPath(V(-10, 4.8, 36), V(-8, 4.8, 41), V(6, 4.2, 34), headPos("Mia"), smooth((t - 8.93) / (HANDOFF - 8.93)))
+		setDof(headPos("Mia"), 7, 0.40, 0)
+	else
+		cam.CFrame = camPath(V(10, 5.2, 6), V(12, 5.0, 12), headPos("Leo"), headPos("Ravi"), smooth((t - HANDOFF) / (17.87 - HANDOFF)))
+		setDof(headPos("Ravi"), 8, 0.38, 0)
+	end
 end)
-shot(L[3], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
+
+-- 03_INCITING (17.87): dev_floor.medium_leo framing Ravi -> 3:02 AM RING_SNAP + SIREN_ERUPT
+shot(17.87, noop, function(t, lt, d)
+	local amp = (t >= SIREN_ERUPT) and 0.22 * (1 - smooth((t - SIREN_ERUPT) / 0.9)) or 0
 	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.2, 8.5), hp + V(2.4, 1.4, 6), hp + V(0, 1.1, 0), hp + V(0, 1.3, 0), smooth(lt / d))
+	cam.CFrame = shake(camPath(V(10, 5.2, 6), V(6, 5.2, 19), headPos("Ravi"), headPos("Ravi") + V(0, 1.8, 0), smooth(lt / d)), amp, t)
+	setDof(headPos("Ravi") + V(0, 1.6, 0), 6, 0.44, 0)
 end)
-shot(L[4], idleAll, function(t, lt, d)
-	local mp = headPos("Mia")
+
+-- 04_ESCALATE (28.79): dev_floor.closeup_monitor tilting up onto PagerWallBleedProp
+shot(28.79, noop, function(t, lt, d)
 	cam.FieldOfView = 52
-	cam.CFrame = camPath(V(18, 9, -6), V(23, 7, -12), mp, mp + V(0, 0.8, 0), smooth(lt / d))
+	cam.CFrame = camPath(V(0, 4.8, -1), V(0, 5.6, 5), V(0, 4.6, -12), pagerWall.Position, smooth(lt / d))
+	setDof(pagerWall.Position, 11, 0.34, 0)
 end)
-shot(L[5], function() play("Leo", "point") end, function(t, lt, d)
-	local lp = headPos("Leo")
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 52
-	cam.CFrame = camPath(lp + V(4, 1.8, 10), rp + V(-4, 1.8, 9), lp:Lerp(rp, 0.5) + V(0, 1.4, 0), rp + V(0, 1.6, 0), smooth(lt / d))
-end)
-shot(L[6], function() play("Leo", "walk") end, function(t, lt, d)
-	local lp = headPos("Leo")
+
+-- 05_RAVI_SPRINT (34.68): dev_floor.wide tracking Ravi sprinting back with ColdCoffeeCup
+shot(RAVI_SPRINT, noop, function(t, lt, d)
 	cam.FieldOfView = 50
-	cam.CFrame = camPath(lp + V(5, 1.4, 8), lp + V(3.5, 1.5, 6), lp + V(0, 0.8, 0), lp + V(0, 1.0, 0), smooth(lt / d))
+	cam.CFrame = camPath(V(0, 6.2, 14), V(6, 5.2, 14), headPos("Ravi"), headPos("Ravi"), smooth(lt / d))
+	setDof(headPos("Ravi"), 8, 0.36, 0)
 end)
-shot(L[7], function() play("Ravi", "walk") end, function(t, lt, d)
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 50
-	cam.CFrame = camPath(rp + V(5, 1.4, 8.5), rp + V(3, 1.6, 6.2), rp + V(0, 0.9, 0), rp + V(0, 1.1, 0), smooth(lt / d))
-end)
-shot(L[8], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
-	cam.FieldOfView = 46
-	cam.CFrame = camPath(rp + V(-4.2, 1.8, 6.5), rp + V(-2.8, 2.1, 4.6), rp + V(0, 2.2, 0), rp + V(0, 2.4, 0), smooth(lt / d))
-	if t >= RING_SNAP then once("ring_snap", function() burst(rp + V(0, 2.8, 0), 30, BLUE, "CrownSnapBurst") end) end
-end)
-shot(L[9], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
-	local amp = 0.22 * (1 - smooth(lt / 0.8))
-	cam.FieldOfView = 56
-	cam.CFrame = shake(camPath(rp + V(3, 2.5, 10), rp + V(4.5, 3.2, 14), rp + V(0, 2.5, 0), rp + V(0, 2.8, 0), smooth(lt / d)), amp, t)
-	if t >= SIREN_ERUPT then once("siren_erupt", function() burst(rp + V(0, 3.6, 0), 60, RED, "SirenEruptBurst") end) end
-end)
-shot(L[10], idleAll, function(t, lt, d)
-	local a = lerp(-0.45, 0.45, smooth(lt / d))
-	cam.FieldOfView = 62
-	cam.CFrame = look(V(-12, 4, -6) + V(math.sin(a) * 44, 14, math.cos(a) * 44), V(-12, 6, -14))
-end)
-shot(L[11], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Ravi") + V(0, 0, -3)
-	cam.FieldOfView = 46
-	cam.CFrame = camPath(mp + V(6, 2, 10), mp + V(4, 1.5, 8), mp, mp, smooth(lt / d))
-end)
-shot(L[12], function() play("Ravi", "walk", 1.5) end, function(t, lt, d)
-	local rp = headPos("Ravi")
-	play("Ravi", lt < 1.6 and "walk" or "idle", 1.5)
+
+-- 06_CLIMAX (38.72): dev_floor.medium_leo with heavy shake as siren doubles
+shot(38.72, noop, function(t, lt, d)
+	local amp = (t >= SIREN_DOUBLE) and 0.28 or 0.08
 	cam.FieldOfView = 52
-	cam.CFrame = camPath(rp + V(-6, 1.4, 8), rp + V(-4, 1.5, 5.5), rp + V(0, 0.9, 0), rp + V(0, 1.1, 0), smooth(lt / d))
+	cam.CFrame = shake(camPath(V(10, 5.2, 13), V(13, 5.0, 11), headPos("Ravi"), headPos("Ravi") + V(0, 2.2, 0), smooth(lt / d)), amp, t)
+	setDof(headPos("Ravi") + V(0, 2.0, 0), 6, 0.42, 0)
 end)
-shot(L[13], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Ravi") + V(0, 0, -3)
+
+-- 07_GIT_BLAME (45.08): pantry.reaction_cu framing Mia checking git blame -> LEO
+shot(GIT_BLAME, noop, function(t, lt, d)
 	cam.FieldOfView = 46
-	cam.CFrame = camPath(mp + V(-5, 1.8, 9), mp + V(-3.2, 1.5, 7), mp, mp, smooth(lt / d))
+	cam.CFrame = camPath(V(6, 5.0, 31), V(0, 4.8, 39), headPos("Mia"), headPos("Mia") + V(0, 0.4, 0), smooth(lt / d))
+	setDof(headPos("Mia"), 6, 0.40, 0)
 end)
-shot(L[14], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
-	local amp = 0.28 * (0.4 + 0.6 * math.sin(t * 14) ^ 2)
-	cam.FieldOfView = 58
-	cam.CFrame = shake(camPath(rp + V(4, 2.5, 12), rp + V(6, 3.5, 16), rp + V(0, 2.8, 0), rp + V(0, 3.0, 0), smooth(lt / d)), amp, t)
-	if t >= SIREN_DOUBLE then once("siren_double", function() burst(rp + V(0, 4.0, 0), 55, RED, "SirenDoubleBurst") end) end
-end)
-shot(L[15], function() play("Mia", "point") end, function(t, lt, d)
-	local mp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(mp + V(-4, 1.2, 8.2), mp + V(-2.4, 1.4, 5.8), mp + V(0, 1.0, 0), mp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[16], idleAll, function(t, lt, d)
-	cam.FieldOfView = 58
-	cam.CFrame = camPath(V(-14, 8, 6), V(-40, 42, 56), V(-14, 4, -12), V(-4, 3, -4), smooth(lt / d))
+
+-- 08_ENDCARD (47.04): dev_floor.wide lockoff with upper-middle end card
+shot(47.04, noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 7.8, 22), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	setDof(V(0, 4.2, -4), 12, 0.44, 0)
 end)
 
 ----------------------------------------------------------------- main loop

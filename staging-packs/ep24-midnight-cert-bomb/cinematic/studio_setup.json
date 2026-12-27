@@ -1,6 +1,10 @@
 {
   "episode": "ep24-midnight-cert-bomb",
   "script_file": "cinematic/Ep24Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "server_room",
+  "secondary_zone": "pantry",
+  "lighting_preset": "alert_red",
   "remove_base_counters": true,
   "runtime_cinefx_props": [
     "PadlockTimer",

@@ -1,7 +1,7 @@
-timestamp_sec,sfx_id,beat,note
-0.0,whoosh_in,01_HOOK,Lead-in chime & overhead device spawn
-9.55,pop_ui,02_RULE,World rule visual highlight
-19.1,alert_ping,03_INCITING,Inciting moment trigger
-30.77,alarm_rise,04_ESCALATE,Escalation & overhead state shift
-41.38,impact_punch,05_CLIMAX,Climax punchline / shatter
-50.45,end_card_sting,06_ENDCARD,Crisp end card lock
+cue_file,start_seconds,gain_db
+sfx/whoosh_in.wav,0.0,-6.0
+sfx/pop_ui.wav,9.55,-6.0
+sfx/alert_ping.wav,19.1,-6.0
+sfx/alarm_rise.wav,30.77,-6.0
+sfx/impact_punch.wav,41.38,-6.0
+sfx/end_card_sting.wav,50.45,-6.0

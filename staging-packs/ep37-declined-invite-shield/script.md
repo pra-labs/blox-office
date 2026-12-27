@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Glowing translucent shield above each head (blue 'Declined' barrier that cracks and shatters on forced invites)
 - **End Card:** Optional never really means optional.
+- **v2 Zones:** `conference_room` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

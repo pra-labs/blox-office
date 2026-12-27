@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating calendar grid above each head with green free blocks that slam blood red when booked.
 - **End Card:** Never book at four fifty-eight.
+- **v2 Zones:** `conference_room` (primary), `pantry` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

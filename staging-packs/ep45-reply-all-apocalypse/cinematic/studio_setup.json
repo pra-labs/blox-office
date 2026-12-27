@@ -1,0 +1,20 @@
+{
+  "episode": "ep45-reply-all-apocalypse",
+  "script_file": "cinematic/Ep45Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "alert_red",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "EnvelopeStackBeacon",
+    "PantryCoffeeProp",
+    "ReplyAllFloodWall",
+    "PaperPileCubicle",
+    "RaviCakePlateProp",
+    "ReplyAllExplosionBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.621,
+  "luac_syntax_ok": true
+}

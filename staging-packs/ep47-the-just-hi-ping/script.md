@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating anxiety spinner above the recipient's head that accelerates from grey to smoking red.
 - **End Card:** Never send hi without the question.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

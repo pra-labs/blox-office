@@ -1,0 +1,20 @@
+{
+  "episode": "ep42-recurring-zombie-skulls",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "conference_room",
+  "secondary_zone": "dev_floor",
+  "lighting_preset": "dim_focus",
+  "script_file": "cinematic/Ep42Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "ZombieSkullGui",
+    "ZombieSkull3D_1..6",
+    "PantryMugProp",
+    "OrganizerWallProp",
+    "SkullEruptBurst",
+    "SeriesPurgeBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 48.975,
+  "luac_syntax_ok": true
+}

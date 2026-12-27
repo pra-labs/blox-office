@@ -1,13 +1,16 @@
-# EP29-EXPIRED-SSL-CERT — Shot & Beat Sheet
+# EP29-EXPIRED-SSL-CERT — v2 Shot & Beat Sheet
 
 - **Duration:** 49.19s (9:16, 1080x1920)
-- **Overhead Device:** Floating SSL padlock seal that glows emerald green when valid and snaps into a spinning crimson NOT SECURE siren upon expiry.
+- **Base Map:** `base-map/office_base_v2.rbxl` (`alert_red` lighting preset)
+- **Zones:** `server_room` (primary), `pantry` (secondary)
+- **Overhead Device:** Floating SSL padlock seal (`SslPadlock`) that glows emerald green when valid and snaps into a spinning crimson `NOT SECURE` siren (`NotSecureSiren`) upon expiry.
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 8.85 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 17.71 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 28.53 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 38.37 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 46.59 | Centered lockoff | Freeze + crisp motto: `Certs expire faster than sticky notes.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L4) | 0.00–12.80 | `server_room.wide` `[42, 6.2, 14]` → `server_room.aisle_push` `[42, 4.8, 6]`, look_at `[42, 4.2, -6]` | Establishing push down the `server_room` aisle past Mia and Sam's auto-renewing padlocks, FOV 54→48 | Mia & Sam `SslPadlock` seals (`FocusDistance` 18→10, `InFocusRadius` 10, `FarIntensity` 0.30) | Sam `typing` at `[40, 0, -2, 0]`, Mia `typing` at `[39, 0, 6, 180]` |
+| 2 | `02_RULE` (L5–L8) | 12.80–26.10 | `pantry.wide` `[-14, 6.5, 42]` → `pantry.reaction_cu` `[6, 5.0, 31]`, look_at `[6, 4.2, 36]` | Drift through `pantry` as Leo grabs snacks at 11:59 and spots Ravi's blinking 1s padlock & dusty sticky note, FOV 52→46 | Ravi's blinking `SslPadlock` (`FocusDistance` 18→7, `InFocusRadius` 6, `FarIntensity` 0.38) | Leo `sipping_coffee` at `[4, 0, 30, 0]` then `pointing`; Ravi `idle` at `[6, 0, 36, 180]` |
+| 3 | `03_INCITING` (L9–L10) | 26.10–32.56 | `pantry.reaction_cu` `[6, 5.0, 31]` → `pantry.table_chat` `[-10, 4.8, 36]`, look_at `[6, 4.6, 36]` | Impact shake at midnight snap as `NotSecureSiren` spins up crimson overhead, FOV 48→52 | `NotSecureSiren` above Ravi (`FocusDistance` 7→16, `InFocusRadius` 7, `FarIntensity` 0.36) | Ravi `shocked_recoil` under `PadlockSnapBurst` & `SirenAlarmBurst` |
+| 4 | `04_ESCALATE` (L11–L12) | 32.56–38.52 | `server_room.aisle_push` `[42, 4.8, 6]` → `server_room.rack_closeup` `[36, 4.8, -2]`, look_at `[42, 4.6, -12]` → `[48, 4.6, -6]` | Tense sweep across flashing red racks and `ExpiredCertWallProp` as checkout bounces shoppers, FOV 56→48 | `ExpiredCertWallProp` & red rack LEDs (`FocusDistance` 14→10, `InFocusRadius` 8, `FarIntensity` 0.34) | Sam `facepalm`, Mia `shocked_recoil` |
+| 5 | `05_CLIMAX_A` (L13–L14) | 38.52–44.14 | `server_room.low_hero` `[42, 2.8, 10]` → `server_room.wide` `[42, 6.2, 14]`, look_at `[42, 5.2, -6]` → `[42, 4.2, -2]` | Low hero angle catching Ravi sprinting in from `pantry` yelling at Sam, FOV 52 | Ravi & Sam faceoff (`FocusDistance` 11→15, `InFocusRadius` 8, `FarIntensity` 0.32) | Ravi sprinting `[6, 0, 36]` → `[45, 0, 6, 180]` then `pointing`; Sam `facepalm` |
+| 6 | `05_CLIMAX_B` (L15) | 44.14–46.74 | `server_room.rack_closeup` `[36, 4.8, -2]` → `[39, 4.8, 1]`, look_at `[39, 4.4, 6]` | Tight punch-in on Mia holding up `RaviStickyNoteProp`, FOV 46 | `RaviStickyNoteProp` & Mia (`FocusDistance` 7.5, `InFocusRadius` 5, `FarIntensity` 0.42) | Mia `pointing` holding `RaviStickyNoteProp` |
+| 7 | `06_ENDCARD` (L16) | 46.74–49.19 | `server_room.wide` `[42, 6.2, 14]` → `[42, 7.0, 16]`, look_at `[42, 4.2, -6]` | Centered lockoff (`Y=0.20` upper-middle safe band), FOV 54 | Whole `server_room` cast (`FocusDistance` 20, `InFocusRadius` 14, `FarIntensity` 0.30) | All cast `idle`; end-card motto: `Certs expire faster than sticky notes.` |

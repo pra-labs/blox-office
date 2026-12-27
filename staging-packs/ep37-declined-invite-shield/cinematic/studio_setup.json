@@ -1,0 +1,20 @@
+{
+  "episode": "ep37-declined-invite-shield",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "conference_room",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
+  "script_file": "cinematic/Ep37Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "RSVPShieldBeacon",
+    "MandatoryOptionalHoloProp",
+    "TractorBeamLine",
+    "WhiteboardMarkerProp",
+    "ShieldShatterBurst",
+    "BeamLockBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 50.853,
+  "luac_syntax_ok": true
+}

@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Translucent purple dome halo over each head (blocks notifications until broken by a physical desk tap)
 - **End Card:** Respect the purple focus dome.
+- **v2 Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Lighting Preset:** `dim_focus`
 
 ## Locked Narration Lines
 

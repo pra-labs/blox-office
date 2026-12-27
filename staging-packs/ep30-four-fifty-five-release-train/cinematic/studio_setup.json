@@ -1,5 +1,9 @@
 {
   "episode": "ep30-four-fifty-five-release-train",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
   "script_file": "cinematic/Ep30Cinematic.lua",
   "remove_base_counters": true,
   "runtime_cinefx_props": [

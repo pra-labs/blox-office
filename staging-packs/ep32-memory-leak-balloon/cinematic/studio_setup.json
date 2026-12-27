@@ -1,0 +1,21 @@
+{
+  "episode": "ep32-memory-leak-balloon",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "conference_room",
+  "secondary_zone": "dev_floor",
+  "lighting_preset": "normal",
+  "script_file": "cinematic/Ep32Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "RamBalloon",
+    "PurpleLeakSphere",
+    "SettingsChartMonitorProp",
+    "FrozenTabsWallProp",
+    "BalloonSwellBurst",
+    "ConfettiPopBurst",
+    "TeardownCleanBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.471,
+  "luac_syntax_ok": true
+}

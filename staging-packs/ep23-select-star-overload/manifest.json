@@ -4,6 +4,11 @@
   "title": "Select Star Overload",
   "category": "data_infra_sql",
   "status": "STAGED_READY_FOR_STUDIO",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "v2_zone": "dev_floor",
+  "v2_secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "skeleton_ready": true,
   "duration_sec": 53.007,
   "word_count": 123,
   "line_count": 16,
@@ -13,8 +18,8 @@
   },
   "cue_count": 6,
   "studio_notes": [
-    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording.",
-    "PROP_CHECK: Script mentions 'fridge' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+    "WARNING: References character 'Mia' — verify Mia rig exists in base-map or swap/import before recording.",
+    "PROP_CHECK: Script mentions 'fridge' — confirm availability in office_base.rbxl or substitute simple Luau primitive."
   ],
   "handoff_checklist": [
     "Build/sync overhead device in Roblox Studio",

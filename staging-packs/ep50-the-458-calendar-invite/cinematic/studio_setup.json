@@ -1,0 +1,19 @@
+{
+  "episode": "ep50-the-458-calendar-invite",
+  "script_file": "cinematic/Ep50Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "conference_room",
+  "secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "CalendarGridBeacon",
+    "Clock458WallProp",
+    "RaviBackpackProp",
+    "PartitionBlindsProp",
+    "CalendarSlamBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.322,
+  "luac_syntax_ok": true
+}

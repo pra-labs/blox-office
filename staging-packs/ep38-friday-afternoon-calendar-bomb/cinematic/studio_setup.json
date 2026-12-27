@@ -1,0 +1,20 @@
+{
+  "episode": "ep38-friday-afternoon-calendar-bomb",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "script_file": "cinematic/Ep38Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "WeekendGaugeBeacon",
+    "ClockWallProp",
+    "OrangeWarningCones",
+    "RaviBackpackProp",
+    "CalendarChimeBurst",
+    "CancelMeetingBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.189,
+  "luac_syntax_ok": true
+}

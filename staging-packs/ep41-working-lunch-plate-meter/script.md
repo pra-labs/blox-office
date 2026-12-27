@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating lunch-plate stamina ring above each head (warm golden fork icon that crumbles into grey dust when booked over noon)
 - **End Card:** Never book over lunch hour.
+- **v2 Zones:** `pantry` (primary), `dev_floor` (secondary)
+- **Lighting Preset:** `normal`
 
 ## Locked Narration Lines
 

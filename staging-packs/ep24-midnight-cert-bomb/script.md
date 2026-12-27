@@ -6,6 +6,8 @@
 - **Line Count:** 16
 - **Overhead Device:** Floating SSL Padlock Timer above each head glowing emerald with days remaining until renewal failure shatters it into crimson shards.
 - **End Card:** Automate renewals before clocks strike zero.
+- **v2 Zones:** `server_room` (primary), `pantry` (secondary)
+- **Lighting Preset:** `alert_red`
 
 ## Locked Narration Lines
 

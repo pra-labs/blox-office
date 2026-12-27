@@ -1,5 +1,9 @@
 {
   "episode": "ep28-the-missing-index",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
   "script_file": "cinematic/Ep28Cinematic.lua",
   "remove_base_counters": true,
   "runtime_cinefx_props": [

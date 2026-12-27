@@ -1,5 +1,9 @@
 {
   "episode": "ep31-the-live-schema-migration",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "server_room",
+  "secondary_zone": "dev_floor",
+  "lighting_preset": "alert_red",
   "script_file": "cinematic/Ep31Cinematic.lua",
   "remove_base_counters": true,
   "runtime_cinefx_props": [

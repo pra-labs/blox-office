@@ -1,13 +1,16 @@
-# EP37-DECLINED-INVITE-SHIELD — Shot & Beat Sheet
+# EP37-DECLINED-INVITE-SHIELD — v2 Shot & Beat Sheet
 
 - **Duration:** 50.85s (9:16, 1080x1920)
-- **Overhead Device:** Glowing translucent shield above each head (blue 'Declined' barrier that cracks and shatters on forced invites)
+- **Base Map:** `base-map/office_base_v2.rbxl` (`dim_focus` lighting preset)
+- **Zones:** `conference_room` (primary), `pantry` (secondary)
+- **Overhead Device:** Glowing translucent RSVP shield (`RSVPShieldBeacon`) above each head (blue `DECLINED` barrier that cracks purple and shatters on forced invites).
 
-| Beat | Time (s) | Camera | Action / Overhead State | Marker |
-|---|---:|---|---|---|
-| 01_HOOK | 0.00 | Wide office establishing | Spawn overhead device (calm/initial state) | LEAD_IN |
-| 02_RULE | 9.15 | Medium Sam/Leo cubicles | Show world rule operating cleanly | RULE |
-| 03_INCITING | 18.31 | Push-in on culprit | Inciting trigger flips device warning state | INCITING |
-| 04_ESCALATE | 29.49 | Quick whip-pan monitor wall | Escalation / visual chaos across office | ESCALATE |
-| 05_CLIMAX | 39.67 | Close-up punchline | Overhead device hits peak/climax state | CLIMAX |
-| 06_ENDCARD | 48.25 | Centered lockoff | Freeze + crisp motto: `Optional never really means optional.` | OFF |
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L5) | 0.00–15.94 | `conference_room.wide` `[-32, 6.2, 10]` → `pantry.espresso_counter` `[0, 4.8, 39]`, look_at `[-42, 4.2, -2]` → `[0, 4.2, 26]` | Wide establishing of blue `RSVPShieldBeacon` barriers → smooth glide to `pantry` coffee counter, FOV 52 | Sam/Mia shields → `pantry` coffee (`FocusDistance` 18→12, `InFocusRadius` 12, `FarIntensity` 0.34) | Sam `idle` at `[-42, 0, -2, 0]`, Mia `typing` at `[-38, 0, 4, -90]`, Ravi `sipping_coffee` at `[6, 0, 36, 180]` |
+| 2 | `02_RULE` (L6–L8) | 15.94–26.58 | `conference_room.medium_presenter` `[-35, 5.2, 4]` → `conference_room.closeup_table` `[-42, 4.6, 8]`, look_at Leo `[-48, 4.5, -8]` → Sam `[-42, 4.2, -2]` | Push-in on `MandatoryOptionalHoloProp` above Leo → cut to Sam tapping Decline, FOV 48 | Leo's holo invite → Sam's blue shield (`FocusDistance` 11, `InFocusRadius` 6, `FarIntensity` 0.40) | Leo `idle` sending invite; Sam `idle` laughing & leaning back |
+| 3 | `03_INCITING` (L9) | 26.58–29.80 | `conference_room.closeup_table` `[-42, 4.6, 8]` → `[-42, 4.8, 4]`, look_at Sam `[-42, 4.8, -2]` | Tight snap zoom on purple cracks splitting Sam's shield, FOV 44 | Sam's cracking `RSVPShieldBeacon` (`FocusDistance` 6.5, `InFocusRadius` 4, `FarIntensity` 0.46) | Sam `shocked_recoil` |
+| 4 | `04_ESCALATE_A` (L10–L11) | 29.80–35.94 | `pantry.reaction_cu` `[6, 5.0, 31]` whip-pan → `conference_room.over_shoulder` `[-33, 5.0, -4]`, look_at Ravi `[6, 4.6, 36]` → Mia `[-38, 4.4, 4]` | Fast cut: Ravi's barrier shattering by `pantry` Fridge → Mia bracing keyboard as shield explodes, FOV 48 | `ShieldShatterBurst` pixels (`FocusDistance` 7.5, `InFocusRadius` 5, `FarIntensity` 0.42) | Ravi `shocked_recoil` by Fridge; Mia `typing` bracing keyboard |
+| 5 | `04_ESCALATE_B` (L12–L13) | 35.94–41.94 | `conference_room.wide` `[-32, 6.2, 10]` → `[-34, 5.4, 6]`, look_at `[-44, 4.2, -2]` | Wide dramatic dolly as `TractorBeamLine` pulls Sam, Mia & Ravi toward `conference_room` table where Leo holds `WhiteboardMarkerProp`, FOV 52 | `TractorBeamLine` & Leo by Whiteboard (`FocusDistance` 16→11, `InFocusRadius` 8, `FarIntensity` 0.36) | Leo `pointing` with `WhiteboardMarkerProp`; Sam/Mia/Ravi `shocked_recoil` pulled in |
+| 6 | `05_CLIMAX` (L14–L15) | 41.94–48.68 | `conference_room.over_shoulder` `[-33, 5.0, -4]`, look_at Leo `[-48, 4.6, -8]` & GlassPartition `[-26, 7, 0]` | Over-shoulder push past Sam onto Leo smiling coldly by glass wall, FOV 45 | Leo's calm expression (`FocusDistance` 14, `InFocusRadius` 6, `FarIntensity` 0.44) | Sam `shocked_recoil`; Leo `idle` smiling at the glass |
+| 7 | `06_ENDCARD` (L16) | 48.68–50.85 | `conference_room.wide` `[-32, 6.2, 10]`, look_at `[-44, 4.2, -2]` | Centered lockoff under `dim_focus` dark card (`Y=0.24` upper-middle safe band), FOV 54 | `conference_room` table & glass (`FocusDistance` 18, `InFocusRadius` 14, `FarIntensity` 0.36) | All cast `idle`; end-card motto: `Optional never really means optional.` |

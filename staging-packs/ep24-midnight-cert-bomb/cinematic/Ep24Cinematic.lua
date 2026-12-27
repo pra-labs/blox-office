@@ -1,11 +1,12 @@
--- Ep24 "The Midnight Cert Bomb" cinematic (LocalScript in StarterPlayer.StarterPlayerScripts)
--- Overhead device: Floating SSL Padlock Timer above each head glowing emerald ("90d") until renewal failure shatters it into crimson shards.
+-- Ep24 "The Midnight Cert Bomb" cinematic (v2 — OfficeV2 enclosed zones + V2DepthOfField)
+-- Primary zone: server_room | Secondary zone: pantry | Lighting preset: alert_red
 -- Pure function of t = voiceover seconds. Workspace attributes: CineStartAt, Countdown, CineSpeed.
--- Timings: line starts from staging-packs/ep24-midnight-cert-bomb/preview/vo_timing.json (word starts).
+-- Timings: line starts & END_T from staging-packs/ep24-midnight-cert-bomb/preview/vo_timing.json.
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
+local Lighting = game:GetService("Lighting")
 local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
@@ -48,12 +49,47 @@ local function lerp(a, b, u) return a + (b - a) * u end
 local function V(x, y, z) return Vector3.new(x, y, z) end
 local function look(from, at) return CFrame.lookAt(from, at) end
 local function nz(s) return math.noise(s, 0.37, 0.91) end
-local function shake(cf, amp, t, f) f = f or 24 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
+local function shake(cf, amp, t, f) f = f or 22 return cf * CFrame.new(nz(t * f) * amp, nz(t * f + 40) * amp, 0) end
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
------------------------------------------------------------------ world + cast
+----------------------------------------------------------------- v2 lighting preset ("alert_red") + V2DepthOfField
+Lighting.Technology = Enum.Technology.Future
+Lighting.ClockTime = 21.0
+Lighting.Brightness = 1.6
+Lighting.ExposureCompensation = -0.05
+Lighting.Ambient = Color3.fromRGB(120, 42, 42)
+Lighting.OutdoorAmbient = Color3.fromRGB(60, 20, 25)
+
+local bloom = Lighting:FindFirstChild("V2Bloom") or Instance.new("BloomEffect", Lighting)
+bloom.Name = "V2Bloom"; bloom.Intensity = 0.55; bloom.Size = 24; bloom.Threshold = 1.6
+
+local cc = Lighting:FindFirstChild("V2ColorCorrection") or Instance.new("ColorCorrectionEffect", Lighting)
+cc.Name = "V2ColorCorrection"; cc.TintColor = Color3.fromRGB(255, 196, 196)
+
+local dof = Lighting:FindFirstChild("V2DepthOfField")
+if not dof then
+	dof = Instance.new("DepthOfFieldEffect")
+	dof.Name = "V2DepthOfField"
+	dof.Parent = Lighting
+end
+dof.Enabled = true
+dof.FocusDistance = 14
+dof.InFocusRadius = 10
+dof.FarIntensity = 0.30
+dof.NearIntensity = 0.0
+
+local function setDof(targetPos, radius, farInt, nearInt)
+	local dist = math.clamp((cam.CFrame.Position - targetPos).Magnitude, 3, 90)
+	dof.FocusDistance = lerp(dof.FocusDistance, dist, 0.28)
+	dof.InFocusRadius = lerp(dof.InFocusRadius, radius or 10, 0.25)
+	dof.FarIntensity = lerp(dof.FarIntensity, farInt or 0.30, 0.25)
+	dof.NearIntensity = lerp(dof.NearIntensity, nearInt or 0.0, 0.25)
+end
+
+----------------------------------------------------------------- world + cast (OfficeV2 zones)
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local officeV2 = workspace:FindFirstChild("OfficeV2")
+local officeBase = workspace:FindFirstChild("OfficeBase")
 local C = {}
 for _, n in ipairs(ALL) do
 	C[n] = castF:WaitForChild(n)
@@ -64,47 +100,88 @@ for _, n in ipairs(ALL) do
 		end
 	end)
 end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		pcall(function()
+			for _, d in ipairs(root:GetDescendants()) do
+				if d.Name == "BugCounter" then d:Destroy() end
+			end
+		end)
+	end
+end
 
 local rpG = RaycastParams.new(); rpG.FilterType = Enum.RaycastFilterType.Include
 local walk = {}
-if office:FindFirstChild("Floor") then table.insert(walk, office.Floor) end
+for _, root in ipairs({officeV2, officeBase}) do
+	if root then
+		for _, d in ipairs(root:GetDescendants()) do
+			if d:IsA("BasePart") and d.Name == "Floor" then
+				table.insert(walk, d)
+			end
+		end
+	end
+end
 rpG.FilterDescendantsInstances = walk
-local function groundAt(x, z) local r = workspace:Raycast(V(x, 80, z), V(0, -200, 0), rpG) return r and r.Position.Y or 0 end
+local function groundAt(x, z)
+	local r = workspace:Raycast(V(x, 12, z), V(0, -40, 0), rpG)
+	return r and r.Position.Y or 0
+end
 
 local HIP = {}
-for n, m in pairs(C) do local h = m:FindFirstChildOfClass("Humanoid"); HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2 end
+for n, m in pairs(C) do
+	local h = m:FindFirstChildOfClass("Humanoid")
+	HIP[n] = h.HipHeight + m.HumanoidRootPart.Size.Y / 2
+end
 local function put(n, x, z, yaw)
 	C[n]:PivotTo(CFrame.new(x, groundAt(x, z) + HIP[n], z) * CFrame.Angles(0, math.rad(yaw or 0), 0))
 end
 local function headPos(n) return C[n].Head.Position end
 
------------------------------------------------------------------ animation
-local ANIM = {idle = "rbxassetid://507766388", walk = "rbxassetid://913402848", point = "rbxassetid://507770453"}
+----------------------------------------------------------------- animation (v2 pose_helpers)
+local ANIM = {
+	idle = "rbxassetid://507766388",
+	walk = "rbxassetid://913402848",
+	pointing = "rbxassetid://507770453",
+	typing = "rbxassetid://2506281703",
+	sipping_coffee = "rbxassetid://507770239",
+	facepalm = "rbxassetid://507770677",
+	shocked_recoil = "rbxassetid://507770818",
+}
 local cache, tracks = {}, {}
 local function track(n, key)
 	cache[n] = cache[n] or {}
 	if not cache[n][key] then
-		local a = Instance.new("Animation"); a.AnimationId = ANIM[key]
-		local h = C[n]:FindFirstChildOfClass("Humanoid")
-		local animator = h:FindFirstChildOfClass("Animator"); if not animator then animator = Instance.new("Animator"); animator.Parent = h end
-		local tr = animator:LoadAnimation(a); tr.Looped = true; cache[n][key] = tr
+		local ok, tr = pcall(function()
+			local a = Instance.new("Animation"); a.AnimationId = ANIM[key] or ANIM.idle
+			local h = C[n]:FindFirstChildOfClass("Humanoid")
+			local animator = h:FindFirstChildOfClass("Animator") or Instance.new("Animator", h)
+			local t = animator:LoadAnimation(a); t.Looped = true
+			return t
+		end)
+		if ok then cache[n][key] = tr end
 	end
 	return cache[n][key]
 end
 local function play(n, key, speed)
+	key = ANIM[key] and key or "idle"
 	local cur = tracks[n]
 	if cur and cur.key == key then return end
-	if cur then cur.tr:Stop(0.15) end
+	if cur and cur.tr then pcall(function() cur.tr:Stop(0.15) end) end
 	local tr = track(n, key)
-	tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED)
-	tracks[n] = {key = key, tr = tr}
+	if tr then
+		pcall(function() tr:Play(0.15); tr:AdjustSpeed((speed or 1) * SPEED) end)
+		tracks[n] = {key = key, tr = tr}
+	end
 end
 do
 	for n in pairs(C) do for k in pairs(ANIM) do track(n, k) end end
 end
 
------------------------------------------------------------------ fx (runtime CineFX)
+----------------------------------------------------------------- fx (runtime Workspace.CineFX)
+local oldFx = workspace:FindFirstChild("CineFX")
+if oldFx then oldFx:Destroy() end
 local fx = Instance.new("Folder"); fx.Name = "CineFX"; fx.Parent = workspace
+
 local function burst(pos, n, color, name)
 	local p = Instance.new("Part"); p.Name = name or "CertBurst"; p.Anchored = true; p.CanCollide = false; p.CanQuery = false
 	p.Transparency = 1; p.Size = V(1, 1, 1); p.Position = pos; p.Parent = fx
@@ -121,6 +198,7 @@ local function once(key, fn) if not fired[key] then fired[key] = true; fn() end 
 local PADLOCK = {}
 local function makePadlock(n, baseCol)
 	local head = C[n]:WaitForChild("Head")
+	local old = head:FindFirstChild("PadlockTimer"); if old then old:Destroy() end
 	local bb = Instance.new("BillboardGui"); bb.Name = "PadlockTimer"; bb.Adornee = head; bb.Size = UDim2.fromOffset(112, 108)
 	bb.StudsOffset = V(0, 3.0, 0); bb.AlwaysOnTop = true; bb.Parent = head
 
@@ -153,13 +231,14 @@ makePadlock("Leo", EMERALD)
 makePadlock("Mia", TEAL)
 makePadlock("Ravi", EMERALD)
 
------------------------------------------------------------------ runtime CineFX props (pantry fridge + warning wall)
+----------------------------------------------------------------- runtime CineFX props (OfficeV2 pantry fridge + server_room warning wall)
+local existingFridge = workspace:FindFirstChild("Fridge", true)
 local fridge = Instance.new("Part"); fridge.Name = "FridgeProp"; fridge.Anchored = true; fridge.CanCollide = false; fridge.CanQuery = false
-fridge.Size = V(3.4, 7.2, 3.0); fridge.Position = V(35.5, groundAt(35.5, -20) + 3.6, -20)
-fridge.Material = Enum.Material.SmoothPlastic; fridge.Color = Color3.fromRGB(220, 228, 236); fridge.Parent = fx
+fridge.Size = V(4.0, 7.5, 3.5); fridge.Position = V(14, groundAt(14, 24.5) + 3.75, 24.5)
+fridge.Material = Enum.Material.Metal; fridge.Color = Color3.fromRGB(205, 212, 220); fridge.Transparency = existingFridge and 1 or 0; fridge.Parent = fx
 local fridgeLine = Instance.new("Part"); fridgeLine.Name = "FridgeDoorSeam"; fridgeLine.Anchored = true; fridgeLine.CanCollide = false; fridgeLine.CanQuery = false
-fridgeLine.Size = V(3.45, 0.14, 3.05); fridgeLine.Position = fridge.Position + V(0, 1.1, 0)
-fridgeLine.Material = Enum.Material.Metal; fridgeLine.Color = Color3.fromRGB(110, 120, 130); fridgeLine.Parent = fx
+fridgeLine.Size = V(4.05, 0.14, 3.55); fridgeLine.Position = fridge.Position + V(0, 1.1, 0)
+fridgeLine.Material = Enum.Material.Metal; fridgeLine.Color = Color3.fromRGB(110, 120, 130); fridgeLine.Transparency = existingFridge and 1 or 0; fridgeLine.Parent = fx
 
 local LEO_CUBE = workspace:FindFirstChild("Cubicle_Leo", true)
 local SCREEN = LEO_CUBE and LEO_CUBE:FindFirstChild("MonScreen", true)
@@ -186,13 +265,13 @@ for i = 1, 4 do
 end
 
 local skullWall = Instance.new("Part"); skullWall.Name = "WarningSkullWallProp"; skullWall.Anchored = true; skullWall.CanCollide = false; skullWall.CanQuery = false
-skullWall.Size = V(11, 5.5, 0.4); skullWall.Position = V(-12, 8.5, -16); skullWall.Color = CRIMSON; skullWall.Material = Enum.Material.Neon
+skullWall.Size = V(11, 5.5, 0.4); skullWall.Position = V(42, 7.5, -14); skullWall.Color = CRIMSON; skullWall.Material = Enum.Material.Neon
 skullWall.Transparency = 1; skullWall.Parent = fx
 local skullSG = Instance.new("SurfaceGui"); skullSG.Face = Enum.NormalId.Front; skullSG.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; skullSG.PixelsPerStud = 45; skullSG.Enabled = false; skullSG.Parent = skullWall
 local skullLbl = Instance.new("TextLabel"); skullLbl.Size = UDim2.fromScale(1, 1); skullLbl.BackgroundColor3 = Color3.fromRGB(38, 6, 12); skullLbl.Font = Enum.Font.GothamBlack
 skullLbl.TextScaled = true; skullLbl.TextColor3 = Color3.fromRGB(255, 105, 115); skullLbl.Text = "[!] CERT EXPIRED 0d\nERR_CERT_DATE_INVALID"; skullLbl.Parent = skullSG
 
------------------------------------------------------------------ GUI (9:16 stage, centred)
+----------------------------------------------------------------- GUI (9:16 stage, upper-middle end-card safe band)
 local gui = Instance.new("ScreenGui"); gui.IgnoreGuiInset = true; gui.ResetOnSpawn = false; gui.DisplayOrder = 10
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling; gui.Parent = player.PlayerGui
 
@@ -206,8 +285,8 @@ local stage = Instance.new("Frame"); stage.AnchorPoint = Vector2.new(0.5, 0.5); 
 stage.Size = UDim2.fromScale(1, 1); stage.BackgroundTransparency = 1; stage.ZIndex = 3; stage.Parent = gui
 local ar = Instance.new("UIAspectRatioConstraint"); ar.AspectRatio = 9 / 16; ar.Parent = stage
 
-local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.9, 0.2); endLabel.Position = UDim2.fromScale(0.05, 0.2); endLabel.BackgroundTransparency = 1
-endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
+local endLabel = Instance.new("TextLabel"); endLabel.Size = UDim2.fromScale(0.90, 0.20); endLabel.Position = UDim2.fromScale(0.05, 0.20); endLabel.BackgroundTransparency = 1
+endLabel.Font = Enum.Font.GothamBlack; endLabel.TextScaled = true; endLabel.TextWrapped = true; endLabel.TextColor3 = Color3.new(1, 1, 1)
 endLabel.Text = "AUTOMATE RENEWALS BEFORE CLOCKS STRIKE ZERO."; endLabel.Visible = false; endLabel.Parent = stage
 
 local banner = Instance.new("TextLabel"); banner.AnchorPoint = Vector2.new(0.5, 0); banner.Position = UDim2.fromScale(0.5, 0.08); banner.Size = UDim2.fromScale(0.84, 0.07)
@@ -230,6 +309,7 @@ local function padlockState(t)
 	local fixed = t >= CERTBOT_FIX
 	for _, n in ipairs(ALL) do
 		local p = PADLOCK[n]
+		p.gui.Enabled = t < END_CARD
 		local col = p.baseCol
 		local txt = "90d"
 		if fixed then
@@ -273,11 +353,44 @@ end
 
 local function events(t)
 	padlockState(t)
-	local peekU = smooth((t - PEEK_FRIDGE) / 1.2)
-	put("Sam", -26, -2, 180)
-	put("Leo", -8, -10, 180)
-	put("Mia", -26, 14, 180)
-	put("Ravi", lerp(31, 33.4, peekU), lerp(-20, -22.2, peekU), lerp(180, 130, peekU))
+	local peekU = (t >= PEEK_FRIDGE) and smooth((t - PEEK_FRIDGE) / 1.2) or 0
+	-- Exact office_v2_zones.json cast_slots: Sam, Leo, Mia in server_room; Ravi in pantry near Fridge
+	put("Sam", 40, -2, 0)
+	put("Leo", 44, -2, 0)
+	put("Mia", 39, 6, 180)
+	put("Ravi", lerp(6, 11.5, peekU), lerp(36, 27.0, peekU), lerp(180, 145, peekU))
+
+	-- Poses synced to narration
+	if t >= CERTBOT_FIX then
+		play("Mia", "typing")
+		play("Sam", "idle")
+		play("Leo", "idle")
+		play("Ravi", "idle")
+	elseif t >= MUTED_CRON then
+		play("Mia", "pointing")
+		play("Ravi", "shocked_recoil")
+		play("Sam", "facepalm")
+		play("Leo", "shocked_recoil")
+	elseif t >= SHATTER then
+		play("Sam", "facepalm")
+		play("Leo", "shocked_recoil")
+		play("Ravi", "shocked_recoil")
+		play("Mia", "typing")
+	elseif t >= L[4] and t < RAVI_PAUSED then
+		play("Mia", "pointing")
+		play("Sam", "typing")
+		play("Leo", "typing")
+		play("Ravi", "idle")
+	else
+		play("Sam", "typing")
+		play("Leo", "typing")
+		play("Mia", "typing")
+		play("Ravi", "idle")
+	end
+
+	if t >= SHATTER then once("cert_shatter", function() burst(headPos("Leo") + V(0, 3, 0), 60, RED, "CertShatterBurst") end) end
+	if t >= SKULL_WALL then once("skull_wall", function() burst(skullWall.Position, 55, RED, "SkullWallBurst") end) end
+	if t >= CERTBOT_FIX then once("certbot_fix", function() burst(headPos("Mia") + V(0, 3, 0), 55, EMERALD, "CertRenewBurst") end) end
 
 	for _, item in ipairs(DEMO_GUIS) do
 		item.sg.Enabled = t >= DEMO_START and t < END_CARD
@@ -299,8 +412,8 @@ local function events(t)
 	local wallAlert = t >= SKULL_WALL and t < CERTBOT_FIX
 	for _, s in ipairs(STATUS) do s.Color = wallAlert and RED or STATUS_COL[s] end
 	for _, sg in ipairs(WALL_GUIS) do sg.Enabled = wallAlert end
-	skullWall.Transparency = (#STATUS == 0 and wallAlert) and 0.15 or 1
-	skullSG.Enabled = (#STATUS == 0 and wallAlert)
+	skullWall.Transparency = wallAlert and 0.15 or 1
+	skullSG.Enabled = wallAlert
 
 	flash.BackgroundTransparency = (t >= SHATTER and t < CERTBOT_FIX) and (0.7 + 0.2 * math.sin((t - SHATTER) * 10) ^ 2) or 1
 	banner.Visible = (t >= OUTAGE and t < CERTBOT_FIX) and t < END_CARD
@@ -310,101 +423,76 @@ local function events(t)
 	endLabel.Visible = t >= END_CARD
 end
 
------------------------------------------------------------------ SHOTS
+----------------------------------------------------------------- 8 TIGHT 9:16 SHOTS (office_v2_zones.json anchors + V2DepthOfField)
 local shots = {}
 local function shot(t0, enter, update) table.insert(shots, {t0 = t0, enter = enter, update = update}) end
-local function idleAll() for _, n in ipairs(ALL) do play(n, "idle") end end
+local function noop() end
 
-shot(L[1], idleAll, function(t, lt, d)
-	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(-42, 52, 70), V(-38, 48, 64), V(-10, 1, 2), V(-10, 1, 2), smooth(lt / d))
-end)
-shot(L[2], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.4, 8.5), hp + V(2, 1.6, 5.5), hp + V(0, 1.6, 0), hp + V(0, 1.8, 0), smooth(lt / d))
-end)
-shot(L[3], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.8, 1.2, 8.5), hp + V(-2, 1.4, 6), hp + V(0, 1.2, 0), hp + V(0, 1.5, 0), smooth(lt / d))
-end)
-shot(L[4], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(-3.8, 1.2, 8.5), hp + V(-2, 1.4, 6), hp + V(0, 1.2, 0), hp + V(0, 1.4, 0), smooth(lt / d))
-end)
-shot(L[5], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
+-- 01_HOOK: server_room.wide slow push down aisle
+shot(L[1], noop, function(t, lt, d)
 	cam.FieldOfView = 54
-	cam.CFrame = camPath(V(18, 9, -6), V(23, 7, -12), rp, rp + V(0, 1, 0), smooth(lt / d))
+	cam.CFrame = camPath(V(42, 5.8, 12), V(42, 5.4, 8), V(42, 4.2, -6), V(42, 4.2, -6), smooth(lt / d))
+	setDof(V(42, 4.2, -6), 14, 0.24, 0)
 end)
-shot(L[6], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
+
+-- 02_RULE (9.52): server_room.rack_closeup (Mia) -> pantry.espresso_counter (Ravi)
+shot(9.52, noop, function(t, lt, d)
 	cam.FieldOfView = 48
-	cam.CFrame = camPath(rp + V(-5, 1.4, 7.5), rp + V(-3.2, 1.6, 5.4), rp + V(0, 1.4, 0), rp + V(0, 1.6, 0), smooth(lt / d))
+	if t < L[5] then
+		cam.CFrame = camPath(V(36, 4.8, 12), V(38, 4.9, 10), headPos("Mia"), headPos("Mia"), smooth((t - 9.52) / (L[5] - 9.52)))
+		setDof(headPos("Mia"), 7, 0.34, 0)
+	else
+		cam.CFrame = camPath(V(0, 4.8, 39), V(2, 4.9, 41), V(0, 4.2, 26), headPos("Ravi"), smooth((t - L[5]) / (19.04 - L[5])))
+		setDof(headPos("Ravi"), 7, 0.34, 0)
+	end
 end)
-shot(L[7], idleAll, function(t, lt, d)
-	local rp = headPos("Ravi")
+
+-- 03_INCITING (19.04): pantry.reaction_cu (Ravi timer -> 0d) -> server_room.aisle_push (Leo demo)
+shot(19.04, noop, function(t, lt, d)
 	cam.FieldOfView = 46
-	cam.CFrame = camPath(rp + V(-4, 1.8, 6.2), rp + V(-2.5, 2.2, 4.4), rp + V(0, 2.4, 0), rp + V(0, 2.6, 0), smooth(lt / d))
-end)
-shot(L[8], idleAll, function(t, lt, d)
-	local mp = SCREEN and SCREEN.Position or headPos("Leo") + V(0, 0, -3)
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(mp + V(6, 2, 11), mp + V(4, 1.5, 8.5), mp, mp, smooth(lt / d))
-end)
-shot(L[9], idleAll, function(t, lt, d)
-	local lp = headPos("Leo")
-	local amp = 0.24 * (1 - smooth(lt / 0.8))
-	cam.FieldOfView = 54
-	cam.CFrame = shake(camPath(lp + V(5, 2, 10), lp + V(3.5, 2.2, 7.5), lp + V(0, 2.2, 0), lp + V(0, 2.4, 0), smooth(lt / d)), amp, t)
-	if t >= SHATTER then
-		once("cert_shatter", function()
-			for _, n in ipairs(ALL) do burst(headPos(n) + V(0, 3, 0), 32, RED, "CertShatterBurst") end
-		end)
+	if t < DEMO_START then
+		cam.CFrame = camPath(V(6, 5.0, 31), V(6, 5.2, 32), headPos("Ravi") + V(0, 1.4, 0), headPos("Ravi") + V(0, 1.8, 0), smooth((t - 19.04) / (DEMO_START - 19.04)))
+		setDof(headPos("Ravi") + V(0, 1.6, 0), 6, 0.36, 0)
+	else
+		cam.CFrame = camPath(V(42, 4.8, 6), V(43.5, 4.8, 3.5), V(42, 4.6, -12), headPos("Leo"), smooth((t - DEMO_START) / (SHATTER - DEMO_START)))
+		setDof(headPos("Leo"), 6, 0.36, 0)
 	end
 end)
-shot(L[10], idleAll, function(t, lt, d)
-	local a = lerp(-0.45, 0.45, smooth(lt / d))
-	cam.FieldOfView = 62
-	cam.CFrame = look(V(-12, 4, -6) + V(math.sin(a) * 44, 14, math.cos(a) * 44), V(-12, 6, -14))
-	if t >= SKULL_WALL then once("skull_wall", function() burst(V(-12, 8, -14), 50, RED, "SkullWallBurst") end) end
+
+-- 04_SHATTER (26.96): server_room.low_hero + trauma shake as padlocks shatter
+shot(SHATTER, noop, function(t, lt, d)
+	local amp = 0.24 * (1 - smooth(lt / 0.9))
+	cam.FieldOfView = 56
+	cam.CFrame = shake(camPath(V(42, 2.8, 10), V(42, 4.2, 12), V(42, 5.2, -6), headPos("Leo") + V(-2, 1.2, 0), smooth(lt / d)), amp, t)
+	setDof(headPos("Leo"), 8, 0.34, 0)
 end)
-shot(L[11], idleAll, function(t, lt, d)
-	cam.FieldOfView = 60
-	cam.CFrame = camPath(V(-34, 16, 22), V(-10, 12, 14), V(-16, 2, 2), V(-8, 2, -2), smooth(lt / d))
-end)
-shot(L[12], idleAll, function(t, lt, d)
-	local hp = headPos("Sam")
-	local lp = headPos("Leo")
-	cam.FieldOfView = 54
-	cam.CFrame = camPath(hp + V(4, 1.4, 10), lp + V(4, 1.6, 8), hp:Lerp(lp, 0.5) + V(0, 1, 0), lp + V(0, 1, 0), smooth(lt / d))
-end)
-shot(L[13], function() play("Ravi", "walk") end, function(t, lt, d)
-	local rp = headPos("Ravi")
-	play("Ravi", lt < 1.2 and "walk" or "idle")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(rp + V(-5, 1.4, 7.5), rp + V(-3.5, 1.4, 5.5), rp + V(0, 0.8, 0), rp + V(0, 1.0, 0), smooth(lt / d))
-end)
-shot(L[14], function() play("Mia", "point") end, function(t, lt, d)
-	local hp = headPos("Mia")
-	cam.FieldOfView = 48
-	cam.CFrame = camPath(hp + V(4, 1.2, 8.2), hp + V(2.4, 1.4, 5.8), hp + V(0, 1.0, 0), hp + V(0, 1.2, 0), smooth(lt / d))
-end)
-shot(L[15], function() idleAll(); play("Mia", "point") end, function(t, lt, d)
-	local mp = headPos("Mia")
+
+-- 05_ESCALATE (30.68): server_room.aisle_push onto WarningSkullWallProp
+shot(30.68, noop, function(t, lt, d)
 	cam.FieldOfView = 52
-	cam.CFrame = camPath(mp + V(4, 2, 10), mp + V(2.5, 2.2, 7.5), mp + V(0, 2, 0), mp + V(0, 2.2, 0), smooth(lt / d))
-	if t >= CERTBOT_FIX then
-		once("cert_renew", function()
-			for _, n in ipairs(ALL) do burst(headPos(n) + V(0, 3, 0), 30, EMERALD, "CertRenewBurst") end
-		end)
-	end
+	cam.CFrame = camPath(V(42, 4.8, 6), V(42, 5.8, 2), V(42, 4.6, -12), skullWall.Position, smooth(lt / d))
+	setDof(skullWall.Position, 10, 0.30, 0)
 end)
-shot(L[16], idleAll, function(t, lt, d)
-	cam.FieldOfView = 58
-	cam.CFrame = camPath(V(-14, 8, 6), V(-40, 42, 56), V(-14, 4, -12), V(-4, 3, -4), smooth(lt / d))
+
+-- 06_CLIMAX (41.26): pantry.wide pushing onto Fridge & Ravi peeking
+shot(41.26, noop, function(t, lt, d)
+	cam.FieldOfView = 46
+	cam.CFrame = camPath(V(-12, 6.0, 41), V(6, 4.8, 33), V(4, 4.2, 30), headPos("Ravi"), smooth(lt / d))
+	setDof(headPos("Ravi"), 6, 0.38, 0)
+end)
+
+-- 07_CERTBOT_FIX (44.60): server_room.rack_closeup framing Mia running certbot live
+shot(MUTED_CRON, noop, function(t, lt, d)
+	cam.FieldOfView = 46
+	cam.CFrame = camPath(V(36, 4.8, 13), V(38, 4.9, 10.5), headPos("Mia"), headPos("Mia") + V(0, 0.5, 0), smooth(lt / d))
+	setDof(headPos("Mia"), 6, 0.36, 0)
+end)
+
+-- 08_ENDCARD (50.30): server_room.wide lockoff with upper-middle end card
+shot(50.30, noop, function(t, lt, d)
+	cam.FieldOfView = 54
+	cam.CFrame = camPath(V(42, 5.8, 12), V(42, 6.6, 16), V(42, 4.2, -6), V(42, 4.2, -6), smooth(lt / d))
+	setDof(V(42, 4.2, -6), 12, 0.40, 0)
 end)
 
 ----------------------------------------------------------------- main loop
