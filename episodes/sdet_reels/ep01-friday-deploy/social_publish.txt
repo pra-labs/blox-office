@@ -1,0 +1,23 @@
+=== EP01-FRIDAY-DEPLOY — SOCIAL PUBLISH PACK ===
+Source ID: EP01
+Duration: ~48s (9:16 Vertical Short)
+
+[YOUTUBE SHORTS]
+Title: The Friday Deploy | Roblox Office Stories #shorts
+Description:
+In this world, everyone has a deploy button floating overhead... never push to prod at 4:59 PM on Friday.
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #coding #softwareengineer #devops #fridaydeploy #techhumor #programming #developer #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+Never deploy to prod at 4:59 PM on Friday. Tag a coworker who does this.
+#roblox #robloxshorts #coding #softwareengineer #devops #techhumor #officehumor #reels #instagramreels
+
+[TIKTOK]
+Caption:
+Never deploy to prod at 4:59 PM on Friday. #roblox #coding #devops #techhumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+Be honest: have you ever pushed on a Friday? Drop it below.

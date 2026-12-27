@@ -1,0 +1,29 @@
+=== EP18-RACE-CONDITION-TWINS — SOCIAL PUBLISH PACK ===
+Source ID: B01-16
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: The Race Condition Twins | Roblox Office Stories #shorts
+Description:
+In this world, everyone has twin plasma spheres orbiting overhead... and Leo thinks nobody ever clicks a checkout button twice.
+
+"Double-clicks expose missing locks."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #concurrency #racecondition #softwareengineer #backend #techhumor #coding #developer #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, everyone has twin plasma spheres orbiting overhead... and Leo swears nobody ever clicks a checkout button twice.
+
+Wait for the end card: "Double-clicks expose missing locks."
+Tag a dev who skipped idempotency keys.
+
+#roblox #robloxshorts #qa #sdet #concurrency #racecondition #softwareengineer #backend #techhumor #coding #developer #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, everyone has twin plasma spheres orbiting overhead... until one 50ms double-click buys 48 mugs. "Double-clicks expose missing locks." #roblox #robloxshorts #qa #sdet #concurrency #racecondition #softwareengineer #techhumor #coding #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+Have you ever caught a double-click bug before launch—or did production find it first? Drop it below.

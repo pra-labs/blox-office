@@ -1,0 +1,29 @@
+=== EP14-HARDCODED-TOMORROW — SOCIAL PUBLISH PACK ===
+Source ID: B01-09
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: Hardcoded Tomorrow | Roblox Office Stories #shorts
+Description:
+In this world, everyone wears a glowing date tile overhead... until Ravi hardcodes tomorrow's date on December 30th and midnight hits.
+
+"Never hardcode today in tests."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #testautomation #softwareengineer #coding #techhumor #programming #developer #devops #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, everyone wears a glowing date tile overhead... until Ravi hardcodes tomorrow's date inside twelve coupon tests on December 30th.
+
+Wait for the end card: "Never hardcode today in tests."
+Tag a teammate whose test suite broke at midnight or on New Year's Day.
+
+#roblox #robloxshorts #qa #sdet #testautomation #softwareengineer #coding #techhumor #programming #developer #devops #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, everyone wears a glowing date tile overhead... and hardcoded dates expire at midnight. "Never hardcode today in tests." #roblox #robloxshorts #qa #sdet #testautomation #softwareengineer #coding #techhumor #programming #developer #devops #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+Ever had a test suite mysteriously break on the 1st of the month or New Year's Day? Tell us the story.

@@ -1,0 +1,29 @@
+=== EP12-MOCKING-EVERYTHING — SOCIAL PUBLISH PACK ===
+Source ID: B01-06
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: Mocking Everything | Roblox Office Stories #shorts
+Description:
+In this world, everyone floats a crystal reality orb overhead... until Leo mocks the database, the clock, and the payment gateway.
+
+"Mocked reality breaks in prod."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #testing #integrationtesting #softwareengineer #coding #techhumor #programming #developer #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, everyone floats a crystal reality orb overhead... until Leo mocks the database, the clock, and the payment gateway.
+
+Wait for the end card: "Mocked reality breaks in prod."
+Tag a dev whose unit tests pass 100% on completely fake data.
+
+#roblox #robloxshorts #qa #sdet #testing #integrationtesting #softwareengineer #coding #techhumor #programming #developer #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, everyone floats a crystal reality orb overhead... until Leo mocks the entire universe. "Mocked reality breaks in prod." #roblox #robloxshorts #qa #sdet #testing #integrationtesting #softwareengineer #coding #techhumor #programming #developer #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+What's the worst thing you've ever seen mocked in a test suite? Drop it below.

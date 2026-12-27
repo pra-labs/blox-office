@@ -1,0 +1,29 @@
+=== EP19-COPY-PASTE-BUG — SOCIAL PUBLISH PACK ===
+Source ID: B01-18
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: The Copy-Paste Clone | Roblox Office Stories #shorts
+Description:
+In this world, copying untested code spawns a glowing red ghost... and Ravi pasted a giant forum regex without a single test.
+
+"Understand every line you paste."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #regex #codingmemes #softwareengineer #programming #techhumor #developer #debugging #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, copying untested code spawns a glowing red ghost... and Ravi trusted a 400-upvote forum regex without testing a single email.
+
+Wait for the end card: "Understand every line you paste."
+Tag a dev who copy-pastes regexes straight into prod.
+
+#roblox #robloxshorts #qa #sdet #regex #codingmemes #softwareengineer #programming #techhumor #developer #debugging #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, copying untested code spawns a glowing red ghost... and Ravi trusted a forum regex with 400 upvotes. "Understand every line you paste." #roblox #robloxshorts #qa #sdet #regex #codingmemes #softwareengineer #techhumor #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+Be honest: do you actually read the regex before pasting it, or just pray? Drop it below.
