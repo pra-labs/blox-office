@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.48,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.50,0:00:01.48,Default,,0,0,0,,EVERYONE WEARS A
+Dialogue: 0,0:00:01.48,0:00:02.78,Default,,0,0,0,,RESOLUTION BADGE OVERHEAD.
+Dialogue: 0,0:00:03.54,0:00:03.96,Default,,0,0,0,,KEEP YOUR WEBCAM
+Dialogue: 0,0:00:03.96,0:00:04.62,Default,,0,0,0,,ON AND YOU
+Dialogue: 0,0:00:04.62,0:00:05.42,Default,,0,0,0,,STAY CRISP FOR
+Dialogue: 0,0:00:05.42,0:00:06.82,Default,,0,0,0,,K. MIA STAYS
+Dialogue: 0,0:00:06.82,0:00:07.98,Default,,0,0,0,,RAZOR SHARP BESIDE
+Dialogue: 0,0:00:07.98,0:00:08.88,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:09.46,0:00:10.26,Default,,0,0,0,,RAVI SITS STRAIGHT
+Dialogue: 0,0:00:10.26,0:00:11.34,Default,,0,0,0,,INSIDE HIS CUBICLE
+Dialogue: 0,0:00:11.34,0:00:12.74,Default,,0,0,0,,ALL MORNING. SAM
+Dialogue: 0,0:00:12.74,0:00:13.62,Default,,0,0,0,,ONLY DROPS TO
+Dialogue: 0,0:00:13.62,0:00:15.38,Default,,0,0,0,,720P NEAR PANTRY
+Dialogue: 0,0:00:15.38,0:00:16.72,Default,,0,0,0,,SNACKS. THEN LEO
+Dialogue: 0,0:00:16.72,0:00:17.96,Default,,0,0,0,,SWORE OFF WEBCAMS
+Dialogue: 0,0:00:17.96,0:00:19.42,Default,,0,0,0,,FOREVER. WEEK ONE,
+Dialogue: 0,0:00:19.68,0:00:20.48,Default,,0,0,0,,HIS BADGE DIPPED
+Dialogue: 0,0:00:20.48,0:00:22.10,Default,,0,0,0,,TO BLURRY 480P.
+Dialogue: 0,0:00:22.72,0:00:23.84,Default,,0,0,0,,WEEK TWO, HIS
+Dialogue: 0,0:00:23.84,0:00:25.08,Default,,0,0,0,,FACE TURNED BLOCKY
+Dialogue: 0,0:00:25.08,0:00:25.66,Default,,0,0,0,,AROUND THE EDGES.
+Dialogue: 0,0:00:26.10,0:00:27.08,Default,,0,0,0,,BY FRIDAY'S ALL
+Dialogue: 0,0:00:27.08,0:00:28.18,Default,,0,0,0,,HANDS, LEO FLASHED
+Dialogue: 0,0:00:28.18,0:00:30.98,Default,,0,0,0,,CRIMSON 144P. HIS
+Dialogue: 0,0:00:30.98,0:00:31.86,Default,,0,0,0,,HAIR VANISHED AND
+Dialogue: 0,0:00:31.86,0:00:32.88,Default,,0,0,0,,ARMS BECAME STIFF
+Dialogue: 0,0:00:32.88,0:00:34.52,Default,,0,0,0,,RECTANGLES, SAYING CAN
+Dialogue: 0,0:00:34.52,0:00:35.06,Default,,0,0,0,,YOU HEAR ME,
+Dialogue: 0,0:00:35.26,0:00:36.48,Default,,0,0,0,,COST ANOTHER POLYGON.
+Dialogue: 0,0:00:37.08,0:00:37.74,Default,,0,0,0,,ON MEETING SIX,
+Dialogue: 0,0:00:38.06,0:00:38.92,Default,,0,0,0,,LEO COLLAPSED INTO
+Dialogue: 0,0:00:38.92,0:00:39.86,Default,,0,0,0,,ONE GRAY CUBE.
+Dialogue: 0,0:00:40.60,0:00:41.18,Default,,0,0,0,,THE CUBE ROLLED
+Dialogue: 0,0:00:41.18,0:00:41.88,Default,,0,0,0,,OUT INTO THE
+Dialogue: 0,0:00:41.88,0:00:43.16,Default,,0,0,0,,PANTRY. MIA TAPPED
+Dialogue: 0,0:00:43.16,0:00:44.00,Default,,0,0,0,,AT ASKING FOR
+Dialogue: 0,0:00:44.00,0:00:45.58,Default,,0,0,0,,STATUS UPDATES. A
+Dialogue: 0,0:00:45.58,0:00:46.66,Default,,0,0,0,,MUFFLED BEEP ANSWERED,
+Dialogue: 0,0:00:46.66,0:00:47.62,Default,,0,0,0,,STILL ON MUTE.
+Dialogue: 0,0:00:48.30,0:00:48.90,Default,,0,0,0,,STAY OFF CAMERA,
+Dialogue: 0,0:00:48.94,0:00:49.66,Default,,0,0,0,,BECOME A CUBE.
+Dialogue: 1,0:00:47.48,0:00:50.08,EndCard,,0,0,0,,Stay off camera, become a cube.

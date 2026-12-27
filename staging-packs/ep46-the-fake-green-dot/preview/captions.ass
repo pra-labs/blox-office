@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.58,0:00:01.44,Default,,0,0,0,,EVERYONE HAS A
+Dialogue: 0,0:00:01.44,0:00:02.54,Default,,0,0,0,,STATUS ORB OVERHEAD.
+Dialogue: 0,0:00:03.24,0:00:04.22,Default,,0,0,0,,ACTIVE WORKERS SHINE
+Dialogue: 0,0:00:04.22,0:00:05.32,Default,,0,0,0,,BRIGHT GREEN ACROSS
+Dialogue: 0,0:00:05.32,0:00:06.52,Default,,0,0,0,,THE FLOOR. STEP
+Dialogue: 0,0:00:06.52,0:00:07.32,Default,,0,0,0,,AWAY AND YOUR
+Dialogue: 0,0:00:07.32,0:00:08.42,Default,,0,0,0,,ORB FADES YELLOW.
+Dialogue: 0,0:00:09.18,0:00:09.96,Default,,0,0,0,,MIA STAYS SOLID
+Dialogue: 0,0:00:09.96,0:00:10.86,Default,,0,0,0,,GREEN BY THE
+Dialogue: 0,0:00:10.86,0:00:12.40,Default,,0,0,0,,MONITOR WALL. RAVI
+Dialogue: 0,0:00:12.40,0:00:13.64,Default,,0,0,0,,TURNS YELLOW SNEAKING
+Dialogue: 0,0:00:13.64,0:00:14.56,Default,,0,0,0,,INTO THE PANTRY.
+Dialogue: 0,0:00:15.24,0:00:15.86,Default,,0,0,0,,THEN SAM TRIED
+Dialogue: 0,0:00:15.86,0:00:16.72,Default,,0,0,0,,THE OLDEST TRICK
+Dialogue: 0,0:00:16.72,0:00:18.00,Default,,0,0,0,,ALIVE. HE TAPED
+Dialogue: 0,0:00:18.00,0:00:18.94,Default,,0,0,0,,HIS MOUSE ONTO
+Dialogue: 0,0:00:18.94,0:00:20.02,Default,,0,0,0,,A VIBRATING COFFEE
+Dialogue: 0,0:00:20.02,0:00:21.64,Default,,0,0,0,,CUP. NOW SAM
+Dialogue: 0,0:00:21.64,0:00:22.40,Default,,0,0,0,,NAPPED UNDER HIS
+Dialogue: 0,0:00:22.40,0:00:23.38,Default,,0,0,0,,CUBICLE WHILE GLOWING
+Dialogue: 0,0:00:23.38,0:00:24.96,Default,,0,0,0,,GREEN. ALL AFTERNOON,
+Dialogue: 0,0:00:25.34,0:00:26.24,Default,,0,0,0,,HIS ORB PULSED
+Dialogue: 0,0:00:26.24,0:00:27.04,Default,,0,0,0,,LIKE NON -STOP
+Dialogue: 0,0:00:27.04,0:00:28.80,Default,,0,0,0,,COATING. SUDDENLY, THE
+Dialogue: 0,0:00:28.80,0:00:29.66,Default,,0,0,0,,MUG RATTLED OFF
+Dialogue: 0,0:00:29.66,0:00:31.14,Default,,0,0,0,,THE COUNTER. SAM'S
+Dialogue: 0,0:00:31.14,0:00:32.22,Default,,0,0,0,,MOUSE SPUN WILD,
+Dialogue: 0,0:00:32.52,0:00:33.16,Default,,0,0,0,,TURNING HIS ORB
+Dialogue: 0,0:00:33.16,0:00:34.78,Default,,0,0,0,,GLITCHY RAINBOW. THE
+Dialogue: 0,0:00:34.78,0:00:35.64,Default,,0,0,0,,MONITOR WALL FLASHED.
+Dialogue: 0,0:00:36.38,0:00:37.34,Default,,0,0,0,,SAM TYPED 700
+Dialogue: 0,0:00:37.34,0:00:39.22,Default,,0,0,0,,SPACES. MIA PEAKED
+Dialogue: 0,0:00:39.22,0:00:39.88,Default,,0,0,0,,UNDER HIS DESK
+Dialogue: 0,0:00:39.88,0:00:40.44,Default,,0,0,0,,AND CAUGHT HIM
+Dialogue: 0,0:00:40.44,0:00:42.00,Default,,0,0,0,,SNORING. LEO SNAPPED
+Dialogue: 0,0:00:42.00,0:00:43.24,Default,,0,0,0,,PHOTOS WHILE RAVI
+Dialogue: 0,0:00:43.24,0:00:44.04,Default,,0,0,0,,UNPLUGGED THE MUG.
+Dialogue: 0,0:00:44.72,0:00:45.36,Default,,0,0,0,,SAM WOKE UP
+Dialogue: 0,0:00:45.36,0:00:46.18,Default,,0,0,0,,ASKING IF BREAKS
+Dialogue: 0,0:00:46.18,0:00:47.72,Default,,0,0,0,,STILL COUNT. FAKE
+Dialogue: 0,0:00:47.72,0:00:48.92,Default,,0,0,0,,GREEN ORBS ALWAYS
+Dialogue: 0,0:00:48.92,0:00:49.78,Default,,0,0,0,,BETRAY YOU.
+Dialogue: 1,0:00:47.34,0:00:49.94,EndCard,,0,0,0,,Fake green orbs always betray you.

@@ -1,0 +1,668 @@
+{
+  "id": "B05-01",
+  "voice": "am_michael",
+  "duration_sec": 51.834,
+  "sample_rate": 24000,
+  "word_count_whisper": 131,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -1.9
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "this",
+      "start": 0.1,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.52
+    },
+    {
+      "word": "everyone",
+      "start": 0.72,
+      "end": 1.06
+    },
+    {
+      "word": "has",
+      "start": 1.06,
+      "end": 1.44
+    },
+    {
+      "word": "a",
+      "start": 1.44,
+      "end": 1.56
+    },
+    {
+      "word": "caffeine",
+      "start": 1.56,
+      "end": 1.78
+    },
+    {
+      "word": "battery",
+      "start": 1.78,
+      "end": 2.42
+    },
+    {
+      "word": "above",
+      "start": 2.42,
+      "end": 2.7
+    },
+    {
+      "word": "their",
+      "start": 2.7,
+      "end": 2.94
+    },
+    {
+      "word": "head.",
+      "start": 2.94,
+      "end": 3.24
+    },
+    {
+      "word": "Every",
+      "start": 3.8,
+      "end": 3.9
+    },
+    {
+      "word": "morning,",
+      "start": 3.9,
+      "end": 4.36
+    },
+    {
+      "word": "it",
+      "start": 4.38,
+      "end": 4.6
+    },
+    {
+      "word": "keeps",
+      "start": 4.6,
+      "end": 4.78
+    },
+    {
+      "word": "the",
+      "start": 4.78,
+      "end": 5.0
+    },
+    {
+      "word": "whole",
+      "start": 5.0,
+      "end": 5.16
+    },
+    {
+      "word": "office",
+      "start": 5.16,
+      "end": 5.58
+    },
+    {
+      "word": "awake.",
+      "start": 5.58,
+      "end": 5.96
+    },
+    {
+      "word": "Sam",
+      "start": 6.64,
+      "end": 6.8
+    },
+    {
+      "word": "cruises",
+      "start": 6.8,
+      "end": 7.22
+    },
+    {
+      "word": "past",
+      "start": 7.22,
+      "end": 7.52
+    },
+    {
+      "word": "cubicles",
+      "start": 7.52,
+      "end": 8.06
+    },
+    {
+      "word": "at",
+      "start": 8.06,
+      "end": 8.3
+    },
+    {
+      "word": "a",
+      "start": 8.3,
+      "end": 8.38
+    },
+    {
+      "word": "green",
+      "start": 8.38,
+      "end": 8.58
+    },
+    {
+      "word": "90%.",
+      "start": 8.58,
+      "end": 9.82
+    },
+    {
+      "word": "Mia",
+      "start": 9.82,
+      "end": 10.12
+    },
+    {
+      "word": "guards",
+      "start": 10.12,
+      "end": 10.42
+    },
+    {
+      "word": "her",
+      "start": 10.42,
+      "end": 10.62
+    },
+    {
+      "word": "desk",
+      "start": 10.62,
+      "end": 10.84
+    },
+    {
+      "word": "mug",
+      "start": 10.84,
+      "end": 11.16
+    },
+    {
+      "word": "at",
+      "start": 11.16,
+      "end": 11.44
+    },
+    {
+      "word": "85.",
+      "start": 11.44,
+      "end": 11.74
+    },
+    {
+      "word": "In",
+      "start": 12.88,
+      "end": 12.94
+    },
+    {
+      "word": "turn,",
+      "start": 12.94,
+      "end": 13.16
+    },
+    {
+      "word": "Ravi",
+      "start": 13.32,
+      "end": 13.56
+    },
+    {
+      "word": "wanders",
+      "start": 13.56,
+      "end": 14.1
+    },
+    {
+      "word": "into",
+      "start": 14.1,
+      "end": 14.32
+    },
+    {
+      "word": "the",
+      "start": 14.32,
+      "end": 14.42
+    },
+    {
+      "word": "pantry",
+      "start": 14.42,
+      "end": 14.8
+    },
+    {
+      "word": "blinking",
+      "start": 14.8,
+      "end": 15.06
+    },
+    {
+      "word": "red.",
+      "start": 15.06,
+      "end": 15.38
+    },
+    {
+      "word": "Monday",
+      "start": 16.12,
+      "end": 16.3
+    },
+    {
+      "word": "at",
+      "start": 16.3,
+      "end": 16.62
+    },
+    {
+      "word": "9,",
+      "start": 16.62,
+      "end": 16.84
+    },
+    {
+      "word": "the",
+      "start": 17.4,
+      "end": 17.5
+    },
+    {
+      "word": "espresso",
+      "start": 17.5,
+      "end": 17.76
+    },
+    {
+      "word": "machine",
+      "start": 17.76,
+      "end": 18.36
+    },
+    {
+      "word": "starts",
+      "start": 18.36,
+      "end": 18.78
+    },
+    {
+      "word": "rattling",
+      "start": 18.78,
+      "end": 19.28
+    },
+    {
+      "word": "loudly.",
+      "start": 19.28,
+      "end": 19.54
+    },
+    {
+      "word": "Ravi",
+      "start": 20.42,
+      "end": 20.74
+    },
+    {
+      "word": "ignores",
+      "start": 20.74,
+      "end": 21.1
+    },
+    {
+      "word": "the",
+      "start": 21.1,
+      "end": 21.46
+    },
+    {
+      "word": "broken",
+      "start": 21.46,
+      "end": 21.74
+    },
+    {
+      "word": "sign",
+      "start": 21.74,
+      "end": 22.24
+    },
+    {
+      "word": "taped",
+      "start": 22.24,
+      "end": 22.58
+    },
+    {
+      "word": "on",
+      "start": 22.58,
+      "end": 22.88
+    },
+    {
+      "word": "top.",
+      "start": 22.88,
+      "end": 23.2
+    },
+    {
+      "word": "He",
+      "start": 23.82,
+      "end": 23.88
+    },
+    {
+      "word": "mashes",
+      "start": 23.88,
+      "end": 24.18
+    },
+    {
+      "word": "the",
+      "start": 24.18,
+      "end": 24.48
+    },
+    {
+      "word": "double",
+      "start": 24.48,
+      "end": 24.72
+    },
+    {
+      "word": "shot",
+      "start": 24.72,
+      "end": 25.0
+    },
+    {
+      "word": "button",
+      "start": 25.0,
+      "end": 25.3
+    },
+    {
+      "word": "five",
+      "start": 25.3,
+      "end": 25.72
+    },
+    {
+      "word": "straight",
+      "start": 25.72,
+      "end": 26.1
+    },
+    {
+      "word": "times.",
+      "start": 26.1,
+      "end": 26.56
+    },
+    {
+      "word": "Instantly,",
+      "start": 27.12,
+      "end": 27.6
+    },
+    {
+      "word": "the",
+      "start": 27.7,
+      "end": 27.8
+    },
+    {
+      "word": "nozzle",
+      "start": 27.8,
+      "end": 28.02
+    },
+    {
+      "word": "hisses",
+      "start": 28.02,
+      "end": 28.56
+    },
+    {
+      "word": "and",
+      "start": 28.56,
+      "end": 28.76
+    },
+    {
+      "word": "blasts",
+      "start": 28.76,
+      "end": 28.98
+    },
+    {
+      "word": "foam",
+      "start": 28.98,
+      "end": 29.44
+    },
+    {
+      "word": "everywhere.",
+      "start": 29.44,
+      "end": 29.92
+    },
+    {
+      "word": "His",
+      "start": 30.66,
+      "end": 30.72
+    },
+    {
+      "word": "battery",
+      "start": 30.72,
+      "end": 31.02
+    },
+    {
+      "word": "drops",
+      "start": 31.02,
+      "end": 31.34
+    },
+    {
+      "word": "straight",
+      "start": 31.34,
+      "end": 31.72
+    },
+    {
+      "word": "to",
+      "start": 31.72,
+      "end": 31.96
+    },
+    {
+      "word": "zero",
+      "start": 31.96,
+      "end": 32.28
+    },
+    {
+      "word": "gray.",
+      "start": 32.28,
+      "end": 32.58
+    },
+    {
+      "word": "The",
+      "start": 33.38,
+      "end": 33.4
+    },
+    {
+      "word": "surge",
+      "start": 33.4,
+      "end": 33.68
+    },
+    {
+      "word": "trips",
+      "start": 33.68,
+      "end": 34.0
+    },
+    {
+      "word": "the",
+      "start": 34.0,
+      "end": 34.3
+    },
+    {
+      "word": "kettle",
+      "start": 34.3,
+      "end": 34.54
+    },
+    {
+      "word": "in",
+      "start": 34.54,
+      "end": 34.78
+    },
+    {
+      "word": "office",
+      "start": 34.78,
+      "end": 35.1
+    },
+    {
+      "word": "lights.",
+      "start": 35.1,
+      "end": 35.36
+    },
+    {
+      "word": "Sam",
+      "start": 36.22,
+      "end": 36.22
+    },
+    {
+      "word": "and",
+      "start": 36.22,
+      "end": 36.4
+    },
+    {
+      "word": "Mia",
+      "start": 36.4,
+      "end": 36.58
+    },
+    {
+      "word": "rush",
+      "start": 36.58,
+      "end": 36.88
+    },
+    {
+      "word": "in",
+      "start": 36.88,
+      "end": 37.14
+    },
+    {
+      "word": "as",
+      "start": 37.14,
+      "end": 37.32
+    },
+    {
+      "word": "their",
+      "start": 37.32,
+      "end": 37.46
+    },
+    {
+      "word": "bars",
+      "start": 37.46,
+      "end": 37.7
+    },
+    {
+      "word": "turn",
+      "start": 37.7,
+      "end": 38.14
+    },
+    {
+      "word": "red.",
+      "start": 38.14,
+      "end": 38.46
+    },
+    {
+      "word": "Everyone",
+      "start": 39.06,
+      "end": 39.32
+    },
+    {
+      "word": "slumps",
+      "start": 39.32,
+      "end": 39.88
+    },
+    {
+      "word": "against",
+      "start": 39.88,
+      "end": 40.16
+    },
+    {
+      "word": "cubicles",
+      "start": 40.16,
+      "end": 40.7
+    },
+    {
+      "word": "like",
+      "start": 40.7,
+      "end": 41.08
+    },
+    {
+      "word": "sleepy",
+      "start": 41.08,
+      "end": 41.34
+    },
+    {
+      "word": "zombies.",
+      "start": 41.34,
+      "end": 41.78
+    },
+    {
+      "word": "Ravi",
+      "start": 42.74,
+      "end": 43.0
+    },
+    {
+      "word": "wipes",
+      "start": 43.0,
+      "end": 43.22
+    },
+    {
+      "word": "foam",
+      "start": 43.22,
+      "end": 43.7
+    },
+    {
+      "word": "off",
+      "start": 43.7,
+      "end": 43.96
+    },
+    {
+      "word": "his",
+      "start": 43.96,
+      "end": 44.12
+    },
+    {
+      "word": "glasses",
+      "start": 44.12,
+      "end": 44.48
+    },
+    {
+      "word": "and",
+      "start": 44.48,
+      "end": 44.84
+    },
+    {
+      "word": "grins.",
+      "start": 44.84,
+      "end": 45.2
+    },
+    {
+      "word": "He",
+      "start": 45.8,
+      "end": 45.86
+    },
+    {
+      "word": "asks,",
+      "start": 45.86,
+      "end": 46.12
+    },
+    {
+      "word": "anyone",
+      "start": 46.68,
+      "end": 46.96
+    },
+    {
+      "word": "want",
+      "start": 46.96,
+      "end": 47.34
+    },
+    {
+      "word": "lukewarm",
+      "start": 47.34,
+      "end": 47.9
+    },
+    {
+      "word": "tap",
+      "start": 47.9,
+      "end": 48.2
+    },
+    {
+      "word": "water",
+      "start": 48.2,
+      "end": 48.5
+    },
+    {
+      "word": "instead.",
+      "start": 48.5,
+      "end": 49.0
+    },
+    {
+      "word": "Never",
+      "start": 49.84,
+      "end": 49.84
+    },
+    {
+      "word": "test",
+      "start": 49.84,
+      "end": 50.08
+    },
+    {
+      "word": "a",
+      "start": 50.08,
+      "end": 50.3
+    },
+    {
+      "word": "broken",
+      "start": 50.3,
+      "end": 50.54
+    },
+    {
+      "word": "coffee",
+      "start": 50.54,
+      "end": 50.98
+    },
+    {
+      "word": "machine.",
+      "start": 50.98,
+      "end": 51.36
+    }
+  ]
+}

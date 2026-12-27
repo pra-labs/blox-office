@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.74,0:00:01.68,Default,,0,0,0,,EVERYONE BUILDS A
+Dialogue: 0,0:00:01.68,0:00:02.86,Default,,0,0,0,,BOUNDARY ARCH OVERHEAD.
+Dialogue: 0,0:00:03.46,0:00:04.46,Default,,0,0,0,,STRICT INPUT VALIDATION
+Dialogue: 0,0:00:04.46,0:00:05.58,Default,,0,0,0,,TURNS THAT ARCH
+Dialogue: 0,0:00:05.58,0:00:07.20,Default,,0,0,0,,SOLID STEEL. I
+Dialogue: 0,0:00:07.20,0:00:08.06,Default,,0,0,0,,TEST EVERY API
+Dialogue: 0,0:00:08.06,0:00:09.70,Default,,0,0,0,,USING NEGATIVE NUMBERS
+Dialogue: 0,0:00:09.70,0:00:11.10,Default,,0,0,0,,DAILY. RAVI SHIPS
+Dialogue: 0,0:00:11.10,0:00:12.00,Default,,0,0,0,,OUR COUPON SERVICE
+Dialogue: 0,0:00:12.00,0:00:12.90,Default,,0,0,0,,IN ONE HOUR.
+Dialogue: 0,0:00:13.36,0:00:14.12,Default,,0,0,0,,HE ASSUMES COUPONS
+Dialogue: 0,0:00:14.12,0:00:15.42,Default,,0,0,0,,ARE ALWAYS POSITIVE
+Dialogue: 0,0:00:15.42,0:00:17.08,Default,,0,0,0,,UPPERCASE CODES. HIS
+Dialogue: 0,0:00:17.08,0:00:18.04,Default,,0,0,0,,BOUNDARY ARCH LOOKS
+Dialogue: 0,0:00:18.04,0:00:18.94,Default,,0,0,0,,THIN AS SOAP
+Dialogue: 0,0:00:18.94,0:00:20.52,Default,,0,0,0,,BUBBLES. LEO LEANS
+Dialogue: 0,0:00:20.52,0:00:21.64,Default,,0,0,0,,OVER ASKING ABOUT
+Dialogue: 0,0:00:21.64,0:00:23.02,Default,,0,0,0,,SERVER VALIDATION CHECKS.
+Dialogue: 0,0:00:23.76,0:00:24.82,Default,,0,0,0,,RAVI GRINS ARE
+Dialogue: 0,0:00:24.82,0:00:25.66,Default,,0,0,0,,DROP DOWN ONLY
+Dialogue: 0,0:00:25.66,0:00:26.88,Default,,0,0,0,,SENDS VALID NUMBERS.
+Dialogue: 0,0:00:27.24,0:00:28.14,Default,,0,0,0,,I OPEN MY
+Dialogue: 0,0:00:28.14,0:00:29.46,Default,,0,0,0,,API TOOL SENDING
+Dialogue: 0,0:00:29.46,0:00:31.72,Default,,0,0,0,,MINUS 500. INSTANTLY,
+Dialogue: 0,0:00:31.94,0:00:32.98,Default,,0,0,0,,RAVI'S BUBBLE ARCH
+Dialogue: 0,0:00:32.98,0:00:33.84,Default,,0,0,0,,POPS INTO GOLD
+Dialogue: 0,0:00:33.84,0:00:35.20,Default,,0,0,0,,COINS. ON THE
+Dialogue: 0,0:00:35.20,0:00:36.06,Default,,0,0,0,,MONITOR WALL, OUR
+Dialogue: 0,0:00:36.06,0:00:37.06,Default,,0,0,0,,STORE PAYS CUSTOMERS.
+Dialogue: 0,0:00:38.02,0:00:38.80,Default,,0,0,0,,SAM WATCHES NEGATIVE
+Dialogue: 0,0:00:38.80,0:00:39.96,Default,,0,0,0,,ORDERS DRAIN OUR
+Dialogue: 0,0:00:39.96,0:00:41.44,Default,,0,0,0,,TEST WALLET. RAVI
+Dialogue: 0,0:00:41.44,0:00:42.66,Default,,0,0,0,,FREEZES MIDSIP BESIDE
+Dialogue: 0,0:00:42.66,0:00:43.52,Default,,0,0,0,,THE COFFEE MACHINE.
+Dialogue: 0,0:00:44.18,0:00:45.48,Default,,0,0,0,,HE SQUEAKS. USERS
+Dialogue: 0,0:00:45.48,0:00:46.38,Default,,0,0,0,,CAN BYPASS OUR
+Dialogue: 0,0:00:46.38,0:00:47.16,Default,,0,0,0,,DROP DOWN MENU.
+Dialogue: 0,0:00:48.06,0:00:48.84,Default,,0,0,0,,I ENFORCE STRICT
+Dialogue: 0,0:00:48.84,0:00:49.92,Default,,0,0,0,,SERVER LIMITS ON
+Dialogue: 0,0:00:49.92,0:00:51.32,Default,,0,0,0,,EVERY FIELD. NEVER
+Dialogue: 0,0:00:51.32,0:00:52.32,Default,,0,0,0,,TRUST RAW CLIENT
+Dialogue: 0,0:00:52.32,0:00:52.72,Default,,0,0,0,,INPUTS.
+Dialogue: 1,0:00:50.58,0:00:53.18,EndCard,,0,0,0,,Never trust raw client inputs.

@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.54,0:00:01.88,Default,,0,0,0,,EVERYONE BALANCES A
+Dialogue: 0,0:00:01.88,0:00:02.90,Default,,0,0,0,,PAYLOAD CRATE OVERHEAD.
+Dialogue: 0,0:00:03.68,0:00:04.38,Default,,0,0,0,,LEAN QUEER IS
+Dialogue: 0,0:00:04.38,0:00:05.24,Default,,0,0,0,,FLOAT LIKE TINY
+Dialogue: 0,0:00:05.24,0:00:06.66,Default,,0,0,0,,BLUE PAPER ENVELOPES.
+Dialogue: 0,0:00:07.22,0:00:08.02,Default,,0,0,0,,SAM SELECTS EXACT
+Dialogue: 0,0:00:08.02,0:00:09.28,Default,,0,0,0,,COLUMNS, KEEPING HIS
+Dialogue: 0,0:00:09.28,0:00:10.88,Default,,0,0,0,,CRATE FEATHERLIGHT. RAVI
+Dialogue: 0,0:00:10.88,0:00:12.00,Default,,0,0,0,,CARRIES CARDBOARD NEAR
+Dialogue: 0,0:00:12.00,0:00:12.72,Default,,0,0,0,,THE PANTRY FRIDGE.
+Dialogue: 0,0:00:13.52,0:00:14.52,Default,,0,0,0,,I'M MIA, TRIMMING
+Dialogue: 0,0:00:14.52,0:00:15.72,Default,,0,0,0,,BLOATED PAYLOADS BEFORE
+Dialogue: 0,0:00:15.72,0:00:17.38,Default,,0,0,0,,PRODUCTION. BEFORE DEMO,
+Dialogue: 0,0:00:17.80,0:00:18.52,Default,,0,0,0,,LEO CHECKS EACH
+Dialogue: 0,0:00:18.52,0:00:19.64,Default,,0,0,0,,USER'S ACTIVE FLAG.
+Dialogue: 0,0:00:20.42,0:00:20.96,Default,,0,0,0,,INSTEAD OF ONE
+Dialogue: 0,0:00:20.96,0:00:21.84,Default,,0,0,0,,COLUMN, HE WRITES
+Dialogue: 0,0:00:21.84,0:00:23.52,Default,,0,0,0,,SELECT STAR. THAT
+Dialogue: 0,0:00:23.52,0:00:24.94,Default,,0,0,0,,TABLE STORES MASSIVE
+Dialogue: 0,0:00:24.94,0:00:26.08,Default,,0,0,0,,RAW AUDIT BLOBS
+Dialogue: 0,0:00:26.08,0:00:28.14,Default,,0,0,0,,INSIDE. INSTANTLY, LEO'S
+Dialogue: 0,0:00:28.14,0:00:29.38,Default,,0,0,0,,ENVELOPE INFLATES INTO
+Dialogue: 0,0:00:29.38,0:00:30.50,Default,,0,0,0,,A CONCRETE CONTAINER.
+Dialogue: 0,0:00:30.98,0:00:31.98,Default,,0,0,0,,HEAVY NETWORK WIRES
+Dialogue: 0,0:00:31.98,0:00:33.00,Default,,0,0,0,,GROAN AND SNAP
+Dialogue: 0,0:00:33.00,0:00:34.64,Default,,0,0,0,,ACROSS CUBICLES. ACROSS
+Dialogue: 0,0:00:34.64,0:00:35.58,Default,,0,0,0,,THE MONITOR WALL,
+Dialogue: 0,0:00:35.84,0:00:37.18,Default,,0,0,0,,API MEMORY SPIKES
+Dialogue: 0,0:00:37.18,0:00:38.60,Default,,0,0,0,,RED. SAM DUCKS
+Dialogue: 0,0:00:38.60,0:00:39.58,Default,,0,0,0,,UNDER DESKS AS
+Dialogue: 0,0:00:39.58,0:00:40.60,Default,,0,0,0,,RAVI DROPS SNACKS.
+Dialogue: 0,0:00:41.62,0:00:42.34,Default,,0,0,0,,LEO WHEEZES BENEATH
+Dialogue: 0,0:00:42.34,0:00:43.72,Default,,0,0,0,,STEEL. I CHECKED
+Dialogue: 0,0:00:43.72,0:00:45.26,Default,,0,0,0,,ONE BOOLEAN. I
+Dialogue: 0,0:00:45.26,0:00:46.02,Default,,0,0,0,,REWRITE HIS QUERY,
+Dialogue: 0,0:00:46.02,0:00:47.38,Default,,0,0,0,,SELECTING TWO COLUMNS
+Dialogue: 0,0:00:47.38,0:00:48.94,Default,,0,0,0,,CLEANLY. HIS CRUSHING
+Dialogue: 0,0:00:48.94,0:00:50.28,Default,,0,0,0,,CONTAINER SHRINKS BACK
+Dialogue: 0,0:00:50.28,0:00:51.58,Default,,0,0,0,,INTO PAPER. SELECT
+Dialogue: 0,0:00:51.58,0:00:52.50,Default,,0,0,0,,ONLY WHAT YOU
+Dialogue: 0,0:00:52.50,0:00:52.70,Default,,0,0,0,,NEED.
+Dialogue: 1,0:00:50.41,0:00:53.01,EndCard,,0,0,0,,Select only what you need.

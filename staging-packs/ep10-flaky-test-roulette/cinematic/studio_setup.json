@@ -1,0 +1,16 @@
+{
+  "episode": "ep10-flaky-test-roulette",
+  "script_file": "Ep10Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "SlotReel_Sam",
+    "SlotReel_Leo",
+    "SlotReel_Mia",
+    "SlotReel_Ravi",
+    "RerunConsole",
+    "DroppedLatte"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.743,
+  "luac_syntax_ok": true
+}

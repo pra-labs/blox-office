@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.56,Default,,0,0,0,,EVERYONE WEARS A
+Dialogue: 0,0:00:01.56,0:00:02.42,Default,,0,0,0,,YELLOW SKIP CLOCK
+Dialogue: 0,0:00:02.42,0:00:04.22,Default,,0,0,0,,OVERHEAD. DISABLE ONE
+Dialogue: 0,0:00:04.22,0:00:04.96,Default,,0,0,0,,TEST AND A
+Dialogue: 0,0:00:04.96,0:00:05.98,Default,,0,0,0,,TICKING SECOND APPEARS.
+Dialogue: 0,0:00:06.80,0:00:07.38,Default,,0,0,0,,MY CLOCK STAYS
+Dialogue: 0,0:00:07.38,0:00:08.66,Default,,0,0,0,,ZERO ACROSS EVERY
+Dialogue: 0,0:00:08.66,0:00:10.38,Default,,0,0,0,,SINGLE RELEASE. SAM
+Dialogue: 0,0:00:10.38,0:00:11.30,Default,,0,0,0,,ONLY SKIPS TESTS
+Dialogue: 0,0:00:11.30,0:00:12.70,Default,,0,0,0,,DURING HARDWARE OUTAGES.
+Dialogue: 0,0:00:13.30,0:00:14.10,Default,,0,0,0,,RELEASE DAY HITS
+Dialogue: 0,0:00:14.10,0:00:15.04,Default,,0,0,0,,AND LEO'S PAYMENT
+Dialogue: 0,0:00:15.04,0:00:16.06,Default,,0,0,0,,SUITE TURNS RED.
+Dialogue: 0,0:00:16.78,0:00:17.58,Default,,0,0,0,,TEN TESTS FAIL
+Dialogue: 0,0:00:17.58,0:00:18.30,Default,,0,0,0,,SO HE SKIPS
+Dialogue: 0,0:00:18.30,0:00:19.36,Default,,0,0,0,,THEM ALL. HIS
+Dialogue: 0,0:00:19.36,0:00:20.30,Default,,0,0,0,,YELLOW CLOCK TICKS
+Dialogue: 0,0:00:20.30,0:00:21.28,Default,,0,0,0,,LOUDER ABOVE HIS
+Dialogue: 0,0:00:21.28,0:00:23.00,Default,,0,0,0,,CUBICLE. RAVI ASKS
+Dialogue: 0,0:00:23.00,0:00:23.82,Default,,0,0,0,,FROM THE PANTRY,
+Dialogue: 0,0:00:23.94,0:00:24.70,Default,,0,0,0,,FIX THOSE FIRST.
+Dialogue: 0,0:00:25.40,0:00:26.10,Default,,0,0,0,,LEO WAVES HIM
+Dialogue: 0,0:00:26.10,0:00:27.04,Default,,0,0,0,,OFF AND DEPLOYS
+Dialogue: 0,0:00:27.04,0:00:28.68,Default,,0,0,0,,TO STAGING. INSTANTLY,
+Dialogue: 0,0:00:28.86,0:00:29.60,Default,,0,0,0,,HIS YELLOW CLOCK
+Dialogue: 0,0:00:29.60,0:00:30.52,Default,,0,0,0,,SWELLS TO BEACH
+Dialogue: 0,0:00:30.52,0:00:32.08,Default,,0,0,0,,BALL SIZE. RED
+Dialogue: 0,0:00:32.08,0:00:33.26,Default,,0,0,0,,SIRENS FLASH ACROSS
+Dialogue: 0,0:00:33.26,0:00:34.28,Default,,0,0,0,,THE ENTIRE MONITOR
+Dialogue: 0,0:00:34.28,0:00:35.96,Default,,0,0,0,,WALL. COUPON CODES
+Dialogue: 0,0:00:35.96,0:00:37.00,Default,,0,0,0,,START GIVING AWAY
+Dialogue: 0,0:00:37.00,0:00:38.12,Default,,0,0,0,,FREE LAPTOPS ONLINE.
+Dialogue: 0,0:00:38.92,0:00:39.50,Default,,0,0,0,,THE YELLOW BOMB
+Dialogue: 0,0:00:39.50,0:00:40.68,Default,,0,0,0,,DETONATES INTO GIANT
+Dialogue: 0,0:00:40.68,0:00:42.62,Default,,0,0,0,,WARNING ICONS. LEO
+Dialogue: 0,0:00:42.62,0:00:43.86,Default,,0,0,0,,MUTTERS, THOSE TESTS
+Dialogue: 0,0:00:43.86,0:00:45.10,Default,,0,0,0,,SEEMED OPTIONAL TO
+Dialogue: 0,0:00:45.10,0:00:46.10,Default,,0,0,0,,ME. I REVERT
+Dialogue: 0,0:00:46.10,0:00:46.92,Default,,0,0,0,,THE BUILD AND
+Dialogue: 0,0:00:46.92,0:00:48.04,Default,,0,0,0,,UNSKIP EVERY TEST.
+Dialogue: 0,0:00:48.70,0:00:49.64,Default,,0,0,0,,SKIP TESTS STILL
+Dialogue: 0,0:00:49.64,0:00:50.28,Default,,0,0,0,,FAIL LIVE.
+Dialogue: 1,0:00:48.04,0:00:50.64,EndCard,,0,0,0,,Skipped tests still fail live.

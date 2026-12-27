@@ -1,0 +1,19 @@
+{
+  "episode": "ep23-select-star-overload",
+  "script_file": "cinematic/Ep23Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "PayloadCrate",
+    "ConcreteContainerProp",
+    "NetworkWire_1..4",
+    "PantryFridgeProp",
+    "RaviSnackBoxProp",
+    "ApiMemoryWallProp",
+    "CrateInflateBurst",
+    "WireSnapBurst",
+    "ShrinkCleanBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 53.007,
+  "luac_syntax_ok": true
+}

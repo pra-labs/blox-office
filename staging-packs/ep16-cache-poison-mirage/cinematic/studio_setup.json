@@ -1,0 +1,14 @@
+{
+  "episode": "ep16-cache-poison-mirage",
+  "script_file": "cinematic/Ep16Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "TruthMirror",
+    "BrokenPricingWallProp",
+    "MirrorCrackShards",
+    "CDNPurgeBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.386,
+  "luac_syntax_ok": true
+}

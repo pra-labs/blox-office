@@ -1,0 +1,29 @@
+=== EP15-BRITTLE-XPATH-SELECTOR — SOCIAL PUBLISH PACK ===
+Source ID: B01-11
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: The Brittle XPath Chain | Roblox Office Stories #shorts
+Description:
+In this world, everyone's tests float as a glowing chain... until Leo refuses to add test IDs and Sam writes a twelve-level XPath for checkout.
+
+"Use stable test IDs always."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #testautomation #playwright #selenium #softwareengineer #coding #techhumor #programming #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, everyone's tests float as a glowing chain... until one wrapper div shatters a twelve-level XPath across ninety tests.
+
+Wait for the end card: "Use stable test IDs always."
+Tag a frontend dev who refuses to add `data-testid`.
+
+#roblox #robloxshorts #qa #sdet #testautomation #playwright #selenium #softwareengineer #coding #techhumor #programming #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, everyone's tests float as a glowing chain... and deep XPaths shatter like glass. "Use stable test IDs always." #roblox #robloxshorts #qa #sdet #testautomation #playwright #selenium #softwareengineer #coding #techhumor #programming #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+What's the longest XPath or CSS selector you've seen in a real test repo?

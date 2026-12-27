@@ -1,0 +1,22 @@
+{
+  "episode_folder": "ep15-brittle-xpath-selector",
+  "id": "B01-11",
+  "title": "The Brittle XPath Chain",
+  "category": "sdet_qa_bugs",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "duration_sec": 52.303,
+  "word_count": 128,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "cue_count": 6,
+  "studio_notes": [],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ]
+}

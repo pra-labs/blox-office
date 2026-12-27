@@ -1,0 +1,24 @@
+{
+  "episode": "ep12-mocking-everything",
+  "script_file": "cinematic/Ep12Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "PantryFridge",
+    "PantryFridgeHandle",
+    "PurpleFogAnchor",
+    "PantryFogCloud",
+    "RealContainerPod1",
+    "RealContainerPod2",
+    "RealityOrb_Sam",
+    "RealityOrbCore_Sam",
+    "RealityOrb_Leo",
+    "RealityOrbCore_Leo",
+    "RealityOrb_Mia",
+    "RealityOrbCore_Mia",
+    "RealityOrb_Ravi",
+    "RealityOrbCore_Ravi"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.962,
+  "luac_syntax_ok": true
+}

@@ -1,0 +1,618 @@
+{
+  "id": "B02-17",
+  "voice": "am_michael",
+  "duration_sec": 47.546,
+  "sample_rate": 24000,
+  "word_count_whisper": 121,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.22
+    },
+    {
+      "word": "world,",
+      "start": 0.22,
+      "end": 0.54
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.92
+    },
+    {
+      "word": "spawns",
+      "start": 0.92,
+      "end": 1.32
+    },
+    {
+      "word": "a",
+      "start": 1.32,
+      "end": 1.68
+    },
+    {
+      "word": "golden",
+      "start": 1.68,
+      "end": 2.02
+    },
+    {
+      "word": "lunch",
+      "start": 2.02,
+      "end": 2.32
+    },
+    {
+      "word": "plate",
+      "start": 2.32,
+      "end": 2.6
+    },
+    {
+      "word": "at",
+      "start": 2.6,
+      "end": 2.8
+    },
+    {
+      "word": "noon.",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "word": "It",
+      "start": 3.78,
+      "end": 3.82
+    },
+    {
+      "word": "glows",
+      "start": 3.82,
+      "end": 4.18
+    },
+    {
+      "word": "warmly",
+      "start": 4.18,
+      "end": 4.74
+    },
+    {
+      "word": "overhead",
+      "start": 4.74,
+      "end": 5.06
+    },
+    {
+      "word": "for",
+      "start": 5.06,
+      "end": 5.42
+    },
+    {
+      "word": "one",
+      "start": 5.42,
+      "end": 5.62
+    },
+    {
+      "word": "sacred",
+      "start": 5.62,
+      "end": 6.02
+    },
+    {
+      "word": "hour.",
+      "start": 6.02,
+      "end": 6.6
+    },
+    {
+      "word": "Ravi",
+      "start": 7.22,
+      "end": 7.38
+    },
+    {
+      "word": "defends",
+      "start": 7.38,
+      "end": 7.74
+    },
+    {
+      "word": "his",
+      "start": 7.74,
+      "end": 7.98
+    },
+    {
+      "word": "beside",
+      "start": 7.98,
+      "end": 8.2
+    },
+    {
+      "word": "the",
+      "start": 8.2,
+      "end": 8.5
+    },
+    {
+      "word": "pantry",
+      "start": 8.5,
+      "end": 8.86
+    },
+    {
+      "word": "microwave.",
+      "start": 8.86,
+      "end": 9.28
+    },
+    {
+      "word": "Mia",
+      "start": 10.1,
+      "end": 10.2
+    },
+    {
+      "word": "guards",
+      "start": 10.2,
+      "end": 10.52
+    },
+    {
+      "word": "hers",
+      "start": 10.52,
+      "end": 10.8
+    },
+    {
+      "word": "inside",
+      "start": 10.8,
+      "end": 11.12
+    },
+    {
+      "word": "her",
+      "start": 11.12,
+      "end": 11.46
+    },
+    {
+      "word": "quiet",
+      "start": 11.46,
+      "end": 11.82
+    },
+    {
+      "word": "cubicle.",
+      "start": 11.82,
+      "end": 12.38
+    },
+    {
+      "word": "I",
+      "start": 12.88,
+      "end": 12.96
+    },
+    {
+      "word": "always",
+      "start": 12.96,
+      "end": 13.2
+    },
+    {
+      "word": "block",
+      "start": 13.2,
+      "end": 13.58
+    },
+    {
+      "word": "noon",
+      "start": 13.58,
+      "end": 13.94
+    },
+    {
+      "word": "on",
+      "start": 13.94,
+      "end": 14.28
+    },
+    {
+      "word": "the",
+      "start": 14.28,
+      "end": 14.38
+    },
+    {
+      "word": "monitor",
+      "start": 14.38,
+      "end": 14.64
+    },
+    {
+      "word": "wall.",
+      "start": 14.64,
+      "end": 15.04
+    },
+    {
+      "word": "Until",
+      "start": 15.7,
+      "end": 15.86
+    },
+    {
+      "word": "Wednesday,",
+      "start": 15.86,
+      "end": 16.28
+    },
+    {
+      "word": "when",
+      "start": 16.56,
+      "end": 16.62
+    },
+    {
+      "word": "Leo",
+      "start": 16.62,
+      "end": 16.82
+    },
+    {
+      "word": "booked",
+      "start": 16.82,
+      "end": 17.12
+    },
+    {
+      "word": "12",
+      "start": 17.12,
+      "end": 17.48
+    },
+    {
+      "word": "to",
+      "start": 17.48,
+      "end": 17.7
+    },
+    {
+      "word": "one,",
+      "start": 17.7,
+      "end": 17.98
+    },
+    {
+      "word": "he",
+      "start": 18.5,
+      "end": 18.58
+    },
+    {
+      "word": "titled",
+      "start": 18.58,
+      "end": 18.86
+    },
+    {
+      "word": "it,",
+      "start": 18.86,
+      "end": 19.12
+    },
+    {
+      "word": "Optional",
+      "start": 19.46,
+      "end": 19.8
+    },
+    {
+      "word": "Working",
+      "start": 19.8,
+      "end": 20.16
+    },
+    {
+      "word": "Lunch",
+      "start": 20.16,
+      "end": 20.5
+    },
+    {
+      "word": "Sync.",
+      "start": 20.5,
+      "end": 20.8
+    },
+    {
+      "word": "Instantly,",
+      "start": 21.48,
+      "end": 21.96
+    },
+    {
+      "word": "every",
+      "start": 22.2,
+      "end": 22.48
+    },
+    {
+      "word": "golden",
+      "start": 22.48,
+      "end": 22.86
+    },
+    {
+      "word": "plate",
+      "start": 22.86,
+      "end": 23.24
+    },
+    {
+      "word": "crumbled",
+      "start": 23.24,
+      "end": 23.78
+    },
+    {
+      "word": "into",
+      "start": 23.78,
+      "end": 24.02
+    },
+    {
+      "word": "gray",
+      "start": 24.02,
+      "end": 24.32
+    },
+    {
+      "word": "dust.",
+      "start": 24.32,
+      "end": 24.62
+    },
+    {
+      "word": "Dust",
+      "start": 25.48,
+      "end": 25.48
+    },
+    {
+      "word": "rained",
+      "start": 25.48,
+      "end": 25.8
+    },
+    {
+      "word": "straight",
+      "start": 25.8,
+      "end": 26.18
+    },
+    {
+      "word": "onto",
+      "start": 26.18,
+      "end": 26.44
+    },
+    {
+      "word": "Sam's",
+      "start": 26.44,
+      "end": 26.94
+    },
+    {
+      "word": "fresh",
+      "start": 26.94,
+      "end": 27.12
+    },
+    {
+      "word": "sandwich.",
+      "start": 27.12,
+      "end": 27.48
+    },
+    {
+      "word": "Ravi's",
+      "start": 28.2,
+      "end": 28.7
+    },
+    {
+      "word": "fork",
+      "start": 28.7,
+      "end": 28.92
+    },
+    {
+      "word": "melted",
+      "start": 28.92,
+      "end": 29.24
+    },
+    {
+      "word": "overhead",
+      "start": 29.24,
+      "end": 29.82
+    },
+    {
+      "word": "like",
+      "start": 29.82,
+      "end": 30.16
+    },
+    {
+      "word": "soft",
+      "start": 30.16,
+      "end": 30.48
+    },
+    {
+      "word": "wax.",
+      "start": 30.48,
+      "end": 30.8
+    },
+    {
+      "word": "Hungry",
+      "start": 31.48,
+      "end": 31.78
+    },
+    {
+      "word": "stomachs",
+      "start": 31.78,
+      "end": 32.36
+    },
+    {
+      "word": "growled",
+      "start": 32.36,
+      "end": 32.88
+    },
+    {
+      "word": "louder",
+      "start": 32.88,
+      "end": 33.1
+    },
+    {
+      "word": "than",
+      "start": 33.1,
+      "end": 33.44
+    },
+    {
+      "word": "office",
+      "start": 33.44,
+      "end": 33.7
+    },
+    {
+      "word": "fans.",
+      "start": 33.7,
+      "end": 34.08
+    },
+    {
+      "word": "Leo",
+      "start": 34.9,
+      "end": 35.06
+    },
+    {
+      "word": "walked",
+      "start": 35.06,
+      "end": 35.46
+    },
+    {
+      "word": "in",
+      "start": 35.46,
+      "end": 35.68
+    },
+    {
+      "word": "chewing",
+      "start": 35.68,
+      "end": 35.9
+    },
+    {
+      "word": "a",
+      "start": 35.9,
+      "end": 36.14
+    },
+    {
+      "word": "burrito",
+      "start": 36.14,
+      "end": 36.6
+    },
+    {
+      "word": "without",
+      "start": 36.6,
+      "end": 36.9
+    },
+    {
+      "word": "guilt.",
+      "start": 36.9,
+      "end": 37.3
+    },
+    {
+      "word": "He",
+      "start": 37.88,
+      "end": 37.94
+    },
+    {
+      "word": "asked",
+      "start": 37.94,
+      "end": 38.2
+    },
+    {
+      "word": "who",
+      "start": 38.2,
+      "end": 38.54
+    },
+    {
+      "word": "wants",
+      "start": 38.54,
+      "end": 38.74
+    },
+    {
+      "word": "to",
+      "start": 38.74,
+      "end": 38.92
+    },
+    {
+      "word": "share",
+      "start": 38.92,
+      "end": 39.14
+    },
+    {
+      "word": "screen",
+      "start": 39.14,
+      "end": 39.56
+    },
+    {
+      "word": "first.",
+      "start": 39.56,
+      "end": 39.92
+    },
+    {
+      "word": "Mia",
+      "start": 40.64,
+      "end": 40.72
+    },
+    {
+      "word": "stared",
+      "start": 40.72,
+      "end": 41.02
+    },
+    {
+      "word": "at",
+      "start": 41.02,
+      "end": 41.32
+    },
+    {
+      "word": "his",
+      "start": 41.32,
+      "end": 41.42
+    },
+    {
+      "word": "burrito",
+      "start": 41.42,
+      "end": 41.88
+    },
+    {
+      "word": "then",
+      "start": 41.88,
+      "end": 42.16
+    },
+    {
+      "word": "the",
+      "start": 42.16,
+      "end": 42.32
+    },
+    {
+      "word": "wall.",
+      "start": 42.32,
+      "end": 42.6
+    },
+    {
+      "word": "Three",
+      "start": 43.3,
+      "end": 43.48
+    },
+    {
+      "word": "gray",
+      "start": 43.48,
+      "end": 43.74
+    },
+    {
+      "word": "plates",
+      "start": 43.74,
+      "end": 44.12
+    },
+    {
+      "word": "shoved",
+      "start": 44.12,
+      "end": 44.44
+    },
+    {
+      "word": "Leo",
+      "start": 44.44,
+      "end": 44.84
+    },
+    {
+      "word": "straight",
+      "start": 44.84,
+      "end": 45.18
+    },
+    {
+      "word": "out.",
+      "start": 45.18,
+      "end": 45.52
+    },
+    {
+      "word": "Never",
+      "start": 46.08,
+      "end": 46.24
+    },
+    {
+      "word": "book",
+      "start": 46.24,
+      "end": 46.44
+    },
+    {
+      "word": "over",
+      "start": 46.44,
+      "end": 46.7
+    },
+    {
+      "word": "lunch",
+      "start": 46.7,
+      "end": 46.9
+    },
+    {
+      "word": "hour.",
+      "start": 46.9,
+      "end": 47.26
+    }
+  ]
+}

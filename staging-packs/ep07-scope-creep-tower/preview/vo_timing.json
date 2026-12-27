@@ -1,0 +1,638 @@
+{
+  "id": "B06-01",
+  "voice": "am_michael",
+  "duration_sec": 47.482,
+  "sample_rate": 24000,
+  "word_count_whisper": 125,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -1.9
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.22
+    },
+    {
+      "word": "world,",
+      "start": 0.22,
+      "end": 0.52
+    },
+    {
+      "word": "everyone",
+      "start": 0.74,
+      "end": 1.12
+    },
+    {
+      "word": "carries",
+      "start": 1.12,
+      "end": 1.54
+    },
+    {
+      "word": "sprint",
+      "start": 1.54,
+      "end": 1.88
+    },
+    {
+      "word": "tickets",
+      "start": 1.88,
+      "end": 2.22
+    },
+    {
+      "word": "stacked",
+      "start": 2.22,
+      "end": 2.56
+    },
+    {
+      "word": "above",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "word": "their",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "word": "head.",
+      "start": 3.12,
+      "end": 3.4
+    },
+    {
+      "word": "Each",
+      "start": 4.06,
+      "end": 4.1
+    },
+    {
+      "word": "gray",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "word": "block",
+      "start": 4.38,
+      "end": 4.7
+    },
+    {
+      "word": "is",
+      "start": 4.7,
+      "end": 5.02
+    },
+    {
+      "word": "one",
+      "start": 5.02,
+      "end": 5.22
+    },
+    {
+      "word": "feature",
+      "start": 5.22,
+      "end": 5.58
+    },
+    {
+      "word": "promised",
+      "start": 5.58,
+      "end": 5.98
+    },
+    {
+      "word": "for",
+      "start": 5.98,
+      "end": 6.3
+    },
+    {
+      "word": "release.",
+      "start": 6.3,
+      "end": 6.58
+    },
+    {
+      "word": "Mia",
+      "start": 7.38,
+      "end": 7.42
+    },
+    {
+      "word": "keeps",
+      "start": 7.42,
+      "end": 7.66
+    },
+    {
+      "word": "her",
+      "start": 7.66,
+      "end": 7.88
+    },
+    {
+      "word": "tidy",
+      "start": 7.88,
+      "end": 8.24
+    },
+    {
+      "word": "at",
+      "start": 8.24,
+      "end": 8.5
+    },
+    {
+      "word": "two",
+      "start": 8.5,
+      "end": 8.68
+    },
+    {
+      "word": "blocks",
+      "start": 8.68,
+      "end": 8.92
+    },
+    {
+      "word": "high.",
+      "start": 8.92,
+      "end": 9.28
+    },
+    {
+      "word": "Sam",
+      "start": 10.18,
+      "end": 10.18
+    },
+    {
+      "word": "balances",
+      "start": 10.18,
+      "end": 10.62
+    },
+    {
+      "word": "four",
+      "start": 10.62,
+      "end": 11.1
+    },
+    {
+      "word": "blocks",
+      "start": 11.1,
+      "end": 11.46
+    },
+    {
+      "word": "beside",
+      "start": 11.46,
+      "end": 11.94
+    },
+    {
+      "word": "the",
+      "start": 11.94,
+      "end": 12.14
+    },
+    {
+      "word": "monitor",
+      "start": 12.14,
+      "end": 12.36
+    },
+    {
+      "word": "wall.",
+      "start": 12.36,
+      "end": 12.76
+    },
+    {
+      "word": "Ravi",
+      "start": 13.4,
+      "end": 13.66
+    },
+    {
+      "word": "hides",
+      "start": 13.66,
+      "end": 14.04
+    },
+    {
+      "word": "in",
+      "start": 14.04,
+      "end": 14.32
+    },
+    {
+      "word": "the",
+      "start": 14.32,
+      "end": 14.4
+    },
+    {
+      "word": "pantry",
+      "start": 14.4,
+      "end": 14.88
+    },
+    {
+      "word": "under",
+      "start": 14.88,
+      "end": 15.08
+    },
+    {
+      "word": "nine",
+      "start": 15.08,
+      "end": 15.52
+    },
+    {
+      "word": "wobbling",
+      "start": 15.52,
+      "end": 16.1
+    },
+    {
+      "word": "bricks.",
+      "start": 16.1,
+      "end": 16.32
+    },
+    {
+      "word": "Then",
+      "start": 17.14,
+      "end": 17.16
+    },
+    {
+      "word": "Leo",
+      "start": 17.16,
+      "end": 17.4
+    },
+    {
+      "word": "strolled",
+      "start": 17.4,
+      "end": 18.0
+    },
+    {
+      "word": "over",
+      "start": 18.0,
+      "end": 18.28
+    },
+    {
+      "word": "holding",
+      "start": 18.28,
+      "end": 18.58
+    },
+    {
+      "word": "his",
+      "start": 18.58,
+      "end": 18.86
+    },
+    {
+      "word": "coffee",
+      "start": 18.86,
+      "end": 19.08
+    },
+    {
+      "word": "mug.",
+      "start": 19.08,
+      "end": 19.48
+    },
+    {
+      "word": "He",
+      "start": 20.08,
+      "end": 20.16
+    },
+    {
+      "word": "tapped",
+      "start": 20.16,
+      "end": 20.34
+    },
+    {
+      "word": "Sam's",
+      "start": 20.34,
+      "end": 20.94
+    },
+    {
+      "word": "screen",
+      "start": 20.94,
+      "end": 21.22
+    },
+    {
+      "word": "and",
+      "start": 21.22,
+      "end": 21.52
+    },
+    {
+      "word": "flashed",
+      "start": 21.52,
+      "end": 21.78
+    },
+    {
+      "word": "a",
+      "start": 21.78,
+      "end": 22.08
+    },
+    {
+      "word": "grin.",
+      "start": 22.08,
+      "end": 22.3
+    },
+    {
+      "word": "Just",
+      "start": 22.9,
+      "end": 23.06
+    },
+    {
+      "word": "one",
+      "start": 23.06,
+      "end": 23.28
+    },
+    {
+      "word": "tiny",
+      "start": 23.28,
+      "end": 23.62
+    },
+    {
+      "word": "tweak",
+      "start": 23.62,
+      "end": 23.98
+    },
+    {
+      "word": "before",
+      "start": 23.98,
+      "end": 24.34
+    },
+    {
+      "word": "lunch,",
+      "start": 24.34,
+      "end": 24.7
+    },
+    {
+      "word": "he",
+      "start": 24.94,
+      "end": 25.0
+    },
+    {
+      "word": "whispered.",
+      "start": 25.0,
+      "end": 25.14
+    },
+    {
+      "word": "Clang,",
+      "start": 25.86,
+      "end": 26.06
+    },
+    {
+      "word": "an",
+      "start": 26.36,
+      "end": 26.44
+    },
+    {
+      "word": "orange",
+      "start": 26.44,
+      "end": 26.74
+    },
+    {
+      "word": "block",
+      "start": 26.74,
+      "end": 27.06
+    },
+    {
+      "word": "slammed",
+      "start": 27.06,
+      "end": 27.38
+    },
+    {
+      "word": "onto",
+      "start": 27.38,
+      "end": 27.78
+    },
+    {
+      "word": "Sam's",
+      "start": 27.78,
+      "end": 28.32
+    },
+    {
+      "word": "stack.",
+      "start": 28.32,
+      "end": 28.58
+    },
+    {
+      "word": "Add",
+      "start": 28.58,
+      "end": 29.28
+    },
+    {
+      "word": "dark",
+      "start": 29.28,
+      "end": 29.52
+    },
+    {
+      "word": "mode",
+      "start": 29.52,
+      "end": 29.78
+    },
+    {
+      "word": "too",
+      "start": 29.78,
+      "end": 30.18
+    },
+    {
+      "word": "dropped",
+      "start": 30.18,
+      "end": 30.5
+    },
+    {
+      "word": "another",
+      "start": 30.5,
+      "end": 30.84
+    },
+    {
+      "word": "heavy",
+      "start": 30.84,
+      "end": 31.12
+    },
+    {
+      "word": "brick.",
+      "start": 31.12,
+      "end": 31.52
+    },
+    {
+      "word": "And",
+      "start": 32.14,
+      "end": 32.18
+    },
+    {
+      "word": "PDF",
+      "start": 32.18,
+      "end": 32.5
+    },
+    {
+      "word": "exports",
+      "start": 32.5,
+      "end": 33.08
+    },
+    {
+      "word": "stacked",
+      "start": 33.08,
+      "end": 33.56
+    },
+    {
+      "word": "three",
+      "start": 33.56,
+      "end": 33.92
+    },
+    {
+      "word": "more",
+      "start": 33.92,
+      "end": 34.12
+    },
+    {
+      "word": "on",
+      "start": 34.12,
+      "end": 34.36
+    },
+    {
+      "word": "top.",
+      "start": 34.36,
+      "end": 34.64
+    },
+    {
+      "word": "Sam's",
+      "start": 35.14,
+      "end": 35.52
+    },
+    {
+      "word": "tower",
+      "start": 35.52,
+      "end": 35.8
+    },
+    {
+      "word": "punched",
+      "start": 35.8,
+      "end": 36.08
+    },
+    {
+      "word": "straight",
+      "start": 36.08,
+      "end": 36.5
+    },
+    {
+      "word": "through",
+      "start": 36.5,
+      "end": 36.76
+    },
+    {
+      "word": "the",
+      "start": 36.76,
+      "end": 36.88
+    },
+    {
+      "word": "office",
+      "start": 36.88,
+      "end": 37.12
+    },
+    {
+      "word": "ceiling.",
+      "start": 37.12,
+      "end": 37.44
+    },
+    {
+      "word": "His",
+      "start": 38.02,
+      "end": 38.08
+    },
+    {
+      "word": "chair",
+      "start": 38.08,
+      "end": 38.32
+    },
+    {
+      "word": "snapped",
+      "start": 38.32,
+      "end": 38.62
+    },
+    {
+      "word": "under",
+      "start": 38.62,
+      "end": 38.96
+    },
+    {
+      "word": "20",
+      "start": 38.96,
+      "end": 39.26
+    },
+    {
+      "word": "glowing",
+      "start": 39.26,
+      "end": 39.54
+    },
+    {
+      "word": "blocks.",
+      "start": 39.54,
+      "end": 40.04
+    },
+    {
+      "word": "Leo",
+      "start": 40.78,
+      "end": 40.92
+    },
+    {
+      "word": "leaned",
+      "start": 40.92,
+      "end": 41.22
+    },
+    {
+      "word": "in.",
+      "start": 41.22,
+      "end": 41.54
+    },
+    {
+      "word": "Ready",
+      "start": 42.14,
+      "end": 42.22
+    },
+    {
+      "word": "by",
+      "start": 42.22,
+      "end": 42.48
+    },
+    {
+      "word": "three,",
+      "start": 42.48,
+      "end": 42.82
+    },
+    {
+      "word": "Sam",
+      "start": 43.36,
+      "end": 43.56
+    },
+    {
+      "word": "blinked",
+      "start": 43.56,
+      "end": 43.76
+    },
+    {
+      "word": "once",
+      "start": 43.76,
+      "end": 44.1
+    },
+    {
+      "word": "beneath",
+      "start": 44.1,
+      "end": 44.48
+    },
+    {
+      "word": "the",
+      "start": 44.48,
+      "end": 44.66
+    },
+    {
+      "word": "rubble.",
+      "start": 44.66,
+      "end": 44.86
+    },
+    {
+      "word": "Small",
+      "start": 45.68,
+      "end": 45.68
+    },
+    {
+      "word": "tweaks",
+      "start": 45.68,
+      "end": 45.94
+    },
+    {
+      "word": "build",
+      "start": 45.94,
+      "end": 46.32
+    },
+    {
+      "word": "tall",
+      "start": 46.32,
+      "end": 46.6
+    },
+    {
+      "word": "graves.",
+      "start": 46.6,
+      "end": 46.98
+    }
+  ]
+}

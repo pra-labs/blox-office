@@ -1,0 +1,16 @@
+{
+  "episode": "ep28-the-missing-index",
+  "script_file": "cinematic/Ep28Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "QueryLens",
+    "RedSearchlightBeam",
+    "CreateIndexTapeProp",
+    "CpuPeggedWallProp",
+    "SearchlightBurst",
+    "BTreeFixBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.365,
+  "luac_syntax_ok": true
+}

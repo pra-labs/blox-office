@@ -1,0 +1,6 @@
+{
+  "id": "B01-20",
+  "warnings": [
+    "PROP_CHECK: Script mentions 'confetti' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ]
+}

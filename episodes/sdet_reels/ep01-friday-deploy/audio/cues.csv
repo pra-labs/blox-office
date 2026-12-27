@@ -1,0 +1,7 @@
+cue_file,start_seconds,gain_db
+sfx/tick_01.wav,26.96,-4
+sfx/tick_02.wav,28.62,-4
+sfx/tick_03.wav,28.97,-4
+sfx/whoosh_flip.wav,32.66,-6
+sfx/alarm.wav,34.06,0
+sfx/ding_p0.wav,43.38,0

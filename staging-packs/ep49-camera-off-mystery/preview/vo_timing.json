@@ -1,0 +1,643 @@
+{
+  "id": "B03-09",
+  "voice": "am_michael",
+  "duration_sec": 50.085,
+  "sample_rate": 24000,
+  "word_count_whisper": 126,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.18
+    },
+    {
+      "word": "world,",
+      "start": 0.18,
+      "end": 0.48
+    },
+    {
+      "word": "everyone",
+      "start": 0.5,
+      "end": 0.9
+    },
+    {
+      "word": "wears",
+      "start": 0.9,
+      "end": 1.3
+    },
+    {
+      "word": "a",
+      "start": 1.3,
+      "end": 1.48
+    },
+    {
+      "word": "resolution",
+      "start": 1.48,
+      "end": 1.92
+    },
+    {
+      "word": "badge",
+      "start": 1.92,
+      "end": 2.36
+    },
+    {
+      "word": "overhead.",
+      "start": 2.36,
+      "end": 2.78
+    },
+    {
+      "word": "Keep",
+      "start": 3.54,
+      "end": 3.56
+    },
+    {
+      "word": "your",
+      "start": 3.56,
+      "end": 3.7
+    },
+    {
+      "word": "webcam",
+      "start": 3.7,
+      "end": 3.96
+    },
+    {
+      "word": "on",
+      "start": 3.96,
+      "end": 4.32
+    },
+    {
+      "word": "and",
+      "start": 4.32,
+      "end": 4.52
+    },
+    {
+      "word": "you",
+      "start": 4.52,
+      "end": 4.62
+    },
+    {
+      "word": "stay",
+      "start": 4.62,
+      "end": 4.84
+    },
+    {
+      "word": "crisp",
+      "start": 4.84,
+      "end": 5.12
+    },
+    {
+      "word": "for",
+      "start": 5.12,
+      "end": 5.42
+    },
+    {
+      "word": "K.",
+      "start": 5.42,
+      "end": 5.7
+    },
+    {
+      "word": "Mia",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "word": "stays",
+      "start": 6.56,
+      "end": 6.82
+    },
+    {
+      "word": "razor",
+      "start": 6.82,
+      "end": 7.12
+    },
+    {
+      "word": "sharp",
+      "start": 7.12,
+      "end": 7.66
+    },
+    {
+      "word": "beside",
+      "start": 7.66,
+      "end": 7.98
+    },
+    {
+      "word": "the",
+      "start": 7.98,
+      "end": 8.24
+    },
+    {
+      "word": "monitor",
+      "start": 8.24,
+      "end": 8.48
+    },
+    {
+      "word": "wall.",
+      "start": 8.48,
+      "end": 8.88
+    },
+    {
+      "word": "Ravi",
+      "start": 9.46,
+      "end": 9.62
+    },
+    {
+      "word": "sits",
+      "start": 9.62,
+      "end": 9.94
+    },
+    {
+      "word": "straight",
+      "start": 9.94,
+      "end": 10.26
+    },
+    {
+      "word": "inside",
+      "start": 10.26,
+      "end": 10.62
+    },
+    {
+      "word": "his",
+      "start": 10.62,
+      "end": 10.98
+    },
+    {
+      "word": "cubicle",
+      "start": 10.98,
+      "end": 11.34
+    },
+    {
+      "word": "all",
+      "start": 11.34,
+      "end": 11.64
+    },
+    {
+      "word": "morning.",
+      "start": 11.64,
+      "end": 12.02
+    },
+    {
+      "word": "Sam",
+      "start": 12.58,
+      "end": 12.74
+    },
+    {
+      "word": "only",
+      "start": 12.74,
+      "end": 13.08
+    },
+    {
+      "word": "drops",
+      "start": 13.08,
+      "end": 13.36
+    },
+    {
+      "word": "to",
+      "start": 13.36,
+      "end": 13.62
+    },
+    {
+      "word": "720p",
+      "start": 13.62,
+      "end": 14.68
+    },
+    {
+      "word": "near",
+      "start": 14.68,
+      "end": 14.94
+    },
+    {
+      "word": "pantry",
+      "start": 14.94,
+      "end": 15.38
+    },
+    {
+      "word": "snacks.",
+      "start": 15.38,
+      "end": 15.62
+    },
+    {
+      "word": "Then",
+      "start": 16.5,
+      "end": 16.52
+    },
+    {
+      "word": "Leo",
+      "start": 16.52,
+      "end": 16.72
+    },
+    {
+      "word": "swore",
+      "start": 16.72,
+      "end": 17.14
+    },
+    {
+      "word": "off",
+      "start": 17.14,
+      "end": 17.52
+    },
+    {
+      "word": "webcams",
+      "start": 17.52,
+      "end": 17.96
+    },
+    {
+      "word": "forever.",
+      "start": 17.96,
+      "end": 18.28
+    },
+    {
+      "word": "Week",
+      "start": 19.06,
+      "end": 19.06
+    },
+    {
+      "word": "one,",
+      "start": 19.06,
+      "end": 19.42
+    },
+    {
+      "word": "his",
+      "start": 19.68,
+      "end": 19.86
+    },
+    {
+      "word": "badge",
+      "start": 19.86,
+      "end": 20.2
+    },
+    {
+      "word": "dipped",
+      "start": 20.2,
+      "end": 20.48
+    },
+    {
+      "word": "to",
+      "start": 20.48,
+      "end": 20.76
+    },
+    {
+      "word": "blurry",
+      "start": 20.76,
+      "end": 20.96
+    },
+    {
+      "word": "480p.",
+      "start": 20.96,
+      "end": 22.1
+    },
+    {
+      "word": "Week",
+      "start": 22.72,
+      "end": 23.02
+    },
+    {
+      "word": "two,",
+      "start": 23.02,
+      "end": 23.38
+    },
+    {
+      "word": "his",
+      "start": 23.38,
+      "end": 23.84
+    },
+    {
+      "word": "face",
+      "start": 23.84,
+      "end": 24.1
+    },
+    {
+      "word": "turned",
+      "start": 24.1,
+      "end": 24.48
+    },
+    {
+      "word": "blocky",
+      "start": 24.48,
+      "end": 25.08
+    },
+    {
+      "word": "around",
+      "start": 25.08,
+      "end": 25.26
+    },
+    {
+      "word": "the",
+      "start": 25.26,
+      "end": 25.46
+    },
+    {
+      "word": "edges.",
+      "start": 25.46,
+      "end": 25.66
+    },
+    {
+      "word": "By",
+      "start": 26.1,
+      "end": 26.4
+    },
+    {
+      "word": "Friday's",
+      "start": 26.4,
+      "end": 26.96
+    },
+    {
+      "word": "all",
+      "start": 26.96,
+      "end": 27.08
+    },
+    {
+      "word": "hands,",
+      "start": 27.08,
+      "end": 27.42
+    },
+    {
+      "word": "Leo",
+      "start": 27.74,
+      "end": 27.86
+    },
+    {
+      "word": "flashed",
+      "start": 27.86,
+      "end": 28.18
+    },
+    {
+      "word": "Crimson",
+      "start": 28.18,
+      "end": 28.64
+    },
+    {
+      "word": "144p.",
+      "start": 28.64,
+      "end": 30.14
+    },
+    {
+      "word": "His",
+      "start": 30.7,
+      "end": 30.98
+    },
+    {
+      "word": "hair",
+      "start": 30.98,
+      "end": 31.18
+    },
+    {
+      "word": "vanished",
+      "start": 31.18,
+      "end": 31.48
+    },
+    {
+      "word": "and",
+      "start": 31.48,
+      "end": 31.86
+    },
+    {
+      "word": "arms",
+      "start": 31.86,
+      "end": 32.1
+    },
+    {
+      "word": "became",
+      "start": 32.1,
+      "end": 32.56
+    },
+    {
+      "word": "stiff",
+      "start": 32.56,
+      "end": 32.88
+    },
+    {
+      "word": "rectangles,",
+      "start": 32.88,
+      "end": 33.54
+    },
+    {
+      "word": "saying",
+      "start": 34.02,
+      "end": 34.28
+    },
+    {
+      "word": "can",
+      "start": 34.28,
+      "end": 34.52
+    },
+    {
+      "word": "you",
+      "start": 34.52,
+      "end": 34.66
+    },
+    {
+      "word": "hear",
+      "start": 34.66,
+      "end": 34.84
+    },
+    {
+      "word": "me,",
+      "start": 34.84,
+      "end": 35.06
+    },
+    {
+      "word": "cost",
+      "start": 35.26,
+      "end": 35.42
+    },
+    {
+      "word": "another",
+      "start": 35.42,
+      "end": 35.8
+    },
+    {
+      "word": "polygon.",
+      "start": 35.8,
+      "end": 36.48
+    },
+    {
+      "word": "On",
+      "start": 37.08,
+      "end": 37.16
+    },
+    {
+      "word": "meeting",
+      "start": 37.16,
+      "end": 37.34
+    },
+    {
+      "word": "six,",
+      "start": 37.34,
+      "end": 37.74
+    },
+    {
+      "word": "Leo",
+      "start": 38.06,
+      "end": 38.24
+    },
+    {
+      "word": "collapsed",
+      "start": 38.24,
+      "end": 38.62
+    },
+    {
+      "word": "into",
+      "start": 38.62,
+      "end": 38.92
+    },
+    {
+      "word": "one",
+      "start": 38.92,
+      "end": 39.26
+    },
+    {
+      "word": "gray",
+      "start": 39.26,
+      "end": 39.54
+    },
+    {
+      "word": "cube.",
+      "start": 39.54,
+      "end": 39.86
+    },
+    {
+      "word": "The",
+      "start": 40.6,
+      "end": 40.68
+    },
+    {
+      "word": "cube",
+      "start": 40.68,
+      "end": 40.92
+    },
+    {
+      "word": "rolled",
+      "start": 40.92,
+      "end": 41.18
+    },
+    {
+      "word": "out",
+      "start": 41.18,
+      "end": 41.54
+    },
+    {
+      "word": "into",
+      "start": 41.54,
+      "end": 41.72
+    },
+    {
+      "word": "the",
+      "start": 41.72,
+      "end": 41.88
+    },
+    {
+      "word": "pantry.",
+      "start": 41.88,
+      "end": 42.32
+    },
+    {
+      "word": "Mia",
+      "start": 42.9,
+      "end": 42.92
+    },
+    {
+      "word": "tapped",
+      "start": 42.92,
+      "end": 43.16
+    },
+    {
+      "word": "at",
+      "start": 43.16,
+      "end": 43.4
+    },
+    {
+      "word": "asking",
+      "start": 43.4,
+      "end": 43.7
+    },
+    {
+      "word": "for",
+      "start": 43.7,
+      "end": 44.0
+    },
+    {
+      "word": "status",
+      "start": 44.0,
+      "end": 44.32
+    },
+    {
+      "word": "updates.",
+      "start": 44.32,
+      "end": 44.76
+    },
+    {
+      "word": "A",
+      "start": 45.52,
+      "end": 45.58
+    },
+    {
+      "word": "muffled",
+      "start": 45.58,
+      "end": 45.94
+    },
+    {
+      "word": "beep",
+      "start": 45.94,
+      "end": 46.24
+    },
+    {
+      "word": "answered,",
+      "start": 46.24,
+      "end": 46.66
+    },
+    {
+      "word": "still",
+      "start": 46.66,
+      "end": 47.14
+    },
+    {
+      "word": "on",
+      "start": 47.14,
+      "end": 47.34
+    },
+    {
+      "word": "mute.",
+      "start": 47.34,
+      "end": 47.62
+    },
+    {
+      "word": "Stay",
+      "start": 48.3,
+      "end": 48.32
+    },
+    {
+      "word": "off",
+      "start": 48.32,
+      "end": 48.58
+    },
+    {
+      "word": "camera,",
+      "start": 48.58,
+      "end": 48.9
+    },
+    {
+      "word": "become",
+      "start": 48.94,
+      "end": 49.34
+    },
+    {
+      "word": "a",
+      "start": 49.34,
+      "end": 49.46
+    },
+    {
+      "word": "cube.",
+      "start": 49.46,
+      "end": 49.66
+    }
+  ]
+}

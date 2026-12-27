@@ -1,0 +1,653 @@
+{
+  "id": "B01-05",
+  "voice": "am_michael",
+  "duration_sec": 50.639,
+  "sample_rate": 24000,
+  "word_count_whisper": 128,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.52
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "wears",
+      "start": 0.96,
+      "end": 1.38
+    },
+    {
+      "word": "a",
+      "start": 1.38,
+      "end": 1.56
+    },
+    {
+      "word": "yellow",
+      "start": 1.56,
+      "end": 1.82
+    },
+    {
+      "word": "skip",
+      "start": 1.82,
+      "end": 2.16
+    },
+    {
+      "word": "clock",
+      "start": 2.16,
+      "end": 2.42
+    },
+    {
+      "word": "overhead.",
+      "start": 2.42,
+      "end": 2.84
+    },
+    {
+      "word": "Disable",
+      "start": 3.58,
+      "end": 3.78
+    },
+    {
+      "word": "one",
+      "start": 3.78,
+      "end": 4.22
+    },
+    {
+      "word": "test",
+      "start": 4.22,
+      "end": 4.56
+    },
+    {
+      "word": "and",
+      "start": 4.56,
+      "end": 4.88
+    },
+    {
+      "word": "a",
+      "start": 4.88,
+      "end": 4.96
+    },
+    {
+      "word": "ticking",
+      "start": 4.96,
+      "end": 5.18
+    },
+    {
+      "word": "second",
+      "start": 5.18,
+      "end": 5.56
+    },
+    {
+      "word": "appears.",
+      "start": 5.56,
+      "end": 5.98
+    },
+    {
+      "word": "My",
+      "start": 6.8,
+      "end": 6.84
+    },
+    {
+      "word": "clock",
+      "start": 6.84,
+      "end": 7.06
+    },
+    {
+      "word": "stays",
+      "start": 7.06,
+      "end": 7.38
+    },
+    {
+      "word": "zero",
+      "start": 7.38,
+      "end": 7.9
+    },
+    {
+      "word": "across",
+      "start": 7.9,
+      "end": 8.28
+    },
+    {
+      "word": "every",
+      "start": 8.28,
+      "end": 8.66
+    },
+    {
+      "word": "single",
+      "start": 8.66,
+      "end": 9.14
+    },
+    {
+      "word": "release.",
+      "start": 9.14,
+      "end": 9.42
+    },
+    {
+      "word": "Sam",
+      "start": 10.24,
+      "end": 10.38
+    },
+    {
+      "word": "only",
+      "start": 10.38,
+      "end": 10.64
+    },
+    {
+      "word": "skips",
+      "start": 10.64,
+      "end": 11.06
+    },
+    {
+      "word": "tests",
+      "start": 11.06,
+      "end": 11.3
+    },
+    {
+      "word": "during",
+      "start": 11.3,
+      "end": 11.72
+    },
+    {
+      "word": "hardware",
+      "start": 11.72,
+      "end": 12.02
+    },
+    {
+      "word": "outages.",
+      "start": 12.02,
+      "end": 12.7
+    },
+    {
+      "word": "Release",
+      "start": 13.3,
+      "end": 13.52
+    },
+    {
+      "word": "day",
+      "start": 13.52,
+      "end": 13.82
+    },
+    {
+      "word": "hits",
+      "start": 13.82,
+      "end": 14.1
+    },
+    {
+      "word": "and",
+      "start": 14.1,
+      "end": 14.4
+    },
+    {
+      "word": "Leo's",
+      "start": 14.4,
+      "end": 14.76
+    },
+    {
+      "word": "payment",
+      "start": 14.76,
+      "end": 15.04
+    },
+    {
+      "word": "suite",
+      "start": 15.04,
+      "end": 15.32
+    },
+    {
+      "word": "turns",
+      "start": 15.32,
+      "end": 15.72
+    },
+    {
+      "word": "red.",
+      "start": 15.72,
+      "end": 16.06
+    },
+    {
+      "word": "Ten",
+      "start": 16.78,
+      "end": 16.82
+    },
+    {
+      "word": "tests",
+      "start": 16.82,
+      "end": 17.12
+    },
+    {
+      "word": "fail",
+      "start": 17.12,
+      "end": 17.58
+    },
+    {
+      "word": "so",
+      "start": 17.58,
+      "end": 17.88
+    },
+    {
+      "word": "he",
+      "start": 17.88,
+      "end": 18.0
+    },
+    {
+      "word": "skips",
+      "start": 18.0,
+      "end": 18.3
+    },
+    {
+      "word": "them",
+      "start": 18.3,
+      "end": 18.46
+    },
+    {
+      "word": "all.",
+      "start": 18.46,
+      "end": 18.68
+    },
+    {
+      "word": "His",
+      "start": 19.32,
+      "end": 19.36
+    },
+    {
+      "word": "yellow",
+      "start": 19.36,
+      "end": 19.64
+    },
+    {
+      "word": "clock",
+      "start": 19.64,
+      "end": 20.04
+    },
+    {
+      "word": "ticks",
+      "start": 20.04,
+      "end": 20.3
+    },
+    {
+      "word": "louder",
+      "start": 20.3,
+      "end": 20.62
+    },
+    {
+      "word": "above",
+      "start": 20.62,
+      "end": 21.1
+    },
+    {
+      "word": "his",
+      "start": 21.1,
+      "end": 21.28
+    },
+    {
+      "word": "cubicle.",
+      "start": 21.28,
+      "end": 21.74
+    },
+    {
+      "word": "Ravi",
+      "start": 22.36,
+      "end": 22.58
+    },
+    {
+      "word": "asks",
+      "start": 22.58,
+      "end": 23.0
+    },
+    {
+      "word": "from",
+      "start": 23.0,
+      "end": 23.28
+    },
+    {
+      "word": "the",
+      "start": 23.28,
+      "end": 23.4
+    },
+    {
+      "word": "pantry,",
+      "start": 23.4,
+      "end": 23.82
+    },
+    {
+      "word": "fix",
+      "start": 23.94,
+      "end": 24.1
+    },
+    {
+      "word": "those",
+      "start": 24.1,
+      "end": 24.38
+    },
+    {
+      "word": "first.",
+      "start": 24.38,
+      "end": 24.7
+    },
+    {
+      "word": "Leo",
+      "start": 25.4,
+      "end": 25.56
+    },
+    {
+      "word": "waves",
+      "start": 25.56,
+      "end": 25.84
+    },
+    {
+      "word": "him",
+      "start": 25.84,
+      "end": 26.1
+    },
+    {
+      "word": "off",
+      "start": 26.1,
+      "end": 26.32
+    },
+    {
+      "word": "and",
+      "start": 26.32,
+      "end": 26.5
+    },
+    {
+      "word": "deploys",
+      "start": 26.5,
+      "end": 27.04
+    },
+    {
+      "word": "to",
+      "start": 27.04,
+      "end": 27.16
+    },
+    {
+      "word": "staging.",
+      "start": 27.16,
+      "end": 27.42
+    },
+    {
+      "word": "Instantly,",
+      "start": 28.14,
+      "end": 28.68
+    },
+    {
+      "word": "his",
+      "start": 28.86,
+      "end": 28.94
+    },
+    {
+      "word": "yellow",
+      "start": 28.94,
+      "end": 29.24
+    },
+    {
+      "word": "clock",
+      "start": 29.24,
+      "end": 29.6
+    },
+    {
+      "word": "swells",
+      "start": 29.6,
+      "end": 30.1
+    },
+    {
+      "word": "to",
+      "start": 30.1,
+      "end": 30.3
+    },
+    {
+      "word": "beach",
+      "start": 30.3,
+      "end": 30.52
+    },
+    {
+      "word": "ball",
+      "start": 30.52,
+      "end": 30.8
+    },
+    {
+      "word": "size.",
+      "start": 30.8,
+      "end": 31.22
+    },
+    {
+      "word": "Red",
+      "start": 31.92,
+      "end": 32.08
+    },
+    {
+      "word": "sirens",
+      "start": 32.08,
+      "end": 32.54
+    },
+    {
+      "word": "flash",
+      "start": 32.54,
+      "end": 32.82
+    },
+    {
+      "word": "across",
+      "start": 32.82,
+      "end": 33.26
+    },
+    {
+      "word": "the",
+      "start": 33.26,
+      "end": 33.52
+    },
+    {
+      "word": "entire",
+      "start": 33.52,
+      "end": 33.76
+    },
+    {
+      "word": "monitor",
+      "start": 33.76,
+      "end": 34.28
+    },
+    {
+      "word": "wall.",
+      "start": 34.28,
+      "end": 34.72
+    },
+    {
+      "word": "Coupon",
+      "start": 35.26,
+      "end": 35.76
+    },
+    {
+      "word": "codes",
+      "start": 35.76,
+      "end": 35.96
+    },
+    {
+      "word": "start",
+      "start": 35.96,
+      "end": 36.42
+    },
+    {
+      "word": "giving",
+      "start": 36.42,
+      "end": 36.68
+    },
+    {
+      "word": "away",
+      "start": 36.68,
+      "end": 37.0
+    },
+    {
+      "word": "free",
+      "start": 37.0,
+      "end": 37.22
+    },
+    {
+      "word": "laptops",
+      "start": 37.22,
+      "end": 37.6
+    },
+    {
+      "word": "online.",
+      "start": 37.6,
+      "end": 38.12
+    },
+    {
+      "word": "The",
+      "start": 38.92,
+      "end": 38.98
+    },
+    {
+      "word": "yellow",
+      "start": 38.98,
+      "end": 39.16
+    },
+    {
+      "word": "bomb",
+      "start": 39.16,
+      "end": 39.5
+    },
+    {
+      "word": "detonates",
+      "start": 39.5,
+      "end": 40.18
+    },
+    {
+      "word": "into",
+      "start": 40.18,
+      "end": 40.34
+    },
+    {
+      "word": "giant",
+      "start": 40.34,
+      "end": 40.68
+    },
+    {
+      "word": "warning",
+      "start": 40.68,
+      "end": 41.18
+    },
+    {
+      "word": "icons.",
+      "start": 41.18,
+      "end": 41.54
+    },
+    {
+      "word": "Leo",
+      "start": 42.62,
+      "end": 42.62
+    },
+    {
+      "word": "mutters,",
+      "start": 42.62,
+      "end": 43.04
+    },
+    {
+      "word": "those",
+      "start": 43.04,
+      "end": 43.58
+    },
+    {
+      "word": "tests",
+      "start": 43.58,
+      "end": 43.86
+    },
+    {
+      "word": "seemed",
+      "start": 43.86,
+      "end": 44.26
+    },
+    {
+      "word": "optional",
+      "start": 44.26,
+      "end": 44.6
+    },
+    {
+      "word": "to",
+      "start": 44.6,
+      "end": 45.1
+    },
+    {
+      "word": "me.",
+      "start": 45.1,
+      "end": 45.24
+    },
+    {
+      "word": "I",
+      "start": 45.84,
+      "end": 45.88
+    },
+    {
+      "word": "revert",
+      "start": 45.88,
+      "end": 46.1
+    },
+    {
+      "word": "the",
+      "start": 46.1,
+      "end": 46.38
+    },
+    {
+      "word": "build",
+      "start": 46.38,
+      "end": 46.7
+    },
+    {
+      "word": "and",
+      "start": 46.7,
+      "end": 46.92
+    },
+    {
+      "word": "unskip",
+      "start": 46.92,
+      "end": 47.42
+    },
+    {
+      "word": "every",
+      "start": 47.42,
+      "end": 47.68
+    },
+    {
+      "word": "test.",
+      "start": 47.68,
+      "end": 48.04
+    },
+    {
+      "word": "Skip",
+      "start": 48.7,
+      "end": 48.88
+    },
+    {
+      "word": "tests",
+      "start": 48.88,
+      "end": 49.16
+    },
+    {
+      "word": "still",
+      "start": 49.16,
+      "end": 49.64
+    },
+    {
+      "word": "fail",
+      "start": 49.64,
+      "end": 49.94
+    },
+    {
+      "word": "live.",
+      "start": 49.94,
+      "end": 50.28
+    }
+  ]
+}

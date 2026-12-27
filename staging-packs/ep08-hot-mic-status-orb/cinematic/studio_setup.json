@@ -1,0 +1,16 @@
+{
+  "episode": "ep08-hot-mic-status-orb",
+  "script_file": "Ep08Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "MuteOrb_Sam",
+    "MuteOrb_Leo",
+    "MuteOrb_Mia",
+    "MuteOrb_Ravi",
+    "PantryLaptop",
+    "SpeakerPulse"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.231,
+  "luac_syntax_ok": true
+}

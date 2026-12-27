@@ -1,0 +1,17 @@
+{
+  "episode": "ep30-four-fifty-five-release-train",
+  "script_file": "cinematic/Ep30Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "SteamGauge",
+    "ReleaseTrainProp",
+    "BlackSteamCloud",
+    "DerailedTrainWallProp",
+    "RedBoilerBurst",
+    "TrainDerailBurst",
+    "BrakeSplitBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 54.245,
+  "luac_syntax_ok": true
+}

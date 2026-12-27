@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.56,0:00:01.56,Default,,0,0,0,,EVERYONE WEARS A
+Dialogue: 0,0:00:01.56,0:00:02.88,Default,,0,0,0,,WARNING TRIANGLE OVERHEAD.
+Dialogue: 0,0:00:03.62,0:00:04.58,Default,,0,0,0,,HEALTHY ALERTS PULSE
+Dialogue: 0,0:00:04.58,0:00:05.86,Default,,0,0,0,,SOFTLY ONLY DURING
+Dialogue: 0,0:00:05.86,0:00:07.36,Default,,0,0,0,,REAL DANGER. I
+Dialogue: 0,0:00:07.36,0:00:08.20,Default,,0,0,0,,TUNE ALERT RULES
+Dialogue: 0,0:00:08.20,0:00:09.24,Default,,0,0,0,,WEEKLY SO PINGS
+Dialogue: 0,0:00:09.24,0:00:10.58,Default,,0,0,0,,MATTER. SAM HATES
+Dialogue: 0,0:00:10.58,0:00:11.90,Default,,0,0,0,,GETTING 300 NOISY
+Dialogue: 0,0:00:11.90,0:00:13.52,Default,,0,0,0,,ALERTS DAILY. INSTEAD
+Dialogue: 0,0:00:13.52,0:00:14.36,Default,,0,0,0,,OF FIXING NOISE,
+Dialogue: 0,0:00:14.62,0:00:15.06,Default,,0,0,0,,HE MUTES THE
+Dialogue: 0,0:00:15.06,0:00:16.56,Default,,0,0,0,,CHANNEL. FAKE WARNING
+Dialogue: 0,0:00:16.56,0:00:17.90,Default,,0,0,0,,STACK INVISIBLY BEHIND
+Dialogue: 0,0:00:17.90,0:00:18.92,Default,,0,0,0,,HIS GLOWING TRIANGLE.
+Dialogue: 0,0:00:19.80,0:00:20.38,Default,,0,0,0,,TWO WEEKS LONG,
+Dialogue: 0,0:00:20.78,0:00:21.64,Default,,0,0,0,,SAM BRAGS ABOUT
+Dialogue: 0,0:00:21.64,0:00:23.48,Default,,0,0,0,,QUIET MORNINGS. MEANWHILE,
+Dialogue: 0,0:00:23.86,0:00:24.58,Default,,0,0,0,,OUR PAYMENT DISC
+Dialogue: 0,0:00:24.58,0:00:26.64,Default,,0,0,0,,HITS 99%. MONDAY
+Dialogue: 0,0:00:26.64,0:00:27.56,Default,,0,0,0,,MORNING, THE REAL
+Dialogue: 0,0:00:27.56,0:00:28.88,Default,,0,0,0,,FATAL ALERT FIRES
+Dialogue: 0,0:00:28.88,0:00:30.66,Default,,0,0,0,,MUTED. SAM'S TRIANGLE
+Dialogue: 0,0:00:30.66,0:00:31.88,Default,,0,0,0,,EXPLODES INTO A
+Dialogue: 0,0:00:31.88,0:00:33.16,Default,,0,0,0,,BLINDING DISCO BALL.
+Dialogue: 0,0:00:33.68,0:00:34.50,Default,,0,0,0,,RED STROBES BOUNCE
+Dialogue: 0,0:00:34.50,0:00:35.62,Default,,0,0,0,,OFF CUBICLES WHILE
+Dialogue: 0,0:00:35.62,0:00:37.44,Default,,0,0,0,,CHECKOUT FREEZES. LEO
+Dialogue: 0,0:00:37.44,0:00:38.22,Default,,0,0,0,,SPRINTS FROM THE
+Dialogue: 0,0:00:38.22,0:00:39.16,Default,,0,0,0,,PANTRY WAVING HIS
+Dialogue: 0,0:00:39.16,0:00:40.54,Default,,0,0,0,,PHONE. SAM YELLS
+Dialogue: 0,0:00:40.54,0:00:41.34,Default,,0,0,0,,WHEN DID OUR
+Dialogue: 0,0:00:41.34,0:00:42.20,Default,,0,0,0,,ALERTS TURN OFF.
+Dialogue: 0,0:00:42.86,0:00:43.76,Default,,0,0,0,,RAVI POINTS STRAIGHT
+Dialogue: 0,0:00:43.76,0:00:44.76,Default,,0,0,0,,AT SAM'S MUTED
+Dialogue: 0,0:00:44.76,0:00:46.28,Default,,0,0,0,,CHANNEL BADGE. I
+Dialogue: 0,0:00:46.28,0:00:47.52,Default,,0,0,0,,RESTORE CRITICAL ALERTS
+Dialogue: 0,0:00:47.52,0:00:48.28,Default,,0,0,0,,AND DELETE THE
+Dialogue: 0,0:00:48.28,0:00:49.68,Default,,0,0,0,,JUNK. FIX NOISY
+Dialogue: 0,0:00:49.68,0:00:50.90,Default,,0,0,0,,ALERTS, DON'T MUTE.
+Dialogue: 1,0:00:48.53,0:00:51.13,EndCard,,0,0,0,,Fix noisy alerts, don't mute.

@@ -1,0 +1,17 @@
+{
+  "episode": "ep21-rbac-role-flip",
+  "script_file": "cinematic/Ep21Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "RoleBadge",
+    "FloatingCrown_1..6",
+    "PantryForkProp",
+    "CatAdminBadgeProp",
+    "DeleteDbWallProp",
+    "CrownExplosionBurst",
+    "SignupFreezeBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 53.05,
+  "luac_syntax_ok": true
+}

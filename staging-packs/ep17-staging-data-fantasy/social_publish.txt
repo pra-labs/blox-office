@@ -1,0 +1,29 @@
+=== EP17-STAGING-DATA-FANTASY — SOCIAL PUBLISH PACK ===
+Source ID: B01-15
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: Staging Data Fantasy | Roblox Office Stories #shorts
+Description:
+In this world, everyone wears a golden data crown overhead... until Sam only tests with "John Doe" and real users show up with rocket emojis.
+
+"Real users break clean inputs."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #softwaretesting #softwareengineer #edgecases #techhumor #coding #developer #programming #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, everyone wears a golden data crown overhead... until Sam only tests with "John Doe" and real users sign up with rocket emojis.
+
+Wait for the end card: "Real users break clean inputs."
+Tag a dev who only tests the happy path.
+
+#roblox #robloxshorts #qa #sdet #softwaretesting #softwareengineer #edgecases #techhumor #coding #developer #programming #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, everyone wears a golden data crown overhead... until Sam's "John Doe" tests meet real users with rocket emojis. "Real users break clean inputs." #roblox #robloxshorts #qa #sdet #softwaretesting #softwareengineer #techhumor #coding #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+What's the weirdest real user input that ever broke your staging-tested form? Drop it below.

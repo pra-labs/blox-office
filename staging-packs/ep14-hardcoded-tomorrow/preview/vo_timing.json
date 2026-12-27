@@ -1,0 +1,658 @@
+{
+  "id": "B01-09",
+  "voice": "am_michael",
+  "duration_sec": 51.898,
+  "sample_rate": 24000,
+  "word_count_whisper": 129,
+  "loudness": {
+    "lufs": -17.4,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.5,
+      "end": 0.98
+    },
+    {
+      "word": "wears",
+      "start": 0.98,
+      "end": 1.36
+    },
+    {
+      "word": "a",
+      "start": 1.36,
+      "end": 1.54
+    },
+    {
+      "word": "glowing",
+      "start": 1.54,
+      "end": 1.74
+    },
+    {
+      "word": "date",
+      "start": 1.74,
+      "end": 2.12
+    },
+    {
+      "word": "tile",
+      "start": 2.12,
+      "end": 2.42
+    },
+    {
+      "word": "overhead.",
+      "start": 2.42,
+      "end": 2.76
+    },
+    {
+      "word": "Dynamic",
+      "start": 3.48,
+      "end": 3.78
+    },
+    {
+      "word": "clocks",
+      "start": 3.78,
+      "end": 4.2
+    },
+    {
+      "word": "keep",
+      "start": 4.2,
+      "end": 4.56
+    },
+    {
+      "word": "the",
+      "start": 4.56,
+      "end": 4.7
+    },
+    {
+      "word": "numbers",
+      "start": 4.7,
+      "end": 4.96
+    },
+    {
+      "word": "crisp",
+      "start": 4.96,
+      "end": 5.24
+    },
+    {
+      "word": "bright",
+      "start": 5.24,
+      "end": 5.66
+    },
+    {
+      "word": "cyan.",
+      "start": 5.66,
+      "end": 5.96
+    },
+    {
+      "word": "I",
+      "start": 6.9,
+      "end": 6.92
+    },
+    {
+      "word": "always",
+      "start": 6.92,
+      "end": 7.14
+    },
+    {
+      "word": "freeze",
+      "start": 7.14,
+      "end": 7.5
+    },
+    {
+      "word": "test",
+      "start": 7.5,
+      "end": 7.9
+    },
+    {
+      "word": "clocks",
+      "start": 7.9,
+      "end": 8.14
+    },
+    {
+      "word": "safely",
+      "start": 8.14,
+      "end": 8.66
+    },
+    {
+      "word": "in",
+      "start": 8.66,
+      "end": 9.0
+    },
+    {
+      "word": "setup.",
+      "start": 9.0,
+      "end": 9.22
+    },
+    {
+      "word": "Sam",
+      "start": 10.1,
+      "end": 10.1
+    },
+    {
+      "word": "checks",
+      "start": 10.1,
+      "end": 10.32
+    },
+    {
+      "word": "his",
+      "start": 10.32,
+      "end": 10.6
+    },
+    {
+      "word": "date",
+      "start": 10.6,
+      "end": 10.8
+    },
+    {
+      "word": "tile",
+      "start": 10.8,
+      "end": 11.16
+    },
+    {
+      "word": "before",
+      "start": 11.16,
+      "end": 11.46
+    },
+    {
+      "word": "approving",
+      "start": 11.46,
+      "end": 11.98
+    },
+    {
+      "word": "billing.",
+      "start": 11.98,
+      "end": 12.2
+    },
+    {
+      "word": "Ravi",
+      "start": 12.9,
+      "end": 13.08
+    },
+    {
+      "word": "builds",
+      "start": 13.08,
+      "end": 13.38
+    },
+    {
+      "word": "holiday",
+      "start": 13.38,
+      "end": 13.84
+    },
+    {
+      "word": "promo",
+      "start": 13.84,
+      "end": 14.26
+    },
+    {
+      "word": "tests",
+      "start": 14.26,
+      "end": 14.66
+    },
+    {
+      "word": "on",
+      "start": 14.66,
+      "end": 14.94
+    },
+    {
+      "word": "December",
+      "start": 14.94,
+      "end": 15.14
+    },
+    {
+      "word": "30th.",
+      "start": 15.14,
+      "end": 15.98
+    },
+    {
+      "word": "He",
+      "start": 16.42,
+      "end": 16.42
+    },
+    {
+      "word": "hard",
+      "start": 16.42,
+      "end": 16.62
+    },
+    {
+      "word": "codes",
+      "start": 16.62,
+      "end": 16.84
+    },
+    {
+      "word": "tomorrow's",
+      "start": 16.84,
+      "end": 17.6
+    },
+    {
+      "word": "date",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "word": "inside",
+      "start": 17.76,
+      "end": 18.0
+    },
+    {
+      "word": "12",
+      "start": 18.0,
+      "end": 18.74
+    },
+    {
+      "word": "coupon",
+      "start": 18.74,
+      "end": 19.0
+    },
+    {
+      "word": "checks.",
+      "start": 19.0,
+      "end": 19.5
+    },
+    {
+      "word": "All",
+      "start": 20.36,
+      "end": 20.36
+    },
+    {
+      "word": "week,",
+      "start": 20.36,
+      "end": 20.66
+    },
+    {
+      "word": "his",
+      "start": 21.16,
+      "end": 21.22
+    },
+    {
+      "word": "suite",
+      "start": 21.22,
+      "end": 21.44
+    },
+    {
+      "word": "stays",
+      "start": 21.44,
+      "end": 21.92
+    },
+    {
+      "word": "gleaming",
+      "start": 21.92,
+      "end": 22.38
+    },
+    {
+      "word": "bright",
+      "start": 22.38,
+      "end": 22.72
+    },
+    {
+      "word": "green.",
+      "start": 22.72,
+      "end": 23.0
+    },
+    {
+      "word": "Ravi",
+      "start": 23.98,
+      "end": 24.18
+    },
+    {
+      "word": "brags",
+      "start": 24.18,
+      "end": 24.66
+    },
+    {
+      "word": "in",
+      "start": 24.66,
+      "end": 24.86
+    },
+    {
+      "word": "the",
+      "start": 24.86,
+      "end": 24.96
+    },
+    {
+      "word": "pantry",
+      "start": 24.96,
+      "end": 25.42
+    },
+    {
+      "word": "pouring",
+      "start": 25.42,
+      "end": 25.7
+    },
+    {
+      "word": "oat",
+      "start": 25.7,
+      "end": 26.22
+    },
+    {
+      "word": "milk.",
+      "start": 26.22,
+      "end": 26.32
+    },
+    {
+      "word": "Then",
+      "start": 26.32,
+      "end": 27.02
+    },
+    {
+      "word": "midnight",
+      "start": 27.02,
+      "end": 27.26
+    },
+    {
+      "word": "strikes",
+      "start": 27.26,
+      "end": 27.68
+    },
+    {
+      "word": "on",
+      "start": 27.68,
+      "end": 28.04
+    },
+    {
+      "word": "January",
+      "start": 28.04,
+      "end": 28.44
+    },
+    {
+      "word": "1st",
+      "start": 28.44,
+      "end": 28.98
+    },
+    {
+      "word": "at",
+      "start": 28.98,
+      "end": 29.04
+    },
+    {
+      "word": "12.",
+      "start": 29.04,
+      "end": 29.42
+    },
+    {
+      "word": "Instantly,",
+      "start": 30.12,
+      "end": 30.64
+    },
+    {
+      "word": "Ravi's",
+      "start": 30.9,
+      "end": 31.34
+    },
+    {
+      "word": "date",
+      "start": 31.34,
+      "end": 31.5
+    },
+    {
+      "word": "tile",
+      "start": 31.5,
+      "end": 31.84
+    },
+    {
+      "word": "turns",
+      "start": 31.84,
+      "end": 32.26
+    },
+    {
+      "word": "burning",
+      "start": 32.26,
+      "end": 32.62
+    },
+    {
+      "word": "siren",
+      "start": 32.62,
+      "end": 33.16
+    },
+    {
+      "word": "red.",
+      "start": 33.16,
+      "end": 33.4
+    },
+    {
+      "word": "Every",
+      "start": 34.1,
+      "end": 34.26
+    },
+    {
+      "word": "coupon",
+      "start": 34.26,
+      "end": 34.54
+    },
+    {
+      "word": "test",
+      "start": 34.54,
+      "end": 35.0
+    },
+    {
+      "word": "fails",
+      "start": 35.0,
+      "end": 35.34
+    },
+    {
+      "word": "across",
+      "start": 35.34,
+      "end": 35.7
+    },
+    {
+      "word": "the",
+      "start": 35.7,
+      "end": 35.92
+    },
+    {
+      "word": "monitor",
+      "start": 35.92,
+      "end": 36.2
+    },
+    {
+      "word": "wall.",
+      "start": 36.2,
+      "end": 36.62
+    },
+    {
+      "word": "Automated",
+      "start": 37.14,
+      "end": 37.58
+    },
+    {
+      "word": "builds",
+      "start": 37.58,
+      "end": 37.84
+    },
+    {
+      "word": "lock",
+      "start": 37.84,
+      "end": 38.2
+    },
+    {
+      "word": "across",
+      "start": 38.2,
+      "end": 38.58
+    },
+    {
+      "word": "all",
+      "start": 38.58,
+      "end": 38.94
+    },
+    {
+      "word": "four",
+      "start": 38.94,
+      "end": 39.2
+    },
+    {
+      "word": "cubicle",
+      "start": 39.2,
+      "end": 39.64
+    },
+    {
+      "word": "rows.",
+      "start": 39.64,
+      "end": 39.98
+    },
+    {
+      "word": "Leo",
+      "start": 41.02,
+      "end": 41.02
+    },
+    {
+      "word": "squints",
+      "start": 41.02,
+      "end": 41.42
+    },
+    {
+      "word": "hard",
+      "start": 41.42,
+      "end": 41.74
+    },
+    {
+      "word": "and",
+      "start": 41.74,
+      "end": 41.94
+    },
+    {
+      "word": "points",
+      "start": 41.94,
+      "end": 42.16
+    },
+    {
+      "word": "at",
+      "start": 42.16,
+      "end": 42.4
+    },
+    {
+      "word": "line",
+      "start": 42.4,
+      "end": 42.5
+    },
+    {
+      "word": "nine.",
+      "start": 42.5,
+      "end": 42.98
+    },
+    {
+      "word": "Ravi",
+      "start": 43.68,
+      "end": 43.86
+    },
+    {
+      "word": "whispers,",
+      "start": 43.86,
+      "end": 44.16
+    },
+    {
+      "word": "who",
+      "start": 44.7,
+      "end": 44.74
+    },
+    {
+      "word": "knew",
+      "start": 44.74,
+      "end": 44.88
+    },
+    {
+      "word": "January",
+      "start": 44.88,
+      "end": 45.32
+    },
+    {
+      "word": "comes",
+      "start": 45.32,
+      "end": 45.66
+    },
+    {
+      "word": "so",
+      "start": 45.66,
+      "end": 45.94
+    },
+    {
+      "word": "fast,",
+      "start": 45.94,
+      "end": 46.28
+    },
+    {
+      "word": "I",
+      "start": 46.86,
+      "end": 46.96
+    },
+    {
+      "word": "replace",
+      "start": 46.96,
+      "end": 47.2
+    },
+    {
+      "word": "his",
+      "start": 47.2,
+      "end": 47.54
+    },
+    {
+      "word": "fixed",
+      "start": 47.54,
+      "end": 47.74
+    },
+    {
+      "word": "string",
+      "start": 47.74,
+      "end": 48.2
+    },
+    {
+      "word": "with",
+      "start": 48.2,
+      "end": 48.44
+    },
+    {
+      "word": "relative",
+      "start": 48.44,
+      "end": 48.76
+    },
+    {
+      "word": "dates.",
+      "start": 48.76,
+      "end": 49.16
+    },
+    {
+      "word": "Never",
+      "start": 49.96,
+      "end": 50.0
+    },
+    {
+      "word": "hard",
+      "start": 50.0,
+      "end": 50.32
+    },
+    {
+      "word": "code",
+      "start": 50.32,
+      "end": 50.54
+    },
+    {
+      "word": "today",
+      "start": 50.54,
+      "end": 50.94
+    },
+    {
+      "word": "in",
+      "start": 50.94,
+      "end": 51.2
+    },
+    {
+      "word": "tests.",
+      "start": 51.2,
+      "end": 51.42
+    }
+  ]
+}

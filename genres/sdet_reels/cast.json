@@ -1,0 +1,9 @@
+{
+  "cast": [
+    {"name": "Sam",  "role": "Senior dev",                 "look": "Bald-ish, beard",            "outfit": {"shirt": "blue",    "pants": "dark slate"}, "device_start": 0},
+    {"name": "Leo",  "role": "Lead dev (the culprit)",     "look": "Short brown hair, headset",  "outfit": {"shirt": "navy hoodie", "pants": "grey"},   "device_start": 0,  "device_end": 400, "voice": "am_onyx"},
+    {"name": "Mia",  "role": "SDET (narrator, on-screen)", "look": "Long dark hair, glasses",    "outfit": {"shirt": "teal",    "pants": "dark"},       "device_start": 0},
+    {"name": "Ravi", "role": "Intern (in the pantry)",     "look": "Spiky hair",                 "outfit": {"shirt": "red",     "pants": "khaki"},      "device_start": 22}
+  ],
+  "narrator": {"name": "Mia", "voice": "am_michael"}
+}

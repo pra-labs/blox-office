@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.66,Default,,0,0,0,,EVERYONE FLOATS A
+Dialogue: 0,0:00:01.66,0:00:03.00,Default,,0,0,0,,PADLOCK TIMER OVERHEAD.
+Dialogue: 0,0:00:03.60,0:00:04.78,Default,,0,0,0,,AUTOMATED RENEWALS KEEP
+Dialogue: 0,0:00:04.78,0:00:05.94,Default,,0,0,0,,90 EMERALD DAYS
+Dialogue: 0,0:00:05.94,0:00:07.70,Default,,0,0,0,,SHINING BRIGHT. SAM
+Dialogue: 0,0:00:07.70,0:00:08.66,Default,,0,0,0,,CHECKS HIS PADLOCK
+Dialogue: 0,0:00:08.66,0:00:09.44,Default,,0,0,0,,WEEKLY FROM HIS
+Dialogue: 0,0:00:09.44,0:00:10.78,Default,,0,0,0,,CUBICLE. I'M MIA,
+Dialogue: 0,0:00:11.30,0:00:12.12,Default,,0,0,0,,AN EXPIRED LOCKS
+Dialogue: 0,0:00:12.12,0:00:12.82,Default,,0,0,0,,GIVE ME NIGHTMARES.
+Dialogue: 0,0:00:13.84,0:00:14.88,Default,,0,0,0,,RAVI IGNORES CALENDAR
+Dialogue: 0,0:00:14.88,0:00:16.06,Default,,0,0,0,,ALERTS INSIDE THE
+Dialogue: 0,0:00:16.06,0:00:17.44,Default,,0,0,0,,PANTRY. MONTHS AGO,
+Dialogue: 0,0:00:17.88,0:00:18.96,Default,,0,0,0,,RAVI PAUSED AUTO
+Dialogue: 0,0:00:18.96,0:00:19.72,Default,,0,0,0,,-RENEW DURING A
+Dialogue: 0,0:00:19.72,0:00:21.00,Default,,0,0,0,,TEST. HIS TIMER
+Dialogue: 0,0:00:21.00,0:00:22.32,Default,,0,0,0,,QUIETLY HITS ZERO
+Dialogue: 0,0:00:22.32,0:00:23.34,Default,,0,0,0,,RIGHT BEFORE NOON.
+Dialogue: 0,0:00:24.14,0:00:24.76,Default,,0,0,0,,JUST AS LEO
+Dialogue: 0,0:00:24.76,0:00:26.06,Default,,0,0,0,,DEMOS CHECKOUT TO
+Dialogue: 0,0:00:26.06,0:00:27.80,Default,,0,0,0,,EVERYONE. INSTANTLY, EVERY
+Dialogue: 0,0:00:27.80,0:00:29.30,Default,,0,0,0,,EMERALD PADLOCK SHATTERS
+Dialogue: 0,0:00:29.30,0:00:30.16,Default,,0,0,0,,INTO RED SHARDS.
+Dialogue: 0,0:00:30.84,0:00:31.82,Default,,0,0,0,,GIANT WARNING SKULLS
+Dialogue: 0,0:00:31.82,0:00:32.88,Default,,0,0,0,,HIJACK THE MAIN
+Dialogue: 0,0:00:32.88,0:00:34.52,Default,,0,0,0,,MONITOR WALL. CUSTOMERS
+Dialogue: 0,0:00:34.52,0:00:35.82,Default,,0,0,0,,CANNOT LOAD STAGING
+Dialogue: 0,0:00:35.82,0:00:36.74,Default,,0,0,0,,OR LIVE PRODUCTION.
+Dialogue: 0,0:00:37.82,0:00:38.82,Default,,0,0,0,,SAM DROPS HIS
+Dialogue: 0,0:00:38.82,0:00:39.86,Default,,0,0,0,,HEADSET. LEO FREEZES
+Dialogue: 0,0:00:39.86,0:00:41.44,Default,,0,0,0,,MID -SENTENCE. RAVI
+Dialogue: 0,0:00:41.44,0:00:42.26,Default,,0,0,0,,PEEKS BEHIND THE
+Dialogue: 0,0:00:42.26,0:00:43.34,Default,,0,0,0,,FRIDGE. DIDN'T THAT
+Dialogue: 0,0:00:43.34,0:00:44.66,Default,,0,0,0,,AUTO -RENEW? I
+Dialogue: 0,0:00:44.66,0:00:45.18,Default,,0,0,0,,POINT AT HIS
+Dialogue: 0,0:00:45.18,0:00:46.12,Default,,0,0,0,,MUTED CRON SCRIPT.
+Dialogue: 0,0:00:46.86,0:00:47.36,Default,,0,0,0,,I RUN CERT
+Dialogue: 0,0:00:47.36,0:00:48.30,Default,,0,0,0,,BOT LIVE AND
+Dialogue: 0,0:00:48.30,0:00:49.34,Default,,0,0,0,,LOCK RENEWAL FOREVER.
+Dialogue: 0,0:00:50.10,0:00:51.36,Default,,0,0,0,,AUTOMATE RENEWALS BEFORE
+Dialogue: 0,0:00:51.36,0:00:52.56,Default,,0,0,0,,CLOCKS STRIKE ZERO.
+Dialogue: 1,0:00:50.30,0:00:52.90,EndCard,,0,0,0,,Automate renewals before clocks strike zero.

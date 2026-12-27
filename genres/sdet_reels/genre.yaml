@@ -1,0 +1,33 @@
+# Genre contract for sdet_reels. Episodes under episodes/sdet_reels/ inherit these defaults.
+name: sdet_reels
+description: Narrated office / SDET-humour Roblox Shorts. Overhead device = bugs shipped to production.
+
+base_map: base-map/office_base.rbxl        # reusable office; episodes never edit it
+cast: genres/sdet_reels/cast.json
+
+format:
+  width: 1080
+  height: 1920
+  fps: 60
+  max_seconds: 60
+
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  voice_default: am_michael                # narrator
+  voice_map:
+    Leo: am_onyx
+
+device:
+  kind: BillboardGui                       # overhead counter on Head
+  name: BugCounter
+  attribute: Bugs                          # numeric, drives colour and text
+  client_script: shared/studio-scripts/BugCounterClient.lua
+
+captions:
+  style: word_chunks                       # 2-3 word chunks, *marked* words highlighted
+  highlight_colour: "#FFE14D"
+
+tools:
+  timings: shared/tools/sync_timings.py    # vo_timing.json + beats.json -> cues, shots, Timings.lua
+  scaffold: shared/tools/new_episode.py    # creates episodes/<genre>/epNN-<slug>/

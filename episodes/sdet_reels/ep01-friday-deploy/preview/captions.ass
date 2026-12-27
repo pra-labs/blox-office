@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,72,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,60,60,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.68,Default,,0,0,0,,In this world,
+Dialogue: 0,0:00:00.94,0:00:02.02,Default,,0,0,0,,every engineer has
+Dialogue: 0,0:00:02.02,0:00:02.86,Default,,0,0,0,,a floating number
+Dialogue: 0,0:00:02.86,0:00:03.78,Default,,0,0,0,,above their head.
+Dialogue: 0,0:00:04.22,0:00:04.76,Default,,0,0,0,,It counts how
+Dialogue: 0,0:00:04.76,0:00:05.54,Default,,0,0,0,,many bugs they
+Dialogue: 0,0:00:05.54,0:00:06.40,Default,,0,0,0,,shipped to production.
+Dialogue: 0,0:00:07.22,0:00:07.88,Default,,0,0,0,,Senior devs flex
+Dialogue: 0,0:00:07.88,0:00:08.96,Default,,0,0,0,,their glowing zeros
+Dialogue: 0,0:00:08.96,0:00:09.70,Default,,0,0,0,,all day.
+Dialogue: 0,0:00:10.28,0:00:10.90,Default,,0,0,0,,Interns hide in
+Dialogue: 0,0:00:10.90,0:00:11.56,Default,,0,0,0,,the pantry,
+Dialogue: 0,0:00:11.62,0:00:12.28,Default,,0,0,0,,glowing {\c&H00FFFF&}red.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.92,0:00:13.92,Default,,0,0,0,,I'm the SDET,
+Dialogue: 0,0:00:13.92,0:00:14.40,Default,,0,0,0,,so my number
+Dialogue: 0,0:00:14.40,0:00:15.28,Default,,0,0,0,,stays {\c&H00FFFF&}zero.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.66,0:00:16.68,Default,,0,0,0,,Until Friday at
+Dialogue: 0,0:00:16.68,0:00:18.47,Default,,0,0,0,,4:59 PM.
+Dialogue: 0,0:00:18.86,0:00:19.36,Default,,0,0,0,,Our lead dev
+Dialogue: 0,0:00:19.36,0:00:20.10,Default,,0,0,0,,pushed a "tiny
+Dialogue: 0,0:00:20.10,0:00:21.12,Default,,0,0,0,,CSS tweak."
+Dialogue: 0,0:00:21.58,0:00:22.22,Default,,0,0,0,,He smiled and
+Dialogue: 0,0:00:22.22,0:00:22.58,Default,,0,0,0,,said,
+Dialogue: 0,0:00:22.92,0:00:23.52,Default,,0,0,0,,"Skip regression,
+Dialogue: 0,0:00:23.52,0:00:24.48,Default,,0,0,0,,it's just padding."
+Dialogue: 0,0:00:24.96,0:00:25.48,Default,,0,0,0,,Instantly,
+Dialogue: 0,0:00:25.70,0:00:26.50,Default,,0,0,0,,his {\c&H00FFFF&}zero{\c&HFFFFFF&} turned
+Dialogue: 0,0:00:26.50,0:00:27.26,Default,,0,0,0,,into a {\c&H00FFFF&}one.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.52,0:00:28.77,Default,,0,0,0,,Then ten.
+Dialogue: 0,0:00:28.77,0:00:29.57,Default,,0,0,0,,Then {\c&H00FFFF&}four{\c&HFFFFFF&} {\c&H00FFFF&}hundred.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.98,0:00:30.64,Default,,0,0,0,,The checkout button
+Dialogue: 0,0:00:30.64,0:00:31.62,Default,,0,0,0,,vanished and the
+Dialogue: 0,0:00:31.62,0:00:32.66,Default,,0,0,0,,login page flipped
+Dialogue: 0,0:00:32.66,0:00:33.64,Default,,0,0,0,,upside down.
+Dialogue: 0,0:00:34.06,0:00:35.04,Default,,0,0,0,,Alarms blared across
+Dialogue: 0,0:00:35.04,0:00:36.00,Default,,0,0,0,,the office floor.
+Dialogue: 0,0:00:36.52,0:00:37.66,Default,,0,0,0,,Everyone froze and
+Dialogue: 0,0:00:37.66,0:00:38.30,Default,,0,0,0,,stared at his
+Dialogue: 0,0:00:38.30,0:00:38.80,Default,,0,0,0,,cubicle.
+Dialogue: 0,0:00:39.28,0:00:39.64,Default,,0,0,0,,He whispered,
+Dialogue: 0,0:00:40.06,0:00:40.40,Default,,0,0,0,,"Can we just
+Dialogue: 0,0:00:40.40,0:00:40.84,Default,,0,0,0,,call it a
+Dialogue: 0,0:00:40.84,0:00:41.20,Default,,0,0,0,,{\c&H00FFFF&}feature?"{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.74,0:00:42.16,Default,,0,0,0,,I sipped my
+Dialogue: 0,0:00:42.16,0:00:43.20,Default,,0,0,0,,coffee and filed
+Dialogue: 0,0:00:43.20,0:00:44.13,Default,,0,0,0,,a {\c&H00FFFF&}P0.{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.48,0:00:45.44,Default,,0,0,0,,Never deploy on
+Dialogue: 0,0:00:45.44,0:00:45.84,Default,,0,0,0,,a Friday.

@@ -1,0 +1,653 @@
+{
+  "id": "B09-01",
+  "voice": "am_michael",
+  "duration_sec": 51.365,
+  "sample_rate": 24000,
+  "word_count_whisper": 128,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.5,
+      "end": 1.02
+    },
+    {
+      "word": "wears",
+      "start": 1.02,
+      "end": 1.34
+    },
+    {
+      "word": "a",
+      "start": 1.34,
+      "end": 1.46
+    },
+    {
+      "word": "query",
+      "start": 1.46,
+      "end": 1.7
+    },
+    {
+      "word": "lens",
+      "start": 1.7,
+      "end": 2.04
+    },
+    {
+      "word": "overhead.",
+      "start": 2.04,
+      "end": 2.44
+    },
+    {
+      "word": "Indexed",
+      "start": 3.22,
+      "end": 3.7
+    },
+    {
+      "word": "lookups",
+      "start": 3.7,
+      "end": 4.06
+    },
+    {
+      "word": "shine",
+      "start": 4.06,
+      "end": 4.28
+    },
+    {
+      "word": "a",
+      "start": 4.28,
+      "end": 4.6
+    },
+    {
+      "word": "thin",
+      "start": 4.6,
+      "end": 4.84
+    },
+    {
+      "word": "green",
+      "start": 4.84,
+      "end": 5.12
+    },
+    {
+      "word": "laser",
+      "start": 5.12,
+      "end": 5.66
+    },
+    {
+      "word": "downward.",
+      "start": 5.66,
+      "end": 6.0
+    },
+    {
+      "word": "Sam",
+      "start": 6.68,
+      "end": 6.88
+    },
+    {
+      "word": "writes",
+      "start": 6.88,
+      "end": 7.16
+    },
+    {
+      "word": "tight",
+      "start": 7.16,
+      "end": 7.54
+    },
+    {
+      "word": "SQL,",
+      "start": 7.54,
+      "end": 8.0
+    },
+    {
+      "word": "keeping",
+      "start": 8.4,
+      "end": 8.52
+    },
+    {
+      "word": "his",
+      "start": 8.52,
+      "end": 8.82
+    },
+    {
+      "word": "laser",
+      "start": 8.82,
+      "end": 9.0
+    },
+    {
+      "word": "sharp.",
+      "start": 9.0,
+      "end": 9.5
+    },
+    {
+      "word": "Ravi",
+      "start": 10.24,
+      "end": 10.38
+    },
+    {
+      "word": "hides",
+      "start": 10.38,
+      "end": 10.82
+    },
+    {
+      "word": "in",
+      "start": 10.82,
+      "end": 11.0
+    },
+    {
+      "word": "the",
+      "start": 11.0,
+      "end": 11.08
+    },
+    {
+      "word": "pantry",
+      "start": 11.08,
+      "end": 11.46
+    },
+    {
+      "word": "under",
+      "start": 11.46,
+      "end": 11.64
+    },
+    {
+      "word": "flickering",
+      "start": 11.64,
+      "end": 11.94
+    },
+    {
+      "word": "yellow.",
+      "start": 11.94,
+      "end": 12.34
+    },
+    {
+      "word": "I'm",
+      "start": 13.04,
+      "end": 13.2
+    },
+    {
+      "word": "Mia,",
+      "start": 13.2,
+      "end": 13.32
+    },
+    {
+      "word": "keeping",
+      "start": 13.32,
+      "end": 13.72
+    },
+    {
+      "word": "my",
+      "start": 13.72,
+      "end": 13.96
+    },
+    {
+      "word": "lens",
+      "start": 13.96,
+      "end": 14.22
+    },
+    {
+      "word": "steady",
+      "start": 14.22,
+      "end": 14.6
+    },
+    {
+      "word": "on",
+      "start": 14.6,
+      "end": 14.88
+    },
+    {
+      "word": "teal.",
+      "start": 14.88,
+      "end": 15.4
+    },
+    {
+      "word": "Before",
+      "start": 15.96,
+      "end": 15.96
+    },
+    {
+      "word": "lunch,",
+      "start": 15.96,
+      "end": 16.38
+    },
+    {
+      "word": "Leo",
+      "start": 16.78,
+      "end": 16.78
+    },
+    {
+      "word": "ships",
+      "start": 16.78,
+      "end": 17.1
+    },
+    {
+      "word": "a",
+      "start": 17.1,
+      "end": 17.34
+    },
+    {
+      "word": "user",
+      "start": 17.34,
+      "end": 17.52
+    },
+    {
+      "word": "search",
+      "start": 17.52,
+      "end": 17.94
+    },
+    {
+      "word": "endpoint.",
+      "start": 17.94,
+      "end": 18.18
+    },
+    {
+      "word": "He",
+      "start": 18.98,
+      "end": 19.0
+    },
+    {
+      "word": "queries",
+      "start": 19.0,
+      "end": 19.24
+    },
+    {
+      "word": "80",
+      "start": 19.24,
+      "end": 19.72
+    },
+    {
+      "word": "million",
+      "start": 19.72,
+      "end": 20.06
+    },
+    {
+      "word": "rows",
+      "start": 20.06,
+      "end": 20.48
+    },
+    {
+      "word": "without",
+      "start": 20.48,
+      "end": 20.94
+    },
+    {
+      "word": "an",
+      "start": 20.94,
+      "end": 21.1
+    },
+    {
+      "word": "email",
+      "start": 21.1,
+      "end": 21.32
+    },
+    {
+      "word": "index.",
+      "start": 21.32,
+      "end": 21.8
+    },
+    {
+      "word": "Leo",
+      "start": 22.72,
+      "end": 22.84
+    },
+    {
+      "word": "shrugs,",
+      "start": 22.84,
+      "end": 23.56
+    },
+    {
+      "word": "it",
+      "start": 23.68,
+      "end": 23.82
+    },
+    {
+      "word": "ran",
+      "start": 23.82,
+      "end": 23.98
+    },
+    {
+      "word": "fast",
+      "start": 23.98,
+      "end": 24.32
+    },
+    {
+      "word": "on",
+      "start": 24.32,
+      "end": 24.62
+    },
+    {
+      "word": "10",
+      "start": 24.62,
+      "end": 24.88
+    },
+    {
+      "word": "test",
+      "start": 24.88,
+      "end": 25.2
+    },
+    {
+      "word": "rows.",
+      "start": 25.2,
+      "end": 25.54
+    },
+    {
+      "word": "Suddenly",
+      "start": 26.26,
+      "end": 26.6
+    },
+    {
+      "word": "his",
+      "start": 26.6,
+      "end": 26.84
+    },
+    {
+      "word": "lens",
+      "start": 26.84,
+      "end": 27.14
+    },
+    {
+      "word": "swells",
+      "start": 27.14,
+      "end": 27.78
+    },
+    {
+      "word": "into",
+      "start": 27.78,
+      "end": 28.04
+    },
+    {
+      "word": "a",
+      "start": 28.04,
+      "end": 28.16
+    },
+    {
+      "word": "blinding",
+      "start": 28.16,
+      "end": 28.56
+    },
+    {
+      "word": "red",
+      "start": 28.56,
+      "end": 28.92
+    },
+    {
+      "word": "searchlight.",
+      "start": 28.92,
+      "end": 29.52
+    },
+    {
+      "word": "It",
+      "start": 30.08,
+      "end": 30.14
+    },
+    {
+      "word": "sweeps",
+      "start": 30.14,
+      "end": 30.36
+    },
+    {
+      "word": "wildly",
+      "start": 30.36,
+      "end": 30.94
+    },
+    {
+      "word": "across",
+      "start": 30.94,
+      "end": 31.48
+    },
+    {
+      "word": "cubicles",
+      "start": 31.48,
+      "end": 32.02
+    },
+    {
+      "word": "like",
+      "start": 32.02,
+      "end": 32.32
+    },
+    {
+      "word": "a",
+      "start": 32.32,
+      "end": 32.42
+    },
+    {
+      "word": "prison",
+      "start": 32.42,
+      "end": 32.6
+    },
+    {
+      "word": "tower.",
+      "start": 32.6,
+      "end": 33.04
+    },
+    {
+      "word": "On",
+      "start": 33.82,
+      "end": 33.88
+    },
+    {
+      "word": "the",
+      "start": 33.88,
+      "end": 33.96
+    },
+    {
+      "word": "monitor",
+      "start": 33.96,
+      "end": 34.22
+    },
+    {
+      "word": "wall,",
+      "start": 34.22,
+      "end": 34.6
+    },
+    {
+      "word": "CPU",
+      "start": 34.92,
+      "end": 35.18
+    },
+    {
+      "word": "pegs",
+      "start": 35.18,
+      "end": 35.82
+    },
+    {
+      "word": "red.",
+      "start": 35.82,
+      "end": 36.0
+    },
+    {
+      "word": "Sam",
+      "start": 36.66,
+      "end": 36.82
+    },
+    {
+      "word": "shields",
+      "start": 36.82,
+      "end": 37.08
+    },
+    {
+      "word": "his",
+      "start": 37.08,
+      "end": 37.46
+    },
+    {
+      "word": "eyes,",
+      "start": 37.46,
+      "end": 37.8
+    },
+    {
+      "word": "Ravi",
+      "start": 38.2,
+      "end": 38.38
+    },
+    {
+      "word": "locks",
+      "start": 38.38,
+      "end": 38.64
+    },
+    {
+      "word": "the",
+      "start": 38.64,
+      "end": 38.88
+    },
+    {
+      "word": "pantry.",
+      "start": 38.88,
+      "end": 39.3
+    },
+    {
+      "word": "Leo",
+      "start": 40.0,
+      "end": 40.0
+    },
+    {
+      "word": "yells,",
+      "start": 40.0,
+      "end": 40.3
+    },
+    {
+      "word": "why",
+      "start": 40.86,
+      "end": 40.94
+    },
+    {
+      "word": "did",
+      "start": 40.94,
+      "end": 41.14
+    },
+    {
+      "word": "checkout",
+      "start": 41.14,
+      "end": 41.46
+    },
+    {
+      "word": "freeze?",
+      "start": 41.46,
+      "end": 41.88
+    },
+    {
+      "word": "I",
+      "start": 42.68,
+      "end": 42.74
+    },
+    {
+      "word": "tape",
+      "start": 42.74,
+      "end": 42.94
+    },
+    {
+      "word": "create",
+      "start": 42.94,
+      "end": 43.24
+    },
+    {
+      "word": "index",
+      "start": 43.24,
+      "end": 43.72
+    },
+    {
+      "word": "onto",
+      "start": 43.72,
+      "end": 44.04
+    },
+    {
+      "word": "his",
+      "start": 44.04,
+      "end": 44.28
+    },
+    {
+      "word": "glowing",
+      "start": 44.28,
+      "end": 44.5
+    },
+    {
+      "word": "monitor.",
+      "start": 44.5,
+      "end": 45.0
+    },
+    {
+      "word": "One",
+      "start": 45.92,
+      "end": 45.92
+    },
+    {
+      "word": "B",
+      "start": 45.92,
+      "end": 46.1
+    },
+    {
+      "word": "-tree",
+      "start": 46.1,
+      "end": 46.32
+    },
+    {
+      "word": "index",
+      "start": 46.32,
+      "end": 46.62
+    },
+    {
+      "word": "later,",
+      "start": 46.62,
+      "end": 47.08
+    },
+    {
+      "word": "the",
+      "start": 47.4,
+      "end": 47.48
+    },
+    {
+      "word": "red",
+      "start": 47.48,
+      "end": 47.64
+    },
+    {
+      "word": "searchlight",
+      "start": 47.64,
+      "end": 48.24
+    },
+    {
+      "word": "vanishes.",
+      "start": 48.24,
+      "end": 48.8
+    },
+    {
+      "word": "Always",
+      "start": 49.36,
+      "end": 49.74
+    },
+    {
+      "word": "index",
+      "start": 49.74,
+      "end": 50.06
+    },
+    {
+      "word": "before",
+      "start": 50.06,
+      "end": 50.52
+    },
+    {
+      "word": "you",
+      "start": 50.52,
+      "end": 50.76
+    },
+    {
+      "word": "query.",
+      "start": 50.76,
+      "end": 50.96
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.58,Default,,0,0,0,,EVERYONE WEARS A
+Dialogue: 0,0:00:01.58,0:00:02.86,Default,,0,0,0,,SOLID ATTENDANCE ORB
+Dialogue: 0,0:00:02.86,0:00:04.40,Default,,0,0,0,,OVERHEAD. ONE MEETING
+Dialogue: 0,0:00:04.40,0:00:05.14,Default,,0,0,0,,KEEPS THE WHITE
+Dialogue: 0,0:00:05.14,0:00:07.02,Default,,0,0,0,,SPHERE STEADY. OVERLAPPING
+Dialogue: 0,0:00:07.02,0:00:07.94,Default,,0,0,0,,CALLS SPLIT THAT
+Dialogue: 0,0:00:07.94,0:00:08.62,Default,,0,0,0,,ORB RIGHT IN
+Dialogue: 0,0:00:08.62,0:00:09.96,Default,,0,0,0,,HALF. MIA DECLINES
+Dialogue: 0,0:00:09.96,0:00:11.88,Default,,0,0,0,,CONFLICTS IMMEDIATELY INSIDE
+Dialogue: 0,0:00:11.88,0:00:13.08,Default,,0,0,0,,HER CUBICLE. I
+Dialogue: 0,0:00:13.08,0:00:13.92,Default,,0,0,0,,KEEP SINGLE BLOCKS
+Dialogue: 0,0:00:13.92,0:00:14.58,Default,,0,0,0,,ON THE MONITOR
+Dialogue: 0,0:00:14.58,0:00:16.06,Default,,0,0,0,,WALL. AT 11,
+Dialogue: 0,0:00:16.64,0:00:17.64,Default,,0,0,0,,SAM ACCEPTED TWO
+Dialogue: 0,0:00:17.64,0:00:18.44,Default,,0,0,0,,CALLS AT ONCE.
+Dialogue: 0,0:00:19.20,0:00:19.80,Default,,0,0,0,,HIS ORB SPLIT
+Dialogue: 0,0:00:19.80,0:00:20.58,Default,,0,0,0,,APART WITH A
+Dialogue: 0,0:00:20.58,0:00:22.22,Default,,0,0,0,,STATIC ZAP. SUDDENLY,
+Dialogue: 0,0:00:22.52,0:00:24.00,Default,,0,0,0,,SAM'S AVATAR FLICKERED
+Dialogue: 0,0:00:24.00,0:00:24.90,Default,,0,0,0,,BETWEEN TWO CHAIRS.
+Dialogue: 0,0:00:25.54,0:00:26.26,Default,,0,0,0,,FIRST, HE NODDED
+Dialogue: 0,0:00:26.26,0:00:27.12,Default,,0,0,0,,AT LEO NEAR
+Dialogue: 0,0:00:27.12,0:00:28.48,Default,,0,0,0,,THE CUBICLES. THEN
+Dialogue: 0,0:00:28.48,0:00:29.24,Default,,0,0,0,,HE BLINKED BESIDE
+Dialogue: 0,0:00:29.24,0:00:29.88,Default,,0,0,0,,RAVI IN THE
+Dialogue: 0,0:00:29.88,0:00:31.30,Default,,0,0,0,,PANTRY. BOTH CALLS
+Dialogue: 0,0:00:31.30,0:00:32.32,Default,,0,0,0,,ASKED SAM THE
+Dialogue: 0,0:00:32.32,0:00:33.40,Default,,0,0,0,,SAME QUESTION TOGETHER.
+Dialogue: 0,0:00:34.00,0:00:34.68,Default,,0,0,0,,HIS SPLIT ORB
+Dialogue: 0,0:00:34.68,0:00:36.22,Default,,0,0,0,,SPUN, DRAGGING SAM
+Dialogue: 0,0:00:36.22,0:00:37.56,Default,,0,0,0,,IN BLURS. HE
+Dialogue: 0,0:00:37.56,0:00:38.66,Default,,0,0,0,,SHOUTED HALF ANSWERS
+Dialogue: 0,0:00:38.66,0:00:39.76,Default,,0,0,0,,LEFT, HALF ANSWERS
+Dialogue: 0,0:00:39.76,0:00:41.36,Default,,0,0,0,,RIGHT. BOTH ORBS
+Dialogue: 0,0:00:41.36,0:00:42.40,Default,,0,0,0,,COLLIDED AND FROZE
+Dialogue: 0,0:00:42.40,0:00:43.44,Default,,0,0,0,,HIM UPSIDE DOWN.
+Dialogue: 0,0:00:44.24,0:00:44.86,Default,,0,0,0,,MIA PULLED ONE
+Dialogue: 0,0:00:44.86,0:00:45.66,Default,,0,0,0,,PLUG TO RESCUE
+Dialogue: 0,0:00:45.66,0:00:47.00,Default,,0,0,0,,HIS SANITY. NEVER
+Dialogue: 0,0:00:47.00,0:00:48.30,Default,,0,0,0,,ACCEPT TWO OVERLAPPING
+Dialogue: 0,0:00:48.30,0:00:48.74,Default,,0,0,0,,CALLS.
+Dialogue: 1,0:00:46.59,0:00:49.19,EndCard,,0,0,0,,Never accept two overlapping calls.

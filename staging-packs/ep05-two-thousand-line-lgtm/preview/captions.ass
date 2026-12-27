@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.54,0:00:01.36,Default,,0,0,0,,EVERYONE HAS A
+Dialogue: 0,0:00:01.36,0:00:02.54,Default,,0,0,0,,READING SPEEDOMETER ABOVE
+Dialogue: 0,0:00:02.54,0:00:03.66,Default,,0,0,0,,THEIR HEAD. IT
+Dialogue: 0,0:00:03.66,0:00:04.58,Default,,0,0,0,,TRACKS HOW CAREFULLY
+Dialogue: 0,0:00:04.58,0:00:05.58,Default,,0,0,0,,YOU INSPECT PULL
+Dialogue: 0,0:00:05.58,0:00:07.38,Default,,0,0,0,,REQUESTS. SAM'S NEEDLE
+Dialogue: 0,0:00:07.38,0:00:08.36,Default,,0,0,0,,TICKS GREEN ACROSS
+Dialogue: 0,0:00:08.36,0:00:09.98,Default,,0,0,0,,EVERY CUBICLE. RAVI
+Dialogue: 0,0:00:09.98,0:00:10.74,Default,,0,0,0,,HIDES IN THE
+Dialogue: 0,0:00:10.74,0:00:11.96,Default,,0,0,0,,PANTRY DODGING REVIEWS.
+Dialogue: 0,0:00:12.90,0:00:13.48,Default,,0,0,0,,I'M MIA, THE
+Dialogue: 0,0:00:13.48,0:00:14.22,Default,,0,0,0,,ESTET, AND MY
+Dialogue: 0,0:00:14.22,0:00:15.24,Default,,0,0,0,,GAUGE STAYS STEADY
+Dialogue: 0,0:00:15.71,0:00:16.86,Default,,0,0,0,,UNTIL RAVI OPENS
+Dialogue: 0,0:00:16.86,0:00:18.12,Default,,0,0,0,,A 2000 LINE
+Dialogue: 0,0:00:18.12,0:00:19.38,Default,,0,0,0,,PR BEFORE LUNCH.
+Dialogue: 0,0:00:20.38,0:00:21.12,Default,,0,0,0,,LEO GLANCES AT
+Dialogue: 0,0:00:21.12,0:00:21.62,Default,,0,0,0,,THE DIFF FOR
+Dialogue: 0,0:00:21.62,0:00:22.94,Default,,0,0,0,,FOUR SECONDS. HE
+Dialogue: 0,0:00:22.94,0:00:25.22,Default,,0,0,0,,GRINS, TYPES LGTM,
+Dialogue: 0,0:00:25.38,0:00:25.92,Default,,0,0,0,,AND HITS APPROVE.
+Dialogue: 0,0:00:26.64,0:00:28.00,Default,,0,0,0,,INSTANTLY, LEO'S SPEEDOMETER
+Dialogue: 0,0:00:28.00,0:00:29.04,Default,,0,0,0,,SNAPS INTO BLINKING
+Dialogue: 0,0:00:29.04,0:00:31.16,Default,,0,0,0,,CRIMSON. 0 .2
+Dialogue: 0,0:00:31.16,0:00:32.06,Default,,0,0,0,,SECONDS PER LINE
+Dialogue: 0,0:00:32.06,0:00:33.68,Default,,0,0,0,,FLASHES OVERHEAD. THE
+Dialogue: 0,0:00:33.68,0:00:34.64,Default,,0,0,0,,MONITOR WALL TURNS
+Dialogue: 0,0:00:34.64,0:00:35.48,Default,,0,0,0,,RED AS PAYMENTS
+Dialogue: 0,0:00:35.48,0:00:37.14,Default,,0,0,0,,DUPLICATE. SPARKS POP
+Dialogue: 0,0:00:37.14,0:00:38.26,Default,,0,0,0,,ABOVE LEO'S CUBICLE,
+Dialogue: 0,0:00:38.64,0:00:39.32,Default,,0,0,0,,RAVI DROPS HIS
+Dialogue: 0,0:00:39.32,0:00:40.60,Default,,0,0,0,,MUG. SAM WHEELS
+Dialogue: 0,0:00:40.60,0:00:41.80,Default,,0,0,0,,OVER, STARING AT
+Dialogue: 0,0:00:41.80,0:00:43.60,Default,,0,0,0,,UNTOUCHED LINES. LEO
+Dialogue: 0,0:00:43.60,0:00:44.80,Default,,0,0,0,,SHRUGS, THE GREEN
+Dialogue: 0,0:00:44.80,0:00:45.92,Default,,0,0,0,,CHECK LOOKED CONFIDENT.
+Dialogue: 0,0:00:46.84,0:00:47.36,Default,,0,0,0,,I PRINT ALL
+Dialogue: 0,0:00:47.36,0:00:48.76,Default,,0,0,0,,2000 LINES ONTO
+Dialogue: 0,0:00:48.76,0:00:50.02,Default,,0,0,0,,HIS DESK. NEVER
+Dialogue: 0,0:00:50.02,0:00:50.78,Default,,0,0,0,,TRUST A FOUR
+Dialogue: 0,0:00:50.78,0:00:52.34,Default,,0,0,0,,SECOND LGTM.
+Dialogue: 1,0:00:50.00,0:00:52.60,EndCard,,0,0,0,,Never trust a four-second LGTM.

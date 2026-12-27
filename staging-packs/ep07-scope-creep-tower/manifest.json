@@ -1,0 +1,24 @@
+{
+  "episode_folder": "ep07-scope-creep-tower",
+  "id": "B06-01",
+  "title": "The Scope Creep Tower",
+  "category": "career_sprint_deadlines",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "duration_sec": 47.482,
+  "word_count": 125,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -1.9
+  },
+  "cue_count": 6,
+  "studio_notes": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording."
+  ],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ]
+}

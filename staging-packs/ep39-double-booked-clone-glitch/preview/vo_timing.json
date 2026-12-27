@@ -1,0 +1,633 @@
+{
+  "id": "B02-13",
+  "voice": "am_michael",
+  "duration_sec": 49.189,
+  "sample_rate": 24000,
+  "word_count_whisper": 124,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.52
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "wears",
+      "start": 0.96,
+      "end": 1.38
+    },
+    {
+      "word": "a",
+      "start": 1.38,
+      "end": 1.58
+    },
+    {
+      "word": "solid",
+      "start": 1.58,
+      "end": 2.06
+    },
+    {
+      "word": "attendance",
+      "start": 2.06,
+      "end": 2.36
+    },
+    {
+      "word": "orb",
+      "start": 2.36,
+      "end": 2.86
+    },
+    {
+      "word": "overhead.",
+      "start": 2.86,
+      "end": 3.3
+    },
+    {
+      "word": "One",
+      "start": 4.06,
+      "end": 4.1
+    },
+    {
+      "word": "meeting",
+      "start": 4.1,
+      "end": 4.4
+    },
+    {
+      "word": "keeps",
+      "start": 4.4,
+      "end": 4.7
+    },
+    {
+      "word": "the",
+      "start": 4.7,
+      "end": 4.94
+    },
+    {
+      "word": "white",
+      "start": 4.94,
+      "end": 5.14
+    },
+    {
+      "word": "sphere",
+      "start": 5.14,
+      "end": 5.44
+    },
+    {
+      "word": "steady.",
+      "start": 5.44,
+      "end": 5.98
+    },
+    {
+      "word": "Overlapping",
+      "start": 6.58,
+      "end": 7.02
+    },
+    {
+      "word": "calls",
+      "start": 7.02,
+      "end": 7.34
+    },
+    {
+      "word": "split",
+      "start": 7.34,
+      "end": 7.72
+    },
+    {
+      "word": "that",
+      "start": 7.72,
+      "end": 7.94
+    },
+    {
+      "word": "orb",
+      "start": 7.94,
+      "end": 8.18
+    },
+    {
+      "word": "right",
+      "start": 8.18,
+      "end": 8.48
+    },
+    {
+      "word": "in",
+      "start": 8.48,
+      "end": 8.62
+    },
+    {
+      "word": "half.",
+      "start": 8.62,
+      "end": 8.88
+    },
+    {
+      "word": "Mia",
+      "start": 9.6,
+      "end": 9.64
+    },
+    {
+      "word": "declines",
+      "start": 9.64,
+      "end": 9.96
+    },
+    {
+      "word": "conflicts",
+      "start": 9.96,
+      "end": 10.48
+    },
+    {
+      "word": "immediately",
+      "start": 10.48,
+      "end": 11.18
+    },
+    {
+      "word": "inside",
+      "start": 11.18,
+      "end": 11.88
+    },
+    {
+      "word": "her",
+      "start": 11.88,
+      "end": 12.02
+    },
+    {
+      "word": "cubicle.",
+      "start": 12.02,
+      "end": 12.46
+    },
+    {
+      "word": "I",
+      "start": 13.02,
+      "end": 13.08
+    },
+    {
+      "word": "keep",
+      "start": 13.08,
+      "end": 13.24
+    },
+    {
+      "word": "single",
+      "start": 13.24,
+      "end": 13.58
+    },
+    {
+      "word": "blocks",
+      "start": 13.58,
+      "end": 13.92
+    },
+    {
+      "word": "on",
+      "start": 13.92,
+      "end": 14.26
+    },
+    {
+      "word": "the",
+      "start": 14.26,
+      "end": 14.36
+    },
+    {
+      "word": "monitor",
+      "start": 14.36,
+      "end": 14.58
+    },
+    {
+      "word": "wall.",
+      "start": 14.58,
+      "end": 15.0
+    },
+    {
+      "word": "At",
+      "start": 15.72,
+      "end": 15.8
+    },
+    {
+      "word": "11,",
+      "start": 15.8,
+      "end": 16.06
+    },
+    {
+      "word": "Sam",
+      "start": 16.64,
+      "end": 16.78
+    },
+    {
+      "word": "accepted",
+      "start": 16.78,
+      "end": 17.28
+    },
+    {
+      "word": "two",
+      "start": 17.28,
+      "end": 17.64
+    },
+    {
+      "word": "calls",
+      "start": 17.64,
+      "end": 17.98
+    },
+    {
+      "word": "at",
+      "start": 17.98,
+      "end": 18.22
+    },
+    {
+      "word": "once.",
+      "start": 18.22,
+      "end": 18.44
+    },
+    {
+      "word": "His",
+      "start": 19.2,
+      "end": 19.22
+    },
+    {
+      "word": "orb",
+      "start": 19.22,
+      "end": 19.46
+    },
+    {
+      "word": "split",
+      "start": 19.46,
+      "end": 19.8
+    },
+    {
+      "word": "apart",
+      "start": 19.8,
+      "end": 20.14
+    },
+    {
+      "word": "with",
+      "start": 20.14,
+      "end": 20.5
+    },
+    {
+      "word": "a",
+      "start": 20.5,
+      "end": 20.58
+    },
+    {
+      "word": "static",
+      "start": 20.58,
+      "end": 20.78
+    },
+    {
+      "word": "zap.",
+      "start": 20.78,
+      "end": 21.38
+    },
+    {
+      "word": "Suddenly,",
+      "start": 22.22,
+      "end": 22.22
+    },
+    {
+      "word": "Sam's",
+      "start": 22.52,
+      "end": 23.06
+    },
+    {
+      "word": "avatar",
+      "start": 23.06,
+      "end": 23.34
+    },
+    {
+      "word": "flickered",
+      "start": 23.34,
+      "end": 24.0
+    },
+    {
+      "word": "between",
+      "start": 24.0,
+      "end": 24.28
+    },
+    {
+      "word": "two",
+      "start": 24.28,
+      "end": 24.56
+    },
+    {
+      "word": "chairs.",
+      "start": 24.56,
+      "end": 24.9
+    },
+    {
+      "word": "First,",
+      "start": 25.54,
+      "end": 25.76
+    },
+    {
+      "word": "he",
+      "start": 25.88,
+      "end": 25.96
+    },
+    {
+      "word": "nodded",
+      "start": 25.96,
+      "end": 26.26
+    },
+    {
+      "word": "at",
+      "start": 26.26,
+      "end": 26.52
+    },
+    {
+      "word": "Leo",
+      "start": 26.52,
+      "end": 26.7
+    },
+    {
+      "word": "near",
+      "start": 26.7,
+      "end": 27.12
+    },
+    {
+      "word": "the",
+      "start": 27.12,
+      "end": 27.28
+    },
+    {
+      "word": "cubicles.",
+      "start": 27.28,
+      "end": 27.68
+    },
+    {
+      "word": "Then",
+      "start": 28.16,
+      "end": 28.48
+    },
+    {
+      "word": "he",
+      "start": 28.48,
+      "end": 28.58
+    },
+    {
+      "word": "blinked",
+      "start": 28.58,
+      "end": 28.74
+    },
+    {
+      "word": "beside",
+      "start": 28.74,
+      "end": 29.24
+    },
+    {
+      "word": "Ravi",
+      "start": 29.24,
+      "end": 29.58
+    },
+    {
+      "word": "in",
+      "start": 29.58,
+      "end": 29.8
+    },
+    {
+      "word": "the",
+      "start": 29.8,
+      "end": 29.88
+    },
+    {
+      "word": "pantry.",
+      "start": 29.88,
+      "end": 30.32
+    },
+    {
+      "word": "Both",
+      "start": 31.02,
+      "end": 31.04
+    },
+    {
+      "word": "calls",
+      "start": 31.04,
+      "end": 31.3
+    },
+    {
+      "word": "asked",
+      "start": 31.3,
+      "end": 31.82
+    },
+    {
+      "word": "Sam",
+      "start": 31.82,
+      "end": 32.04
+    },
+    {
+      "word": "the",
+      "start": 32.04,
+      "end": 32.32
+    },
+    {
+      "word": "same",
+      "start": 32.32,
+      "end": 32.56
+    },
+    {
+      "word": "question",
+      "start": 32.56,
+      "end": 32.88
+    },
+    {
+      "word": "together.",
+      "start": 32.88,
+      "end": 33.4
+    },
+    {
+      "word": "His",
+      "start": 34.0,
+      "end": 34.06
+    },
+    {
+      "word": "split",
+      "start": 34.06,
+      "end": 34.32
+    },
+    {
+      "word": "orb",
+      "start": 34.32,
+      "end": 34.68
+    },
+    {
+      "word": "spun,",
+      "start": 34.68,
+      "end": 35.08
+    },
+    {
+      "word": "dragging",
+      "start": 35.56,
+      "end": 35.74
+    },
+    {
+      "word": "Sam",
+      "start": 35.74,
+      "end": 36.22
+    },
+    {
+      "word": "in",
+      "start": 36.22,
+      "end": 36.44
+    },
+    {
+      "word": "blurs.",
+      "start": 36.44,
+      "end": 36.8
+    },
+    {
+      "word": "He",
+      "start": 37.52,
+      "end": 37.56
+    },
+    {
+      "word": "shouted",
+      "start": 37.56,
+      "end": 37.78
+    },
+    {
+      "word": "half",
+      "start": 37.78,
+      "end": 38.18
+    },
+    {
+      "word": "answers",
+      "start": 38.18,
+      "end": 38.66
+    },
+    {
+      "word": "left,",
+      "start": 38.66,
+      "end": 38.92
+    },
+    {
+      "word": "half",
+      "start": 39.26,
+      "end": 39.32
+    },
+    {
+      "word": "answers",
+      "start": 39.32,
+      "end": 39.76
+    },
+    {
+      "word": "right.",
+      "start": 39.76,
+      "end": 40.08
+    },
+    {
+      "word": "Both",
+      "start": 40.84,
+      "end": 41.02
+    },
+    {
+      "word": "orbs",
+      "start": 41.02,
+      "end": 41.36
+    },
+    {
+      "word": "collided",
+      "start": 41.36,
+      "end": 41.78
+    },
+    {
+      "word": "and",
+      "start": 41.78,
+      "end": 42.18
+    },
+    {
+      "word": "froze",
+      "start": 42.18,
+      "end": 42.4
+    },
+    {
+      "word": "him",
+      "start": 42.4,
+      "end": 42.68
+    },
+    {
+      "word": "upside",
+      "start": 42.68,
+      "end": 42.9
+    },
+    {
+      "word": "down.",
+      "start": 42.9,
+      "end": 43.44
+    },
+    {
+      "word": "Mia",
+      "start": 44.24,
+      "end": 44.26
+    },
+    {
+      "word": "pulled",
+      "start": 44.26,
+      "end": 44.58
+    },
+    {
+      "word": "one",
+      "start": 44.58,
+      "end": 44.86
+    },
+    {
+      "word": "plug",
+      "start": 44.86,
+      "end": 45.16
+    },
+    {
+      "word": "to",
+      "start": 45.16,
+      "end": 45.38
+    },
+    {
+      "word": "rescue",
+      "start": 45.38,
+      "end": 45.66
+    },
+    {
+      "word": "his",
+      "start": 45.66,
+      "end": 45.92
+    },
+    {
+      "word": "sanity.",
+      "start": 45.92,
+      "end": 46.18
+    },
+    {
+      "word": "Never",
+      "start": 46.94,
+      "end": 47.0
+    },
+    {
+      "word": "accept",
+      "start": 47.0,
+      "end": 47.4
+    },
+    {
+      "word": "two",
+      "start": 47.4,
+      "end": 47.72
+    },
+    {
+      "word": "overlapping",
+      "start": 47.72,
+      "end": 48.3
+    },
+    {
+      "word": "calls.",
+      "start": 48.3,
+      "end": 48.74
+    }
+  ]
+}

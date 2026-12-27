@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.74,0:00:01.88,Default,,0,0,0,,EVERYONE CARRIES SPRINT
+Dialogue: 0,0:00:01.88,0:00:02.88,Default,,0,0,0,,TICKETS STACKED ABOVE
+Dialogue: 0,0:00:02.88,0:00:04.10,Default,,0,0,0,,THEIR HEAD. EACH
+Dialogue: 0,0:00:04.10,0:00:05.02,Default,,0,0,0,,GRAY BLOCK IS
+Dialogue: 0,0:00:05.02,0:00:05.98,Default,,0,0,0,,ONE FEATURE PROMISED
+Dialogue: 0,0:00:05.98,0:00:07.42,Default,,0,0,0,,FOR RELEASE. MIA
+Dialogue: 0,0:00:07.42,0:00:08.24,Default,,0,0,0,,KEEPS HER TIDY
+Dialogue: 0,0:00:08.24,0:00:08.92,Default,,0,0,0,,AT TWO BLOCKS
+Dialogue: 0,0:00:08.92,0:00:10.62,Default,,0,0,0,,HIGH. SAM BALANCES
+Dialogue: 0,0:00:10.62,0:00:11.94,Default,,0,0,0,,FOUR BLOCKS BESIDE
+Dialogue: 0,0:00:11.94,0:00:12.76,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:13.40,0:00:14.32,Default,,0,0,0,,RAVI HIDES IN
+Dialogue: 0,0:00:14.32,0:00:15.08,Default,,0,0,0,,THE PANTRY UNDER
+Dialogue: 0,0:00:15.08,0:00:16.32,Default,,0,0,0,,NINE WOBBLING BRICKS.
+Dialogue: 0,0:00:17.14,0:00:18.00,Default,,0,0,0,,THEN LEO STROLLED
+Dialogue: 0,0:00:18.00,0:00:18.86,Default,,0,0,0,,OVER HOLDING HIS
+Dialogue: 0,0:00:18.86,0:00:20.16,Default,,0,0,0,,COFFEE MUG. HE
+Dialogue: 0,0:00:20.16,0:00:21.22,Default,,0,0,0,,TAPPED SAM'S SCREEN
+Dialogue: 0,0:00:21.22,0:00:22.08,Default,,0,0,0,,AND FLASHED A
+Dialogue: 0,0:00:22.08,0:00:23.28,Default,,0,0,0,,GRIN. JUST ONE
+Dialogue: 0,0:00:23.28,0:00:24.34,Default,,0,0,0,,TINY TWEAK BEFORE
+Dialogue: 0,0:00:24.34,0:00:25.14,Default,,0,0,0,,LUNCH, HE WHISPERED.
+Dialogue: 0,0:00:25.86,0:00:26.74,Default,,0,0,0,,CLANG, AN ORANGE
+Dialogue: 0,0:00:26.74,0:00:27.78,Default,,0,0,0,,BLOCK SLAMMED ONTO
+Dialogue: 0,0:00:27.78,0:00:29.28,Default,,0,0,0,,SAM'S STACK. ADD
+Dialogue: 0,0:00:29.28,0:00:30.18,Default,,0,0,0,,DARK MODE TOO
+Dialogue: 0,0:00:30.18,0:00:31.12,Default,,0,0,0,,DROPPED ANOTHER HEAVY
+Dialogue: 0,0:00:31.12,0:00:32.50,Default,,0,0,0,,BRICK. AND PDF
+Dialogue: 0,0:00:32.50,0:00:33.92,Default,,0,0,0,,EXPORTS STACKED THREE
+Dialogue: 0,0:00:33.92,0:00:34.64,Default,,0,0,0,,MORE ON TOP.
+Dialogue: 0,0:00:35.14,0:00:36.08,Default,,0,0,0,,SAM'S TOWER PUNCHED
+Dialogue: 0,0:00:36.08,0:00:36.88,Default,,0,0,0,,STRAIGHT THROUGH THE
+Dialogue: 0,0:00:36.88,0:00:38.08,Default,,0,0,0,,OFFICE CEILING. HIS
+Dialogue: 0,0:00:38.08,0:00:38.96,Default,,0,0,0,,CHAIR SNAPPED UNDER
+Dialogue: 0,0:00:38.96,0:00:40.04,Default,,0,0,0,,20 GLOWING BLOCKS.
+Dialogue: 0,0:00:40.78,0:00:41.54,Default,,0,0,0,,LEO LEANED IN.
+Dialogue: 0,0:00:42.14,0:00:42.82,Default,,0,0,0,,READY BY THREE,
+Dialogue: 0,0:00:43.36,0:00:44.10,Default,,0,0,0,,SAM BLINKED ONCE
+Dialogue: 0,0:00:44.10,0:00:44.86,Default,,0,0,0,,BENEATH THE RUBBLE.
+Dialogue: 0,0:00:45.68,0:00:46.32,Default,,0,0,0,,SMALL TWEAKS BUILD
+Dialogue: 0,0:00:46.32,0:00:46.98,Default,,0,0,0,,TALL GRAVES.
+Dialogue: 1,0:00:44.88,0:00:47.48,EndCard,,0,0,0,,Small tweaks build tall graves.

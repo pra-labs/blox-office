@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.70,0:00:01.90,Default,,0,0,0,,EVERYONE RIDES UNDER
+Dialogue: 0,0:00:01.90,0:00:02.62,Default,,0,0,0,,A STEAM GAUGE
+Dialogue: 0,0:00:02.62,0:00:04.34,Default,,0,0,0,,OVERHEAD. SMALL DAILY
+Dialogue: 0,0:00:04.34,0:00:05.50,Default,,0,0,0,,RELEASES PUFF -COM
+Dialogue: 0,0:00:05.50,0:00:06.48,Default,,0,0,0,,WHITE MIST ACROSS
+Dialogue: 0,0:00:06.48,0:00:08.18,Default,,0,0,0,,CUBICLES. MIA STAMPS
+Dialogue: 0,0:00:08.18,0:00:09.48,Default,,0,0,0,,BOARDING PASSES BESIDE
+Dialogue: 0,0:00:09.48,0:00:10.26,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:10.90,0:00:11.88,Default,,0,0,0,,SAM BOARDS EARLY
+Dialogue: 0,0:00:11.88,0:00:12.86,Default,,0,0,0,,WITH TWO TESTED
+Dialogue: 0,0:00:12.86,0:00:14.42,Default,,0,0,0,,COMMITS. RAVI STALLS
+Dialogue: 0,0:00:14.42,0:00:15.72,Default,,0,0,0,,UNTIL CLOSING TIME
+Dialogue: 0,0:00:15.72,0:00:16.52,Default,,0,0,0,,IN THE PANTRY.
+Dialogue: 0,0:00:17.08,0:00:17.82,Default,,0,0,0,,AT 4 .55,
+Dialogue: 0,0:00:18.44,0:00:19.30,Default,,0,0,0,,THE FINAL FRIDAY
+Dialogue: 0,0:00:19.30,0:00:20.96,Default,,0,0,0,,TRAIN LOADS. 12
+Dialogue: 0,0:00:20.96,0:00:22.20,Default,,0,0,0,,ENGINEERS SUDDENLY SHOVE
+Dialogue: 0,0:00:22.20,0:00:24.02,Default,,0,0,0,,MASSIVE, UNMERGED BRANCHES
+Dialogue: 0,0:00:24.02,0:00:25.90,Default,,0,0,0,,ABOARD. RAVI TOSSES
+Dialogue: 0,0:00:25.90,0:00:26.46,Default,,0,0,0,,IN A SNEAKY
+Dialogue: 0,0:00:26.46,0:00:27.88,Default,,0,0,0,,DATABASE SCHEMA CHANGE.
+Dialogue: 0,0:00:28.44,0:00:29.68,Default,,0,0,0,,INSTANTLY, EVERY NEEDLE
+Dialogue: 0,0:00:29.68,0:00:30.78,Default,,0,0,0,,SLAMS INTO SCREAMING
+Dialogue: 0,0:00:30.78,0:00:32.32,Default,,0,0,0,,RED PRESSURE. BLACK
+Dialogue: 0,0:00:32.32,0:00:33.46,Default,,0,0,0,,STEAM CLOUDS ERUPT
+Dialogue: 0,0:00:33.46,0:00:34.38,Default,,0,0,0,,ACROSS THE MONITOR
+Dialogue: 0,0:00:34.38,0:00:35.84,Default,,0,0,0,,WALL. MERGE TRAINS
+Dialogue: 0,0:00:35.84,0:00:37.08,Default,,0,0,0,,DERAIL STRAIGHT THROUGH
+Dialogue: 0,0:00:37.08,0:00:38.26,Default,,0,0,0,,THREE NEIGHBORING CUBICLES.
+Dialogue: 0,0:00:38.88,0:00:39.76,Default,,0,0,0,,NOBODY KNOWS WHICH
+Dialogue: 0,0:00:39.76,0:00:40.68,Default,,0,0,0,,OF 40 CHANGES
+Dialogue: 0,0:00:40.68,0:00:42.32,Default,,0,0,0,,BROKE CHECKOUT. LEO
+Dialogue: 0,0:00:42.32,0:00:43.02,Default,,0,0,0,,WIPES IT OFF
+Dialogue: 0,0:00:43.02,0:00:44.06,Default,,0,0,0,,GLASSES, WHO PUSHED
+Dialogue: 0,0:00:44.06,0:00:45.70,Default,,0,0,0,,LAST. 12 FINGERS
+Dialogue: 0,0:00:45.70,0:00:46.68,Default,,0,0,0,,POINT STRAIGHT TOWARD
+Dialogue: 0,0:00:46.68,0:00:47.46,Default,,0,0,0,,THE PANTRY DOOR.
+Dialogue: 0,0:00:48.20,0:00:48.64,Default,,0,0,0,,I PULL THE
+Dialogue: 0,0:00:48.64,0:00:49.84,Default,,0,0,0,,EMERGENCY BRAKE AND
+Dialogue: 0,0:00:49.84,0:00:51.48,Default,,0,0,0,,SPLIT TRAINS. SMALL
+Dialogue: 0,0:00:51.48,0:00:53.04,Default,,0,0,0,,TRAINS ARRIVE, GIANT
+Dialogue: 0,0:00:53.04,0:00:53.76,Default,,0,0,0,,TRAINS DERAIL.
+Dialogue: 1,0:00:51.64,0:00:54.24,EndCard,,0,0,0,,Small trains arrive; giant trains derail.

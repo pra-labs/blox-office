@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.42,Default,,0,0,0,,EVERYONE HAS A
+Dialogue: 0,0:00:01.42,0:00:02.38,Default,,0,0,0,,FLOATING MUTE ORB
+Dialogue: 0,0:00:02.38,0:00:03.82,Default,,0,0,0,,OVERHEAD. COOL BLUE
+Dialogue: 0,0:00:03.82,0:00:04.56,Default,,0,0,0,,MEANS YOUR MIC
+Dialogue: 0,0:00:04.56,0:00:05.46,Default,,0,0,0,,IS SAFELY OFF.
+Dialogue: 0,0:00:06.02,0:00:07.02,Default,,0,0,0,,PULSING CRIMSON MEANS
+Dialogue: 0,0:00:07.02,0:00:07.82,Default,,0,0,0,,THE CALL HEARS
+Dialogue: 0,0:00:07.82,0:00:09.42,Default,,0,0,0,,EVERY WHISPER. SAM
+Dialogue: 0,0:00:09.42,0:00:10.12,Default,,0,0,0,,CHECKS HIS BLUE
+Dialogue: 0,0:00:10.12,0:00:11.12,Default,,0,0,0,,ORB INSIDE HIS
+Dialogue: 0,0:00:11.12,0:00:12.36,Default,,0,0,0,,CUBICLE. I WATCH
+Dialogue: 0,0:00:12.36,0:00:13.58,Default,,0,0,0,,MINE CLOSELY DURING
+Dialogue: 0,0:00:13.58,0:00:15.22,Default,,0,0,0,,MORNING REVIEWS. ON
+Dialogue: 0,0:00:15.22,0:00:16.56,Default,,0,0,0,,WEDNESDAY, RAVI JOINED
+Dialogue: 0,0:00:16.56,0:00:17.36,Default,,0,0,0,,FROM THE OFFICE
+Dialogue: 0,0:00:17.36,0:00:19.08,Default,,0,0,0,,PANTRY. LEO PROJECTED
+Dialogue: 0,0:00:19.08,0:00:20.00,Default,,0,0,0,,HIS ROAD MAP
+Dialogue: 0,0:00:20.00,0:00:20.64,Default,,0,0,0,,ONTO THE MONITOR
+Dialogue: 0,0:00:20.64,0:00:22.20,Default,,0,0,0,,WALL. RAVI TOLD
+Dialogue: 0,0:00:22.20,0:00:23.12,Default,,0,0,0,,MIA, WHO READS
+Dialogue: 0,0:00:23.12,0:00:24.16,Default,,0,0,0,,THESE UGLY CHARTS.
+Dialogue: 0,0:00:24.96,0:00:26.04,Default,,0,0,0,,NOBODY SAW RAVI'S
+Dialogue: 0,0:00:26.04,0:00:26.90,Default,,0,0,0,,ORB FLIP BRIGHT
+Dialogue: 0,0:00:26.90,0:00:28.34,Default,,0,0,0,,PULSING CRIMSON. HIS
+Dialogue: 0,0:00:28.34,0:00:29.26,Default,,0,0,0,,VOICE BOOMED ACROSS
+Dialogue: 0,0:00:29.26,0:00:30.36,Default,,0,0,0,,EVERY SPEAKER ON
+Dialogue: 0,0:00:30.36,0:00:31.52,Default,,0,0,0,,THE FLOOR. LEO
+Dialogue: 0,0:00:31.52,0:00:32.56,Default,,0,0,0,,FROZE WHILE SAM
+Dialogue: 0,0:00:32.56,0:00:33.40,Default,,0,0,0,,SANK UNDER HIS
+Dialogue: 0,0:00:33.40,0:00:34.92,Default,,0,0,0,,DESK. RAVI ADDED,
+Dialogue: 0,0:00:35.28,0:00:36.32,Default,,0,0,0,,LEO DEFINITELY COPIED
+Dialogue: 0,0:00:36.32,0:00:37.42,Default,,0,0,0,,LAST YEAR'S SLIDES.
+Dialogue: 0,0:00:38.12,0:00:38.88,Default,,0,0,0,,MIA POINTED WILDLY
+Dialogue: 0,0:00:38.88,0:00:39.66,Default,,0,0,0,,AT THE GLOWING
+Dialogue: 0,0:00:39.66,0:00:41.50,Default,,0,0,0,,BALL OVERHEAD. RAVI
+Dialogue: 0,0:00:41.50,0:00:42.22,Default,,0,0,0,,LOOKED UP GASPED
+Dialogue: 0,0:00:42.22,0:00:43.30,Default,,0,0,0,,AND SLAMMED HIS
+Dialogue: 0,0:00:43.30,0:00:44.82,Default,,0,0,0,,LAPTOP SHUT. THE
+Dialogue: 0,0:00:44.82,0:00:46.20,Default,,0,0,0,,WALL BLINKED, RAVI
+Dialogue: 0,0:00:46.20,0:00:46.76,Default,,0,0,0,,HAS LEFT THE
+Dialogue: 0,0:00:46.76,0:00:47.90,Default,,0,0,0,,CALL. CHECK THE
+Dialogue: 0,0:00:47.90,0:00:48.86,Default,,0,0,0,,ORB BEFORE SPEAKING.
+Dialogue: 1,0:00:46.63,0:00:49.23,EndCard,,0,0,0,,Check the orb before speaking.

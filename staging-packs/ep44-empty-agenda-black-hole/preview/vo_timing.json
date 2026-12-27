@@ -1,0 +1,613 @@
+{
+  "id": "B02-25",
+  "voice": "am_michael",
+  "duration_sec": 49.871,
+  "sample_rate": 24000,
+  "word_count_whisper": 120,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.54,
+      "end": 0.92
+    },
+    {
+      "word": "wears",
+      "start": 0.92,
+      "end": 1.34
+    },
+    {
+      "word": "a",
+      "start": 1.34,
+      "end": 1.52
+    },
+    {
+      "word": "glowing",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "word": "agenda",
+      "start": 1.76,
+      "end": 2.32
+    },
+    {
+      "word": "orb",
+      "start": 2.32,
+      "end": 2.7
+    },
+    {
+      "word": "overhead.",
+      "start": 2.7,
+      "end": 3.14
+    },
+    {
+      "word": "Clear",
+      "start": 3.78,
+      "end": 3.94
+    },
+    {
+      "word": "bullet",
+      "start": 3.94,
+      "end": 4.2
+    },
+    {
+      "word": "points",
+      "start": 4.2,
+      "end": 4.6
+    },
+    {
+      "word": "keep",
+      "start": 4.6,
+      "end": 4.9
+    },
+    {
+      "word": "the",
+      "start": 4.9,
+      "end": 5.06
+    },
+    {
+      "word": "glass",
+      "start": 5.06,
+      "end": 5.22
+    },
+    {
+      "word": "sphere",
+      "start": 5.22,
+      "end": 5.64
+    },
+    {
+      "word": "weightless.",
+      "start": 5.64,
+      "end": 6.24
+    },
+    {
+      "word": "Blank",
+      "start": 6.86,
+      "end": 7.06
+    },
+    {
+      "word": "invites",
+      "start": 7.06,
+      "end": 7.34
+    },
+    {
+      "word": "collapse",
+      "start": 7.34,
+      "end": 7.84
+    },
+    {
+      "word": "it",
+      "start": 7.84,
+      "end": 8.2
+    },
+    {
+      "word": "into",
+      "start": 8.2,
+      "end": 8.36
+    },
+    {
+      "word": "a",
+      "start": 8.36,
+      "end": 8.46
+    },
+    {
+      "word": "black",
+      "start": 8.46,
+      "end": 8.62
+    },
+    {
+      "word": "hole.",
+      "start": 8.62,
+      "end": 8.94
+    },
+    {
+      "word": "Mia",
+      "start": 9.64,
+      "end": 9.7
+    },
+    {
+      "word": "rejects",
+      "start": 9.7,
+      "end": 10.08
+    },
+    {
+      "word": "any",
+      "start": 10.08,
+      "end": 10.34
+    },
+    {
+      "word": "call",
+      "start": 10.34,
+      "end": 10.62
+    },
+    {
+      "word": "lacking",
+      "start": 10.62,
+      "end": 10.96
+    },
+    {
+      "word": "three",
+      "start": 10.96,
+      "end": 11.32
+    },
+    {
+      "word": "goals.",
+      "start": 11.32,
+      "end": 11.58
+    },
+    {
+      "word": "Sam",
+      "start": 12.6,
+      "end": 12.6
+    },
+    {
+      "word": "checks",
+      "start": 12.6,
+      "end": 12.84
+    },
+    {
+      "word": "every",
+      "start": 12.84,
+      "end": 13.18
+    },
+    {
+      "word": "detail",
+      "start": 13.18,
+      "end": 13.68
+    },
+    {
+      "word": "inside",
+      "start": 13.68,
+      "end": 14.04
+    },
+    {
+      "word": "his",
+      "start": 14.04,
+      "end": 14.38
+    },
+    {
+      "word": "cubicle.",
+      "start": 14.38,
+      "end": 14.84
+    },
+    {
+      "word": "At",
+      "start": 15.38,
+      "end": 15.4
+    },
+    {
+      "word": "2",
+      "start": 15.4,
+      "end": 15.64
+    },
+    {
+      "word": ".30,",
+      "start": 15.64,
+      "end": 15.94
+    },
+    {
+      "word": "Leo",
+      "start": 16.28,
+      "end": 16.32
+    },
+    {
+      "word": "sent",
+      "start": 16.32,
+      "end": 16.7
+    },
+    {
+      "word": "a",
+      "start": 16.7,
+      "end": 16.86
+    },
+    {
+      "word": "60",
+      "start": 16.86,
+      "end": 17.08
+    },
+    {
+      "word": "minute",
+      "start": 17.08,
+      "end": 17.4
+    },
+    {
+      "word": "invite.",
+      "start": 17.4,
+      "end": 17.72
+    },
+    {
+      "word": "Subject,",
+      "start": 18.5,
+      "end": 18.72
+    },
+    {
+      "word": "chat,",
+      "start": 19.26,
+      "end": 19.3
+    },
+    {
+      "word": "description,",
+      "start": 20.2,
+      "end": 20.2
+    },
+    {
+      "word": "completely",
+      "start": 21.02,
+      "end": 21.02
+    },
+    {
+      "word": "empty.",
+      "start": 21.02,
+      "end": 21.42
+    },
+    {
+      "word": "Instantly,",
+      "start": 22.28,
+      "end": 22.7
+    },
+    {
+      "word": "a",
+      "start": 22.94,
+      "end": 23.0
+    },
+    {
+      "word": "spinning",
+      "start": 23.0,
+      "end": 23.32
+    },
+    {
+      "word": "black",
+      "start": 23.32,
+      "end": 23.76
+    },
+    {
+      "word": "void",
+      "start": 23.76,
+      "end": 24.06
+    },
+    {
+      "word": "opened",
+      "start": 24.06,
+      "end": 24.46
+    },
+    {
+      "word": "overhead.",
+      "start": 24.46,
+      "end": 25.04
+    },
+    {
+      "word": "Pantry",
+      "start": 25.8,
+      "end": 25.98
+    },
+    {
+      "word": "mugs",
+      "start": 25.98,
+      "end": 26.28
+    },
+    {
+      "word": "lifted",
+      "start": 26.28,
+      "end": 26.64
+    },
+    {
+      "word": "toward",
+      "start": 26.64,
+      "end": 27.02
+    },
+    {
+      "word": "the",
+      "start": 27.02,
+      "end": 27.22
+    },
+    {
+      "word": "monitor",
+      "start": 27.22,
+      "end": 27.5
+    },
+    {
+      "word": "wall.",
+      "start": 27.5,
+      "end": 27.9
+    },
+    {
+      "word": "Ravi's",
+      "start": 28.46,
+      "end": 28.94
+    },
+    {
+      "word": "sticky",
+      "start": 28.94,
+      "end": 29.12
+    },
+    {
+      "word": "notes",
+      "start": 29.12,
+      "end": 29.5
+    },
+    {
+      "word": "peeled",
+      "start": 29.5,
+      "end": 29.82
+    },
+    {
+      "word": "upward",
+      "start": 29.82,
+      "end": 30.28
+    },
+    {
+      "word": "in",
+      "start": 30.28,
+      "end": 30.58
+    },
+    {
+      "word": "swirling",
+      "start": 30.58,
+      "end": 30.82
+    },
+    {
+      "word": "streams.",
+      "start": 30.82,
+      "end": 31.4
+    },
+    {
+      "word": "Sam",
+      "start": 32.38,
+      "end": 32.38
+    },
+    {
+      "word": "clung",
+      "start": 32.38,
+      "end": 32.76
+    },
+    {
+      "word": "onto",
+      "start": 32.76,
+      "end": 32.94
+    },
+    {
+      "word": "his",
+      "start": 32.94,
+      "end": 33.1
+    },
+    {
+      "word": "cubicle",
+      "start": 33.1,
+      "end": 33.5
+    },
+    {
+      "word": "as",
+      "start": 33.5,
+      "end": 33.76
+    },
+    {
+      "word": "keyboards",
+      "start": 33.76,
+      "end": 34.02
+    },
+    {
+      "word": "floated.",
+      "start": 34.02,
+      "end": 34.56
+    },
+    {
+      "word": "Even",
+      "start": 35.48,
+      "end": 35.48
+    },
+    {
+      "word": "Mia's",
+      "start": 35.48,
+      "end": 35.9
+    },
+    {
+      "word": "rolling",
+      "start": 35.9,
+      "end": 36.16
+    },
+    {
+      "word": "chair",
+      "start": 36.16,
+      "end": 36.6
+    },
+    {
+      "word": "slid",
+      "start": 36.6,
+      "end": 36.98
+    },
+    {
+      "word": "toward",
+      "start": 36.98,
+      "end": 37.36
+    },
+    {
+      "word": "the",
+      "start": 37.36,
+      "end": 37.54
+    },
+    {
+      "word": "void.",
+      "start": 37.54,
+      "end": 37.78
+    },
+    {
+      "word": "Leo",
+      "start": 38.64,
+      "end": 38.64
+    },
+    {
+      "word": "yelled",
+      "start": 38.64,
+      "end": 38.96
+    },
+    {
+      "word": "over",
+      "start": 38.96,
+      "end": 39.32
+    },
+    {
+      "word": "wind,",
+      "start": 39.32,
+      "end": 39.56
+    },
+    {
+      "word": "I",
+      "start": 39.86,
+      "end": 39.9
+    },
+    {
+      "word": "just",
+      "start": 39.9,
+      "end": 40.08
+    },
+    {
+      "word": "wanted",
+      "start": 40.08,
+      "end": 40.38
+    },
+    {
+      "word": "alignment.",
+      "start": 40.38,
+      "end": 40.68
+    },
+    {
+      "word": "I",
+      "start": 41.6,
+      "end": 41.6
+    },
+    {
+      "word": "typed",
+      "start": 41.6,
+      "end": 41.8
+    },
+    {
+      "word": "three",
+      "start": 41.8,
+      "end": 42.2
+    },
+    {
+      "word": "bullets",
+      "start": 42.2,
+      "end": 42.52
+    },
+    {
+      "word": "and",
+      "start": 42.52,
+      "end": 42.8
+    },
+    {
+      "word": "hit",
+      "start": 42.8,
+      "end": 42.98
+    },
+    {
+      "word": "save",
+      "start": 42.98,
+      "end": 43.3
+    },
+    {
+      "word": "fast.",
+      "start": 43.3,
+      "end": 43.68
+    },
+    {
+      "word": "The",
+      "start": 44.4,
+      "end": 44.44
+    },
+    {
+      "word": "black",
+      "start": 44.44,
+      "end": 44.6
+    },
+    {
+      "word": "hole",
+      "start": 44.6,
+      "end": 44.88
+    },
+    {
+      "word": "snapped",
+      "start": 44.88,
+      "end": 45.32
+    },
+    {
+      "word": "shut,",
+      "start": 45.32,
+      "end": 45.74
+    },
+    {
+      "word": "dropping",
+      "start": 46.0,
+      "end": 46.42
+    },
+    {
+      "word": "mugs",
+      "start": 46.42,
+      "end": 46.74
+    },
+    {
+      "word": "everywhere.",
+      "start": 46.74,
+      "end": 47.14
+    },
+    {
+      "word": "No",
+      "start": 48.1,
+      "end": 48.1
+    },
+    {
+      "word": "agenda,",
+      "start": 48.1,
+      "end": 48.42
+    },
+    {
+      "word": "no",
+      "start": 48.92,
+      "end": 49.02
+    },
+    {
+      "word": "attendance.",
+      "start": 49.02,
+      "end": 49.24
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.54,0:00:01.46,Default,,0,0,0,,EVERYONE GETS A
+Dialogue: 0,0:00:01.46,0:00:02.60,Default,,0,0,0,,LOADING SPINNER OVERHEAD.
+Dialogue: 0,0:00:03.32,0:00:03.92,Default,,0,0,0,,IT SPINS WHENEVER
+Dialogue: 0,0:00:03.92,0:00:04.98,Default,,0,0,0,,SOMEONE PINGS HAY
+Dialogue: 0,0:00:04.98,0:00:05.86,Default,,0,0,0,,AND STOPS TYPING.
+Dialogue: 0,0:00:06.68,0:00:07.16,Default,,0,0,0,,MIA SENDS HER
+Dialogue: 0,0:00:07.16,0:00:08.00,Default,,0,0,0,,FULL QUESTION IN
+Dialogue: 0,0:00:08.00,0:00:09.00,Default,,0,0,0,,ONE CLEAN MESSAGE.
+Dialogue: 0,0:00:09.58,0:00:10.52,Default,,0,0,0,,RAVI PANIK SEEING
+Dialogue: 0,0:00:10.52,0:00:11.56,Default,,0,0,0,,SLOW DOTS NEAR
+Dialogue: 0,0:00:11.56,0:00:12.90,Default,,0,0,0,,HIS CUBICLE. LEO
+Dialogue: 0,0:00:12.90,0:00:14.16,Default,,0,0,0,,IGNORES HAY PINGS
+Dialogue: 0,0:00:14.16,0:00:15.28,Default,,0,0,0,,UNTIL CONTEXT ARRIVES.
+Dialogue: 0,0:00:16.26,0:00:16.88,Default,,0,0,0,,THEN SAM SENT
+Dialogue: 0,0:00:16.88,0:00:17.72,Default,,0,0,0,,MIA ONE COLD
+Dialogue: 0,0:00:17.72,0:00:19.32,Default,,0,0,0,,WORD, HIGH, NO
+Dialogue: 0,0:00:19.32,0:00:21.04,Default,,0,0,0,,CONTEXT, NO FOLLOW
+Dialogue: 0,0:00:21.04,0:00:22.34,Default,,0,0,0,,UP, JUST PURE
+Dialogue: 0,0:00:22.34,0:00:24.32,Default,,0,0,0,,SILENCE. SAM STROLLED
+Dialogue: 0,0:00:24.32,0:00:25.08,Default,,0,0,0,,INTO THE PANTRY
+Dialogue: 0,0:00:25.08,0:00:25.64,Default,,0,0,0,,TO TOAST TO
+Dialogue: 0,0:00:25.64,0:00:27.32,Default,,0,0,0,,BAGEL. MEANWHILE, MIA'S
+Dialogue: 0,0:00:27.32,0:00:28.60,Default,,0,0,0,,OVERHEAD SPINNER REVVED
+Dialogue: 0,0:00:28.60,0:00:29.06,Default,,0,0,0,,LIKE A JET.
+Dialogue: 0,0:00:29.06,0:00:30.54,Default,,0,0,0,,GRAY TURNED AMBER
+Dialogue: 0,0:00:30.54,0:00:31.98,Default,,0,0,0,,THAN SMOKING, SCREECHING
+Dialogue: 0,0:00:31.98,0:00:33.28,Default,,0,0,0,,CRIMSON. SHE SCANNED
+Dialogue: 0,0:00:33.28,0:00:34.18,Default,,0,0,0,,THE MONITOR WALL
+Dialogue: 0,0:00:34.18,0:00:35.66,Default,,0,0,0,,EXPECTING TOTAL OUTAGE.
+Dialogue: 0,0:00:36.36,0:00:37.14,Default,,0,0,0,,RAVI BACKED AWAY
+Dialogue: 0,0:00:37.14,0:00:38.16,Default,,0,0,0,,AS SPARKS RAINED
+Dialogue: 0,0:00:38.16,0:00:38.72,Default,,0,0,0,,ON HER KEYBOARD.
+Dialogue: 0,0:00:39.52,0:00:40.58,Default,,0,0,0,,TEN AGONIZING MINUTES
+Dialogue: 0,0:00:40.58,0:00:41.70,Default,,0,0,0,,LATER, SAM RETURNED
+Dialogue: 0,0:00:41.70,0:00:43.18,Default,,0,0,0,,CHEWING. HIS REPLY
+Dialogue: 0,0:00:43.18,0:00:44.66,Default,,0,0,0,,POPPED UP, NEVER
+Dialogue: 0,0:00:44.66,0:00:45.80,Default,,0,0,0,,MIND FIXED IT.
+Dialogue: 0,0:00:46.38,0:00:47.16,Default,,0,0,0,,MIA STARED WHILE
+Dialogue: 0,0:00:47.16,0:00:47.88,Default,,0,0,0,,HER SMOKE ALARM
+Dialogue: 0,0:00:47.88,0:00:49.66,Default,,0,0,0,,BEEPED OVERHEAD. NEVER
+Dialogue: 0,0:00:49.66,0:00:50.62,Default,,0,0,0,,SEND HIGH WITHOUT
+Dialogue: 0,0:00:50.62,0:00:51.04,Default,,0,0,0,,THE QUESTION.
+Dialogue: 1,0:00:48.89,0:00:51.49,EndCard,,0,0,0,,Never send hi without the question.

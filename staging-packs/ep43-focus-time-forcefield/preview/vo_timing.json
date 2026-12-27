@@ -1,0 +1,623 @@
+{
+  "id": "B02-21",
+  "voice": "am_michael",
+  "duration_sec": 47.823,
+  "sample_rate": 24000,
+  "word_count_whisper": 122,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.54,
+      "end": 0.92
+    },
+    {
+      "word": "raises",
+      "start": 0.92,
+      "end": 1.4
+    },
+    {
+      "word": "a",
+      "start": 1.4,
+      "end": 1.58
+    },
+    {
+      "word": "purple",
+      "start": 1.58,
+      "end": 1.78
+    },
+    {
+      "word": "dome",
+      "start": 1.78,
+      "end": 2.12
+    },
+    {
+      "word": "during",
+      "start": 2.12,
+      "end": 2.54
+    },
+    {
+      "word": "focus",
+      "start": 2.54,
+      "end": 2.92
+    },
+    {
+      "word": "time.",
+      "start": 2.92,
+      "end": 3.28
+    },
+    {
+      "word": "While",
+      "start": 4.02,
+      "end": 4.06
+    },
+    {
+      "word": "it",
+      "start": 4.06,
+      "end": 4.16
+    },
+    {
+      "word": "glows,",
+      "start": 4.16,
+      "end": 4.64
+    },
+    {
+      "word": "chat",
+      "start": 5.06,
+      "end": 5.12
+    },
+    {
+      "word": "pings",
+      "start": 5.12,
+      "end": 5.56
+    },
+    {
+      "word": "bounce",
+      "start": 5.56,
+      "end": 5.8
+    },
+    {
+      "word": "harmlessly",
+      "start": 5.8,
+      "end": 6.4
+    },
+    {
+      "word": "off.",
+      "start": 6.4,
+      "end": 6.8
+    },
+    {
+      "word": "Mia",
+      "start": 7.46,
+      "end": 7.48
+    },
+    {
+      "word": "activates",
+      "start": 7.48,
+      "end": 7.9
+    },
+    {
+      "word": "her",
+      "start": 7.9,
+      "end": 8.28
+    },
+    {
+      "word": "as",
+      "start": 8.28,
+      "end": 8.38
+    },
+    {
+      "word": "inside",
+      "start": 8.38,
+      "end": 8.84
+    },
+    {
+      "word": "her",
+      "start": 8.84,
+      "end": 8.98
+    },
+    {
+      "word": "quiet",
+      "start": 8.98,
+      "end": 9.36
+    },
+    {
+      "word": "cubicle.",
+      "start": 9.36,
+      "end": 9.84
+    },
+    {
+      "word": "Sam",
+      "start": 10.38,
+      "end": 10.56
+    },
+    {
+      "word": "uses",
+      "start": 10.56,
+      "end": 10.88
+    },
+    {
+      "word": "one",
+      "start": 10.88,
+      "end": 11.2
+    },
+    {
+      "word": "near",
+      "start": 11.2,
+      "end": 11.44
+    },
+    {
+      "word": "the",
+      "start": 11.44,
+      "end": 11.6
+    },
+    {
+      "word": "monitor",
+      "start": 11.6,
+      "end": 11.86
+    },
+    {
+      "word": "wall.",
+      "start": 11.86,
+      "end": 12.24
+    },
+    {
+      "word": "I",
+      "start": 12.94,
+      "end": 12.96
+    },
+    {
+      "word": "lock",
+      "start": 12.96,
+      "end": 13.14
+    },
+    {
+      "word": "mine",
+      "start": 13.14,
+      "end": 13.4
+    },
+    {
+      "word": "whenever",
+      "start": 13.4,
+      "end": 13.88
+    },
+    {
+      "word": "deadlines",
+      "start": 13.88,
+      "end": 14.2
+    },
+    {
+      "word": "get",
+      "start": 14.2,
+      "end": 14.74
+    },
+    {
+      "word": "tight.",
+      "start": 14.74,
+      "end": 15.06
+    },
+    {
+      "word": "At",
+      "start": 15.74,
+      "end": 15.78
+    },
+    {
+      "word": "two,",
+      "start": 15.78,
+      "end": 16.06
+    },
+    {
+      "word": "Mia",
+      "start": 16.58,
+      "end": 16.68
+    },
+    {
+      "word": "raised",
+      "start": 16.68,
+      "end": 17.12
+    },
+    {
+      "word": "her",
+      "start": 17.12,
+      "end": 17.32
+    },
+    {
+      "word": "brightest",
+      "start": 17.32,
+      "end": 17.72
+    },
+    {
+      "word": "purple",
+      "start": 17.72,
+      "end": 18.06
+    },
+    {
+      "word": "dome.",
+      "start": 18.06,
+      "end": 18.42
+    },
+    {
+      "word": "Notifications",
+      "start": 19.14,
+      "end": 19.48
+    },
+    {
+      "word": "bounced",
+      "start": 19.48,
+      "end": 20.1
+    },
+    {
+      "word": "away",
+      "start": 20.1,
+      "end": 20.6
+    },
+    {
+      "word": "like",
+      "start": 20.6,
+      "end": 20.98
+    },
+    {
+      "word": "rubber",
+      "start": 20.98,
+      "end": 21.2
+    },
+    {
+      "word": "balls.",
+      "start": 21.2,
+      "end": 21.52
+    },
+    {
+      "word": "Then",
+      "start": 22.46,
+      "end": 22.54
+    },
+    {
+      "word": "Leo",
+      "start": 22.54,
+      "end": 22.76
+    },
+    {
+      "word": "strolled",
+      "start": 22.76,
+      "end": 23.36
+    },
+    {
+      "word": "from",
+      "start": 23.36,
+      "end": 23.62
+    },
+    {
+      "word": "the",
+      "start": 23.62,
+      "end": 23.74
+    },
+    {
+      "word": "pantry",
+      "start": 23.74,
+      "end": 24.14
+    },
+    {
+      "word": "holding",
+      "start": 24.14,
+      "end": 24.44
+    },
+    {
+      "word": "coffee.",
+      "start": 24.44,
+      "end": 24.78
+    },
+    {
+      "word": "Ignoring",
+      "start": 25.48,
+      "end": 25.82
+    },
+    {
+      "word": "her",
+      "start": 25.82,
+      "end": 26.02
+    },
+    {
+      "word": "dome,",
+      "start": 26.02,
+      "end": 26.3
+    },
+    {
+      "word": "he",
+      "start": 26.58,
+      "end": 26.64
+    },
+    {
+      "word": "tapped",
+      "start": 26.64,
+      "end": 26.82
+    },
+    {
+      "word": "Mia's",
+      "start": 26.82,
+      "end": 27.28
+    },
+    {
+      "word": "cubicle",
+      "start": 27.28,
+      "end": 27.68
+    },
+    {
+      "word": "glass.",
+      "start": 27.68,
+      "end": 28.0
+    },
+    {
+      "word": "He",
+      "start": 28.48,
+      "end": 28.76
+    },
+    {
+      "word": "smiled,",
+      "start": 28.76,
+      "end": 29.06
+    },
+    {
+      "word": "hey,",
+      "start": 29.16,
+      "end": 29.54
+    },
+    {
+      "word": "got",
+      "start": 29.58,
+      "end": 29.84
+    },
+    {
+      "word": "two",
+      "start": 29.84,
+      "end": 30.08
+    },
+    {
+      "word": "quick",
+      "start": 30.08,
+      "end": 30.34
+    },
+    {
+      "word": "minutes.",
+      "start": 30.34,
+      "end": 30.78
+    },
+    {
+      "word": "Cracks",
+      "start": 31.18,
+      "end": 31.46
+    },
+    {
+      "word": "raised",
+      "start": 31.46,
+      "end": 31.66
+    },
+    {
+      "word": "across",
+      "start": 31.66,
+      "end": 32.0
+    },
+    {
+      "word": "her",
+      "start": 32.0,
+      "end": 32.26
+    },
+    {
+      "word": "shield",
+      "start": 32.26,
+      "end": 32.54
+    },
+    {
+      "word": "like",
+      "start": 32.54,
+      "end": 32.88
+    },
+    {
+      "word": "thin",
+      "start": 32.88,
+      "end": 33.12
+    },
+    {
+      "word": "ice.",
+      "start": 33.12,
+      "end": 33.56
+    },
+    {
+      "word": "Pop,",
+      "start": 34.04,
+      "end": 34.2
+    },
+    {
+      "word": "her",
+      "start": 34.6,
+      "end": 34.74
+    },
+    {
+      "word": "purple",
+      "start": 34.74,
+      "end": 35.04
+    },
+    {
+      "word": "dome",
+      "start": 35.04,
+      "end": 35.34
+    },
+    {
+      "word": "shattered",
+      "start": 35.34,
+      "end": 35.72
+    },
+    {
+      "word": "onto",
+      "start": 35.72,
+      "end": 36.04
+    },
+    {
+      "word": "the",
+      "start": 36.04,
+      "end": 36.2
+    },
+    {
+      "word": "carpet.",
+      "start": 36.2,
+      "end": 36.48
+    },
+    {
+      "word": "40",
+      "start": 37.12,
+      "end": 37.34
+    },
+    {
+      "word": "buffered",
+      "start": 37.34,
+      "end": 37.9
+    },
+    {
+      "word": "pings",
+      "start": 37.9,
+      "end": 38.34
+    },
+    {
+      "word": "flooded",
+      "start": 38.34,
+      "end": 38.58
+    },
+    {
+      "word": "her",
+      "start": 38.58,
+      "end": 38.84
+    },
+    {
+      "word": "screen",
+      "start": 38.84,
+      "end": 39.18
+    },
+    {
+      "word": "at",
+      "start": 39.18,
+      "end": 39.34
+    },
+    {
+      "word": "once.",
+      "start": 39.34,
+      "end": 39.58
+    },
+    {
+      "word": "Ravi",
+      "start": 40.32,
+      "end": 40.54
+    },
+    {
+      "word": "ducked",
+      "start": 40.54,
+      "end": 40.88
+    },
+    {
+      "word": "behind",
+      "start": 40.88,
+      "end": 41.16
+    },
+    {
+      "word": "the",
+      "start": 41.16,
+      "end": 41.38
+    },
+    {
+      "word": "wall",
+      "start": 41.38,
+      "end": 41.6
+    },
+    {
+      "word": "to",
+      "start": 41.6,
+      "end": 41.82
+    },
+    {
+      "word": "escape.",
+      "start": 41.82,
+      "end": 42.12
+    },
+    {
+      "word": "Mia",
+      "start": 43.0,
+      "end": 43.0
+    },
+    {
+      "word": "handed",
+      "start": 43.0,
+      "end": 43.4
+    },
+    {
+      "word": "Leo",
+      "start": 43.4,
+      "end": 43.66
+    },
+    {
+      "word": "a",
+      "start": 43.66,
+      "end": 44.02
+    },
+    {
+      "word": "note,",
+      "start": 44.02,
+      "end": 44.28
+    },
+    {
+      "word": "send",
+      "start": 44.52,
+      "end": 44.7
+    },
+    {
+      "word": "an",
+      "start": 44.7,
+      "end": 44.86
+    },
+    {
+      "word": "email.",
+      "start": 44.86,
+      "end": 45.12
+    },
+    {
+      "word": "Respect",
+      "start": 46.08,
+      "end": 46.08
+    },
+    {
+      "word": "the",
+      "start": 46.08,
+      "end": 46.36
+    },
+    {
+      "word": "purple",
+      "start": 46.36,
+      "end": 46.64
+    },
+    {
+      "word": "focus",
+      "start": 46.64,
+      "end": 47.08
+    },
+    {
+      "word": "dome.",
+      "start": 47.08,
+      "end": 47.42
+    }
+  ]
+}

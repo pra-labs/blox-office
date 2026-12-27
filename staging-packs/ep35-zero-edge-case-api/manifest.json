@@ -1,0 +1,24 @@
+{
+  "episode_folder": "ep35-zero-edge-case-api",
+  "id": "B01-25",
+  "title": "The Negative Discount API",
+  "category": "sdet_qa_bugs",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "duration_sec": 53.178,
+  "word_count": 126,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "cue_count": 6,
+  "studio_notes": [
+    "PROP_CHECK: Script mentions 'coffee machine' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ]
+}

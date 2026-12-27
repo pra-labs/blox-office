@@ -1,0 +1,653 @@
+{
+  "id": "B01-18",
+  "voice": "am_michael",
+  "duration_sec": 49.445,
+  "sample_rate": 24000,
+  "word_count_whisper": 128,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.54,
+      "end": 0.92
+    },
+    {
+      "word": "spawns",
+      "start": 0.92,
+      "end": 1.28
+    },
+    {
+      "word": "a",
+      "start": 1.28,
+      "end": 1.62
+    },
+    {
+      "word": "ghost",
+      "start": 1.62,
+      "end": 1.84
+    },
+    {
+      "word": "when",
+      "start": 1.84,
+      "end": 2.14
+    },
+    {
+      "word": "copying",
+      "start": 2.14,
+      "end": 2.56
+    },
+    {
+      "word": "code,",
+      "start": 2.56,
+      "end": 2.94
+    },
+    {
+      "word": "review",
+      "start": 3.58,
+      "end": 3.84
+    },
+    {
+      "word": "and",
+      "start": 3.84,
+      "end": 4.08
+    },
+    {
+      "word": "test",
+      "start": 4.08,
+      "end": 4.36
+    },
+    {
+      "word": "it",
+      "start": 4.36,
+      "end": 4.6
+    },
+    {
+      "word": "and",
+      "start": 4.6,
+      "end": 4.74
+    },
+    {
+      "word": "the",
+      "start": 4.74,
+      "end": 4.84
+    },
+    {
+      "word": "ghost",
+      "start": 4.84,
+      "end": 5.02
+    },
+    {
+      "word": "fades.",
+      "start": 5.02,
+      "end": 5.34
+    },
+    {
+      "word": "I",
+      "start": 6.2,
+      "end": 6.22
+    },
+    {
+      "word": "trace",
+      "start": 6.22,
+      "end": 6.4
+    },
+    {
+      "word": "every",
+      "start": 6.4,
+      "end": 6.7
+    },
+    {
+      "word": "line",
+      "start": 6.7,
+      "end": 7.12
+    },
+    {
+      "word": "before",
+      "start": 7.12,
+      "end": 7.38
+    },
+    {
+      "word": "pasting",
+      "start": 7.38,
+      "end": 7.96
+    },
+    {
+      "word": "anything",
+      "start": 7.96,
+      "end": 8.14
+    },
+    {
+      "word": "new.",
+      "start": 8.14,
+      "end": 8.64
+    },
+    {
+      "word": "Ravi",
+      "start": 9.24,
+      "end": 9.42
+    },
+    {
+      "word": "needs",
+      "start": 9.42,
+      "end": 9.7
+    },
+    {
+      "word": "a",
+      "start": 9.7,
+      "end": 9.86
+    },
+    {
+      "word": "quick",
+      "start": 9.86,
+      "end": 10.06
+    },
+    {
+      "word": "email",
+      "start": 10.06,
+      "end": 10.36
+    },
+    {
+      "word": "check",
+      "start": 10.36,
+      "end": 10.82
+    },
+    {
+      "word": "before",
+      "start": 10.82,
+      "end": 11.12
+    },
+    {
+      "word": "lunch.",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "word": "He",
+      "start": 12.16,
+      "end": 12.18
+    },
+    {
+      "word": "grabs",
+      "start": 12.18,
+      "end": 12.38
+    },
+    {
+      "word": "a",
+      "start": 12.38,
+      "end": 12.64
+    },
+    {
+      "word": "giant",
+      "start": 12.64,
+      "end": 13.04
+    },
+    {
+      "word": "rejects",
+      "start": 13.04,
+      "end": 13.28
+    },
+    {
+      "word": "off",
+      "start": 13.28,
+      "end": 13.82
+    },
+    {
+      "word": "an",
+      "start": 13.82,
+      "end": 13.98
+    },
+    {
+      "word": "old",
+      "start": 13.98,
+      "end": 14.14
+    },
+    {
+      "word": "forum.",
+      "start": 14.14,
+      "end": 14.46
+    },
+    {
+      "word": "He",
+      "start": 15.14,
+      "end": 15.26
+    },
+    {
+      "word": "pastes",
+      "start": 15.26,
+      "end": 15.66
+    },
+    {
+      "word": "it",
+      "start": 15.66,
+      "end": 15.74
+    },
+    {
+      "word": "straight",
+      "start": 15.74,
+      "end": 15.98
+    },
+    {
+      "word": "in",
+      "start": 15.98,
+      "end": 16.26
+    },
+    {
+      "word": "without",
+      "start": 16.26,
+      "end": 16.48
+    },
+    {
+      "word": "one",
+      "start": 16.48,
+      "end": 16.88
+    },
+    {
+      "word": "test.",
+      "start": 16.88,
+      "end": 17.16
+    },
+    {
+      "word": "Instantly,",
+      "start": 17.94,
+      "end": 18.4
+    },
+    {
+      "word": "a",
+      "start": 18.7,
+      "end": 18.84
+    },
+    {
+      "word": "glowing",
+      "start": 18.84,
+      "end": 19.14
+    },
+    {
+      "word": "red",
+      "start": 19.14,
+      "end": 19.56
+    },
+    {
+      "word": "ghost",
+      "start": 19.56,
+      "end": 19.92
+    },
+    {
+      "word": "floats",
+      "start": 19.92,
+      "end": 20.28
+    },
+    {
+      "word": "behind",
+      "start": 20.28,
+      "end": 20.78
+    },
+    {
+      "word": "him.",
+      "start": 20.78,
+      "end": 21.14
+    },
+    {
+      "word": "Whenever",
+      "start": 21.76,
+      "end": 21.78
+    },
+    {
+      "word": "real",
+      "start": 21.78,
+      "end": 22.16
+    },
+    {
+      "word": "users",
+      "start": 22.16,
+      "end": 22.64
+    },
+    {
+      "word": "type",
+      "start": 22.64,
+      "end": 22.9
+    },
+    {
+      "word": "valid",
+      "start": 22.9,
+      "end": 23.32
+    },
+    {
+      "word": "emails,",
+      "start": 23.32,
+      "end": 23.72
+    },
+    {
+      "word": "it",
+      "start": 24.2,
+      "end": 24.22
+    },
+    {
+      "word": "rejects.",
+      "start": 24.22,
+      "end": 24.46
+    },
+    {
+      "word": "Suddenly,",
+      "start": 25.5,
+      "end": 25.5
+    },
+    {
+      "word": "Ravi's",
+      "start": 25.7,
+      "end": 26.1
+    },
+    {
+      "word": "ghost",
+      "start": 26.1,
+      "end": 26.3
+    },
+    {
+      "word": "splits",
+      "start": 26.3,
+      "end": 26.72
+    },
+    {
+      "word": "into",
+      "start": 26.72,
+      "end": 27.0
+    },
+    {
+      "word": "10",
+      "start": 27.0,
+      "end": 27.28
+    },
+    {
+      "word": "screaming",
+      "start": 27.28,
+      "end": 27.66
+    },
+    {
+      "word": "clones.",
+      "start": 27.66,
+      "end": 28.02
+    },
+    {
+      "word": "Red",
+      "start": 28.02,
+      "end": 28.98
+    },
+    {
+      "word": "holograms",
+      "start": 28.98,
+      "end": 29.64
+    },
+    {
+      "word": "block",
+      "start": 29.64,
+      "end": 29.86
+    },
+    {
+      "word": "every",
+      "start": 29.86,
+      "end": 30.18
+    },
+    {
+      "word": "aisle",
+      "start": 30.18,
+      "end": 30.6
+    },
+    {
+      "word": "across",
+      "start": 30.6,
+      "end": 30.96
+    },
+    {
+      "word": "the",
+      "start": 30.96,
+      "end": 31.2
+    },
+    {
+      "word": "floor.",
+      "start": 31.2,
+      "end": 31.52
+    },
+    {
+      "word": "On",
+      "start": 32.14,
+      "end": 32.16
+    },
+    {
+      "word": "the",
+      "start": 32.16,
+      "end": 32.24
+    },
+    {
+      "word": "monitor",
+      "start": 32.24,
+      "end": 32.52
+    },
+    {
+      "word": "wall,",
+      "start": 32.52,
+      "end": 32.88
+    },
+    {
+      "word": "zero",
+      "start": 33.14,
+      "end": 33.24
+    },
+    {
+      "word": "users",
+      "start": 33.24,
+      "end": 33.82
+    },
+    {
+      "word": "can",
+      "start": 33.82,
+      "end": 34.04
+    },
+    {
+      "word": "register.",
+      "start": 34.04,
+      "end": 34.46
+    },
+    {
+      "word": "Leo",
+      "start": 35.22,
+      "end": 35.36
+    },
+    {
+      "word": "steps",
+      "start": 35.36,
+      "end": 35.74
+    },
+    {
+      "word": "from",
+      "start": 35.74,
+      "end": 36.06
+    },
+    {
+      "word": "the",
+      "start": 36.06,
+      "end": 36.16
+    },
+    {
+      "word": "meeting",
+      "start": 36.16,
+      "end": 36.38
+    },
+    {
+      "word": "room",
+      "start": 36.38,
+      "end": 36.68
+    },
+    {
+      "word": "in",
+      "start": 36.68,
+      "end": 36.86
+    },
+    {
+      "word": "shock.",
+      "start": 36.86,
+      "end": 37.08
+    },
+    {
+      "word": "Ravi",
+      "start": 37.82,
+      "end": 38.06
+    },
+    {
+      "word": "yells",
+      "start": 38.06,
+      "end": 38.38
+    },
+    {
+      "word": "that",
+      "start": 38.38,
+      "end": 38.76
+    },
+    {
+      "word": "forum",
+      "start": 38.76,
+      "end": 39.1
+    },
+    {
+      "word": "post",
+      "start": 39.1,
+      "end": 39.46
+    },
+    {
+      "word": "had",
+      "start": 39.46,
+      "end": 39.72
+    },
+    {
+      "word": "400",
+      "start": 39.72,
+      "end": 40.12
+    },
+    {
+      "word": "upvotes.",
+      "start": 40.12,
+      "end": 40.8
+    },
+    {
+      "word": "I",
+      "start": 41.46,
+      "end": 41.52
+    },
+    {
+      "word": "swap",
+      "start": 41.52,
+      "end": 41.78
+    },
+    {
+      "word": "his",
+      "start": 41.78,
+      "end": 42.04
+    },
+    {
+      "word": "rejects",
+      "start": 42.04,
+      "end": 42.38
+    },
+    {
+      "word": "for",
+      "start": 42.38,
+      "end": 42.72
+    },
+    {
+      "word": "three",
+      "start": 42.72,
+      "end": 43.0
+    },
+    {
+      "word": "clean",
+      "start": 43.0,
+      "end": 43.32
+    },
+    {
+      "word": "checks.",
+      "start": 43.32,
+      "end": 43.66
+    },
+    {
+      "word": "The",
+      "start": 44.32,
+      "end": 44.36
+    },
+    {
+      "word": "screaming",
+      "start": 44.36,
+      "end": 44.68
+    },
+    {
+      "word": "clones",
+      "start": 44.68,
+      "end": 45.06
+    },
+    {
+      "word": "pop",
+      "start": 45.06,
+      "end": 45.5
+    },
+    {
+      "word": "and",
+      "start": 45.5,
+      "end": 45.84
+    },
+    {
+      "word": "vanish",
+      "start": 45.84,
+      "end": 46.16
+    },
+    {
+      "word": "into",
+      "start": 46.16,
+      "end": 46.48
+    },
+    {
+      "word": "air.",
+      "start": 46.48,
+      "end": 46.86
+    },
+    {
+      "word": "Understand",
+      "start": 47.38,
+      "end": 47.62
+    },
+    {
+      "word": "every",
+      "start": 47.62,
+      "end": 48.32
+    },
+    {
+      "word": "line",
+      "start": 48.32,
+      "end": 48.68
+    },
+    {
+      "word": "you",
+      "start": 48.68,
+      "end": 48.88
+    },
+    {
+      "word": "paste.",
+      "start": 48.88,
+      "end": 49.08
+    }
+  ]
+}

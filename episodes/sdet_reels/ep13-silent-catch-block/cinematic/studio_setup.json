@@ -1,0 +1,22 @@
+{
+  "episode": "ep13-silent-catch-block",
+  "script_file": "cinematic/Ep13Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "CoffeeMachineFallback",
+    "CubicleSparkRain1",
+    "CubicleSparkRain2",
+    "CubicleSparkRain3",
+    "ErrorJar_Sam",
+    "ErrorJarLid_Sam",
+    "ErrorJar_Leo",
+    "ErrorJarLid_Leo",
+    "ErrorJar_Mia",
+    "ErrorJarLid_Mia",
+    "ErrorJar_Ravi",
+    "ErrorJarLid_Ravi"
+  ],
+  "cues_synced": true,
+  "duration_sec": 54.223,
+  "luac_syntax_ok": true
+}

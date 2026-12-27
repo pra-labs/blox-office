@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.50,0:00:01.60,Default,,0,0,0,,EVERYONE CARRIES A
+Dialogue: 0,0:00:01.60,0:00:02.60,Default,,0,0,0,,CALENDAR GRID OVERHEAD.
+Dialogue: 0,0:00:03.26,0:00:04.50,Default,,0,0,0,,FREE AFTERNOON HOURS
+Dialogue: 0,0:00:04.50,0:00:05.42,Default,,0,0,0,,GLOW BRIGHT GREEN
+Dialogue: 0,0:00:05.42,0:00:06.88,Default,,0,0,0,,NEAR FIVE. MIA
+Dialogue: 0,0:00:06.88,0:00:07.60,Default,,0,0,0,,PACKS UP ONCE
+Dialogue: 0,0:00:07.60,0:00:08.30,Default,,0,0,0,,HER GRID CLEARS
+Dialogue: 0,0:00:08.30,0:00:09.80,Default,,0,0,0,,CLEANLY. RAVI WAITS
+Dialogue: 0,0:00:09.80,0:00:10.54,Default,,0,0,0,,NEAR THE PANTRY
+Dialogue: 0,0:00:10.54,0:00:11.34,Default,,0,0,0,,HOLDING HIS BACKPACK.
+Dialogue: 0,0:00:12.20,0:00:12.96,Default,,0,0,0,,SAM WATCHES THE
+Dialogue: 0,0:00:12.96,0:00:13.72,Default,,0,0,0,,MONITOR WALL CLOCK
+Dialogue: 0,0:00:13.72,0:00:14.56,Default,,0,0,0,,LIKE A SPRINTER.
+Dialogue: 0,0:00:15.16,0:00:16.40,Default,,0,0,0,,AT FOUR, 58
+Dialogue: 0,0:00:16.40,0:00:17.60,Default,,0,0,0,,PM, ALL FOUR
+Dialogue: 0,0:00:17.60,0:00:18.76,Default,,0,0,0,,GRIDS GLOWED GLORIOUS
+Dialogue: 0,0:00:18.76,0:00:20.32,Default,,0,0,0,,GREEN. THEN LEO
+Dialogue: 0,0:00:20.32,0:00:21.76,Default,,0,0,0,,REMEMBERED ONE TINY
+Dialogue: 0,0:00:21.76,0:00:23.48,Default,,0,0,0,,FORGOTTEN TOPIC. HE
+Dialogue: 0,0:00:23.48,0:00:24.34,Default,,0,0,0,,INVITED THE ENTIRE
+Dialogue: 0,0:00:24.34,0:00:25.48,Default,,0,0,0,,TEAM FOR FIVE,
+Dialogue: 0,0:00:25.92,0:00:27.00,Default,,0,0,0,,ZERO, ZERO PM
+Dialogue: 0,0:00:27.00,0:00:28.22,Default,,0,0,0,,SHARP. HE NAMED
+Dialogue: 0,0:00:28.22,0:00:29.16,Default,,0,0,0,,THE MEETING QUICK
+Dialogue: 0,0:00:29.16,0:00:31.18,Default,,0,0,0,,ALIGNMENT. INSTANTLY, FOUR
+Dialogue: 0,0:00:31.18,0:00:32.32,Default,,0,0,0,,GREEN GRIDS SLAMMED
+Dialogue: 0,0:00:32.32,0:00:33.26,Default,,0,0,0,,INTO BLOOD RED.
+Dialogue: 0,0:00:33.78,0:00:34.96,Default,,0,0,0,,CUBICLE BLINDS DROPPED
+Dialogue: 0,0:00:34.96,0:00:35.86,Default,,0,0,0,,AND EVERY SCREEN
+Dialogue: 0,0:00:35.86,0:00:37.52,Default,,0,0,0,,LOCKED DOWN. RAVI
+Dialogue: 0,0:00:37.52,0:00:38.94,Default,,0,0,0,,COLLAPSED DRAMATICALLY ONTO
+Dialogue: 0,0:00:38.94,0:00:39.72,Default,,0,0,0,,THE PANTRY FLOOR.
+Dialogue: 0,0:00:40.54,0:00:41.22,Default,,0,0,0,,SAM GLARED THROUGH
+Dialogue: 0,0:00:41.22,0:00:41.86,Default,,0,0,0,,THE GLASS IN
+Dialogue: 0,0:00:41.86,0:00:43.46,Default,,0,0,0,,PURE BETRAYAL. MIA
+Dialogue: 0,0:00:43.46,0:00:44.52,Default,,0,0,0,,WALKED OVER, CANCELED
+Dialogue: 0,0:00:44.52,0:00:45.30,Default,,0,0,0,,IT AND RESTORED
+Dialogue: 0,0:00:45.30,0:00:46.90,Default,,0,0,0,,THE GREEN. LEO
+Dialogue: 0,0:00:46.90,0:00:48.14,Default,,0,0,0,,BLINKED, ASKING, SO
+Dialogue: 0,0:00:48.14,0:00:49.14,Default,,0,0,0,,NO ALIGNMENT TODAY.
+Dialogue: 0,0:00:49.90,0:00:50.28,Default,,0,0,0,,NEVER BOOKED AT
+Dialogue: 0,0:00:50.28,0:00:50.96,Default,,0,0,0,,FOUR, 58.
+Dialogue: 1,0:00:48.72,0:00:51.32,EndCard,,0,0,0,,Never book at four fifty-eight.

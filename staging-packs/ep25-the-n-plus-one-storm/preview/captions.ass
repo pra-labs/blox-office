@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.48,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.48,0:00:01.54,Default,,0,0,0,,EVERYONE TRAILS A
+Dialogue: 0,0:00:01.54,0:00:02.54,Default,,0,0,0,,QUERY DRONE OVERHEAD.
+Dialogue: 0,0:00:03.34,0:00:04.14,Default,,0,0,0,,ONE SMART JOIN
+Dialogue: 0,0:00:04.14,0:00:05.06,Default,,0,0,0,,KEEPS A SINGLE
+Dialogue: 0,0:00:05.06,0:00:06.74,Default,,0,0,0,,ORB HUMMING. SAM'S
+Dialogue: 0,0:00:06.74,0:00:07.56,Default,,0,0,0,,BLUE ORB FLOATS
+Dialogue: 0,0:00:07.56,0:00:08.74,Default,,0,0,0,,CALMLY BESIDE HIS
+Dialogue: 0,0:00:08.74,0:00:10.48,Default,,0,0,0,,CUBICLE. RAVI DODGES
+Dialogue: 0,0:00:10.48,0:00:11.50,Default,,0,0,0,,THREE YELLOW DRONES
+Dialogue: 0,0:00:11.50,0:00:12.38,Default,,0,0,0,,NEAR THE PANTRY.
+Dialogue: 0,0:00:12.98,0:00:14.00,Default,,0,0,0,,I'M MIA, CHECKING
+Dialogue: 0,0:00:14.00,0:00:15.16,Default,,0,0,0,,SQL COUNTS ON
+Dialogue: 0,0:00:15.16,0:00:16.84,Default,,0,0,0,,EVERY ENDPOINT. TODAY,
+Dialogue: 0,0:00:17.30,0:00:18.16,Default,,0,0,0,,LEO SHIPS THE
+Dialogue: 0,0:00:18.16,0:00:19.06,Default,,0,0,0,,ORDER HISTORY DASHBOARD.
+Dialogue: 0,0:00:19.90,0:00:20.68,Default,,0,0,0,,HE LOADS 500
+Dialogue: 0,0:00:20.68,0:00:21.98,Default,,0,0,0,,ORDERS THAN LOOPS
+Dialogue: 0,0:00:21.98,0:00:23.50,Default,,0,0,0,,CUSTOMERS. EACH LOOP
+Dialogue: 0,0:00:23.50,0:00:24.34,Default,,0,0,0,,FIRES A BRAND
+Dialogue: 0,0:00:24.34,0:00:25.28,Default,,0,0,0,,NEW QUERY FOR
+Dialogue: 0,0:00:25.28,0:00:27.22,Default,,0,0,0,,NAMES. INSTANTLY, LEO'S
+Dialogue: 0,0:00:27.22,0:00:28.08,Default,,0,0,0,,ORB SPLITS INTO
+Dialogue: 0,0:00:28.08,0:00:29.58,Default,,0,0,0,,500 RED WASPS.
+Dialogue: 0,0:00:30.08,0:00:30.82,Default,,0,0,0,,THE BUZZING SWARM
+Dialogue: 0,0:00:30.82,0:00:32.06,Default,,0,0,0,,FLOODS AISLES PAST
+Dialogue: 0,0:00:32.06,0:00:32.92,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:33.44,0:00:34.78,Default,,0,0,0,,DATABASE CONNECTIONS SPIKE
+Dialogue: 0,0:00:34.78,0:00:35.60,Default,,0,0,0,,RED WHILE PAGES
+Dialogue: 0,0:00:35.60,0:00:37.14,Default,,0,0,0,,HANG. SAM WAVES
+Dialogue: 0,0:00:37.14,0:00:38.74,Default,,0,0,0,,NOTEBOOKS, RAVI HIDES
+Dialogue: 0,0:00:38.74,0:00:39.86,Default,,0,0,0,,BEHIND ESPRESSO BAGS.
+Dialogue: 0,0:00:40.74,0:00:41.42,Default,,0,0,0,,LEO SHOUTS THROUGH
+Dialogue: 0,0:00:41.42,0:00:42.80,Default,,0,0,0,,WINGS, THE ORM
+Dialogue: 0,0:00:42.80,0:00:44.20,Default,,0,0,0,,LOOKED CLEAN. I
+Dialogue: 0,0:00:44.20,0:00:44.80,Default,,0,0,0,,SWAP HIS LOOP
+Dialogue: 0,0:00:44.80,0:00:45.48,Default,,0,0,0,,FOR ONE EAGER
+Dialogue: 0,0:00:45.48,0:00:47.60,Default,,0,0,0,,JOIN. 500 WASPS
+Dialogue: 0,0:00:47.60,0:00:48.48,Default,,0,0,0,,COLLAPSE INTO ONE
+Dialogue: 0,0:00:48.48,0:00:49.90,Default,,0,0,0,,BLUE ORB. JOIN
+Dialogue: 0,0:00:49.90,0:00:51.14,Default,,0,0,0,,ONCE, NEVER LOOP
+Dialogue: 0,0:00:51.14,0:00:51.40,Default,,0,0,0,,QUERIES.
+Dialogue: 1,0:00:49.32,0:00:51.92,EndCard,,0,0,0,,Join once, never loop queries.

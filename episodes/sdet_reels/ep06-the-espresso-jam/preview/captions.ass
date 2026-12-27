@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.72,0:00:01.56,Default,,0,0,0,,EVERYONE HAS A
+Dialogue: 0,0:00:01.56,0:00:02.70,Default,,0,0,0,,CAFFEINE BATTERY ABOVE
+Dialogue: 0,0:00:02.70,0:00:03.90,Default,,0,0,0,,THEIR HEAD. EVERY
+Dialogue: 0,0:00:03.90,0:00:04.78,Default,,0,0,0,,MORNING, IT KEEPS
+Dialogue: 0,0:00:04.78,0:00:05.58,Default,,0,0,0,,THE WHOLE OFFICE
+Dialogue: 0,0:00:05.58,0:00:07.22,Default,,0,0,0,,AWAKE. SAM CRUISES
+Dialogue: 0,0:00:07.22,0:00:08.30,Default,,0,0,0,,PAST CUBICLES AT
+Dialogue: 0,0:00:08.30,0:00:09.82,Default,,0,0,0,,A GREEN 90%.
+Dialogue: 0,0:00:09.82,0:00:10.62,Default,,0,0,0,,MIA GUARDS HER
+Dialogue: 0,0:00:10.62,0:00:11.44,Default,,0,0,0,,DESK MUG AT
+Dialogue: 0,0:00:11.44,0:00:13.16,Default,,0,0,0,,85. IN TURN,
+Dialogue: 0,0:00:13.32,0:00:14.32,Default,,0,0,0,,RAVI WANDERS INTO
+Dialogue: 0,0:00:14.32,0:00:15.06,Default,,0,0,0,,THE PANTRY BLINKING
+Dialogue: 0,0:00:15.06,0:00:16.62,Default,,0,0,0,,RED. MONDAY AT
+Dialogue: 0,0:00:16.62,0:00:17.76,Default,,0,0,0,,9, THE ESPRESSO
+Dialogue: 0,0:00:17.76,0:00:19.28,Default,,0,0,0,,MACHINE STARTS RATTLING
+Dialogue: 0,0:00:19.28,0:00:21.10,Default,,0,0,0,,LOUDLY. RAVI IGNORES
+Dialogue: 0,0:00:21.10,0:00:22.24,Default,,0,0,0,,THE BROKEN SIGN
+Dialogue: 0,0:00:22.24,0:00:23.20,Default,,0,0,0,,TAPED ON TOP.
+Dialogue: 0,0:00:23.82,0:00:24.48,Default,,0,0,0,,HE MASHES THE
+Dialogue: 0,0:00:24.48,0:00:25.30,Default,,0,0,0,,DOUBLE SHOT BUTTON
+Dialogue: 0,0:00:25.30,0:00:26.56,Default,,0,0,0,,FIVE STRAIGHT TIMES.
+Dialogue: 0,0:00:27.12,0:00:28.02,Default,,0,0,0,,INSTANTLY, THE NOZZLE
+Dialogue: 0,0:00:28.02,0:00:28.98,Default,,0,0,0,,HISSES AND BLASTS
+Dialogue: 0,0:00:28.98,0:00:30.72,Default,,0,0,0,,FOAM EVERYWHERE. HIS
+Dialogue: 0,0:00:30.72,0:00:31.72,Default,,0,0,0,,BATTERY DROPS STRAIGHT
+Dialogue: 0,0:00:31.72,0:00:32.58,Default,,0,0,0,,TO ZERO GRAY.
+Dialogue: 0,0:00:33.38,0:00:34.00,Default,,0,0,0,,THE SURGE TRIPS
+Dialogue: 0,0:00:34.00,0:00:34.78,Default,,0,0,0,,THE KETTLE IN
+Dialogue: 0,0:00:34.78,0:00:36.22,Default,,0,0,0,,OFFICE LIGHTS. SAM
+Dialogue: 0,0:00:36.22,0:00:36.88,Default,,0,0,0,,AND MIA RUSH
+Dialogue: 0,0:00:36.88,0:00:37.46,Default,,0,0,0,,IN AS THEIR
+Dialogue: 0,0:00:37.46,0:00:38.46,Default,,0,0,0,,BARS TURN RED.
+Dialogue: 0,0:00:39.06,0:00:40.16,Default,,0,0,0,,EVERYONE SLUMPS AGAINST
+Dialogue: 0,0:00:40.16,0:00:41.34,Default,,0,0,0,,CUBICLES LIKE SLEEPY
+Dialogue: 0,0:00:41.34,0:00:43.22,Default,,0,0,0,,ZOMBIES. RAVI WIPES
+Dialogue: 0,0:00:43.22,0:00:44.12,Default,,0,0,0,,FOAM OFF HIS
+Dialogue: 0,0:00:44.12,0:00:45.20,Default,,0,0,0,,GLASSES AND GRINS.
+Dialogue: 0,0:00:45.80,0:00:46.96,Default,,0,0,0,,HE ASKS, ANYONE
+Dialogue: 0,0:00:46.96,0:00:48.20,Default,,0,0,0,,WANT LUKEWARM TAP
+Dialogue: 0,0:00:48.20,0:00:49.84,Default,,0,0,0,,WATER INSTEAD. NEVER
+Dialogue: 0,0:00:49.84,0:00:50.54,Default,,0,0,0,,TEST A BROKEN
+Dialogue: 0,0:00:50.54,0:00:51.36,Default,,0,0,0,,COFFEE MACHINE.
+Dialogue: 1,0:00:49.23,0:00:51.83,EndCard,,0,0,0,,Never test a broken coffee machine.

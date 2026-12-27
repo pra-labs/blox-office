@@ -1,0 +1,638 @@
+{
+  "id": "B04-01",
+  "voice": "am_michael",
+  "duration_sec": 52.602,
+  "sample_rate": 24000,
+  "word_count_whisper": 125,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -1.9
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "this",
+      "start": 0.1,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.54,
+      "end": 0.96
+    },
+    {
+      "word": "has",
+      "start": 0.96,
+      "end": 1.24
+    },
+    {
+      "word": "a",
+      "start": 1.24,
+      "end": 1.36
+    },
+    {
+      "word": "reading",
+      "start": 1.36,
+      "end": 1.56
+    },
+    {
+      "word": "speedometer",
+      "start": 1.56,
+      "end": 2.14
+    },
+    {
+      "word": "above",
+      "start": 2.14,
+      "end": 2.54
+    },
+    {
+      "word": "their",
+      "start": 2.54,
+      "end": 2.8
+    },
+    {
+      "word": "head.",
+      "start": 2.8,
+      "end": 3.1
+    },
+    {
+      "word": "It",
+      "start": 3.64,
+      "end": 3.66
+    },
+    {
+      "word": "tracks",
+      "start": 3.66,
+      "end": 3.86
+    },
+    {
+      "word": "how",
+      "start": 3.86,
+      "end": 4.14
+    },
+    {
+      "word": "carefully",
+      "start": 4.14,
+      "end": 4.58
+    },
+    {
+      "word": "you",
+      "start": 4.58,
+      "end": 4.88
+    },
+    {
+      "word": "inspect",
+      "start": 4.88,
+      "end": 5.24
+    },
+    {
+      "word": "pull",
+      "start": 5.24,
+      "end": 5.58
+    },
+    {
+      "word": "requests.",
+      "start": 5.58,
+      "end": 6.1
+    },
+    {
+      "word": "Sam's",
+      "start": 7.0,
+      "end": 7.16
+    },
+    {
+      "word": "needle",
+      "start": 7.16,
+      "end": 7.38
+    },
+    {
+      "word": "ticks",
+      "start": 7.38,
+      "end": 7.64
+    },
+    {
+      "word": "green",
+      "start": 7.64,
+      "end": 8.0
+    },
+    {
+      "word": "across",
+      "start": 8.0,
+      "end": 8.36
+    },
+    {
+      "word": "every",
+      "start": 8.36,
+      "end": 8.74
+    },
+    {
+      "word": "cubicle.",
+      "start": 8.74,
+      "end": 9.24
+    },
+    {
+      "word": "Ravi",
+      "start": 9.86,
+      "end": 9.98
+    },
+    {
+      "word": "hides",
+      "start": 9.98,
+      "end": 10.4
+    },
+    {
+      "word": "in",
+      "start": 10.4,
+      "end": 10.66
+    },
+    {
+      "word": "the",
+      "start": 10.66,
+      "end": 10.74
+    },
+    {
+      "word": "pantry",
+      "start": 10.74,
+      "end": 11.22
+    },
+    {
+      "word": "dodging",
+      "start": 11.22,
+      "end": 11.54
+    },
+    {
+      "word": "reviews.",
+      "start": 11.54,
+      "end": 11.96
+    },
+    {
+      "word": "I'm",
+      "start": 12.9,
+      "end": 13.06
+    },
+    {
+      "word": "Mia,",
+      "start": 13.06,
+      "end": 13.18
+    },
+    {
+      "word": "the",
+      "start": 13.18,
+      "end": 13.48
+    },
+    {
+      "word": "Estet,",
+      "start": 13.48,
+      "end": 13.92
+    },
+    {
+      "word": "and",
+      "start": 14.04,
+      "end": 14.1
+    },
+    {
+      "word": "my",
+      "start": 14.1,
+      "end": 14.22
+    },
+    {
+      "word": "gauge",
+      "start": 14.22,
+      "end": 14.46
+    },
+    {
+      "word": "stays",
+      "start": 14.46,
+      "end": 14.8
+    },
+    {
+      "word": "steady",
+      "start": 14.8,
+      "end": 15.24
+    },
+    {
+      "word": "until",
+      "start": 15.71,
+      "end": 16.02
+    },
+    {
+      "word": "Ravi",
+      "start": 16.02,
+      "end": 16.36
+    },
+    {
+      "word": "opens",
+      "start": 16.36,
+      "end": 16.86
+    },
+    {
+      "word": "a",
+      "start": 16.86,
+      "end": 17.02
+    },
+    {
+      "word": "2000",
+      "start": 17.02,
+      "end": 17.32
+    },
+    {
+      "word": "line",
+      "start": 17.32,
+      "end": 18.12
+    },
+    {
+      "word": "PR",
+      "start": 18.12,
+      "end": 18.48
+    },
+    {
+      "word": "before",
+      "start": 18.48,
+      "end": 19.04
+    },
+    {
+      "word": "lunch.",
+      "start": 19.04,
+      "end": 19.38
+    },
+    {
+      "word": "Leo",
+      "start": 20.38,
+      "end": 20.38
+    },
+    {
+      "word": "glances",
+      "start": 20.38,
+      "end": 20.66
+    },
+    {
+      "word": "at",
+      "start": 20.66,
+      "end": 21.12
+    },
+    {
+      "word": "the",
+      "start": 21.12,
+      "end": 21.2
+    },
+    {
+      "word": "diff",
+      "start": 21.2,
+      "end": 21.4
+    },
+    {
+      "word": "for",
+      "start": 21.4,
+      "end": 21.62
+    },
+    {
+      "word": "four",
+      "start": 21.62,
+      "end": 21.82
+    },
+    {
+      "word": "seconds.",
+      "start": 21.82,
+      "end": 22.28
+    },
+    {
+      "word": "He",
+      "start": 22.92,
+      "end": 22.94
+    },
+    {
+      "word": "grins,",
+      "start": 22.94,
+      "end": 23.24
+    },
+    {
+      "word": "types",
+      "start": 23.74,
+      "end": 24.06
+    },
+    {
+      "word": "LGTM,",
+      "start": 24.06,
+      "end": 25.22
+    },
+    {
+      "word": "and",
+      "start": 25.38,
+      "end": 25.4
+    },
+    {
+      "word": "hits",
+      "start": 25.4,
+      "end": 25.58
+    },
+    {
+      "word": "approve.",
+      "start": 25.58,
+      "end": 25.92
+    },
+    {
+      "word": "Instantly,",
+      "start": 26.64,
+      "end": 27.12
+    },
+    {
+      "word": "Leo's",
+      "start": 27.28,
+      "end": 27.6
+    },
+    {
+      "word": "speedometer",
+      "start": 27.6,
+      "end": 28.0
+    },
+    {
+      "word": "snaps",
+      "start": 28.0,
+      "end": 28.42
+    },
+    {
+      "word": "into",
+      "start": 28.42,
+      "end": 28.82
+    },
+    {
+      "word": "blinking",
+      "start": 28.82,
+      "end": 29.04
+    },
+    {
+      "word": "crimson.",
+      "start": 29.04,
+      "end": 29.44
+    },
+    {
+      "word": "0",
+      "start": 30.2,
+      "end": 30.48
+    },
+    {
+      "word": ".2",
+      "start": 30.48,
+      "end": 31.16
+    },
+    {
+      "word": "seconds",
+      "start": 31.16,
+      "end": 31.5
+    },
+    {
+      "word": "per",
+      "start": 31.5,
+      "end": 31.7
+    },
+    {
+      "word": "line",
+      "start": 31.7,
+      "end": 32.06
+    },
+    {
+      "word": "flashes",
+      "start": 32.06,
+      "end": 32.38
+    },
+    {
+      "word": "overhead.",
+      "start": 32.38,
+      "end": 32.88
+    },
+    {
+      "word": "The",
+      "start": 33.68,
+      "end": 33.68
+    },
+    {
+      "word": "monitor",
+      "start": 33.68,
+      "end": 33.92
+    },
+    {
+      "word": "wall",
+      "start": 33.92,
+      "end": 34.24
+    },
+    {
+      "word": "turns",
+      "start": 34.24,
+      "end": 34.64
+    },
+    {
+      "word": "red",
+      "start": 34.64,
+      "end": 34.98
+    },
+    {
+      "word": "as",
+      "start": 34.98,
+      "end": 35.18
+    },
+    {
+      "word": "payments",
+      "start": 35.18,
+      "end": 35.48
+    },
+    {
+      "word": "duplicate.",
+      "start": 35.48,
+      "end": 35.88
+    },
+    {
+      "word": "Sparks",
+      "start": 36.64,
+      "end": 36.8
+    },
+    {
+      "word": "pop",
+      "start": 36.8,
+      "end": 37.14
+    },
+    {
+      "word": "above",
+      "start": 37.14,
+      "end": 37.4
+    },
+    {
+      "word": "Leo's",
+      "start": 37.4,
+      "end": 37.9
+    },
+    {
+      "word": "cubicle,",
+      "start": 37.9,
+      "end": 38.26
+    },
+    {
+      "word": "Ravi",
+      "start": 38.64,
+      "end": 38.82
+    },
+    {
+      "word": "drops",
+      "start": 38.82,
+      "end": 39.08
+    },
+    {
+      "word": "his",
+      "start": 39.08,
+      "end": 39.32
+    },
+    {
+      "word": "mug.",
+      "start": 39.32,
+      "end": 39.58
+    },
+    {
+      "word": "Sam",
+      "start": 40.4,
+      "end": 40.4
+    },
+    {
+      "word": "wheels",
+      "start": 40.4,
+      "end": 40.6
+    },
+    {
+      "word": "over,",
+      "start": 40.6,
+      "end": 41.08
+    },
+    {
+      "word": "staring",
+      "start": 41.2,
+      "end": 41.42
+    },
+    {
+      "word": "at",
+      "start": 41.42,
+      "end": 41.8
+    },
+    {
+      "word": "untouched",
+      "start": 41.8,
+      "end": 42.1
+    },
+    {
+      "word": "lines.",
+      "start": 42.1,
+      "end": 42.62
+    },
+    {
+      "word": "Leo",
+      "start": 43.6,
+      "end": 43.6
+    },
+    {
+      "word": "shrugs,",
+      "start": 43.6,
+      "end": 43.88
+    },
+    {
+      "word": "the",
+      "start": 44.6,
+      "end": 44.64
+    },
+    {
+      "word": "green",
+      "start": 44.64,
+      "end": 44.8
+    },
+    {
+      "word": "check",
+      "start": 44.8,
+      "end": 45.16
+    },
+    {
+      "word": "looked",
+      "start": 45.16,
+      "end": 45.44
+    },
+    {
+      "word": "confident.",
+      "start": 45.44,
+      "end": 45.92
+    },
+    {
+      "word": "I",
+      "start": 46.84,
+      "end": 46.9
+    },
+    {
+      "word": "print",
+      "start": 46.9,
+      "end": 47.08
+    },
+    {
+      "word": "all",
+      "start": 47.08,
+      "end": 47.36
+    },
+    {
+      "word": "2000",
+      "start": 47.36,
+      "end": 47.72
+    },
+    {
+      "word": "lines",
+      "start": 47.72,
+      "end": 48.44
+    },
+    {
+      "word": "onto",
+      "start": 48.44,
+      "end": 48.76
+    },
+    {
+      "word": "his",
+      "start": 48.76,
+      "end": 48.98
+    },
+    {
+      "word": "desk.",
+      "start": 48.98,
+      "end": 49.22
+    },
+    {
+      "word": "Never",
+      "start": 49.98,
+      "end": 50.02
+    },
+    {
+      "word": "trust",
+      "start": 50.02,
+      "end": 50.3
+    },
+    {
+      "word": "a",
+      "start": 50.3,
+      "end": 50.52
+    },
+    {
+      "word": "four",
+      "start": 50.52,
+      "end": 50.78
+    },
+    {
+      "word": "second",
+      "start": 50.78,
+      "end": 51.24
+    },
+    {
+      "word": "LGTM.",
+      "start": 51.24,
+      "end": 52.34
+    }
+  ]
+}

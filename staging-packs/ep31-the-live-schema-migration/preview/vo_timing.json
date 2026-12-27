@@ -1,0 +1,658 @@
+{
+  "id": "B09-07",
+  "voice": "am_michael",
+  "duration_sec": 54.074,
+  "sample_rate": 24000,
+  "word_count_whisper": 129,
+  "loudness": {
+    "lufs": -17.3,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.7,
+      "end": 1.1
+    },
+    {
+      "word": "wears",
+      "start": 1.1,
+      "end": 1.52
+    },
+    {
+      "word": "a",
+      "start": 1.52,
+      "end": 1.7
+    },
+    {
+      "word": "migration",
+      "start": 1.7,
+      "end": 2.06
+    },
+    {
+      "word": "beacon",
+      "start": 2.06,
+      "end": 2.54
+    },
+    {
+      "word": "overhead.",
+      "start": 2.54,
+      "end": 2.96
+    },
+    {
+      "word": "Safe",
+      "start": 3.72,
+      "end": 3.9
+    },
+    {
+      "word": "online",
+      "start": 3.9,
+      "end": 4.26
+    },
+    {
+      "word": "changes",
+      "start": 4.26,
+      "end": 4.94
+    },
+    {
+      "word": "glow",
+      "start": 4.94,
+      "end": 5.24
+    },
+    {
+      "word": "steady",
+      "start": 5.24,
+      "end": 5.7
+    },
+    {
+      "word": "amber",
+      "start": 5.7,
+      "end": 6.06
+    },
+    {
+      "word": "across",
+      "start": 6.06,
+      "end": 6.5
+    },
+    {
+      "word": "cubicles.",
+      "start": 6.5,
+      "end": 7.06
+    },
+    {
+      "word": "Sam",
+      "start": 7.7,
+      "end": 7.92
+    },
+    {
+      "word": "splits",
+      "start": 7.92,
+      "end": 8.32
+    },
+    {
+      "word": "schema",
+      "start": 8.32,
+      "end": 8.74
+    },
+    {
+      "word": "rollouts",
+      "start": 8.74,
+      "end": 9.34
+    },
+    {
+      "word": "into",
+      "start": 9.34,
+      "end": 9.58
+    },
+    {
+      "word": "zero",
+      "start": 9.58,
+      "end": 10.04
+    },
+    {
+      "word": "downtime",
+      "start": 10.04,
+      "end": 10.44
+    },
+    {
+      "word": "phases.",
+      "start": 10.44,
+      "end": 11.1
+    },
+    {
+      "word": "Ravi",
+      "start": 11.86,
+      "end": 12.08
+    },
+    {
+      "word": "checks",
+      "start": 12.08,
+      "end": 12.3
+    },
+    {
+      "word": "staging",
+      "start": 12.3,
+      "end": 12.84
+    },
+    {
+      "word": "twice",
+      "start": 12.84,
+      "end": 13.16
+    },
+    {
+      "word": "before",
+      "start": 13.16,
+      "end": 13.5
+    },
+    {
+      "word": "leaving",
+      "start": 13.5,
+      "end": 13.88
+    },
+    {
+      "word": "the",
+      "start": 13.88,
+      "end": 14.04
+    },
+    {
+      "word": "pantry.",
+      "start": 14.04,
+      "end": 14.48
+    },
+    {
+      "word": "I'm",
+      "start": 15.18,
+      "end": 15.32
+    },
+    {
+      "word": "Mia",
+      "start": 15.32,
+      "end": 15.46
+    },
+    {
+      "word": "guarding",
+      "start": 15.46,
+      "end": 16.1
+    },
+    {
+      "word": "production",
+      "start": 16.1,
+      "end": 16.44
+    },
+    {
+      "word": "against",
+      "start": 16.44,
+      "end": 17.1
+    },
+    {
+      "word": "reckless",
+      "start": 17.1,
+      "end": 17.38
+    },
+    {
+      "word": "midnight",
+      "start": 17.38,
+      "end": 17.88
+    },
+    {
+      "word": "scripts.",
+      "start": 17.88,
+      "end": 18.4
+    },
+    {
+      "word": "At",
+      "start": 19.28,
+      "end": 19.3
+    },
+    {
+      "word": "peak",
+      "start": 19.3,
+      "end": 19.5
+    },
+    {
+      "word": "noon,",
+      "start": 19.5,
+      "end": 19.76
+    },
+    {
+      "word": "Leo",
+      "start": 20.46,
+      "end": 20.58
+    },
+    {
+      "word": "runs",
+      "start": 20.58,
+      "end": 21.0
+    },
+    {
+      "word": "one",
+      "start": 21.0,
+      "end": 21.3
+    },
+    {
+      "word": "giant",
+      "start": 21.3,
+      "end": 21.7
+    },
+    {
+      "word": "migration.",
+      "start": 21.7,
+      "end": 22.2
+    },
+    {
+      "word": "It",
+      "start": 23.02,
+      "end": 23.14
+    },
+    {
+      "word": "rewrites",
+      "start": 23.14,
+      "end": 23.64
+    },
+    {
+      "word": "a",
+      "start": 23.64,
+      "end": 23.66
+    },
+    {
+      "word": "column",
+      "start": 23.66,
+      "end": 24.04
+    },
+    {
+      "word": "across",
+      "start": 24.04,
+      "end": 24.4
+    },
+    {
+      "word": "40",
+      "start": 24.4,
+      "end": 24.9
+    },
+    {
+      "word": "million",
+      "start": 24.9,
+      "end": 25.24
+    },
+    {
+      "word": "rows.",
+      "start": 25.24,
+      "end": 25.6
+    },
+    {
+      "word": "Leo",
+      "start": 26.44,
+      "end": 26.58
+    },
+    {
+      "word": "smiles",
+      "start": 26.58,
+      "end": 26.88
+    },
+    {
+      "word": "better",
+      "start": 26.88,
+      "end": 27.64
+    },
+    {
+      "word": "to",
+      "start": 27.64,
+      "end": 27.84
+    },
+    {
+      "word": "fix",
+      "start": 27.84,
+      "end": 28.06
+    },
+    {
+      "word": "schema",
+      "start": 28.06,
+      "end": 28.36
+    },
+    {
+      "word": "all",
+      "start": 28.36,
+      "end": 28.7
+    },
+    {
+      "word": "at",
+      "start": 28.7,
+      "end": 28.84
+    },
+    {
+      "word": "once.",
+      "start": 28.84,
+      "end": 29.06
+    },
+    {
+      "word": "Instantly,",
+      "start": 29.78,
+      "end": 30.24
+    },
+    {
+      "word": "his",
+      "start": 30.3,
+      "end": 30.42
+    },
+    {
+      "word": "amber",
+      "start": 30.42,
+      "end": 30.68
+    },
+    {
+      "word": "heart",
+      "start": 30.68,
+      "end": 31.0
+    },
+    {
+      "word": "had",
+      "start": 31.0,
+      "end": 31.24
+    },
+    {
+      "word": "explodes",
+      "start": 31.24,
+      "end": 31.62
+    },
+    {
+      "word": "into",
+      "start": 31.62,
+      "end": 32.0
+    },
+    {
+      "word": "red",
+      "start": 32.0,
+      "end": 32.24
+    },
+    {
+      "word": "sirens.",
+      "start": 32.24,
+      "end": 32.74
+    },
+    {
+      "word": "Disc",
+      "start": 33.32,
+      "end": 33.46
+    },
+    {
+      "word": "smoke",
+      "start": 33.46,
+      "end": 33.84
+    },
+    {
+      "word": "pours",
+      "start": 33.84,
+      "end": 34.32
+    },
+    {
+      "word": "over",
+      "start": 34.32,
+      "end": 34.56
+    },
+    {
+      "word": "cubicles",
+      "start": 34.56,
+      "end": 35.04
+    },
+    {
+      "word": "in",
+      "start": 35.04,
+      "end": 35.32
+    },
+    {
+      "word": "the",
+      "start": 35.32,
+      "end": 35.42
+    },
+    {
+      "word": "monitor",
+      "start": 35.42,
+      "end": 35.68
+    },
+    {
+      "word": "wall.",
+      "start": 35.68,
+      "end": 36.04
+    },
+    {
+      "word": "Every",
+      "start": 36.6,
+      "end": 36.66
+    },
+    {
+      "word": "right",
+      "start": 36.66,
+      "end": 36.96
+    },
+    {
+      "word": "fails",
+      "start": 36.96,
+      "end": 37.36
+    },
+    {
+      "word": "while",
+      "start": 37.36,
+      "end": 37.68
+    },
+    {
+      "word": "replica",
+      "start": 37.68,
+      "end": 37.92
+    },
+    {
+      "word": "lag",
+      "start": 37.92,
+      "end": 38.36
+    },
+    {
+      "word": "climbs",
+      "start": 38.36,
+      "end": 38.66
+    },
+    {
+      "word": "minutes.",
+      "start": 38.66,
+      "end": 39.1
+    },
+    {
+      "word": "Sam",
+      "start": 39.92,
+      "end": 39.92
+    },
+    {
+      "word": "grabs",
+      "start": 39.92,
+      "end": 40.16
+    },
+    {
+      "word": "his",
+      "start": 40.16,
+      "end": 40.5
+    },
+    {
+      "word": "head,",
+      "start": 40.5,
+      "end": 40.74
+    },
+    {
+      "word": "Ravi",
+      "start": 41.0,
+      "end": 41.16
+    },
+    {
+      "word": "drops",
+      "start": 41.16,
+      "end": 41.56
+    },
+    {
+      "word": "iced",
+      "start": 41.56,
+      "end": 41.9
+    },
+    {
+      "word": "tea.",
+      "start": 41.9,
+      "end": 42.2
+    },
+    {
+      "word": "Leo",
+      "start": 42.98,
+      "end": 42.98
+    },
+    {
+      "word": "squints",
+      "start": 42.98,
+      "end": 43.4
+    },
+    {
+      "word": "through",
+      "start": 43.4,
+      "end": 43.62
+    },
+    {
+      "word": "sparks,",
+      "start": 43.62,
+      "end": 43.84
+    },
+    {
+      "word": "wait,",
+      "start": 44.34,
+      "end": 44.46
+    },
+    {
+      "word": "two",
+      "start": 44.92,
+      "end": 45.08
+    },
+    {
+      "word": "percent",
+      "start": 45.08,
+      "end": 45.38
+    },
+    {
+      "word": "done.",
+      "start": 45.38,
+      "end": 45.64
+    },
+    {
+      "word": "I",
+      "start": 46.2,
+      "end": 46.22
+    },
+    {
+      "word": "kill",
+      "start": 46.22,
+      "end": 46.44
+    },
+    {
+      "word": "the",
+      "start": 46.44,
+      "end": 46.62
+    },
+    {
+      "word": "rewrite",
+      "start": 46.62,
+      "end": 46.82
+    },
+    {
+      "word": "and",
+      "start": 46.82,
+      "end": 47.18
+    },
+    {
+      "word": "stage",
+      "start": 47.18,
+      "end": 47.48
+    },
+    {
+      "word": "dual",
+      "start": 47.48,
+      "end": 47.92
+    },
+    {
+      "word": "rights.",
+      "start": 47.92,
+      "end": 48.28
+    },
+    {
+      "word": "Never",
+      "start": 49.06,
+      "end": 49.16
+    },
+    {
+      "word": "rewrite",
+      "start": 49.16,
+      "end": 49.44
+    },
+    {
+      "word": "millions",
+      "start": 49.44,
+      "end": 49.8
+    },
+    {
+      "word": "of",
+      "start": 49.8,
+      "end": 50.2
+    },
+    {
+      "word": "live",
+      "start": 50.2,
+      "end": 50.38
+    },
+    {
+      "word": "rows",
+      "start": 50.38,
+      "end": 50.76
+    },
+    {
+      "word": "at",
+      "start": 50.76,
+      "end": 51.02
+    },
+    {
+      "word": "once.",
+      "start": 51.02,
+      "end": 51.24
+    },
+    {
+      "word": "Migrate",
+      "start": 51.98,
+      "end": 52.14
+    },
+    {
+      "word": "safely",
+      "start": 52.14,
+      "end": 52.58
+    },
+    {
+      "word": "in",
+      "start": 52.58,
+      "end": 53.02
+    },
+    {
+      "word": "small",
+      "start": 53.02,
+      "end": 53.24
+    },
+    {
+      "word": "steps.",
+      "start": 53.24,
+      "end": 53.72
+    }
+  ]
+}

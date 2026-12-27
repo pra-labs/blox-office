@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.66,0:00:01.68,Default,,0,0,0,,EVERYONE FLOATS A
+Dialogue: 0,0:00:01.68,0:00:03.08,Default,,0,0,0,,SESSION HOURGLASS OVERHEAD.
+Dialogue: 0,0:00:03.76,0:00:05.02,Default,,0,0,0,,SHORT TOKEN LIFETIMES
+Dialogue: 0,0:00:05.02,0:00:06.34,Default,,0,0,0,,TRICKLE STEADY SIANNE
+Dialogue: 0,0:00:06.34,0:00:07.70,Default,,0,0,0,,SAND DOWNWARD. MIA
+Dialogue: 0,0:00:07.70,0:00:09.02,Default,,0,0,0,,ENFORCES 15 MINUTE
+Dialogue: 0,0:00:09.02,0:00:09.78,Default,,0,0,0,,TOKENS FROM HER
+Dialogue: 0,0:00:09.78,0:00:11.34,Default,,0,0,0,,CUBICLE. SAM WATCHES
+Dialogue: 0,0:00:11.34,0:00:12.52,Default,,0,0,0,,ACTIVE SESSIONS ALONG
+Dialogue: 0,0:00:12.52,0:00:13.34,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:14.08,0:00:14.78,Default,,0,0,0,,LEO HATES LOGGING
+Dialogue: 0,0:00:14.78,0:00:15.64,Default,,0,0,0,,BACK IN AFTER
+Dialogue: 0,0:00:15.64,0:00:17.22,Default,,0,0,0,,PANTRY BREAKS. DURING
+Dialogue: 0,0:00:17.22,0:00:18.30,Default,,0,0,0,,OFF SETUP, LEO
+Dialogue: 0,0:00:18.30,0:00:19.28,Default,,0,0,0,,EDITS THE TOKEN
+Dialogue: 0,0:00:19.28,0:00:20.94,Default,,0,0,0,,EXPIRY LINE. HE
+Dialogue: 0,0:00:20.94,0:00:21.96,Default,,0,0,0,,ADDS SIX EXTRA
+Dialogue: 0,0:00:21.96,0:00:23.04,Default,,0,0,0,,ZERO SO SESSIONS
+Dialogue: 0,0:00:23.04,0:00:25.00,Default,,0,0,0,,LAST DECADES. SMOOTH
+Dialogue: 0,0:00:25.00,0:00:26.90,Default,,0,0,0,,USER EXPERIENCE, LEO
+Dialogue: 0,0:00:26.90,0:00:27.68,Default,,0,0,0,,GRINS AT RAVI.
+Dialogue: 0,0:00:27.68,0:00:29.52,Default,,0,0,0,,INSTANTLY, HIS SIANNE
+Dialogue: 0,0:00:29.52,0:00:30.72,Default,,0,0,0,,HOURGLASS FREEZES INTO
+Dialogue: 0,0:00:30.72,0:00:31.96,Default,,0,0,0,,SOLID GOLD INFINITY.
+Dialogue: 0,0:00:32.64,0:00:33.90,Default,,0,0,0,,REVOKED INTERN LAPTOPS
+Dialogue: 0,0:00:33.90,0:00:34.94,Default,,0,0,0,,STAY LOGGED INTO
+Dialogue: 0,0:00:34.94,0:00:36.36,Default,,0,0,0,,PROD FOREVER. A
+Dialogue: 0,0:00:36.36,0:00:37.26,Default,,0,0,0,,DELETED TEST BOT
+Dialogue: 0,0:00:37.26,0:00:38.26,Default,,0,0,0,,STARTS EDITING LIVE
+Dialogue: 0,0:00:38.26,0:00:39.82,Default,,0,0,0,,BILLING TABLES. THE
+Dialogue: 0,0:00:39.82,0:00:40.74,Default,,0,0,0,,MONITOR WALL SCREAMS
+Dialogue: 0,0:00:40.74,0:00:41.78,Default,,0,0,0,,WITH GHOST ADMIN
+Dialogue: 0,0:00:41.78,0:00:43.38,Default,,0,0,0,,SESSIONS. SAM HITS
+Dialogue: 0,0:00:43.38,0:00:44.50,Default,,0,0,0,,FORCED LOGOUT YET
+Dialogue: 0,0:00:44.50,0:00:46.04,Default,,0,0,0,,NOTHING HAPPENS. WHY
+Dialogue: 0,0:00:46.04,0:00:46.78,Default,,0,0,0,,WON'T THEY DIE?
+Dialogue: 0,0:00:47.48,0:00:48.08,Default,,0,0,0,,SAM SHOUTS ACROSS
+Dialogue: 0,0:00:48.08,0:00:49.90,Default,,0,0,0,,CUBICLES. LEO HIDES
+Dialogue: 0,0:00:49.90,0:00:50.72,Default,,0,0,0,,HIS STICKY NOTE
+Dialogue: 0,0:00:50.72,0:00:52.56,Default,,0,0,0,,READING YEAR 2099.
+Dialogue: 0,0:00:53.42,0:00:54.58,Default,,0,0,0,,IMMORTAL TOKENS OUTLIVE
+Dialogue: 0,0:00:54.58,0:00:55.70,Default,,0,0,0,,YOUR BEST FIREWALLS.
+Dialogue: 1,0:00:53.35,0:00:55.95,EndCard,,0,0,0,,Immortal tokens outlive your best firewalls.

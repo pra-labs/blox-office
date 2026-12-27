@@ -1,0 +1,648 @@
+{
+  "id": "B03-02",
+  "voice": "am_michael",
+  "duration_sec": 51.621,
+  "sample_rate": 24000,
+  "word_count_whisper": 127,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "this",
+      "start": 0.1,
+      "end": 0.22
+    },
+    {
+      "word": "world,",
+      "start": 0.22,
+      "end": 0.54
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "carries",
+      "start": 0.96,
+      "end": 1.44
+    },
+    {
+      "word": "floating",
+      "start": 1.44,
+      "end": 1.76
+    },
+    {
+      "word": "envelopes",
+      "start": 1.76,
+      "end": 2.62
+    },
+    {
+      "word": "above",
+      "start": 2.62,
+      "end": 2.76
+    },
+    {
+      "word": "their",
+      "start": 2.76,
+      "end": 3.04
+    },
+    {
+      "word": "head.",
+      "start": 3.04,
+      "end": 3.32
+    },
+    {
+      "word": "Every",
+      "start": 4.08,
+      "end": 4.08
+    },
+    {
+      "word": "unread",
+      "start": 4.08,
+      "end": 4.58
+    },
+    {
+      "word": "work",
+      "start": 4.58,
+      "end": 4.84
+    },
+    {
+      "word": "email",
+      "start": 4.84,
+      "end": 5.18
+    },
+    {
+      "word": "adds",
+      "start": 5.18,
+      "end": 5.66
+    },
+    {
+      "word": "another",
+      "start": 5.66,
+      "end": 5.94
+    },
+    {
+      "word": "glowing",
+      "start": 5.94,
+      "end": 6.3
+    },
+    {
+      "word": "card.",
+      "start": 6.3,
+      "end": 6.74
+    },
+    {
+      "word": "Mia",
+      "start": 7.4,
+      "end": 7.44
+    },
+    {
+      "word": "keeps",
+      "start": 7.44,
+      "end": 7.68
+    },
+    {
+      "word": "her",
+      "start": 7.68,
+      "end": 7.88
+    },
+    {
+      "word": "stack",
+      "start": 7.88,
+      "end": 8.08
+    },
+    {
+      "word": "at",
+      "start": 8.08,
+      "end": 8.32
+    },
+    {
+      "word": "a",
+      "start": 8.32,
+      "end": 8.34
+    },
+    {
+      "word": "neat",
+      "start": 8.34,
+      "end": 8.5
+    },
+    {
+      "word": "zero.",
+      "start": 8.5,
+      "end": 8.94
+    },
+    {
+      "word": "Sam",
+      "start": 9.82,
+      "end": 9.82
+    },
+    {
+      "word": "brags",
+      "start": 9.82,
+      "end": 10.34
+    },
+    {
+      "word": "by",
+      "start": 10.34,
+      "end": 10.56
+    },
+    {
+      "word": "the",
+      "start": 10.56,
+      "end": 10.7
+    },
+    {
+      "word": "pantry",
+      "start": 10.7,
+      "end": 11.08
+    },
+    {
+      "word": "coffee",
+      "start": 11.08,
+      "end": 11.3
+    },
+    {
+      "word": "machine.",
+      "start": 11.3,
+      "end": 11.74
+    },
+    {
+      "word": "Even",
+      "start": 12.58,
+      "end": 12.58
+    },
+    {
+      "word": "Leo",
+      "start": 12.58,
+      "end": 12.82
+    },
+    {
+      "word": "stays",
+      "start": 12.82,
+      "end": 13.28
+    },
+    {
+      "word": "under",
+      "start": 13.28,
+      "end": 13.54
+    },
+    {
+      "word": "five",
+      "start": 13.54,
+      "end": 13.94
+    },
+    {
+      "word": "before",
+      "start": 13.94,
+      "end": 14.3
+    },
+    {
+      "word": "standup.",
+      "start": 14.3,
+      "end": 14.82
+    },
+    {
+      "word": "Then",
+      "start": 15.4,
+      "end": 15.5
+    },
+    {
+      "word": "HR",
+      "start": 15.5,
+      "end": 15.78
+    },
+    {
+      "word": "emailed",
+      "start": 15.78,
+      "end": 16.32
+    },
+    {
+      "word": "everyone",
+      "start": 16.32,
+      "end": 16.92
+    },
+    {
+      "word": "about",
+      "start": 16.92,
+      "end": 17.3
+    },
+    {
+      "word": "leftover",
+      "start": 17.3,
+      "end": 17.66
+    },
+    {
+      "word": "cake.",
+      "start": 17.66,
+      "end": 18.14
+    },
+    {
+      "word": "I'm",
+      "start": 18.84,
+      "end": 18.98
+    },
+    {
+      "word": "Ravi",
+      "start": 18.98,
+      "end": 19.3
+    },
+    {
+      "word": "and",
+      "start": 19.3,
+      "end": 19.58
+    },
+    {
+      "word": "I",
+      "start": 19.58,
+      "end": 19.72
+    },
+    {
+      "word": "accidentally",
+      "start": 19.72,
+      "end": 20.2
+    },
+    {
+      "word": "clicked",
+      "start": 20.2,
+      "end": 20.76
+    },
+    {
+      "word": "reply",
+      "start": 20.76,
+      "end": 21.1
+    },
+    {
+      "word": "all.",
+      "start": 21.1,
+      "end": 21.54
+    },
+    {
+      "word": "I",
+      "start": 21.96,
+      "end": 22.28
+    },
+    {
+      "word": "only",
+      "start": 22.28,
+      "end": 22.44
+    },
+    {
+      "word": "typed",
+      "start": 22.44,
+      "end": 22.68
+    },
+    {
+      "word": "two",
+      "start": 22.68,
+      "end": 23.08
+    },
+    {
+      "word": "words,",
+      "start": 23.08,
+      "end": 23.4
+    },
+    {
+      "word": "thanks",
+      "start": 23.78,
+      "end": 24.02
+    },
+    {
+      "word": "everyone.",
+      "start": 24.02,
+      "end": 24.6
+    },
+    {
+      "word": "Seconds",
+      "start": 25.24,
+      "end": 25.46
+    },
+    {
+      "word": "later,",
+      "start": 25.46,
+      "end": 25.84
+    },
+    {
+      "word": "Leo",
+      "start": 26.06,
+      "end": 26.18
+    },
+    {
+      "word": "hit",
+      "start": 26.18,
+      "end": 26.48
+    },
+    {
+      "word": "reply",
+      "start": 26.48,
+      "end": 26.68
+    },
+    {
+      "word": "all",
+      "start": 26.68,
+      "end": 27.08
+    },
+    {
+      "word": "yelling,",
+      "start": 27.08,
+      "end": 27.36
+    },
+    {
+      "word": "stop",
+      "start": 27.66,
+      "end": 27.82
+    },
+    {
+      "word": "replying.",
+      "start": 27.82,
+      "end": 28.38
+    },
+    {
+      "word": "Sam",
+      "start": 28.38,
+      "end": 29.26
+    },
+    {
+      "word": "hit",
+      "start": 29.26,
+      "end": 29.5
+    },
+    {
+      "word": "reply",
+      "start": 29.5,
+      "end": 29.86
+    },
+    {
+      "word": "all",
+      "start": 29.86,
+      "end": 30.18
+    },
+    {
+      "word": "explaining",
+      "start": 30.18,
+      "end": 30.64
+    },
+    {
+      "word": "how",
+      "start": 30.64,
+      "end": 31.0
+    },
+    {
+      "word": "reply",
+      "start": 31.0,
+      "end": 31.32
+    },
+    {
+      "word": "all",
+      "start": 31.32,
+      "end": 31.72
+    },
+    {
+      "word": "works.",
+      "start": 31.72,
+      "end": 32.1
+    },
+    {
+      "word": "Envelopes",
+      "start": 32.62,
+      "end": 33.22
+    },
+    {
+      "word": "multiplied,",
+      "start": 33.22,
+      "end": 33.6
+    },
+    {
+      "word": "burying",
+      "start": 34.3,
+      "end": 34.4
+    },
+    {
+      "word": "all",
+      "start": 34.4,
+      "end": 34.76
+    },
+    {
+      "word": "four",
+      "start": 34.76,
+      "end": 35.0
+    },
+    {
+      "word": "cubicles.",
+      "start": 35.0,
+      "end": 35.58
+    },
+    {
+      "word": "Red",
+      "start": 36.2,
+      "end": 36.34
+    },
+    {
+      "word": "notification",
+      "start": 36.34,
+      "end": 36.8
+    },
+    {
+      "word": "badges",
+      "start": 36.8,
+      "end": 37.46
+    },
+    {
+      "word": "flooded",
+      "start": 37.46,
+      "end": 37.92
+    },
+    {
+      "word": "the",
+      "start": 37.92,
+      "end": 38.2
+    },
+    {
+      "word": "monitor",
+      "start": 38.2,
+      "end": 38.48
+    },
+    {
+      "word": "wall.",
+      "start": 38.48,
+      "end": 38.84
+    },
+    {
+      "word": "Mia",
+      "start": 39.46,
+      "end": 39.58
+    },
+    {
+      "word": "dove",
+      "start": 39.58,
+      "end": 39.8
+    },
+    {
+      "word": "under",
+      "start": 39.8,
+      "end": 40.0
+    },
+    {
+      "word": "her",
+      "start": 40.0,
+      "end": 40.2
+    },
+    {
+      "word": "desk",
+      "start": 40.2,
+      "end": 40.48
+    },
+    {
+      "word": "as",
+      "start": 40.48,
+      "end": 40.76
+    },
+    {
+      "word": "paper",
+      "start": 40.76,
+      "end": 40.96
+    },
+    {
+      "word": "hit",
+      "start": 40.96,
+      "end": 41.36
+    },
+    {
+      "word": "the",
+      "start": 41.36,
+      "end": 41.52
+    },
+    {
+      "word": "ceiling.",
+      "start": 41.52,
+      "end": 41.78
+    },
+    {
+      "word": "Only",
+      "start": 42.56,
+      "end": 42.78
+    },
+    {
+      "word": "my",
+      "start": 42.78,
+      "end": 42.96
+    },
+    {
+      "word": "head",
+      "start": 42.96,
+      "end": 43.26
+    },
+    {
+      "word": "poked",
+      "start": 43.26,
+      "end": 43.5
+    },
+    {
+      "word": "out",
+      "start": 43.5,
+      "end": 43.78
+    },
+    {
+      "word": "holding",
+      "start": 43.78,
+      "end": 44.18
+    },
+    {
+      "word": "one",
+      "start": 44.18,
+      "end": 44.46
+    },
+    {
+      "word": "plate.",
+      "start": 44.46,
+      "end": 44.78
+    },
+    {
+      "word": "Sam",
+      "start": 45.68,
+      "end": 45.68
+    },
+    {
+      "word": "groaned",
+      "start": 45.68,
+      "end": 46.24
+    },
+    {
+      "word": "from",
+      "start": 46.24,
+      "end": 46.38
+    },
+    {
+      "word": "inside",
+      "start": 46.38,
+      "end": 46.76
+    },
+    {
+      "word": "a",
+      "start": 46.76,
+      "end": 46.98
+    },
+    {
+      "word": "pile,",
+      "start": 46.98,
+      "end": 47.34
+    },
+    {
+      "word": "stop",
+      "start": 47.66,
+      "end": 47.82
+    },
+    {
+      "word": "hitting",
+      "start": 47.82,
+      "end": 48.2
+    },
+    {
+      "word": "send.",
+      "start": 48.2,
+      "end": 48.48
+    },
+    {
+      "word": "Never",
+      "start": 49.16,
+      "end": 49.32
+    },
+    {
+      "word": "reply",
+      "start": 49.32,
+      "end": 49.74
+    },
+    {
+      "word": "all",
+      "start": 49.74,
+      "end": 50.14
+    },
+    {
+      "word": "to",
+      "start": 50.14,
+      "end": 50.36
+    },
+    {
+      "word": "stop",
+      "start": 50.36,
+      "end": 50.66
+    },
+    {
+      "word": "reply",
+      "start": 50.66,
+      "end": 50.9
+    },
+    {
+      "word": "all.",
+      "start": 50.9,
+      "end": 51.38
+    }
+  ]
+}

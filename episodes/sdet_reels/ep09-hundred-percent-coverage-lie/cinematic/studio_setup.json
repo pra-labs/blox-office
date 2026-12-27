@@ -1,0 +1,16 @@
+{
+  "episode": "ep09-hundred-percent-coverage-lie",
+  "script_file": "Ep09Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "CoverageShield_Sam",
+    "CoverageShield_Ravi",
+    "CoverageShield_Mia",
+    "CoverageShield_Leo",
+    "PRInspectorScreen",
+    "CustomerErrorBolts"
+  ],
+  "cues_synced": true,
+  "duration_sec": 53.05,
+  "luac_syntax_ok": true
+}

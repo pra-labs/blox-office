@@ -1,0 +1,19 @@
+{
+  "episode": "ep27-cold-cache-tax",
+  "script_file": "cinematic/Ep27Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "BuildHourglass",
+    "LeoKeyTape",
+    "RedIcebergProp",
+    "FrostKeyboardProp",
+    "FrozenCoffeeMug",
+    "ColdCacheWallProp",
+    "IcebergFreezeBurst",
+    "FrostKeyboardBurst",
+    "CacheRestoreBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.231,
+  "luac_syntax_ok": true
+}

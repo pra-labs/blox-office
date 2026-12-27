@@ -1,0 +1,16 @@
+{
+  "episode": "ep29-expired-ssl-cert",
+  "script_file": "cinematic/Ep29Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "SslPadlock",
+    "NotSecureSiren",
+    "RaviStickyNoteProp",
+    "ExpiredCertWallProp",
+    "PadlockSnapBurst",
+    "SirenAlarmBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.189,
+  "luac_syntax_ok": true
+}

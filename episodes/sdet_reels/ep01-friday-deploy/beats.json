@@ -1,0 +1,14 @@
+{
+  "_comment": "Timed beats for shared/tools/sync_timings.py. 'line' is the 1-based narration line; 'word' matches the start of a word on that line (case-insensitive). 'sfx' adds a row to audio/cues.csv. 'id' becomes a constant in Timings.lua.",
+  "events": [
+    {"id": "LEO_ONE",   "line": 9,  "word": "one",     "sfx": "sfx/tick_01.wav",     "gain_db": -4},
+    {"id": "LEO_TEN",   "line": 10, "word": "ten",     "sfx": "sfx/tick_02.wav",     "gain_db": -4},
+    {"id": "LEO_400",   "line": 10, "word": "four",    "sfx": "sfx/tick_03.wav",     "gain_db": -4},
+    {"id": "VANISH",    "line": 11, "word": "vanished"},
+    {"id": "UPSIDE",    "line": 11, "word": "upside",  "sfx": "sfx/whoosh_flip.wav", "gain_db": -6},
+    {"id": "ALARM",     "line": 12, "word": "alarms",  "sfx": "sfx/alarm.wav",       "gain_db": 0},
+    {"id": "EVERYONE",  "line": 13, "word": "everyone"},
+    {"id": "P0_AT",     "line": 15, "word": "p0",      "sfx": "sfx/ding_p0.wav",     "gain_db": 0},
+    {"id": "NEVER",     "line": 16, "word": "never"}
+  ]
+}

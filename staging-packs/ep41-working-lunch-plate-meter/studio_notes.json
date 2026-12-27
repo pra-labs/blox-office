@@ -1,0 +1,7 @@
+{
+  "id": "B02-17",
+  "warnings": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording.",
+    "PROP_CHECK: Script mentions 'microwave' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ]
+}

@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.50,0:00:01.46,Default,,0,0,0,,EVERYONE WEARS A
+Dialogue: 0,0:00:01.46,0:00:02.44,Default,,0,0,0,,QUERY LENS OVERHEAD.
+Dialogue: 0,0:00:03.22,0:00:04.28,Default,,0,0,0,,INDEXED LOOKUPS SHINE
+Dialogue: 0,0:00:04.28,0:00:05.12,Default,,0,0,0,,A THIN GREEN
+Dialogue: 0,0:00:05.12,0:00:06.88,Default,,0,0,0,,LASER DOWNWARD. SAM
+Dialogue: 0,0:00:06.88,0:00:08.00,Default,,0,0,0,,WRITES TIGHT SQL,
+Dialogue: 0,0:00:08.40,0:00:09.00,Default,,0,0,0,,KEEPING HIS LASER
+Dialogue: 0,0:00:09.00,0:00:10.82,Default,,0,0,0,,SHARP. RAVI HIDES
+Dialogue: 0,0:00:10.82,0:00:11.46,Default,,0,0,0,,IN THE PANTRY
+Dialogue: 0,0:00:11.46,0:00:12.34,Default,,0,0,0,,UNDER FLICKERING YELLOW.
+Dialogue: 0,0:00:13.04,0:00:13.72,Default,,0,0,0,,I'M MIA, KEEPING
+Dialogue: 0,0:00:13.72,0:00:14.60,Default,,0,0,0,,MY LENS STEADY
+Dialogue: 0,0:00:14.60,0:00:15.96,Default,,0,0,0,,ON TEAL. BEFORE
+Dialogue: 0,0:00:15.96,0:00:17.10,Default,,0,0,0,,LUNCH, LEO SHIPS
+Dialogue: 0,0:00:17.10,0:00:17.94,Default,,0,0,0,,A USER SEARCH
+Dialogue: 0,0:00:17.94,0:00:19.24,Default,,0,0,0,,ENDPOINT. HE QUERIES
+Dialogue: 0,0:00:19.24,0:00:20.48,Default,,0,0,0,,80 MILLION ROWS
+Dialogue: 0,0:00:20.48,0:00:21.32,Default,,0,0,0,,WITHOUT AN EMAIL
+Dialogue: 0,0:00:21.32,0:00:23.56,Default,,0,0,0,,INDEX. LEO SHRUGS,
+Dialogue: 0,0:00:23.68,0:00:24.32,Default,,0,0,0,,IT RAN FAST
+Dialogue: 0,0:00:24.32,0:00:25.20,Default,,0,0,0,,ON 10 TEST
+Dialogue: 0,0:00:25.20,0:00:26.84,Default,,0,0,0,,ROWS. SUDDENLY HIS
+Dialogue: 0,0:00:26.84,0:00:28.04,Default,,0,0,0,,LENS SWELLS INTO
+Dialogue: 0,0:00:28.04,0:00:28.92,Default,,0,0,0,,A BLINDING RED
+Dialogue: 0,0:00:28.92,0:00:30.36,Default,,0,0,0,,SEARCHLIGHT. IT SWEEPS
+Dialogue: 0,0:00:30.36,0:00:32.02,Default,,0,0,0,,WILDLY ACROSS CUBICLES
+Dialogue: 0,0:00:32.02,0:00:32.60,Default,,0,0,0,,LIKE A PRISON
+Dialogue: 0,0:00:32.60,0:00:33.96,Default,,0,0,0,,TOWER. ON THE
+Dialogue: 0,0:00:33.96,0:00:35.18,Default,,0,0,0,,MONITOR WALL, CPU
+Dialogue: 0,0:00:35.18,0:00:36.82,Default,,0,0,0,,PEGS RED. SAM
+Dialogue: 0,0:00:36.82,0:00:37.80,Default,,0,0,0,,SHIELDS HIS EYES,
+Dialogue: 0,0:00:38.20,0:00:38.88,Default,,0,0,0,,RAVI LOCKS THE
+Dialogue: 0,0:00:38.88,0:00:40.30,Default,,0,0,0,,PANTRY. LEO YELLS,
+Dialogue: 0,0:00:40.86,0:00:41.46,Default,,0,0,0,,WHY DID CHECKOUT
+Dialogue: 0,0:00:41.46,0:00:42.94,Default,,0,0,0,,FREEZE? I TAPE
+Dialogue: 0,0:00:42.94,0:00:44.04,Default,,0,0,0,,CREATE INDEX ONTO
+Dialogue: 0,0:00:44.04,0:00:45.00,Default,,0,0,0,,HIS GLOWING MONITOR.
+Dialogue: 0,0:00:45.92,0:00:46.32,Default,,0,0,0,,ONE B -TREE
+Dialogue: 0,0:00:46.32,0:00:47.48,Default,,0,0,0,,INDEX LATER, THE
+Dialogue: 0,0:00:47.48,0:00:48.80,Default,,0,0,0,,RED SEARCHLIGHT VANISHES.
+Dialogue: 0,0:00:49.36,0:00:50.52,Default,,0,0,0,,ALWAYS INDEX BEFORE
+Dialogue: 0,0:00:50.52,0:00:50.96,Default,,0,0,0,,YOU QUERY.
+Dialogue: 1,0:00:48.76,0:00:51.36,EndCard,,0,0,0,,Always index before you query.

@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.66,Default,,0,0,0,,EVERYONE CARRIES A
+Dialogue: 0,0:00:01.66,0:00:02.90,Default,,0,0,0,,BUILD HOURGLASS OVERHEAD.
+Dialogue: 0,0:00:03.66,0:00:04.74,Default,,0,0,0,,WARM CACHES KEEP
+Dialogue: 0,0:00:04.74,0:00:06.04,Default,,0,0,0,,CYAN SAND TRICKLING
+Dialogue: 0,0:00:06.04,0:00:07.92,Default,,0,0,0,,SMOOTHLY. SAM CRUISES
+Dialogue: 0,0:00:07.92,0:00:08.92,Default,,0,0,0,,THROUGH CUBICLE BUILDS
+Dialogue: 0,0:00:08.92,0:00:09.90,Default,,0,0,0,,IN 90 SECONDS.
+Dialogue: 0,0:00:10.58,0:00:11.40,Default,,0,0,0,,RAVI NAPS IN
+Dialogue: 0,0:00:11.40,0:00:12.08,Default,,0,0,0,,THE PANTRY WHILE
+Dialogue: 0,0:00:12.08,0:00:13.72,Default,,0,0,0,,BUILDS FLY. I'M
+Dialogue: 0,0:00:13.72,0:00:14.38,Default,,0,0,0,,MIA, AND MY
+Dialogue: 0,0:00:14.38,0:00:15.44,Default,,0,0,0,,GLASS NEVER STALLS.
+Dialogue: 0,0:00:16.44,0:00:17.10,Default,,0,0,0,,UNTIL LEO EDITS
+Dialogue: 0,0:00:17.10,0:00:18.08,Default,,0,0,0,,ONE BUILD LINE
+Dialogue: 0,0:00:18.08,0:00:19.50,Default,,0,0,0,,BEFORE NOON. HE
+Dialogue: 0,0:00:19.50,0:00:20.34,Default,,0,0,0,,RENAMES THE GLOBAL
+Dialogue: 0,0:00:20.34,0:00:21.98,Default,,0,0,0,,CACHE KEY. EVERYONE
+Dialogue: 0,0:00:21.98,0:00:22.94,Default,,0,0,0,,HITS MERGE AT
+Dialogue: 0,0:00:22.94,0:00:23.72,Default,,0,0,0,,THE EXACT SAME
+Dialogue: 0,0:00:23.72,0:00:25.64,Default,,0,0,0,,SECOND. INSTANTLY, LEO'S
+Dialogue: 0,0:00:25.64,0:00:26.96,Default,,0,0,0,,HOURGLASS FREEZES INTO
+Dialogue: 0,0:00:26.96,0:00:27.68,Default,,0,0,0,,A RED ICEBERG.
+Dialogue: 0,0:00:27.68,0:00:29.50,Default,,0,0,0,,A 45 MINUTE
+Dialogue: 0,0:00:29.50,0:00:30.58,Default,,0,0,0,,TIMER BLINKS ACROSS
+Dialogue: 0,0:00:30.58,0:00:31.50,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:31.98,0:00:32.86,Default,,0,0,0,,FROST LOCKS UP
+Dialogue: 0,0:00:32.86,0:00:34.12,Default,,0,0,0,,SAM'S CUBICLE KEYBOARD
+Dialogue: 0,0:00:34.12,0:00:35.70,Default,,0,0,0,,SOLID. RAVI WAKES
+Dialogue: 0,0:00:35.70,0:00:36.44,Default,,0,0,0,,UP CLUTCHING A
+Dialogue: 0,0:00:36.44,0:00:37.58,Default,,0,0,0,,FROZEN COFFEE MUG.
+Dialogue: 0,0:00:38.20,0:00:39.56,Default,,0,0,0,,LEO SHRUGS, DOWNLOADING
+Dialogue: 0,0:00:39.56,0:00:40.40,Default,,0,0,0,,THE WHOLE INTERNET
+Dialogue: 0,0:00:40.40,0:00:42.10,Default,,0,0,0,,AGAIN. 16 RUNNERS
+Dialogue: 0,0:00:42.10,0:00:43.16,Default,,0,0,0,,SCREAM WHILE ZERO
+Dialogue: 0,0:00:43.16,0:00:44.76,Default,,0,0,0,,TESTS START. I
+Dialogue: 0,0:00:44.76,0:00:45.42,Default,,0,0,0,,TAPE THE OLD
+Dialogue: 0,0:00:45.42,0:00:46.06,Default,,0,0,0,,KEY TO HIS
+Dialogue: 0,0:00:46.06,0:00:47.60,Default,,0,0,0,,FOREHEAD. RESPECT THE
+Dialogue: 0,0:00:47.60,0:00:48.56,Default,,0,0,0,,CACHE KEY, KEEP
+Dialogue: 0,0:00:48.56,0:00:48.86,Default,,0,0,0,,LUNCH.
+Dialogue: 1,0:00:46.63,0:00:49.23,EndCard,,0,0,0,,Respect the cache key, keep lunch.

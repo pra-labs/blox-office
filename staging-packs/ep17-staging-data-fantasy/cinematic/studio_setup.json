@@ -1,0 +1,15 @@
+{
+  "episode": "ep17-staging-data-fantasy",
+  "script_file": "cinematic/Ep17Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "DataCrown",
+    "OrangeRustDust",
+    "SignupFailWallProp",
+    "CrownRustBurst",
+    "CrownShineBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.237,
+  "luac_syntax_ok": true
+}

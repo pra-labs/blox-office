@@ -1,0 +1,653 @@
+{
+  "id": "B02-01",
+  "voice": "am_michael",
+  "duration_sec": 47.802,
+  "sample_rate": 24000,
+  "word_count_whisper": 128,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "this",
+      "start": 0.1,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.52
+    },
+    {
+      "word": "everyone",
+      "start": 0.56,
+      "end": 0.98
+    },
+    {
+      "word": "wears",
+      "start": 0.98,
+      "end": 1.38
+    },
+    {
+      "word": "a",
+      "start": 1.38,
+      "end": 1.56
+    },
+    {
+      "word": "glowing",
+      "start": 1.56,
+      "end": 1.84
+    },
+    {
+      "word": "meeting",
+      "start": 1.84,
+      "end": 2.28
+    },
+    {
+      "word": "timer",
+      "start": 2.28,
+      "end": 2.74
+    },
+    {
+      "word": "overhead.",
+      "start": 2.74,
+      "end": 3.26
+    },
+    {
+      "word": "It",
+      "start": 3.9,
+      "end": 3.96
+    },
+    {
+      "word": "locks",
+      "start": 3.96,
+      "end": 4.16
+    },
+    {
+      "word": "onto",
+      "start": 4.16,
+      "end": 4.5
+    },
+    {
+      "word": "whatever",
+      "start": 4.5,
+      "end": 4.78
+    },
+    {
+      "word": "length",
+      "start": 4.78,
+      "end": 5.26
+    },
+    {
+      "word": "the",
+      "start": 5.26,
+      "end": 5.5
+    },
+    {
+      "word": "invite",
+      "start": 5.5,
+      "end": 5.68
+    },
+    {
+      "word": "promised.",
+      "start": 5.68,
+      "end": 6.28
+    },
+    {
+      "word": "Sam",
+      "start": 6.96,
+      "end": 7.14
+    },
+    {
+      "word": "keeps",
+      "start": 7.14,
+      "end": 7.4
+    },
+    {
+      "word": "his",
+      "start": 7.4,
+      "end": 7.66
+    },
+    {
+      "word": "green",
+      "start": 7.66,
+      "end": 7.92
+    },
+    {
+      "word": "by",
+      "start": 7.92,
+      "end": 8.26
+    },
+    {
+      "word": "ending",
+      "start": 8.26,
+      "end": 8.56
+    },
+    {
+      "word": "calls",
+      "start": 8.56,
+      "end": 8.9
+    },
+    {
+      "word": "early.",
+      "start": 8.9,
+      "end": 9.3
+    },
+    {
+      "word": "Ravi",
+      "start": 10.08,
+      "end": 10.26
+    },
+    {
+      "word": "hides",
+      "start": 10.26,
+      "end": 10.66
+    },
+    {
+      "word": "in",
+      "start": 10.66,
+      "end": 10.86
+    },
+    {
+      "word": "the",
+      "start": 10.86,
+      "end": 10.96
+    },
+    {
+      "word": "pantry",
+      "start": 10.96,
+      "end": 11.36
+    },
+    {
+      "word": "when",
+      "start": 11.36,
+      "end": 11.5
+    },
+    {
+      "word": "calls",
+      "start": 11.5,
+      "end": 11.82
+    },
+    {
+      "word": "drag",
+      "start": 11.82,
+      "end": 12.12
+    },
+    {
+      "word": "on.",
+      "start": 12.12,
+      "end": 12.48
+    },
+    {
+      "word": "I",
+      "start": 13.04,
+      "end": 13.14
+    },
+    {
+      "word": "keep",
+      "start": 13.14,
+      "end": 13.3
+    },
+    {
+      "word": "mine",
+      "start": 13.3,
+      "end": 13.54
+    },
+    {
+      "word": "at",
+      "start": 13.54,
+      "end": 13.78
+    },
+    {
+      "word": "zero",
+      "start": 13.78,
+      "end": 14.08
+    },
+    {
+      "word": "by",
+      "start": 14.08,
+      "end": 14.44
+    },
+    {
+      "word": "using",
+      "start": 14.44,
+      "end": 14.72
+    },
+    {
+      "word": "chat.",
+      "start": 14.72,
+      "end": 15.0
+    },
+    {
+      "word": "Until",
+      "start": 15.74,
+      "end": 15.9
+    },
+    {
+      "word": "Tuesday,",
+      "start": 15.9,
+      "end": 16.36
+    },
+    {
+      "word": "when",
+      "start": 16.52,
+      "end": 16.72
+    },
+    {
+      "word": "Leo",
+      "start": 16.72,
+      "end": 16.9
+    },
+    {
+      "word": "pinged",
+      "start": 16.9,
+      "end": 17.34
+    },
+    {
+      "word": "the",
+      "start": 17.34,
+      "end": 17.5
+    },
+    {
+      "word": "whole",
+      "start": 17.5,
+      "end": 17.64
+    },
+    {
+      "word": "floor.",
+      "start": 17.64,
+      "end": 18.14
+    },
+    {
+      "word": "His",
+      "start": 18.78,
+      "end": 18.82
+    },
+    {
+      "word": "invite",
+      "start": 18.82,
+      "end": 19.22
+    },
+    {
+      "word": "read,",
+      "start": 19.22,
+      "end": 19.6
+    },
+    {
+      "word": "quick",
+      "start": 20.1,
+      "end": 20.2
+    },
+    {
+      "word": "five",
+      "start": 20.2,
+      "end": 20.58
+    },
+    {
+      "word": "minutes",
+      "start": 20.58,
+      "end": 20.88
+    },
+    {
+      "word": "sink.",
+      "start": 20.88,
+      "end": 21.16
+    },
+    {
+      "word": "Our",
+      "start": 21.8,
+      "end": 21.84
+    },
+    {
+      "word": "timer",
+      "start": 21.84,
+      "end": 22.12
+    },
+    {
+      "word": "snapped",
+      "start": 22.12,
+      "end": 22.48
+    },
+    {
+      "word": "to",
+      "start": 22.48,
+      "end": 22.84
+    },
+    {
+      "word": "five",
+      "start": 22.84,
+      "end": 23.16
+    },
+    {
+      "word": "minutes",
+      "start": 23.16,
+      "end": 23.48
+    },
+    {
+      "word": "glowing",
+      "start": 23.48,
+      "end": 23.84
+    },
+    {
+      "word": "green.",
+      "start": 23.84,
+      "end": 24.3
+    },
+    {
+      "word": "At",
+      "start": 25.0,
+      "end": 25.02
+    },
+    {
+      "word": "minute",
+      "start": 25.02,
+      "end": 25.16
+    },
+    {
+      "word": "six,",
+      "start": 25.16,
+      "end": 25.52
+    },
+    {
+      "word": "Leo",
+      "start": 25.92,
+      "end": 25.96
+    },
+    {
+      "word": "opened",
+      "start": 25.96,
+      "end": 26.42
+    },
+    {
+      "word": "slides",
+      "start": 26.42,
+      "end": 26.68
+    },
+    {
+      "word": "on",
+      "start": 26.68,
+      "end": 27.1
+    },
+    {
+      "word": "the",
+      "start": 27.1,
+      "end": 27.22
+    },
+    {
+      "word": "wall.",
+      "start": 27.22,
+      "end": 27.48
+    },
+    {
+      "word": "Every",
+      "start": 27.48,
+      "end": 28.16
+    },
+    {
+      "word": "clock",
+      "start": 28.16,
+      "end": 28.54
+    },
+    {
+      "word": "flipped",
+      "start": 28.54,
+      "end": 28.84
+    },
+    {
+      "word": "red",
+      "start": 28.84,
+      "end": 29.16
+    },
+    {
+      "word": "and",
+      "start": 29.16,
+      "end": 29.34
+    },
+    {
+      "word": "counted",
+      "start": 29.34,
+      "end": 29.56
+    },
+    {
+      "word": "upward",
+      "start": 29.56,
+      "end": 29.9
+    },
+    {
+      "word": "fast.",
+      "start": 29.9,
+      "end": 30.22
+    },
+    {
+      "word": "30",
+      "start": 30.84,
+      "end": 30.88
+    },
+    {
+      "word": "minutes,",
+      "start": 30.88,
+      "end": 31.16
+    },
+    {
+      "word": "60",
+      "start": 31.64,
+      "end": 31.86
+    },
+    {
+      "word": "minutes,",
+      "start": 31.86,
+      "end": 32.2
+    },
+    {
+      "word": "90.",
+      "start": 32.66,
+      "end": 33.0
+    },
+    {
+      "word": "Smoke",
+      "start": 33.6,
+      "end": 33.86
+    },
+    {
+      "word": "puffed",
+      "start": 33.86,
+      "end": 34.28
+    },
+    {
+      "word": "out",
+      "start": 34.28,
+      "end": 34.4
+    },
+    {
+      "word": "of",
+      "start": 34.4,
+      "end": 34.5
+    },
+    {
+      "word": "Sam's",
+      "start": 34.5,
+      "end": 34.86
+    },
+    {
+      "word": "clock",
+      "start": 34.86,
+      "end": 35.08
+    },
+    {
+      "word": "above",
+      "start": 35.08,
+      "end": 35.34
+    },
+    {
+      "word": "his",
+      "start": 35.34,
+      "end": 35.52
+    },
+    {
+      "word": "cubicle.",
+      "start": 35.52,
+      "end": 36.04
+    },
+    {
+      "word": "Ravi",
+      "start": 36.52,
+      "end": 36.74
+    },
+    {
+      "word": "curled",
+      "start": 36.74,
+      "end": 37.04
+    },
+    {
+      "word": "under",
+      "start": 37.04,
+      "end": 37.36
+    },
+    {
+      "word": "the",
+      "start": 37.36,
+      "end": 37.52
+    },
+    {
+      "word": "pantry",
+      "start": 37.52,
+      "end": 37.88
+    },
+    {
+      "word": "counter",
+      "start": 37.88,
+      "end": 38.14
+    },
+    {
+      "word": "holding",
+      "start": 38.14,
+      "end": 38.66
+    },
+    {
+      "word": "cold",
+      "start": 38.66,
+      "end": 39.02
+    },
+    {
+      "word": "coffee.",
+      "start": 39.02,
+      "end": 39.46
+    },
+    {
+      "word": "Leo",
+      "start": 40.2,
+      "end": 40.32
+    },
+    {
+      "word": "smiled",
+      "start": 40.32,
+      "end": 40.72
+    },
+    {
+      "word": "and",
+      "start": 40.72,
+      "end": 41.14
+    },
+    {
+      "word": "said,",
+      "start": 41.14,
+      "end": 41.4
+    },
+    {
+      "word": "now",
+      "start": 41.62,
+      "end": 41.7
+    },
+    {
+      "word": "let's",
+      "start": 41.7,
+      "end": 42.02
+    },
+    {
+      "word": "check",
+      "start": 42.02,
+      "end": 42.24
+    },
+    {
+      "word": "slide",
+      "start": 42.24,
+      "end": 42.52
+    },
+    {
+      "word": "two.",
+      "start": 42.52,
+      "end": 42.94
+    },
+    {
+      "word": "I",
+      "start": 43.56,
+      "end": 43.6
+    },
+    {
+      "word": "muted",
+      "start": 43.6,
+      "end": 43.78
+    },
+    {
+      "word": "my",
+      "start": 43.78,
+      "end": 44.14
+    },
+    {
+      "word": "mic",
+      "start": 44.14,
+      "end": 44.38
+    },
+    {
+      "word": "and",
+      "start": 44.38,
+      "end": 44.64
+    },
+    {
+      "word": "walked",
+      "start": 44.64,
+      "end": 44.84
+    },
+    {
+      "word": "out.",
+      "start": 44.84,
+      "end": 45.12
+    },
+    {
+      "word": "No",
+      "start": 45.84,
+      "end": 45.84
+    },
+    {
+      "word": "sink",
+      "start": 45.84,
+      "end": 46.14
+    },
+    {
+      "word": "ever",
+      "start": 46.14,
+      "end": 46.4
+    },
+    {
+      "word": "takes",
+      "start": 46.4,
+      "end": 46.72
+    },
+    {
+      "word": "five",
+      "start": 46.72,
+      "end": 47.04
+    },
+    {
+      "word": "minutes.",
+      "start": 47.04,
+      "end": 47.46
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "episode_folder": "ep26-the-three-am-pager-crown",
+  "id": "B07-01",
+  "title": "The 3 AM Pager Crown",
+  "category": "oncall_incidents",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "duration_sec": 49.637,
+  "word_count": 127,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "cue_count": 6,
+  "studio_notes": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording."
+  ],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ]
+}

@@ -1,0 +1,7 @@
+timestamp_sec,sfx_id,beat,note
+0.0,whoosh_in,01_HOOK,Lead-in chime & overhead device spawn
+9.76,pop_ui,02_RULE,World rule visual highlight
+19.52,alert_ping,03_INCITING,Inciting moment trigger
+31.45,alarm_rise,04_ESCALATE,Escalation & overhead state shift
+42.29,impact_punch,05_CLIMAX,Climax punchline / shatter
+51.62,end_card_sting,06_ENDCARD,Crisp end card lock

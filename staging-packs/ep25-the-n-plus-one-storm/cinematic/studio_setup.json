@@ -1,0 +1,18 @@
+{
+  "episode": "ep25-the-n-plus-one-storm",
+  "script_file": "cinematic/Ep25Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "QueryDrone",
+    "YellowDrone_1..3",
+    "RedWasp_1..24",
+    "EspressoBagStack",
+    "DbSpikeWallProp",
+    "WaspSplitBurst",
+    "DbSpikeBurst",
+    "WaspCollapseBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.919,
+  "luac_syntax_ok": true
+}

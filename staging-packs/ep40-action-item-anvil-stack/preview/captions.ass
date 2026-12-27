@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.54,0:00:01.74,Default,,0,0,0,,EVERYONE CARRIES FLOATING
+Dialogue: 0,0:00:01.74,0:00:02.96,Default,,0,0,0,,ACTION ITEMS OVERHEAD.
+Dialogue: 0,0:00:03.78,0:00:04.78,Default,,0,0,0,,EACH AGREED IDEA
+Dialogue: 0,0:00:04.78,0:00:05.72,Default,,0,0,0,,DROPS ONE GLOWING
+Dialogue: 0,0:00:05.72,0:00:07.66,Default,,0,0,0,,CLIPBOARD. LEO LOVES
+Dialogue: 0,0:00:07.66,0:00:09.00,Default,,0,0,0,,BRAINSTORMING BESIDE THE
+Dialogue: 0,0:00:09.00,0:00:10.32,Default,,0,0,0,,MONITOR WALL. HIS
+Dialogue: 0,0:00:10.32,0:00:11.32,Default,,0,0,0,,OWN OVERHEAD SKY
+Dialogue: 0,0:00:11.32,0:00:12.76,Default,,0,0,0,,STAYS SPARKLING EMPTY.
+Dialogue: 0,0:00:13.76,0:00:14.46,Default,,0,0,0,,MEANWHILE, MIA TAKES
+Dialogue: 0,0:00:14.46,0:00:15.44,Default,,0,0,0,,NOTES INSIDE HER
+Dialogue: 0,0:00:15.44,0:00:17.32,Default,,0,0,0,,CUBICLE. DURING TUESDAY'S
+Dialogue: 0,0:00:17.32,0:00:18.26,Default,,0,0,0,,CALL, LEO PITCHED
+Dialogue: 0,0:00:18.26,0:00:19.42,Default,,0,0,0,,10 WILD FEATURES.
+Dialogue: 0,0:00:20.42,0:00:21.44,Default,,0,0,0,,EVERYONE CHEERED, GREAT,
+Dialogue: 0,0:00:21.76,0:00:22.24,Default,,0,0,0,,MIA CAN OWN
+Dialogue: 0,0:00:22.24,0:00:24.30,Default,,0,0,0,,THOSE, CRASH. 10
+Dialogue: 0,0:00:24.30,0:00:25.48,Default,,0,0,0,,GLOWING CLIPBOARD SLAMMED
+Dialogue: 0,0:00:25.48,0:00:26.54,Default,,0,0,0,,OVER MIA'S HAIR.
+Dialogue: 0,0:00:27.22,0:00:28.06,Default,,0,0,0,,RAVI TOSSED FIVE
+Dialogue: 0,0:00:28.06,0:00:28.90,Default,,0,0,0,,MORE TWEAKS FROM
+Dialogue: 0,0:00:28.90,0:00:30.02,Default,,0,0,0,,THE PANTRY. 15,
+Dialogue: 0,0:00:30.52,0:00:31.88,Default,,0,0,0,,20, 30 CLIPBOARDS.
+Dialogue: 0,0:00:32.56,0:00:33.46,Default,,0,0,0,,MIA'S TEETERING STACKS
+Dialogue: 0,0:00:33.46,0:00:34.26,Default,,0,0,0,,SCRAPED THE CEILING
+Dialogue: 0,0:00:34.26,0:00:35.78,Default,,0,0,0,,PANELS. SAM CAUGHT
+Dialogue: 0,0:00:35.78,0:00:36.50,Default,,0,0,0,,HER CHAIR BEFORE
+Dialogue: 0,0:00:36.50,0:00:37.26,Default,,0,0,0,,SHE TIPPED SIDEWAYS.
+Dialogue: 0,0:00:38.42,0:00:39.34,Default,,0,0,0,,LEO CLAPPED HAPPILY
+Dialogue: 0,0:00:39.34,0:00:40.48,Default,,0,0,0,,AWESOME ALIGNMENT WRAPPED
+Dialogue: 0,0:00:40.48,0:00:41.92,Default,,0,0,0,,EARLY. HIS OVERHEAD
+Dialogue: 0,0:00:41.92,0:00:43.00,Default,,0,0,0,,SKY STILL SHOWED
+Dialogue: 0,0:00:43.00,0:00:44.88,Default,,0,0,0,,ZERO CLIPBOARDS. MIA
+Dialogue: 0,0:00:44.88,0:00:45.86,Default,,0,0,0,,CALMLY PUSHED HER
+Dialogue: 0,0:00:45.86,0:00:47.04,Default,,0,0,0,,ENTIRE TOWER ONTO
+Dialogue: 0,0:00:47.04,0:00:48.70,Default,,0,0,0,,LEO, ASSIGNED OWNERS
+Dialogue: 0,0:00:48.70,0:00:49.66,Default,,0,0,0,,NOT JUST IDEAS.
+Dialogue: 1,0:00:47.57,0:00:50.17,EndCard,,0,0,0,,Assign owners, not just ideas.

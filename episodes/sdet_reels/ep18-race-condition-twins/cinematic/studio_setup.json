@@ -1,0 +1,15 @@
+{
+  "episode": "ep18-race-condition-twins",
+  "script_file": "cinematic/Ep18Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "TwinSpheres",
+    "DuplicateMugsWallProp",
+    "ThunderCollisionBurst",
+    "DuplicateRaceSparks",
+    "IdempotencyLockBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 52.751,
+  "luac_syntax_ok": true
+}

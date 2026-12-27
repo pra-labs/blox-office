@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.54,0:00:01.56,Default,,0,0,0,,EVERYONE WEARS A
+Dialogue: 0,0:00:01.56,0:00:02.76,Default,,0,0,0,,TINY HALO OVERHEAD.
+Dialogue: 0,0:00:03.76,0:00:04.62,Default,,0,0,0,,NORMAL EMAILS KEEP
+Dialogue: 0,0:00:04.62,0:00:05.48,Default,,0,0,0,,THE GLOW SOFT
+Dialogue: 0,0:00:05.48,0:00:06.90,Default,,0,0,0,,AND INVISIBLE. MIA
+Dialogue: 0,0:00:06.90,0:00:08.12,Default,,0,0,0,,USES DM SO
+Dialogue: 0,0:00:08.12,0:00:09.40,Default,,0,0,0,,NOBODY FEELS CORNERED.
+Dialogue: 0,0:00:10.02,0:00:10.96,Default,,0,0,0,,SAM ENJOYS QUIET
+Dialogue: 0,0:00:10.96,0:00:11.90,Default,,0,0,0,,MORNINGS NEAR THE
+Dialogue: 0,0:00:11.90,0:00:13.30,Default,,0,0,0,,PANTRY. EVEN LEO
+Dialogue: 0,0:00:13.30,0:00:14.68,Default,,0,0,0,,KEEPS EXECUTIVES OFF
+Dialogue: 0,0:00:14.68,0:00:16.04,Default,,0,0,0,,HIS THREADS. THEN
+Dialogue: 0,0:00:16.04,0:00:17.50,Default,,0,0,0,,SAM IGNORED RAVI'S
+Dialogue: 0,0:00:17.50,0:00:18.42,Default,,0,0,0,,PRINTER TICKETS TWICE.
+Dialogue: 0,0:00:19.22,0:00:20.44,Default,,0,0,0,,RAVI HESITATED AT
+Dialogue: 0,0:00:20.44,0:00:21.66,Default,,0,0,0,,HIS CUBICLE, STARING
+Dialogue: 0,0:00:21.66,0:00:23.32,Default,,0,0,0,,AT CC. HE
+Dialogue: 0,0:00:23.32,0:00:24.30,Default,,0,0,0,,TYPED THE VP'S
+Dialogue: 0,0:00:24.30,0:00:25.14,Default,,0,0,0,,ADDRESS AND CLICKED
+Dialogue: 0,0:00:25.14,0:00:26.70,Default,,0,0,0,,SEND. BOOM, A
+Dialogue: 0,0:00:26.70,0:00:27.94,Default,,0,0,0,,BLINDING STAGE SPOTLIGHT
+Dialogue: 0,0:00:27.94,0:00:29.10,Default,,0,0,0,,SLAMMED ONTO SAM.
+Dialogue: 0,0:00:29.66,0:00:30.66,Default,,0,0,0,,ALERTS FLASHED ON
+Dialogue: 0,0:00:30.66,0:00:31.34,Default,,0,0,0,,THE MONITOR WALL
+Dialogue: 0,0:00:31.34,0:00:32.38,Default,,0,0,0,,AS EVERYONE STARED.
+Dialogue: 0,0:00:33.16,0:00:33.74,Default,,0,0,0,,THE GIANT BEAM
+Dialogue: 0,0:00:33.74,0:00:34.98,Default,,0,0,0,,FOLLOWED SAM STRAIGHT
+Dialogue: 0,0:00:34.98,0:00:35.84,Default,,0,0,0,,INTO THE PANTRY.
+Dialogue: 0,0:00:36.40,0:00:37.06,Default,,0,0,0,,IT EXPOSED THE
+Dialogue: 0,0:00:37.06,0:00:38.06,Default,,0,0,0,,STOLEN DONUT HIDDEN
+Dialogue: 0,0:00:38.06,0:00:38.72,Default,,0,0,0,,IN HIS HAND.
+Dialogue: 0,0:00:39.34,0:00:40.24,Default,,0,0,0,,SAM SQUINTED UP
+Dialogue: 0,0:00:40.24,0:00:41.12,Default,,0,0,0,,AND YELLED, WHY
+Dialogue: 0,0:00:41.12,0:00:42.16,Default,,0,0,0,,IS SHE CC'D?
+Dialogue: 0,0:00:42.76,0:00:43.78,Default,,0,0,0,,LEO WHISPERED, NEVER
+Dialogue: 0,0:00:43.78,0:00:44.66,Default,,0,0,0,,IGNORE THE INTERN
+Dialogue: 0,0:00:44.66,0:00:46.28,Default,,0,0,0,,AGAIN. SAM FIXED
+Dialogue: 0,0:00:46.28,0:00:47.14,Default,,0,0,0,,THAT PRINTER IN
+Dialogue: 0,0:00:47.14,0:00:48.20,Default,,0,0,0,,40 SECONDS FLAT.
+Dialogue: 0,0:00:48.90,0:00:50.08,Default,,0,0,0,,ONE CC TURNS
+Dialogue: 0,0:00:50.08,0:00:51.38,Default,,0,0,0,,WHISPERS INTO SPOTLIGHTS.
+Dialogue: 1,0:00:49.17,0:00:51.77,EndCard,,0,0,0,,One CC turns whispers into spotlights.

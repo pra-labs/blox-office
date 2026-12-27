@@ -1,0 +1,18 @@
+{
+  "episode": "ep26-the-three-am-pager-crown",
+  "script_file": "cinematic/Ep26Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "PagerCrown",
+    "PagerSirenBeacon",
+    "PagerSirenBeam",
+    "ColdCoffeeCup",
+    "PagerWallBleedProp",
+    "CrownSnapBurst",
+    "SirenEruptBurst",
+    "SirenDoubleBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.637,
+  "luac_syntax_ok": true
+}

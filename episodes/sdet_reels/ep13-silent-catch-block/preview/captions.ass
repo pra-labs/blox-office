@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.58,0:00:01.92,Default,,0,0,0,,EVERYONE BALANCES A
+Dialogue: 0,0:00:01.92,0:00:02.86,Default,,0,0,0,,GLASS -ERA JAR
+Dialogue: 0,0:00:02.86,0:00:04.86,Default,,0,0,0,,OVERHEAD. UNCAUGHT CRASHES
+Dialogue: 0,0:00:04.86,0:00:05.94,Default,,0,0,0,,APPEAR CLEANLY ON
+Dialogue: 0,0:00:05.94,0:00:06.68,Default,,0,0,0,,THE MONITOR WALL.
+Dialogue: 0,0:00:07.30,0:00:08.22,Default,,0,0,0,,SWALLOW AN EXCEPTION,
+Dialogue: 0,0:00:08.68,0:00:09.12,Default,,0,0,0,,AND RED SPARKS
+Dialogue: 0,0:00:09.12,0:00:10.04,Default,,0,0,0,,FILL YOUR JAR.
+Dialogue: 0,0:00:10.80,0:00:11.44,Default,,0,0,0,,MY JAR SITS
+Dialogue: 0,0:00:11.44,0:00:12.66,Default,,0,0,0,,COMPLETELY EMPTY ON
+Dialogue: 0,0:00:12.66,0:00:13.92,Default,,0,0,0,,MY DESK. SAM
+Dialogue: 0,0:00:13.92,0:00:15.00,Default,,0,0,0,,WARNS RAVI NEVER
+Dialogue: 0,0:00:15.00,0:00:15.74,Default,,0,0,0,,TO WRITE EMPTY
+Dialogue: 0,0:00:15.74,0:00:17.46,Default,,0,0,0,,CATCHES. RAVI HATES
+Dialogue: 0,0:00:17.46,0:00:18.40,Default,,0,0,0,,SEEING RED LOGS
+Dialogue: 0,0:00:18.40,0:00:19.74,Default,,0,0,0,,DURING CHECKOUT TESTS,
+Dialogue: 0,0:00:20.32,0:00:20.76,Default,,0,0,0,,SO HE WRAPS
+Dialogue: 0,0:00:20.76,0:00:22.08,Default,,0,0,0,,PAYMENTS INSIDE ONE
+Dialogue: 0,0:00:22.08,0:00:23.66,Default,,0,0,0,,SILENT CATCH. HIS
+Dialogue: 0,0:00:23.66,0:00:24.64,Default,,0,0,0,,SCREEN LOOKS PEACEFUL,
+Dialogue: 0,0:00:24.64,0:00:25.46,Default,,0,0,0,,SO HE VISITS
+Dialogue: 0,0:00:25.46,0:00:26.84,Default,,0,0,0,,THE PANTRY. INSIDE
+Dialogue: 0,0:00:26.84,0:00:27.74,Default,,0,0,0,,HIS GLASS JAR,
+Dialogue: 0,0:00:28.04,0:00:28.80,Default,,0,0,0,,RED SPARKS MULTIPLY
+Dialogue: 0,0:00:28.80,0:00:30.64,Default,,0,0,0,,RAPIDLY. THE JAR
+Dialogue: 0,0:00:30.64,0:00:31.78,Default,,0,0,0,,SWELLS HUGE AND
+Dialogue: 0,0:00:31.78,0:00:32.84,Default,,0,0,0,,GLOWS BLINDING CRIMSON.
+Dialogue: 0,0:00:33.62,0:00:34.48,Default,,0,0,0,,BUYERS PAY NOTHING,
+Dialogue: 0,0:00:34.82,0:00:35.70,Default,,0,0,0,,YET RECEIVE INSTANT
+Dialogue: 0,0:00:35.70,0:00:37.84,Default,,0,0,0,,ORDER CONFIRMATIONS. SUDDENLY,
+Dialogue: 0,0:00:38.20,0:00:39.34,Default,,0,0,0,,RAVI'S GIANT JAR
+Dialogue: 0,0:00:39.34,0:00:40.36,Default,,0,0,0,,SHATTERS ABOVE COFFEE
+Dialogue: 0,0:00:40.36,0:00:41.96,Default,,0,0,0,,MACHINES. RED SPARKS
+Dialogue: 0,0:00:41.96,0:00:43.02,Default,,0,0,0,,RAIN ACROSS EVERY
+Dialogue: 0,0:00:43.02,0:00:44.28,Default,,0,0,0,,OFFICE CUBICLE ROW.
+Dialogue: 0,0:00:45.22,0:00:46.22,Default,,0,0,0,,LEO YELLS, WHY
+Dialogue: 0,0:00:46.22,0:00:46.72,Default,,0,0,0,,DIDN'T WANT TO
+Dialogue: 0,0:00:46.72,0:00:47.70,Default,,0,0,0,,ALERT FIRE EARLIER?
+Dialogue: 0,0:00:48.50,0:00:49.52,Default,,0,0,0,,I HIGHLIGHT RAVI'S
+Dialogue: 0,0:00:49.52,0:00:50.40,Default,,0,0,0,,EMPTY CATCH BLOCK
+Dialogue: 0,0:00:50.40,0:00:52.12,Default,,0,0,0,,ON SCREEN. SWALLOWED
+Dialogue: 0,0:00:52.12,0:00:53.48,Default,,0,0,0,,ERRORS EXPLODE MUCH
+Dialogue: 0,0:00:53.48,0:00:53.80,Default,,0,0,0,,LOUDER.
+Dialogue: 1,0:00:51.62,0:00:54.22,EndCard,,0,0,0,,Swallowed errors explode much louder.

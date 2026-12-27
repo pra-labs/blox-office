@@ -1,0 +1,6 @@
+{
+  "id": "B01-06",
+  "warnings": [
+    "PROP_CHECK: Script mentions 'fridge' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ]
+}

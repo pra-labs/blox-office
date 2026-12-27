@@ -1,0 +1,16 @@
+{
+  "episode": "ep14-hardcoded-tomorrow",
+  "script_file": "cinematic/Ep14Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "PantryOatMilkCarton",
+    "MidnightClockPanel",
+    "DateTile_Sam",
+    "DateTile_Leo",
+    "DateTile_Mia",
+    "DateTile_Ravi"
+  ],
+  "cues_synced": true,
+  "duration_sec": 51.898,
+  "luac_syntax_ok": true
+}

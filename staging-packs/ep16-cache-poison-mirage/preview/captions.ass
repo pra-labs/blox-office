@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.58,Default,,0,0,0,,EVERYONE CHECKS A
+Dialogue: 0,0:00:01.58,0:00:02.64,Default,,0,0,0,,TRUTH MIRROR OVERHEAD.
+Dialogue: 0,0:00:03.32,0:00:04.16,Default,,0,0,0,,FRESH SERVERS KEEP
+Dialogue: 0,0:00:04.16,0:00:04.92,Default,,0,0,0,,THE GLASS CRISP
+Dialogue: 0,0:00:04.92,0:00:06.20,Default,,0,0,0,,AND BRIGHT. I
+Dialogue: 0,0:00:06.20,0:00:07.14,Default,,0,0,0,,ALWAYS TEST INSIDE
+Dialogue: 0,0:00:07.14,0:00:08.84,Default,,0,0,0,,CLEAN INCOGNITO WINDOWS
+Dialogue: 0,0:00:08.84,0:00:10.58,Default,,0,0,0,,FIRST. SAM CLEARS
+Dialogue: 0,0:00:10.58,0:00:11.48,Default,,0,0,0,,HIS CACHE BEFORE
+Dialogue: 0,0:00:11.48,0:00:12.70,Default,,0,0,0,,EVERY LEADERSHIP DEMO.
+Dialogue: 0,0:00:13.44,0:00:14.12,Default,,0,0,0,,LEO SHIPS A
+Dialogue: 0,0:00:14.12,0:00:14.72,Default,,0,0,0,,FIX FOR OUR
+Dialogue: 0,0:00:14.72,0:00:16.28,Default,,0,0,0,,BROKEN PRICING. HE
+Dialogue: 0,0:00:16.28,0:00:16.94,Default,,0,0,0,,CHECKS HIS BROWSER
+Dialogue: 0,0:00:16.94,0:00:18.00,Default,,0,0,0,,AND CLOSES THE
+Dialogue: 0,0:00:18.00,0:00:19.28,Default,,0,0,0,,TICKET. HIS MIRROR
+Dialogue: 0,0:00:19.28,0:00:20.48,Default,,0,0,0,,LOOKS CLEAN, SO
+Dialogue: 0,0:00:20.48,0:00:20.98,Default,,0,0,0,,HE HITS THE
+Dialogue: 0,0:00:20.98,0:00:22.30,Default,,0,0,0,,PANTRY. I OPEN
+Dialogue: 0,0:00:22.30,0:00:23.18,Default,,0,0,0,,THE LINK INSIDE
+Dialogue: 0,0:00:23.18,0:00:24.84,Default,,0,0,0,,FRESH INCOGNITO MODE.
+Dialogue: 0,0:00:25.50,0:00:26.74,Default,,0,0,0,,INSTANTLY, LEO'S MIRROR
+Dialogue: 0,0:00:26.74,0:00:27.64,Default,,0,0,0,,CRACKS INTO FLICKERING
+Dialogue: 0,0:00:27.64,0:00:29.42,Default,,0,0,0,,PIXEL GHOSTS. BROKEN
+Dialogue: 0,0:00:29.42,0:00:30.74,Default,,0,0,0,,PRICING TABLES RETURN
+Dialogue: 0,0:00:30.74,0:00:31.58,Default,,0,0,0,,ACROSS THE MONITOR
+Dialogue: 0,0:00:31.58,0:00:32.96,Default,,0,0,0,,WALL. NEW CUSTOMERS
+Dialogue: 0,0:00:32.96,0:00:34.22,Default,,0,0,0,,SEE OVERLAPPING TEXT
+Dialogue: 0,0:00:34.22,0:00:35.28,Default,,0,0,0,,AND ZERO PRICES.
+Dialogue: 0,0:00:36.06,0:00:37.02,Default,,0,0,0,,RAVI YELLS WAIT,
+Dialogue: 0,0:00:37.12,0:00:37.92,Default,,0,0,0,,MY SCREEN SHOWS
+Dialogue: 0,0:00:37.92,0:00:38.64,Default,,0,0,0,,THE OLD BUG.
+Dialogue: 0,0:00:39.24,0:00:40.16,Default,,0,0,0,,LEO RUSHES BACK,
+Dialogue: 0,0:00:40.44,0:00:41.28,Default,,0,0,0,,HITS HARD REFRESH
+Dialogue: 0,0:00:41.28,0:00:42.80,Default,,0,0,0,,AND FREEZES. HE
+Dialogue: 0,0:00:42.80,0:00:43.76,Default,,0,0,0,,MUTTERS MY BROWSER
+Dialogue: 0,0:00:43.76,0:00:44.66,Default,,0,0,0,,LIED ALL MORNING
+Dialogue: 0,0:00:44.66,0:00:46.00,Default,,0,0,0,,LONG. I PURGE
+Dialogue: 0,0:00:46.00,0:00:47.10,Default,,0,0,0,,THE CDN CACHE
+Dialogue: 0,0:00:47.10,0:00:47.96,Default,,0,0,0,,AND CLEAR HIS
+Dialogue: 0,0:00:47.96,0:00:49.52,Default,,0,0,0,,MIRROR. ALWAYS VERIFY
+Dialogue: 0,0:00:49.52,0:00:51.10,Default,,0,0,0,,IN FRESH INCOGNITO.
+Dialogue: 1,0:00:48.79,0:00:51.39,EndCard,,0,0,0,,Always verify in fresh incognito.

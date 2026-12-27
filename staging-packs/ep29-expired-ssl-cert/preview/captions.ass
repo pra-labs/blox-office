@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.64,0:00:01.66,Default,,0,0,0,,EVERYONE FLOATS AN
+Dialogue: 0,0:00:01.66,0:00:03.12,Default,,0,0,0,,SSL PADLOCK OVERHEAD.
+Dialogue: 0,0:00:03.86,0:00:04.80,Default,,0,0,0,,VALID CERTS GLOW,
+Dialogue: 0,0:00:04.98,0:00:05.98,Default,,0,0,0,,CALM, EMERALD GREEN
+Dialogue: 0,0:00:05.98,0:00:07.64,Default,,0,0,0,,ABOVE CUBICLES. MIA
+Dialogue: 0,0:00:07.64,0:00:08.48,Default,,0,0,0,,RENEWS HER EARLY
+Dialogue: 0,0:00:08.48,0:00:09.16,Default,,0,0,0,,FROM HER DESK.
+Dialogue: 0,0:00:09.98,0:00:10.68,Default,,0,0,0,,SAM USES AUTO
+Dialogue: 0,0:00:10.68,0:00:11.58,Default,,0,0,0,,-RENEW BESIDE THE
+Dialogue: 0,0:00:11.58,0:00:12.94,Default,,0,0,0,,MONITOR WALL. RAVI
+Dialogue: 0,0:00:12.94,0:00:13.72,Default,,0,0,0,,STICKS A DUSTY
+Dialogue: 0,0:00:13.72,0:00:14.90,Default,,0,0,0,,REMINDER NOTE ON
+Dialogue: 0,0:00:14.90,0:00:16.08,Default,,0,0,0,,HIS. AT 11
+Dialogue: 0,0:00:16.08,0:00:17.92,Default,,0,0,0,,.59, LEO GRABS
+Dialogue: 0,0:00:17.92,0:00:19.48,Default,,0,0,0,,PANTRY SNACKS. HE
+Dialogue: 0,0:00:19.48,0:00:20.86,Default,,0,0,0,,SPOTS RAVI'S PADLOCK
+Dialogue: 0,0:00:20.86,0:00:21.88,Default,,0,0,0,,BLINKING ONE SECOND
+Dialogue: 0,0:00:21.88,0:00:23.42,Default,,0,0,0,,LEFT. AUTO -RENEW
+Dialogue: 0,0:00:23.42,0:00:24.30,Default,,0,0,0,,COVERS THAT RIGHT.
+Dialogue: 0,0:00:25.06,0:00:26.22,Default,,0,0,0,,LEO SMIRKS, MIDNIGHT
+Dialogue: 0,0:00:26.22,0:00:27.36,Default,,0,0,0,,HITS, AND RAVI'S
+Dialogue: 0,0:00:27.36,0:00:28.48,Default,,0,0,0,,PADLOCK SNAPS IN
+Dialogue: 0,0:00:28.48,0:00:29.66,Default,,0,0,0,,HALF. A SPINNING
+Dialogue: 0,0:00:29.66,0:00:30.62,Default,,0,0,0,,RED SIREN SCREAMS
+Dialogue: 0,0:00:30.62,0:00:31.92,Default,,0,0,0,,NOT SECURE OVERHEAD.
+Dialogue: 0,0:00:32.56,0:00:33.32,Default,,0,0,0,,EVERY SCREEN ON
+Dialogue: 0,0:00:33.32,0:00:34.02,Default,,0,0,0,,THE MONITOR WALL
+Dialogue: 0,0:00:34.02,0:00:35.62,Default,,0,0,0,,FLASHES RED. LIVE
+Dialogue: 0,0:00:35.62,0:00:36.74,Default,,0,0,0,,SHOPPERS BOUNCE OFF
+Dialogue: 0,0:00:36.74,0:00:37.80,Default,,0,0,0,,CHECKOUT LIKE BRICKS.
+Dialogue: 0,0:00:38.52,0:00:39.32,Default,,0,0,0,,RAVI SPRINTS OUT
+Dialogue: 0,0:00:39.32,0:00:39.84,Default,,0,0,0,,OF THE PANTRY
+Dialogue: 0,0:00:39.84,0:00:41.22,Default,,0,0,0,,DROPPING CHIPS. WHO
+Dialogue: 0,0:00:41.22,0:00:42.48,Default,,0,0,0,,BROKE PRODUCTION? HE
+Dialogue: 0,0:00:42.48,0:00:43.26,Default,,0,0,0,,YELLS AT SAM.
+Dialogue: 0,0:00:44.14,0:00:44.64,Default,,0,0,0,,MIA HOLDS UP
+Dialogue: 0,0:00:44.64,0:00:45.78,Default,,0,0,0,,RAVI'S YELLOW STICKY
+Dialogue: 0,0:00:45.78,0:00:47.16,Default,,0,0,0,,NOTE. SERTS EXPIRE
+Dialogue: 0,0:00:47.16,0:00:48.48,Default,,0,0,0,,FASTER THAN STICKY
+Dialogue: 0,0:00:48.48,0:00:48.88,Default,,0,0,0,,NOTES.
+Dialogue: 1,0:00:46.59,0:00:49.19,EndCard,,0,0,0,,Certs expire faster than sticky notes.

@@ -1,0 +1,8 @@
+{
+  "id": "B02-07",
+  "warnings": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording.",
+    "PROP_CHECK: Script mentions 'confetti' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive.",
+    "PROP_CHECK: Script mentions 'breaker' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ]
+}

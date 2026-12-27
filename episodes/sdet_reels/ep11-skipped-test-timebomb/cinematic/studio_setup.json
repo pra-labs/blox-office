@@ -1,0 +1,16 @@
+{
+  "episode": "ep11-skipped-test-timebomb",
+  "script_file": "Ep11Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "SkipBomb_Sam",
+    "SkipBomb_Leo",
+    "SkipBomb_Mia",
+    "SkipBomb_Ravi",
+    "SirenBeacons",
+    "CouponAlertWall"
+  ],
+  "cues_synced": true,
+  "duration_sec": 50.639,
+  "luac_syntax_ok": true
+}

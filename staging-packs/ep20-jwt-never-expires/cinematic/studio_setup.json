@@ -1,0 +1,17 @@
+{
+  "episode": "ep20-jwt-never-expires",
+  "script_file": "cinematic/Ep20Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "SessionHourglass",
+    "RevokedLaptopProp",
+    "DeletedTestBotProp",
+    "StickyNote2099Prop",
+    "GhostAdminWallProp",
+    "HourglassFreezeBurst",
+    "GhostSessionBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 55.951,
+  "luac_syntax_ok": true
+}

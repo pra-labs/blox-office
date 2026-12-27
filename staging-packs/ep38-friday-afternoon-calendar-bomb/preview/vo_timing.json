@@ -1,0 +1,633 @@
+{
+  "id": "B02-11",
+  "voice": "am_michael",
+  "duration_sec": 49.189,
+  "sample_rate": 24000,
+  "word_count_whisper": 124,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.54,
+      "end": 0.9
+    },
+    {
+      "word": "has",
+      "start": 0.9,
+      "end": 1.22
+    },
+    {
+      "word": "a",
+      "start": 1.22,
+      "end": 1.34
+    },
+    {
+      "word": "weakened",
+      "start": 1.34,
+      "end": 1.56
+    },
+    {
+      "word": "gauge",
+      "start": 1.56,
+      "end": 2.04
+    },
+    {
+      "word": "overhead.",
+      "start": 2.04,
+      "end": 2.46
+    },
+    {
+      "word": "By",
+      "start": 3.28,
+      "end": 3.34
+    },
+    {
+      "word": "Friday",
+      "start": 3.34,
+      "end": 3.68
+    },
+    {
+      "word": "afternoon,",
+      "start": 3.68,
+      "end": 4.28
+    },
+    {
+      "word": "blue",
+      "start": 4.56,
+      "end": 4.66
+    },
+    {
+      "word": "bars",
+      "start": 4.66,
+      "end": 4.98
+    },
+    {
+      "word": "glow",
+      "start": 4.98,
+      "end": 5.28
+    },
+    {
+      "word": "nearly",
+      "start": 5.28,
+      "end": 5.62
+    },
+    {
+      "word": "full.",
+      "start": 5.62,
+      "end": 6.0
+    },
+    {
+      "word": "Sam",
+      "start": 6.66,
+      "end": 6.86
+    },
+    {
+      "word": "packs",
+      "start": 6.86,
+      "end": 7.12
+    },
+    {
+      "word": "his",
+      "start": 7.12,
+      "end": 7.36
+    },
+    {
+      "word": "bag",
+      "start": 7.36,
+      "end": 7.58
+    },
+    {
+      "word": "neatly",
+      "start": 7.58,
+      "end": 7.96
+    },
+    {
+      "word": "inside",
+      "start": 7.96,
+      "end": 8.38
+    },
+    {
+      "word": "his",
+      "start": 8.38,
+      "end": 8.7
+    },
+    {
+      "word": "cubicle.",
+      "start": 8.7,
+      "end": 9.14
+    },
+    {
+      "word": "Ravi",
+      "start": 9.7,
+      "end": 9.9
+    },
+    {
+      "word": "already",
+      "start": 9.9,
+      "end": 10.36
+    },
+    {
+      "word": "zips",
+      "start": 10.36,
+      "end": 10.66
+    },
+    {
+      "word": "his",
+      "start": 10.66,
+      "end": 10.82
+    },
+    {
+      "word": "jacket",
+      "start": 10.82,
+      "end": 11.14
+    },
+    {
+      "word": "in",
+      "start": 11.14,
+      "end": 11.42
+    },
+    {
+      "word": "the",
+      "start": 11.42,
+      "end": 11.48
+    },
+    {
+      "word": "pantry.",
+      "start": 11.48,
+      "end": 11.92
+    },
+    {
+      "word": "I",
+      "start": 12.44,
+      "end": 12.46
+    },
+    {
+      "word": "watched",
+      "start": 12.46,
+      "end": 12.64
+    },
+    {
+      "word": "the",
+      "start": 12.64,
+      "end": 12.92
+    },
+    {
+      "word": "clock",
+      "start": 12.92,
+      "end": 13.14
+    },
+    {
+      "word": "on",
+      "start": 13.14,
+      "end": 13.4
+    },
+    {
+      "word": "the",
+      "start": 13.4,
+      "end": 13.48
+    },
+    {
+      "word": "monitor",
+      "start": 13.48,
+      "end": 13.74
+    },
+    {
+      "word": "wall.",
+      "start": 13.74,
+      "end": 14.1
+    },
+    {
+      "word": "At",
+      "start": 14.78,
+      "end": 14.8
+    },
+    {
+      "word": "4",
+      "start": 14.8,
+      "end": 15.02
+    },
+    {
+      "word": ".29,",
+      "start": 15.02,
+      "end": 15.54
+    },
+    {
+      "word": "one",
+      "start": 15.86,
+      "end": 16.0
+    },
+    {
+      "word": "calendar",
+      "start": 16.0,
+      "end": 16.36
+    },
+    {
+      "word": "chime",
+      "start": 16.36,
+      "end": 16.92
+    },
+    {
+      "word": "echoed",
+      "start": 16.92,
+      "end": 17.32
+    },
+    {
+      "word": "loud.",
+      "start": 17.32,
+      "end": 17.6
+    },
+    {
+      "word": "Leo",
+      "start": 18.58,
+      "end": 18.58
+    },
+    {
+      "word": "sent",
+      "start": 18.58,
+      "end": 18.92
+    },
+    {
+      "word": "an",
+      "start": 18.92,
+      "end": 19.12
+    },
+    {
+      "word": "invite,",
+      "start": 19.12,
+      "end": 19.38
+    },
+    {
+      "word": "4",
+      "start": 20.02,
+      "end": 20.1
+    },
+    {
+      "word": ".30",
+      "start": 20.1,
+      "end": 20.48
+    },
+    {
+      "word": "weekend",
+      "start": 20.48,
+      "end": 20.82
+    },
+    {
+      "word": "handoff.",
+      "start": 20.82,
+      "end": 21.36
+    },
+    {
+      "word": "Every",
+      "start": 21.94,
+      "end": 22.1
+    },
+    {
+      "word": "sky",
+      "start": 22.1,
+      "end": 22.42
+    },
+    {
+      "word": "blue",
+      "start": 22.42,
+      "end": 22.78
+    },
+    {
+      "word": "gauge",
+      "start": 22.78,
+      "end": 23.18
+    },
+    {
+      "word": "plunged",
+      "start": 23.18,
+      "end": 23.54
+    },
+    {
+      "word": "straight",
+      "start": 23.54,
+      "end": 24.02
+    },
+    {
+      "word": "down",
+      "start": 24.02,
+      "end": 24.32
+    },
+    {
+      "word": "to",
+      "start": 24.32,
+      "end": 24.5
+    },
+    {
+      "word": "zero.",
+      "start": 24.5,
+      "end": 24.74
+    },
+    {
+      "word": "Orange",
+      "start": 25.68,
+      "end": 25.68
+    },
+    {
+      "word": "warning",
+      "start": 25.68,
+      "end": 25.98
+    },
+    {
+      "word": "cones",
+      "start": 25.98,
+      "end": 26.3
+    },
+    {
+      "word": "blinked",
+      "start": 26.3,
+      "end": 26.74
+    },
+    {
+      "word": "above",
+      "start": 26.74,
+      "end": 27.14
+    },
+    {
+      "word": "Mia's",
+      "start": 27.14,
+      "end": 27.48
+    },
+    {
+      "word": "dark",
+      "start": 27.48,
+      "end": 27.68
+    },
+    {
+      "word": "glasses.",
+      "start": 27.68,
+      "end": 28.04
+    },
+    {
+      "word": "Ravi's",
+      "start": 28.68,
+      "end": 29.26
+    },
+    {
+      "word": "backpack",
+      "start": 29.26,
+      "end": 29.66
+    },
+    {
+      "word": "slid",
+      "start": 29.66,
+      "end": 30.02
+    },
+    {
+      "word": "onto",
+      "start": 30.02,
+      "end": 30.28
+    },
+    {
+      "word": "the",
+      "start": 30.28,
+      "end": 30.44
+    },
+    {
+      "word": "pantry",
+      "start": 30.44,
+      "end": 30.82
+    },
+    {
+      "word": "floor.",
+      "start": 30.82,
+      "end": 31.1
+    },
+    {
+      "word": "Sam",
+      "start": 31.66,
+      "end": 31.84
+    },
+    {
+      "word": "stared",
+      "start": 31.84,
+      "end": 32.16
+    },
+    {
+      "word": "blankly",
+      "start": 32.16,
+      "end": 32.74
+    },
+    {
+      "word": "at",
+      "start": 32.74,
+      "end": 32.88
+    },
+    {
+      "word": "his",
+      "start": 32.88,
+      "end": 33.0
+    },
+    {
+      "word": "cubicle",
+      "start": 33.0,
+      "end": 33.38
+    },
+    {
+      "word": "monitor.",
+      "start": 33.38,
+      "end": 33.82
+    },
+    {
+      "word": "Leo",
+      "start": 34.52,
+      "end": 34.64
+    },
+    {
+      "word": "strolled",
+      "start": 34.64,
+      "end": 35.18
+    },
+    {
+      "word": "over",
+      "start": 35.18,
+      "end": 35.46
+    },
+    {
+      "word": "smiling,",
+      "start": 35.46,
+      "end": 35.74
+    },
+    {
+      "word": "got",
+      "start": 35.94,
+      "end": 36.24
+    },
+    {
+      "word": "a",
+      "start": 36.24,
+      "end": 36.34
+    },
+    {
+      "word": "quick",
+      "start": 36.34,
+      "end": 36.52
+    },
+    {
+      "word": "sec.",
+      "start": 36.52,
+      "end": 36.8
+    },
+    {
+      "word": "Three",
+      "start": 37.4,
+      "end": 37.56
+    },
+    {
+      "word": "pairs",
+      "start": 37.56,
+      "end": 37.82
+    },
+    {
+      "word": "of",
+      "start": 37.82,
+      "end": 38.1
+    },
+    {
+      "word": "eyes",
+      "start": 38.1,
+      "end": 38.42
+    },
+    {
+      "word": "glared",
+      "start": 38.42,
+      "end": 38.8
+    },
+    {
+      "word": "in",
+      "start": 38.8,
+      "end": 39.2
+    },
+    {
+      "word": "total",
+      "start": 39.2,
+      "end": 39.46
+    },
+    {
+      "word": "silence.",
+      "start": 39.46,
+      "end": 39.98
+    },
+    {
+      "word": "Leo",
+      "start": 40.78,
+      "end": 41.0
+    },
+    {
+      "word": "spotted",
+      "start": 41.0,
+      "end": 41.32
+    },
+    {
+      "word": "our",
+      "start": 41.32,
+      "end": 41.66
+    },
+    {
+      "word": "blinking",
+      "start": 41.66,
+      "end": 41.86
+    },
+    {
+      "word": "zero",
+      "start": 41.86,
+      "end": 42.46
+    },
+    {
+      "word": "gauges",
+      "start": 42.46,
+      "end": 43.1
+    },
+    {
+      "word": "and",
+      "start": 43.1,
+      "end": 43.3
+    },
+    {
+      "word": "froze.",
+      "start": 43.3,
+      "end": 43.54
+    },
+    {
+      "word": "He",
+      "start": 44.3,
+      "end": 44.38
+    },
+    {
+      "word": "hit",
+      "start": 44.38,
+      "end": 44.56
+    },
+    {
+      "word": "cancel",
+      "start": 44.56,
+      "end": 44.92
+    },
+    {
+      "word": "meeting",
+      "start": 44.92,
+      "end": 45.26
+    },
+    {
+      "word": "and",
+      "start": 45.26,
+      "end": 45.56
+    },
+    {
+      "word": "bolted",
+      "start": 45.56,
+      "end": 45.8
+    },
+    {
+      "word": "outside.",
+      "start": 45.8,
+      "end": 46.2
+    },
+    {
+      "word": "Respect",
+      "start": 47.46,
+      "end": 47.46
+    },
+    {
+      "word": "the",
+      "start": 47.46,
+      "end": 47.78
+    },
+    {
+      "word": "Friday",
+      "start": 47.78,
+      "end": 48.12
+    },
+    {
+      "word": "finish",
+      "start": 48.12,
+      "end": 48.46
+    },
+    {
+      "word": "line.",
+      "start": 48.46,
+      "end": 48.88
+    }
+  ]
+}

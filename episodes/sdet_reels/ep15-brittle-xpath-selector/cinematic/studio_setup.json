@@ -1,0 +1,33 @@
+{
+  "episode": "ep15-brittle-xpath-selector",
+  "script_file": "cinematic/Ep15Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "AppTargetNode",
+    "TestIdTag1",
+    "TestIdTag2",
+    "TetherChain_Sam_L1",
+    "TetherChain_Sam_L2",
+    "TetherChain_Sam_L3",
+    "TetherChain_Sam_L4",
+    "TetherChain_Sam_L5",
+    "TetherChain_Leo_L1",
+    "TetherChain_Leo_L2",
+    "TetherChain_Leo_L3",
+    "TetherChain_Leo_L4",
+    "TetherChain_Leo_L5",
+    "TetherChain_Mia_L1",
+    "TetherChain_Mia_L2",
+    "TetherChain_Mia_L3",
+    "TetherChain_Mia_L4",
+    "TetherChain_Mia_L5",
+    "TetherChain_Ravi_L1",
+    "TetherChain_Ravi_L2",
+    "TetherChain_Ravi_L3",
+    "TetherChain_Ravi_L4",
+    "TetherChain_Ravi_L5"
+  ],
+  "cues_synced": true,
+  "duration_sec": 52.303,
+  "luac_syntax_ok": true
+}

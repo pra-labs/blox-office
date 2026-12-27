@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,74,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,340,1
+Style: EndCard,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,IN THIS WORLD,
+Dialogue: 0,0:00:00.72,0:00:01.70,Default,,0,0,0,,EVERYONE CARRIES A
+Dialogue: 0,0:00:01.70,0:00:02.62,Default,,0,0,0,,TEST COVERAGE SHIELD.
+Dialogue: 0,0:00:03.30,0:00:04.14,Default,,0,0,0,,HIGH NUMBERS FORGE
+Dialogue: 0,0:00:04.14,0:00:05.40,Default,,0,0,0,,GLEAMING GOLD ARMOR
+Dialogue: 0,0:00:05.40,0:00:07.36,Default,,0,0,0,,OVERHEAD. SAM POLISHES
+Dialogue: 0,0:00:07.36,0:00:08.40,Default,,0,0,0,,HIS GIANT 100
+Dialogue: 0,0:00:08.40,0:00:09.38,Default,,0,0,0,,% SHIELD BESIDE
+Dialogue: 0,0:00:09.38,0:00:10.74,Default,,0,0,0,,THE WALL. RAVI
+Dialogue: 0,0:00:10.74,0:00:11.72,Default,,0,0,0,,HIDES BEHIND A
+Dialogue: 0,0:00:11.72,0:00:12.80,Default,,0,0,0,,DENTED 12 %
+Dialogue: 0,0:00:12.80,0:00:14.16,Default,,0,0,0,,TIN PLATE. MY
+Dialogue: 0,0:00:14.16,0:00:15.64,Default,,0,0,0,,85 % SHIELD
+Dialogue: 0,0:00:15.64,0:00:16.68,Default,,0,0,0,,STAYS STEADY AND
+Dialogue: 0,0:00:16.68,0:00:18.20,Default,,0,0,0,,BATTLE TESTED. BEFORE
+Dialogue: 0,0:00:18.20,0:00:19.60,Default,,0,0,0,,SPRINT REVIEW, LEO
+Dialogue: 0,0:00:19.60,0:00:20.86,Default,,0,0,0,,PUSHES 40 UNIT
+Dialogue: 0,0:00:20.86,0:00:22.40,Default,,0,0,0,,TESTS. HIS SHIELD
+Dialogue: 0,0:00:22.40,0:00:23.60,Default,,0,0,0,,SWELLS INTO BLINDING
+Dialogue: 0,0:00:23.60,0:00:24.86,Default,,0,0,0,,GOLD ACROSS CUBICLES.
+Dialogue: 0,0:00:25.56,0:00:26.10,Default,,0,0,0,,THEN I INSPECT
+Dialogue: 0,0:00:26.10,0:00:26.96,Default,,0,0,0,,HIS PULL REQUEST
+Dialogue: 0,0:00:26.96,0:00:27.94,Default,,0,0,0,,LINE BY LINE.
+Dialogue: 0,0:00:27.94,0:00:29.30,Default,,0,0,0,,EVERY TEST ONLY
+Dialogue: 0,0:00:29.30,0:00:30.08,Default,,0,0,0,,CHECKS THAT TRUE
+Dialogue: 0,0:00:30.08,0:00:31.98,Default,,0,0,0,,EQUALS TRUE. INSTANTLY,
+Dialogue: 0,0:00:32.26,0:00:33.28,Default,,0,0,0,,LEO'S GOLD SHIELD
+Dialogue: 0,0:00:33.28,0:00:34.38,Default,,0,0,0,,MELTS INTO SOGGY
+Dialogue: 0,0:00:34.38,0:00:36.10,Default,,0,0,0,,CARDBOARD. LIVE CUSTOMER
+Dialogue: 0,0:00:36.10,0:00:37.38,Default,,0,0,0,,ERRORS SMASH STRAIGHT
+Dialogue: 0,0:00:37.38,0:00:38.16,Default,,0,0,0,,THROUGH HIS DEFENSES.
+Dialogue: 0,0:00:39.02,0:00:39.62,Default,,0,0,0,,THE MONITOR WALL
+Dialogue: 0,0:00:39.62,0:00:40.46,Default,,0,0,0,,FILLS WITH RED
+Dialogue: 0,0:00:40.46,0:00:42.28,Default,,0,0,0,,CHECKOUT TIMEOUTS. SAM
+Dialogue: 0,0:00:42.28,0:00:43.16,Default,,0,0,0,,SQUINTS OVER HIS
+Dialogue: 0,0:00:43.16,0:00:43.88,Default,,0,0,0,,DESK AND STEPS
+Dialogue: 0,0:00:43.88,0:00:45.48,Default,,0,0,0,,BACK. LEO ASKS,
+Dialogue: 0,0:00:45.62,0:00:46.34,Default,,0,0,0,,AT LEAST THE
+Dialogue: 0,0:00:46.34,0:00:47.38,Default,,0,0,0,,BADGE LOOKED AWESOME.
+Dialogue: 0,0:00:48.06,0:00:48.52,Default,,0,0,0,,I DELETE HIS
+Dialogue: 0,0:00:48.52,0:00:49.44,Default,,0,0,0,,FAKE TESTS AND
+Dialogue: 0,0:00:49.44,0:00:51.16,Default,,0,0,0,,REOPEN BUGS. COVERAGE
+Dialogue: 0,0:00:51.16,0:00:52.38,Default,,0,0,0,,WITHOUT ASSERTIONS IS
+Dialogue: 0,0:00:52.38,0:00:52.68,Default,,0,0,0,,THEATER.
+Dialogue: 1,0:00:50.45,0:00:53.05,EndCard,,0,0,0,,Coverage without assertions is theater.

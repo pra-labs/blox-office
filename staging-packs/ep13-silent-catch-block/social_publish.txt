@@ -1,0 +1,29 @@
+=== EP13-SILENT-CATCH-BLOCK — SOCIAL PUBLISH PACK ===
+Source ID: B01-07
+Format: 9:16 Vertical Short
+
+[YOUTUBE SHORTS]
+Title: The Silent Catch Block | Roblox Office Stories #shorts
+Description:
+In this world, everyone balances a glass error jar overhead... until Ravi wraps payments in one silent catch block so the screen looks peaceful.
+
+"Swallowed errors explode much louder."
+
+Follow for more Blox Office tech & corporate Roblox stories!
+#roblox #robloxshorts #qa #sdet #debugging #softwareengineer #coding #techhumor #programming #developer #errorhandling #officehumor #shorts #youtubeshorts
+
+[INSTAGRAM REELS]
+Caption:
+In this world, everyone balances a glass error jar overhead... until Ravi wraps payments in an empty catch block just to hide the red logs.
+
+Wait for the end card: "Swallowed errors explode much louder."
+Tag someone who has written `catch (e) {}` in production.
+
+#roblox #robloxshorts #qa #sdet #debugging #softwareengineer #coding #techhumor #programming #developer #errorhandling #officehumor #reels #instagramreels #viralreels
+
+[TIKTOK]
+Caption:
+In this world, everyone balances a glass error jar overhead... and empty catch blocks fill it fast. "Swallowed errors explode much louder." #roblox #robloxshorts #qa #sdet #debugging #softwareengineer #coding #techhumor #programming #developer #errorhandling #officehumor #fyp #viral #tiktok
+
+[PINNED COMMENT]
+Be honest: have you ever caught an empty `catch {}` block during code review? What happened?
