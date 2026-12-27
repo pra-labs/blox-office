@@ -126,11 +126,28 @@ class Graph:
         return self._req("POST", path, fields)
 
 
+def caption_from_social(path):
+    """Take the Instagram Reels caption block from a social_publish.txt pack."""
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    start = next(i for i, l in enumerate(lines) if l.strip() == "[INSTAGRAM REELS]")
+    body, grab = [], False
+    for l in lines[start + 1:]:
+        if l.startswith("[") and l.strip().endswith("]"):
+            break
+        if l.strip() == "Caption:":
+            grab = True
+            continue
+        if grab:
+            body.append(l)
+    return "\n".join(body).strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video", type=Path)
     ap.add_argument("--slot-id", required=True)
-    ap.add_argument("--caption-file", type=Path, required=True)
+    ap.add_argument("--caption-file", type=Path)
+    ap.add_argument("--social-file", type=Path, help="social_publish.txt; uses its INSTAGRAM REELS caption")
     ap.add_argument("--live", action="store_true")
     ap.add_argument("--confirm", action="store_true")
     ap.add_argument("--share-to-feed", action="store_true", default=True)
@@ -140,7 +157,12 @@ def main():
     if args.live and not args.confirm:
         sys.exit("--live needs --confirm too. Nothing was posted.")
 
-    caption = args.caption_file.read_text(encoding="utf-8").strip()
+    if args.social_file:
+        caption = caption_from_social(args.social_file)
+    elif args.caption_file:
+        caption = args.caption_file.read_text(encoding="utf-8").strip()
+    else:
+        sys.exit("give --social-file or --caption-file")
     problems = []
     if len(caption) > MAX_CAPTION:
         problems.append(f"caption {len(caption)} chars (max {MAX_CAPTION})")

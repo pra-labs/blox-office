@@ -49,5 +49,5 @@ Receipts are appended to `publish/publish-receipts.jsonl` (gitignored). A slot a
 - Reel: MP4/MOV, H.264 + AAC, 9:16, 3–90 s, faststart. Caption max 2,200 characters.
 - API-published posts are capped per rolling 24 h (`content_publishing_limit`).
 - `UNKNOWN` means a publish call timed out. Check `GET /{ig-user-id}/media` before retrying.
-- Account parking: nothing is posted to `@sherubhai.qa` until you run with `--live --confirm`
+- Target account: `@cheifbugofficer` (renamed from `@sherubhai.qa`). The numeric `IG_USER_ID` is unchanged by the rename. Nothing is posted until you run with `--live --confirm`
   and approve the target account.
