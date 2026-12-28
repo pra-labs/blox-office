@@ -1,0 +1,2054 @@
+{
+  "source": "https://physicallybased.info/",
+  "api": "https://api.physicallybased.info/v2/materials",
+  "license": "CC0-1.0",
+  "schemaVersion": "v2",
+  "count": 34,
+  "materials": [
+    {
+      "name": "Aluminum",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.916,
+            0.923,
+            0.924
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.918,
+            0.922,
+            0.923
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        }
+      ]
+    },
+    {
+      "name": "Aluminum (Anodized Black)",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.05,
+            0.05,
+            0.05
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.05,
+            0.05,
+            0.05
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al2O3&page=Hagemann",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Aluminium oxide",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium_oxide&oldid=1336992644",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Anodizing&oldid=1334964855#Aluminium",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing Color Chart",
+          "author": "Ruan, B.",
+          "publisher": "Beska LLC",
+          "url": "https://www.beskamold.com/anodizing-color-chart/",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "What Is the Anodizing Process for Aluminum and Why Is It Used",
+          "publisher": "WUXI SEATHER TECHNOLOGY CO., LTD.",
+          "url": "https://seathertechnology.com/anodizing-process-for-aluminum-benefits-applications/",
+          "accessed": "2026-02-07"
+        }
+      ]
+    },
+    {
+      "name": "Aluminum (Anodized Blue)",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.03,
+            0.42,
+            0.6
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.18942,
+            0.39505,
+            0.56853
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al2O3&page=Hagemann",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Aluminium oxide",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium_oxide&oldid=1336992644",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Anodizing&oldid=1334964855#Aluminium",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing Color Chart",
+          "author": "Ruan, B.",
+          "publisher": "Beska LLC",
+          "url": "https://www.beskamold.com/anodizing-color-chart/",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "What Is the Anodizing Process for Aluminum and Why Is It Used",
+          "publisher": "WUXI SEATHER TECHNOLOGY CO., LTD.",
+          "url": "https://seathertechnology.com/anodizing-process-for-aluminum-benefits-applications/",
+          "accessed": "2026-02-07"
+        }
+      ]
+    },
+    {
+      "name": "Aluminum (Anodized Green)",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.05,
+            0.6,
+            0.1
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.23911,
+            0.55467,
+            0.15375
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al2O3&page=Hagemann",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Aluminium oxide",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium_oxide&oldid=1336992644",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Anodizing&oldid=1334964855#Aluminium",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing Color Chart",
+          "author": "Ruan, B.",
+          "publisher": "Beska LLC",
+          "url": "https://www.beskamold.com/anodizing-color-chart/",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "What Is the Anodizing Process for Aluminum and Why Is It Used",
+          "publisher": "WUXI SEATHER TECHNOLOGY CO., LTD.",
+          "url": "https://seathertechnology.com/anodizing-process-for-aluminum-benefits-applications/",
+          "accessed": "2026-02-07"
+        }
+      ]
+    },
+    {
+      "name": "Aluminum (Anodized Purple)",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.77,
+            0.15,
+            0.89
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.56518,
+            0.20347,
+            0.80644
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al2O3&page=Hagemann",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Aluminium oxide",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium_oxide&oldid=1336992644",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Anodizing&oldid=1334964855#Aluminium",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing Color Chart",
+          "author": "Ruan, B.",
+          "publisher": "Beska LLC",
+          "url": "https://www.beskamold.com/anodizing-color-chart/",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "What Is the Anodizing Process for Aluminum and Why Is It Used",
+          "publisher": "WUXI SEATHER TECHNOLOGY CO., LTD.",
+          "url": "https://seathertechnology.com/anodizing-process-for-aluminum-benefits-applications/",
+          "accessed": "2026-02-07"
+        }
+      ]
+    },
+    {
+      "name": "Aluminum (Anodized Red)",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.6,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.368,
+            0.042,
+            0.012
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al2O3&page=Hagemann",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Aluminium oxide",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium_oxide&oldid=1336992644",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Anodizing&oldid=1334964855#Aluminium",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing Color Chart",
+          "author": "Ruan, B.",
+          "publisher": "Beska LLC",
+          "url": "https://www.beskamold.com/anodizing-color-chart/",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "What Is the Anodizing Process for Aluminum and Why Is It Used",
+          "publisher": "WUXI SEATHER TECHNOLOGY CO., LTD.",
+          "url": "https://seathertechnology.com/anodizing-process-for-aluminum-benefits-applications/",
+          "accessed": "2026-02-07"
+        }
+      ]
+    },
+    {
+      "name": "Aluminum (Anodized Yellow)",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.6,
+            0.4,
+            0.0
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.50367,
+            0.40866,
+            0.0562
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al&page=Cheng",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Al2O3&page=Hagemann",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Aluminium",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium&oldid=1271633189",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1268984936",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Aluminium oxide",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Aluminium_oxide&oldid=1336992644",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Anodizing&oldid=1334964855#Aluminium",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "Anodizing Color Chart",
+          "author": "Ruan, B.",
+          "publisher": "Beska LLC",
+          "url": "https://www.beskamold.com/anodizing-color-chart/",
+          "accessed": "2026-02-07"
+        },
+        {
+          "title": "What Is the Anodizing Process for Aluminum and Why Is It Used",
+          "publisher": "WUXI SEATHER TECHNOLOGY CO., LTD.",
+          "url": "https://seathertechnology.com/anodizing-process-for-aluminum-benefits-applications/",
+          "accessed": "2026-02-07"
+        }
+      ]
+    },
+    {
+      "name": "Blackboard",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.039,
+            0.039,
+            0.039
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0.9,
+      "ior": 1.5,
+      "density": null,
+      "references": [
+        {
+          "title": "Spectral Materials Database",
+          "author": "Jakubiec, J. A.",
+          "url": "https://spectraldb.com/measurements/00079/",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Spectrophotometer Measurement",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/blackboard/",
+          "publisher": "Physically Based Database",
+          "accessed": "2025-01-25"
+        }
+      ]
+    },
+    {
+      "name": "Brass",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.91,
+            0.778,
+            0.423
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.844,
+            0.782,
+            0.473
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        8600
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=metals&page=brass",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Brass",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Brass&oldid=1270509985",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Car Paint",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.1,
+            0.1,
+            0.1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.5,
+      "density": null,
+      "references": [
+        {
+          "title": "Automotive Paint",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Automotive_paint&oldid=1270250557",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Acrylic Lacquers",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Lacquer&oldid=1269195190#Acrylic_lacquers",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "BRDF and gloss computation of polyurethane coatings from roughness measurements: Modelling and experimental validation",
+          "author": "Wittmann, B., Montmitonnet, P., Burr, A., Gauthier, C., Agassant, J-F. & Casoli, A.",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0300944021001181?via%3Dihub",
+          "publisher": "Progress in Organic Coatings",
+          "volume": "156",
+          "issue": "0300-9440",
+          "pages": "106247",
+          "year": "2021",
+          "doi": "https://doi.org/10.1016/j.porgcoat.2021.106247"
+        },
+        {
+          "title": "High Refractive Index Aqueous Polyurethane Dispersion Coating Compositions",
+          "author": "Iwazumi, M., Schneider, A.",
+          "url": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2011163461",
+          "publisher": "SDC TECHNOLOGIES, INC.",
+          "year": "2011"
+        },
+        {
+          "title": "Metal Flake for Cars: History & 15 Things You Didn't Know",
+          "author": "Cande Shop",
+          "url": "https://thecandeshop.com/metal-flake-for-cars/",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Understanding Modern Automotive Paintwork",
+          "author": "Ultimate Finish The Detailing Company",
+          "url": "https://www.theultimatefinish.co.uk/car-care-blog/featured/paintwork/",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Cardboard",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.351,
+            0.208,
+            0.11
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0.5,
+      "ior": 1.5,
+      "density": [
+        700
+      ],
+      "references": [
+        {
+          "title": "Spectrophotometer Measurement",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/cardboard/",
+          "publisher": "Physically Based Database",
+          "accessed": "2026-03-07"
+        },
+        {
+          "title": "Cardboard",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Cardboard&oldid=1337511096",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-03-07"
+        },
+        {
+          "title": "Corrugated Fiberboard",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Corrugated_fiberboard&oldid=1333020802",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-03-07"
+        },
+        {
+          "title": "Solids - Densities",
+          "url": "https://www.engineeringtoolbox.com/density-solids-d_1265.html",
+          "publisher": "The Engineering ToolBox",
+          "accessed": "2026-03-07"
+        }
+      ]
+    },
+    {
+      "name": "Cast Iron",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.027,
+            0.026,
+            0.026
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0.3,
+      "ior": null,
+      "density": [
+        6800,
+        7800
+      ],
+      "references": [
+        {
+          "title": "Spectrophotometer Measurement",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/cast-iron/",
+          "publisher": "Physically Based Database",
+          "accessed": "2026-08-30"
+        },
+        {
+          "title": "Cast iron",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Cast_iron&oldid=1369975429",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-08-30"
+        },
+        {
+          "title": "Metals and Alloys - Densities",
+          "url": "https://www.engineeringtoolbox.com/metal-alloys-densities-d_50.html",
+          "publisher": "The Engineering ToolBox",
+          "accessed": "2026-08-30"
+        }
+      ]
+    },
+    {
+      "name": "Chromium",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.654,
+            0.685,
+            0.701
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.666,
+            0.682,
+            0.698
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        7200
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Cr&page=Sytchkova",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Coffee",
+      "category": [
+        "Liquid"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.447,
+            0.133,
+            0.034
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.34,
+      "density": [
+        1020
+      ],
+      "references": [
+        {
+          "title": "Photo Reference",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/coffee/",
+          "publisher": "Physically Based Database",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Acquiring Scattering Properties Of Participating Media By Dilution",
+          "author": "Narasimhan, S. G., Gupta, M., Donner, C., Ramamoorthi, R., Nayar, S. K., & Jensen, H. W.",
+          "publisher": "Association for Computing Machinery",
+          "url": "https://dl.acm.org/doi/10.1145/1141911.1141986",
+          "volume": "25",
+          "issue": "3",
+          "pages": "1003--1012",
+          "year": "2006",
+          "doi": "https://doi.org/10.1145/1141911.1141986"
+        },
+        {
+          "title": "Espresso Coffee: The Science of Quality",
+          "author": "Viani, R., & Illy, A.",
+          "url": "https://books.google.com/books?id=cptQBAAAQBAJ&lpg=PP1",
+          "publisher": "Elsevier",
+          "pages": "292",
+          "year": "2005"
+        }
+      ]
+    },
+    {
+      "name": "Concrete",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.51,
+            0.51,
+            0.51
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0.5,
+      "ior": 1.5,
+      "density": [
+        2400
+      ],
+      "references": [
+        {
+          "title": "Feeding a Physically Based Shading Model",
+          "author": "Lagarde, S.",
+          "url": "https://seblagarde.wordpress.com/2011/08/17/feeding-a-physical-based-lighting-mode/",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption (acoustics)",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Absorption_(acoustics)&oldid=1261130500",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption coefficients of common building materials and finishes",
+          "author": "JCW Acoustic Supplies",
+          "url": "https://web.archive.org/web/20260510175255/https://www.acoustic-supplies.com/absorption-coefficient-chart/",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption Coefficients",
+          "author": "Acoustic Materials & Technologies Ltd.",
+          "url": "https://www.acoustic.ua/st/web_absorption_data_eng.pdf",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Copper",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.932,
+            0.623,
+            0.522
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.811,
+            0.643,
+            0.542
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        8940
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Cu&page=Johnson",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Glass (Borosilicate)",
+      "category": [
+        "Crystal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.988,
+            0.992,
+            0.985
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.52,
+      "density": [
+        2230
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=glass&page=BK7",
+          "accessed": "2026-03-30"
+        },
+        {
+          "title": "Crown glass (optics)",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Crown_glass_(optics)&oldid=1300145385",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-03-30"
+        },
+        {
+          "title": "Borosilicate glass",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Borosilicate_glass&oldid=1340784510",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-03-30"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption coefficients of common building materials and finishes",
+          "author": "JCW Acoustic Supplies",
+          "url": "https://web.archive.org/web/20260510175255/https://www.acoustic-supplies.com/absorption-coefficient-chart/",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption Coefficients",
+          "author": "Acoustic Materials & Technologies Ltd.",
+          "url": "https://www.acoustic.ua/st/web_absorption_data_eng.pdf",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Glass (Soda-lime)",
+      "category": [
+        "Crystal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.984,
+            0.995,
+            0.995
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.52,
+      "density": [
+        2520
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=glass&page=soda-lime-clear",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Soda-lime Glass",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Soda%E2%80%93lime_glass&oldid=1262726109",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption coefficients of common building materials and finishes",
+          "author": "JCW Acoustic Supplies",
+          "url": "https://web.archive.org/web/20260510175255/https://www.acoustic-supplies.com/absorption-coefficient-chart/",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption Coefficients",
+          "author": "Acoustic Materials & Technologies Ltd.",
+          "url": "https://www.acoustic.ua/st/web_absorption_data_eng.pdf",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Gold",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1.059,
+            0.773,
+            0.307
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.929,
+            0.788,
+            0.374
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        19320
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Au&page=Babar",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Iron",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.53,
+            0.513,
+            0.494
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.523,
+            0.514,
+            0.497
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        7870
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=metals&page=iron",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Marble",
+      "category": [
+        "Crystal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.83,
+            0.791,
+            0.753
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.5,
+      "density": [
+        2700
+      ],
+      "references": [
+        {
+          "title": "A Practical Model for Subsurface Light Transport",
+          "author": "Jensen, H. W., Marschner, S. R., Levoy, M. & Hanrahan, P.",
+          "url": "https://dl.acm.org/doi/10.1145/383259.383319",
+          "publisher": "Proceedings of the 28th Annual Conference on Computer Graphics and Interactive Techniques",
+          "pages": "515",
+          "year": "2001",
+          "doi": "https://doi.org/10.1145/383259.383319"
+        },
+        {
+          "title": "Marble",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Marble&oldid=1273167009",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Minerals - Densities",
+          "url": "https://www.engineeringtoolbox.com/mineral-density-d_1555.html",
+          "publisher": "The Engineering ToolBox",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Absorption (acoustics)",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Absorption_(acoustics)&oldid=1351206086",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-04-26"
+        },
+        {
+          "title": "Study of physical and mechanical properties for some of Eastern Desert dimension marble and granite utilized in building decoration",
+          "author": "Wahab, G. M. A., Gouda, M. & Ibrahim, G.",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2090447919300826",
+          "publisher": "Ain Shams Engineering Journal",
+          "volume": "10",
+          "issue": "4",
+          "pages": "907--915",
+          "year": "2019",
+          "doi": "https://doi.org/10.1016/j.asej.2019.07.003"
+        }
+      ]
+    },
+    {
+      "name": "Office Paper",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.794,
+            0.834,
+            0.884
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0.8,
+      "ior": 1.5,
+      "density": [
+        800
+      ],
+      "references": [
+        {
+          "title": "Spectrophotometer Measurement",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/office-paper",
+          "publisher": "Physically Based Database",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Paper",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Paper&oldid=1266091245#Types,_thickness_and_weight",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        },
+        {
+          "title": "Optical Brightener",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Optical_brightener&oldid=1235158739",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (Acrylic)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.4905,
+      "density": [
+        1180
+      ],
+      "references": [
+        {
+          "title": "Poly(methyl Methacrylate)",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Poly(methyl_methacrylate)&oldid=1273782938",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-02-05"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=plastics&page=pmma",
+          "accessed": "2025-02-05"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (PC)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.5848,
+      "density": [
+        1200
+      ],
+      "references": [
+        {
+          "title": "Polycarbonate",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Polycarbonate&oldid=1274180661",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-02-05"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=plastics&page=pc",
+          "accessed": "2025-02-05"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (PET)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.575,
+      "density": [
+        1380
+      ],
+      "references": [
+        {
+          "title": "Polyethylene Terephthalate",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Polyethylene_terephthalate&oldid=1273501664",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-02-05"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=organic&book=polyethylene_terephthalate&page=Zhang",
+          "accessed": "2025-02-05"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (PLA)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.4586,
+      "density": [
+        1210,
+        1430
+      ],
+      "references": [
+        {
+          "title": "Polylactic Acid",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Polylactic_acid&oldid=1354580220",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-05-27"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=organic&book=polylactic_acid&page=Bodurov",
+          "accessed": "2026-05-27"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (PP)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.492,
+      "density": [
+        855,
+        946,
+        900
+      ],
+      "references": [
+        {
+          "title": "Polypropylene",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Polypropylene&oldid=1267543837",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-02-05"
+        },
+        {
+          "title": "Far-Infrared Laser Measurement of the Refractive Index of Polypropylene",
+          "author": "Flores-Mijangos, J., & Beltr\u00e1n-L\u00f3pez, V.",
+          "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-42-3-592",
+          "publisher": "Applied Optics",
+          "volume": "42",
+          "issue": "3",
+          "pages": "592--596",
+          "year": "2003",
+          "doi": "https://doi.org/10.1364/AO.42.000592"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (PUR)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.6,
+      "density": [
+        1050,
+        1250
+      ],
+      "references": [
+        {
+          "title": "Polyurethane",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Polyurethane&oldid=1344512232",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-03-23"
+        },
+        {
+          "title": "Automotive Paint",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Automotive_paint&oldid=1270250557",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Lacquer",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Lacquer&oldid=1269195190#Acrylic_lacquers",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Brdf and Gloss Computation of Polyurethane Coatings from Roughness Measurements: Modelling and Experimental Validation",
+          "author": "Wittmann, B., Montmitonnet, P., Burr, A., Gauthier, C., Agassant, J-F, & Casoli, A.",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0300944021001181",
+          "publisher": "Progress in Organic Coatings",
+          "volume": "156",
+          "issue": "106247",
+          "year": "2021",
+          "doi": "https://doi.org/10.1016/j.porgcoat.2021.106247"
+        },
+        {
+          "title": "High Refractive Index Aqueous Polyurethane Dispersion Coating Compositions",
+          "author": "Iwazumi, M., Schneider, A.",
+          "url": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2011163461",
+          "publisher": "SDC TECHNOLOGIES, INC.",
+          "year": "2011"
+        }
+      ]
+    },
+    {
+      "name": "Plastic (PVC)",
+      "category": [
+        "Plastic"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.542,
+      "density": [
+        1100,
+        1450,
+        1300
+      ],
+      "references": [
+        {
+          "title": "Polyvinyl Chloride",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Polyvinyl_chloride&oldid=1331881676",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2026-01-09"
+        },
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=organic&book=polyvinil_chloride&page=Zhang",
+          "accessed": "2025-02-05"
+        }
+      ]
+    },
+    {
+      "name": "Porcelain",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.745,
+            0.745,
+            0.723
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 0,
+      "ior": 1.5,
+      "density": [
+        2000,
+        2500,
+        2400
+      ],
+      "references": [
+        {
+          "title": "Spectrophotometer Measurement",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/porcelain/",
+          "publisher": "Physically Based Database",
+          "accessed": "2025-12-15"
+        },
+        {
+          "title": "Spectral Materials Database",
+          "author": "Jakubiec, J. A.",
+          "url": "https://spectraldb.com/measurements/00061/",
+          "accessed": "2026-02-02"
+        },
+        {
+          "title": "Vitreous China",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Vitreous_china&oldid=1291896907",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-12-15"
+        },
+        {
+          "title": "Porcelain",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Porcelain&oldid=1320984472",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-12-15"
+        },
+        {
+          "title": "Ceramic",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Ceramic&oldid=1326921651",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-12-15"
+        },
+        {
+          "title": "Ceramic Materials - Properties",
+          "url": "https://www.engineeringtoolbox.com/ceramics-properties-d_1227.html",
+          "publisher": "The Engineering ToolBox",
+          "accessed": "2025-12-15"
+        }
+      ]
+    },
+    {
+      "name": "Silicon",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.345,
+            0.369,
+            0.426
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.357,
+            0.368,
+            0.418
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        2330
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Si&page=Aspnes",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Silicon",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Silicon&oldid=1268079631",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        }
+      ]
+    },
+    {
+      "name": "Silver",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.991,
+            0.985,
+            0.974
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.988,
+            0.985,
+            0.975
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        10500
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=main&book=Ag&page=Babar",
+          "accessed": "2025-06-26"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Density",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Density&oldid=1271894167",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        },
+        {
+          "title": "Mirror",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Mirror&oldid=1273933448",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-01-25"
+        }
+      ]
+    },
+    {
+      "name": "Stainless Steel",
+      "category": [
+        "Metal"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.669,
+            0.639,
+            0.598
+          ]
+        },
+        {
+          "colorSpace": "acescg",
+          "color": [
+            0.656,
+            0.64,
+            0.604
+          ]
+        }
+      ],
+      "metalness": 1,
+      "roughness": 0,
+      "ior": null,
+      "density": [
+        7500,
+        8000,
+        8000
+      ],
+      "references": [
+        {
+          "title": "Refractive index database",
+          "author": "Polyanskiy, M. N.",
+          "url": "https://refractiveindex.info/?shelf=3d&book=metals&page=stainless_steel",
+          "accessed": "2025-02-05"
+        },
+        {
+          "title": "OpenPBR: Novel Features and Implementation Details",
+          "author": "Portsmouth, J., Kutz, P., & Hill, S.",
+          "doi": "https://doi.org/10.48550/arXiv.2512.23696",
+          "year": "2025",
+          "url": "https://arxiv.org/pdf/2512.23696#appendix.D",
+          "accessed": "2025-12-30"
+        },
+        {
+          "title": "Stainless Steel",
+          "author": "Wikipedia contributors",
+          "url": "https://en.wikipedia.org/w/index.php?title=Stainless_steel&oldid=1274079682",
+          "publisher": "Wikipedia, The Free Encyclopedia",
+          "accessed": "2025-02-05"
+        }
+      ]
+    },
+    {
+      "name": "Toilet Paper",
+      "category": [
+        "Manmade"
+      ],
+      "color": [
+        {
+          "colorSpace": "srgb-linear",
+          "color": [
+            0.83,
+            0.835,
+            0.784
+          ]
+        }
+      ],
+      "metalness": 0,
+      "roughness": 1.0,
+      "ior": 1.5,
+      "density": [
+        20,
+        70,
+        50
+      ],
+      "references": [
+        {
+          "title": "Spectrophotometer Measurement",
+          "author": "Palmqvist, A.",
+          "url": "https://github.com/AntonPalmqvist/physically-based-api/tree/main/data/materials/toilet-paper/",
+          "publisher": "Physically Based Database",
+          "accessed": "2026-03-08"
+        },
+        {
+          "title": "Why Is Paper Density Very Important for Tissue Paper?",
+          "url": "https://www.yuanhuapaper.com/why-is-paper-density-very-important-for-tissue-paper/",
+          "publisher": "YuanhuaPaper",
+          "accessed": "2026-03-08"
+        }
+      ]
+    }
+  ]
+}
