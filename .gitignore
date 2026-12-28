@@ -9,11 +9,24 @@ __pycache__/
 *.rbxl.lock
 *.ass.bak
 shared/tools/ig.env
-publish/
+# publish/: only the README is versioned; queue, receipts and manifests stay local
+publish/*
+!publish/README.md
 .claude/
 .idea/
-scripts-bank/
+staging/scripts-bank/
 Sheru Bhai*
+
+# saved browser dumps (source pages, not project files)
+genres/callmeddy_ai/*.html
+genres/callmeddy_ai/*_files/
+
+# Blender pipeline: CC0 PBR cache and archived skill zips
+pipelines/blender/assets/
+pipelines/_archive/
+
+# external skill packs: canonical copies live in agent-workspace/skills
+.agents/skills/roblox-*/
 
 # local review screenshots
 screenshots/

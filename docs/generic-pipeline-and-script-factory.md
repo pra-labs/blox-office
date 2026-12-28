@@ -11,7 +11,7 @@ genres/<genre>/cast.json      characters, outfits, device start values, voices
 shared/studio-scripts/        versioned Studio client scripts (BugCounterClient.lua)
 shared/tools/                 sync_timings.py, new_episode.py, (planned) capture/trim wrapper, validator
 episodes/<genre>/epNN-<slug>/ script.md, beats.json, audio/, preview/, cinematic/, *.rbxl, final mp4
-scripts-bank/                 generated script candidates and review results (not episode content)
+staging/scripts-bank/         generated script candidates and review results (not episode content)
 docs/                         this file
 ```
 
@@ -79,7 +79,7 @@ Only survivors reach Stage C.
 - Score in JSON chunks of about 10 scripts per call.
 - Reviewer order: `nemotron-pool` first; `aistudio-pool` on 429/503; `copilot-cli` only for a single final spot check. Copilot is capped at 10 calls a day and 100 a month, so it cannot review a bank.
 
-Existing evidence: `scripts-bank/` has 150 generated and reviewed (99 passed, 51 dropped, 0 rewritten), with 150/150 passing the local validation. That run already used chunked nemotron review.
+Existing evidence: the bank counts are in `STATUS.md` (source of truth: 230 generated, 171 passing, 59 dropped). Earlier runs used chunked nemotron review. Do not copy counts into this doc.
 
 ### Token budget (estimate)
 
@@ -94,10 +94,10 @@ These are estimates from the assumptions above, not measured usage. Measure afte
 
 ### AGY CLI batch template
 
-Each batch is a folder under `scripts-bank/batches/<batch-id>/` with `prompt.txt` and `concepts.json` as inputs and `out.json` as output.
+Each batch is a folder under `staging/scripts-bank/batches/<batch-id>/` with `prompt.txt` and `concepts.json` as inputs and `out.json` as output.
 
 ```bash
-BATCH=scripts-bank/batches/B07
+BATCH=staging/scripts-bank/batches/B07
 agy -p "$(cat "$BATCH/prompt.txt")" \
   --add-dir "$BATCH" \
   --print-timeout 5m \
@@ -120,4 +120,4 @@ Keep the prompt read-only: "Return only JSON matching the schema. Do not edit fi
 - `shared/tools/capture.sh`, `shared/tools/gate_scripts.py`, `shared/tools/config` do not exist yet.
 - `CinematicEngine.lua` split is not done; `Ep01Cinematic.lua` is still the single file.
 - `mix.sh` still lives in the episode folder and is copied by `new_episode.py`.
-- `scripts-bank/` is untracked in Git. Decide whether it is versioned.
+- `staging/scripts-bank/` is untracked in Git. Decide whether it is versioned.

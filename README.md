@@ -5,15 +5,25 @@ Narrated Roblox office / SDET-humor Shorts. Base map is a reusable modern tech o
 ## Layout
 
 ```
-base-map/                      reusable office world + 4-character cast (Sam, Leo, Mia, Ravi); no episode overlays or cinematics
+base-map/                      immutable bases (v1 office ep01–21, v2 office ep22+, clinic base), MANIFEST.json holds hashes
 genres/sdet_reels/             genre contract: genre.yaml (format, audio, device), cast.json
-shared/studio-scripts/         versioned Studio client scripts (BugCounterClient.lua)
-shared/tools/                  sync_timings.py (beats -> cues/shots/Timings), new_episode.py (scaffold)
-episodes/sdet_reels/
-  ep01-friday-deploy/          Episode 1 "The Friday Deploy" (approved, locked)
-docs/                          generic pipeline and script factory design
-scripts-bank/                  generated script candidates and review results
+genres/callmeddy_ai/           second genre (clinic Shorts): config, branding, cast, builder (browser dumps are not tracked)
+shared/studio-scripts/         episode-agnostic Studio LocalScripts (BugCounterClient, ChairFollow)
+shared/tools/                  validators, injectors, setup_ep.sh, sync_timings.py, new_episode.py, Instagram publishers
+shared/materials/              PBR material specs
+episodes/sdet_reels/           ep01–ep50 folders; INDEX.md is the status table
+episodes/callmeddy_ai/         cm01 pilot (cm02–cm15 on hold); INDEX.md
+staging/packs/                 AGY staging packs (read-only for us). staging-packs/ is a compatibility symlink.
+staging/scripts-bank/          generated script candidates (untracked)
+pipelines/roblox/              Roblox Studio runbook (ep01–ep22, cm01 pilot)
+pipelines/blender/             Blender/PS2 renderer and pilots (ep23 onward)
+pipelines/_archive/            packaged skill zips (untracked)
+publish/                       Instagram queue and receipts (only README is versioned)
+docs/                          architecture, pipeline design, research notes
+.agents/skills/                repo-local skills (see its README)
 ```
+
+Current state, setup and commands are in `CLAUDE.md`. Each folder has a README or INDEX.md. This README keeps the ep01 folder notes and the ep02–ep13 history.
 
 Episode 1 folder:
 - `script.md` — locked narration, cast, beat sheet
@@ -52,7 +62,9 @@ Episode 1 folder:
 - The place is local only (not published to Roblox). Publishing is a separate step.
 - `mix.sh` still lives in the episode folder; it should move to `shared/tools/`.
 
-## Batch status (ep02–ep13)
+## Batch status (ep02–ep13, historical)
+
+Written when the v1 base was the only base. Later episodes (ep14 onward, v2 base, callmeddy) are tracked in `CLAUDE.md` and `STATUS.md`.
 
 Each episode folder has its own place file (`epNN_<slug>.rbxl`, cloned from `base-map/office_base.rbxl`), its own `cinematic/EpNNCinematic.lua`, and `epNN_final.mp4`. Base map is unchanged.
 
@@ -71,15 +83,8 @@ Each episode folder has its own place file (`epNN_<slug>.rbxl`, cloned from `bas
 | ep12 mocking-everything | 51.68 s | -16.0 / -2.2 | none recorded; end-card hold clipped about 0.3 s by capture length | Done | `episodes/sdet_reels/ep12-mocking-everything/ep12_final.mp4` |
 | ep13 silent-catch-block | 54.22 s | -16.0 / -2.7 | none recorded | Done | `episodes/sdet_reels/ep13-silent-catch-block/ep13_final.mp4` |
 
-Wave 3 (ep14–ep19) is not started. The packs are present, but the ep14 clone failed the base-map hash check (`b5cdd2ab`, not the recorded `66fac618`), so the build stopped. See the open question below.
-
-Open questions:
-- Base-map hash: `base-map/office_base.rbxl` now hashes to `b5cdd2ab…` (sha256). The Wave 2 clones were recorded as `66fac618…`. The file's mtime predates this batch, so either the recorded value was wrong or the file changed. Confirm which one is the reference before Wave 3.
-- The base map contains 4 `BugCounter` GUIs and `BugCounterClient` (plus `CastLook`). Each episode copy removes them, but the base map itself is unchanged.
+Wave 3 (ep14 onward) is tracked in `STATUS.md`. The canonical v1 SHA-256 is now recorded as `b5cdd2ab…` (see `CLAUDE.md` and `STATUS.md`); the `66fac618…` value from this period is superseded. The base map's 4 `BugCounter` GUIs and `BugCounterClient` are part of the base; each episode copy removes them.
 
 ## Tools
 
-- Studio: Roblox Studio with the `Roblox_Studio` MCP (project scope, `blox-office`)
-- Voice venv: `~/.roblox-shorts-venv` (Python 3.12 via uv; kokoro-onnx, soundfile, faster-whisper, pillow, PyYAML)
-- ffmpeg with captions/loudness: `/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg`
-- Git: repo initialised; media (`*.mp4`, `*.wav`, `*.mp3`, `*.mov`, `*.png`) is ignored by `.gitignore`
+See `CLAUDE.md` → Setup.

@@ -13,6 +13,7 @@ Modes:
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -25,9 +26,11 @@ MAX_LATE = timedelta(minutes=60)
 ROOT = Path(__file__).resolve().parents[2]
 QUEUE = ROOT / "publish" / "queue.json"
 EPISODES = ROOT / "episodes" / "sdet_reels"
-PACKS = ROOT / "staging-packs"
+PACKS = ROOT / "staging" / "packs"
 PUBLISHER = ROOT / "shared" / "tools" / "ig_publish.py"
-MEDIA_DIR = Path("/var/www/blox-media/reels")  # OCI: finished mp4s served to Instagram
+# Host-specific: directory on the OCI host that serves finished mp4s to Instagram.
+# Set BLOX_MEDIA_DIR in the host's environment (see shared/tools/ig.env.example). Unset = local episode folders only.
+MEDIA_DIR = Path(os.environ["BLOX_MEDIA_DIR"]) if os.environ.get("BLOX_MEDIA_DIR") else None
 FIRST, LAST = "ep02", "ep20"  # ep01 is already posted (slot ep01-friday-deploy-v2)
 
 
@@ -79,7 +82,8 @@ def run():
         return 0
     folder = item["slot_id"]
     name = f"{folder[:4]}_final.mp4"
-    video = next((p for p in (EPISODES / folder / name, MEDIA_DIR / name) if p.exists()), None)
+    candidates = [EPISODES / folder / name] + ([MEDIA_DIR / name] if MEDIA_DIR else [])
+    video = next((p for p in candidates if p.exists()), None)
     if video is None:
         item["status"] = "FAILED"
         save(items)

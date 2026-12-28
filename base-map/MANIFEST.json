@@ -1,0 +1,37 @@
+{
+  "_contract": "Immutable place templates. Episodes clone these; nothing in this folder is edited by episode work. Verify hashes before any clone.",
+  "bases": [
+    {
+      "file": "office_base.rbxl",
+      "role": "v1 office (ep01-ep21)",
+      "sha256": "b5cdd2ab8a4547a559a070c1b25f3a22271817760631432814e4d43b7b1843e0",
+      "status": "locked",
+      "lock_check": "setup_ep.sh compares this hash before and after every clone"
+    },
+    {
+      "file": "office_base_v2.rbxl",
+      "role": "v2 office, Workspace.OfficeV2 (ep22+ fallback)",
+      "sha256": "5e492ed1c63acb380f5a3f9b93a78fc5edb08475a5e6f0568ee7c61748548160",
+      "status": "locked",
+      "notes": "Source of truth for the v2 Shell and Props. The script refuses to run when Props exists."
+    },
+    {
+      "file": "office_base_v2_detailed.rbxl",
+      "role": "v2 office with cast monitors, lights, classic-mesh heads (default for ep22+)",
+      "sha256": "d23bb1e304b8e3f37baf632153f5945e42379e2e35e9937991136c4ae97001aa",
+      "status": "locked",
+      "notes": "Desks are aligned to cast slots. Not interchangeable with office_base_v2.rbxl for camera framing."
+    },
+    {
+      "file": "clinic_base_v1.rbxl",
+      "role": "callmeddy_ai clinic base (cm01+)",
+      "sha256": "fa47772e87dd50c1c5a60cfd2a07333045a7508ac48d3e571c8d5c1f76ce48ca",
+      "status": "locked",
+      "notes": "Studio-authored and hand-edited. genres/callmeddy_ai/build_clinic_base.luau no longer reproduces it."
+    }
+  ],
+  "sources": [
+    {"file": "upgrade_office_v2.lua", "role": "builds the v2 office; refuses to run on a map that already has Props"},
+    {"file": "office_v2_zones.json", "role": "zone specs consumed by upgrade_office_v2.lua"}
+  ]
+}

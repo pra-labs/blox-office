@@ -4,13 +4,39 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Narrated Roblox office / SDET-humor Shorts (9:16, ~50 s; Ep01 is 47 s), built with the `roblox-story-shorts` skill (`~/.claude/skills/roblox-story-shorts/`; read its `references/gotchas.md` before touching Studio). Free assets only (Creator Store / catalog, no ForgeGUI).
 
-Layout: `base-map/` (reusable world), `genres/<genre>/` (format, audio, device, cast), `shared/` (Studio scripts and tools), `episodes/<genre>/epNN-<slug>/` (one folder per episode). `README.md` holds episode status and known issues; `docs/generic-pipeline-and-script-factory.md` holds the pipeline design. Update both when they change.
+Layout (each folder has a README or INDEX.md manifest):
+- `base-map/`: immutable place templates, hashes in `base-map/MANIFEST.json`.
+- `genres/<genre>/`: genre contract (format, audio, device, cast). `genres/callmeddy_ai/` holds config and the builder only.
+- `shared/`: episode-agnostic Studio scripts, materials, and tools.
+- `episodes/<genre>/`: one folder per episode, with `INDEX.md` at the track root.
+- `staging/packs/`: AGY staging packs, read-only for us. `staging-packs/` is a compatibility symlink to it.
+- `staging/scripts-bank/`: generated script candidates. Untracked.
+- `pipelines/roblox/` (Studio runbook), `pipelines/blender/` (Blender/PS2 renderer, ps2_pilot, asset cache rules). `pipelines/_archive/` holds packaged skill zips. Untracked.
+- `publish/`: dry-run manifests, queue, receipts. Only its README is versioned.
+- `docs/`: architecture and research.
 
-Second genre: `callmeddy_ai` (clinic/OPD comedy Shorts). Its base is `base-map/clinic_base_v1.rbxl`, and its pilot is `episodes/callmeddy_ai/cm01-evening-rush-token-14/`. cm02–cm15 stay on hold until cm01's framing sign-off. See the callmeddy section below. Do not touch `genres/sdet_reels/`, `episodes/sdet_reels/` or `base-map/office_base*.rbxl` from callmeddy work.
+Current state lives in this file, `episodes/*/INDEX.md`, and `STATUS.md` (the autonomous-run log). `README.md` is the ep01–ep13 history.
+
+Track ownership (decided by the user, 2026-12-28):
+- **Blender/PS2 owns ep23 onward and cm01 onward.** This is the active render track. Runbook: `pipelines/blender/README.md`.
+- **Roblox Studio track is ep01–ep22** (ep01 locked, ep21 paused, ep22 ready for Studio). Runbook: `pipelines/roblox/RUNBOOK.md`.
+- **Legacy, archived, not active render targets:** the Roblox `.lua` cinematic files in `staging/packs/ep23-*` … `ep50-*` (pre-pivot), and the cm01 Roblox place `episodes/callmeddy_ai/cm01-evening-rush-token-14/cm01_evening_rush_token_14.rbxl`. Do not render from them. They stay in place for reference.
+
+Repo-local skills live in `.agents/skills/` (see the list in `pipelines/README.md`). The `roblox-*` packs in that folder are external and not versioned.
+
+## Setup
+
+- Voice venv: `~/.roblox-shorts-venv` (Python 3.12 via uv; kokoro-onnx, soundfile, faster-whisper, pillow, PyYAML). Run every Python tool with `~/.roblox-shorts-venv/bin/python`.
+- `lune` at `/opt/homebrew/bin/lune` runs the `.luau` tools.
+- `/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg` is required for caption burn-in. The default `ffmpeg` lacks the subtitles filter.
+- Voiceover script: `~/.claude/skills/roblox-story-shorts/scripts/voiceover.py`.
+- Studio: the `Roblox_Studio` MCP.
+
+Second genre: `callmeddy_ai` (clinic/OPD comedy Shorts). Its base is `base-map/clinic_base_v1.rbxl`, and its pilot is `episodes/callmeddy_ai/cm01-evening-rush-token-14/`. cm02–cm15 stay on hold until cm01's framing sign-off. See `episodes/callmeddy_ai/INDEX.md` and `pipelines/roblox/RUNBOOK.md`. Do not touch `genres/sdet_reels/`, `episodes/sdet_reels/` or `base-map/office_base*.rbxl` from callmeddy work.
 
 Episode 1 is **approved and locked**. Do not re-render `ep01_final.mp4` or change `script.md`, `vo_norm.wav`, `vo_timing.json`, `captions.ass` or `audio/cues.csv`.
 
-Git: `main` tracks `origin` (pra-labs/blox-office). Commit as `pralabs24 <pralabs24@gmail.com>` (`git -c user.name=... -c user.email=...`). `.gitignore` excludes media (`*.mp4`, `*.wav`, `*.png`, `*.mov`), `publish/`, `shared/tools/ig.env` and `scripts-bank/`. Only commit when asked.
+Git: `main` tracks `origin` (pra-labs/blox-office). Commit with the pra-labs org identity (`pralabs24`; set `user.name` and `user.email` from the local git config, not from this file). `.gitignore` excludes media (`*.mp4`, `*.wav`, `*.png`, `*.mov`), `publish/*` (except its README), `shared/tools/ig.env`, `staging/scripts-bank/`, saved browser dumps under `genres/callmeddy_ai/`, `pipelines/blender/assets/`, `pipelines/_archive/` and external `.agents/skills/roblox-*/`. Only commit when asked.
 
 Two generations of the office exist:
 - **v1** (`base-map/office_base.rbxl`, canonical SHA-256 `b5cdd2ab…`): used by ep01–ep21. Never modify it.
@@ -32,6 +58,7 @@ $PY shared/tools/sync_timings.py $EP --check    # compare only; exit 1 on mismat
 $PY shared/tools/new_episode.py sdet_reels <slug> [--number N]
 
 # Pre-flight gate for any .rbxl (prints Errors/Warnings; expect 0 / 0)
+# Before any render of a non-Ep01 episode, run this and the sync_timings --check above (it should exit 0 after the write step).
 lune run shared/tools/validate_rbxl.luau <place.rbxl>
 # callmeddy places use their own cast (the default is the sdet cast)
 lune run shared/tools/validate_rbxl.luau <place.rbxl> --cast Priya,DoctorSahab,Ramesh,Sunita
@@ -79,38 +106,12 @@ To test part of the cinematic, set `CineStartAt` (VO second) and `Countdown` on 
 
 `mix.sh` reads `preview/vo_norm.wav`, which `render_preview.py` produces, so rerun the preview after a new voiceover. `script.md` narration lives under `## Narration`, with `*word*` marking caption highlights.
 
-## Studio and cinematic
+## Roblox Studio
 
-- Places: `base-map/office_base.rbxl` (v1) and `base-map/office_base_v2.rbxl` (v2) hold no episode content. `episodes/sdet_reels/ep01-friday-deploy/ep01_friday_deploy.rbxl` is v1 base + cast + counters + cinematic. All place files are local only, not published.
-- Never save a Roblox built-in template (`list_place` source `templates`). Studio shows a save prompt for unsaved templates; close without saving.
-- v2 cast: the R15 rigs have no `Motor6D` joints. They use `AnimationConstraint` joints with `Attachment0`/`Attachment1`, which is the current R15 format. `HumanoidRootPart` is anchored. Rebuild a rig with `Players:CreateHumanoidModelFromDescription(HumanoidDescription.new(), R15)`, copy body colors, add a Head `face` Decal, and keep the names `Sam`, `Leo`, `Mia`, `Ravi`.
-- Lighting: `Lighting.Technology = Future` fails from scripts with "lacking capability RobloxScript". Guard it with `pcall`. Studio has also migrated some places from Compatibility to Voxel lighting and added a `ColorGrading` child. Scripts cannot read `Technology` at all, so the `Future` line does nothing on a migrated place.
-- Camera anchors: check each shot's start and end position with `workspace:Raycast` toward its target. A prop in the line makes the shot wrong (ep22 shots 04 and 07 were fixed this way).
-- Free Creator Store models are community uploads and may contain scripts. Inspect them before inserting.
-- `episodes/sdet_reels/ep01-friday-deploy/cinematic/Ep01Cinematic.lua` is the repo copy of the LocalScript `Ep01Cinematic`. Editing the file does not change the place: apply the same edit through the `Roblox_Studio` MCP and keep both in sync.
-- `shared/studio-scripts/BugCounterClient.lua` is the repo copy of the counter LocalScript. Install it as `StarterPlayer.StarterPlayerScripts.BugCounterClient`.
-- `shared/studio-scripts/ChairFollow.client.lua` keeps a chair under each seated cast member and slides it aside when they stand. It claims a chair on first sit, because the cinematic places the cast after the script starts. Install it as `StarterPlayer.StarterPlayerScripts.ChairFollow` on v2 maps (`setup_ep.sh` does this).
-- Sam and Leo sit at yaw 0 on the dev floor and face -Z, so a shot from +Z shows their backs. Frame them from the monitor side (e.g. Leo from `(12.5, 5.4, -8.8)`) or change the `put(...)` yaw to 180.
-- Moving a place file: `save_place`, `close_place`, move the file, then `open_place` from the new path. Otherwise Studio keeps the old path.
-- The cinematic is deterministic: state is a pure function of `t` (voiceover seconds), so any shot can be entered cold. Per-frame state goes in `events(t)`; shot-specific animation and camera go in that `shot`'s `enter` / `update`.
-- It expects `Workspace.Cast.{Sam,Leo,Mia,Ravi}` and the office root (`Workspace.OfficeBase` on v1, `Workspace.OfficeV2` on v2), and writes only each cast member's `Bugs` attribute; the overhead `BugCounter` BillboardGui reacts to that. Missing monitor/checkout/login props are created as fallback parts under `Workspace.CineFX`.
-- Studio's `screen_capture` / `video_capture` do not draw BillboardGuis. To verify counters, record the Studio window with `shared/tools/capture_studio_window.sh` during Play (it captures BillboardGuis; `screen_capture` does not).
-
-## callmeddy_ai (clinic Shorts)
-
-- Places: `base-map/clinic_base_v1.rbxl` is Studio-authored and hand-edited. `genres/callmeddy_ai/build_clinic_base.luau` no longer reproduces it, so do not regenerate the base from that script without reconciling the two. Episode places are clones of the base (`cp`, then `inject_cinematic.luau`, then validate). Cast names are `Priya`, `DoctorSahab`, `Ramesh` and `Sunita`.
-- Cast rigs: rebuild with `Players:CreateHumanoidModelFromDescription(HumanoidDescription.new(), R15)`, parent the rig, then set colours. `MeshPart.Color` does not survive a save/reload, so set `BodyColors` (`TorsoColor3`, `LeftArmColor3`, `LeftLegColor3`, and so on) and check the value after reopening. Remove the `Animate` LocalScript from non-player rigs.
-- SurfaceGuis: set `SizingMode = PixelsPerStud` with `PixelsPerStud = 50` on every branded or text GUI. Without it the text stretches on wide parts.
-- Token board: the base ships TextLabels in `TokenBoardGui`, `TokenBadgeGui` and `StatusBannerGui`. Update their text in place, not by adding new labels.
-- Spawn: the base `SpawnLocation` sits outside the room at `(0, 0.5, 40)`, with a hidden `SpawnPad` under it. Otherwise the default avatar spawns at the camera start and blocks the shot.
-- Framing: Studio's Client capture is landscape. The 9:16 check is a centre crop, which is correct because FieldOfView is vertical. The room has no front wall, so shots toward +z show sky. Shots from +z also show a cast member's back. Verify each shot with a capture before signing off.
-- Testing a shot: set `CineStartAt` to the shot's midpoint on Workspace in Edit, press Play, capture the Client view, then stop. Clear the attribute before saving.
-- Staging: `genres/callmeddy_ai/` holds saved web HTML and JS from the source sites. Do not commit it.
-- Studio tooling: `close_place` can time out on a save prompt. Dismiss it without saving, then retry. `open_place` returns a new `studio_id`, so call `list_roblox_studios` when a call fails with "not connected".
-- Open: cm01 framing sign-off (shot 4 needs a front-facing camera; shot 1 has a cast member in the lower foreground).
+Studio rules (camera anchors, lighting `pcall`, rig format, place moves, callmeddy framing and cast rigs) are in `pipelines/roblox/RUNBOOK.md`. Read it before touching a place.
 
 ## Instagram publishing (Reels)
 
 - Target account `@cheifbugofficer`. Setup and token handling: `docs/instagram-reels-api.md`. `shared/tools/ig.env` holds the token. Never print it.
-- `shared/tools/ig_publish.py <episode>` is dry-run by default. Posting needs `--live --confirm`. Captions come from the `[INSTAGRAM REELS]` block of `social_publish.txt`. Receipts go to `publish/publish-receipts.jsonl`, and a slot with a PUBLISHED or UNKNOWN receipt is refused.
-- `shared/tools/ig_schedule.py` (`build`, `run`, `status`) keeps `publish/queue.json`: 3 slots a day in IST (08:00, 13:00, 20:00). It runs from cron on the OCI host `oci-pralabs-arm`, which serves the videos over HTTPS (URL in the host's config, not this file). Do not post live from this Mac without the user's go-ahead.
+- `shared/tools/ig_publish.py <video.mp4> --slot-id <id> --social-file <social_publish.txt>` is dry-run by default. Posting needs `--live --confirm`. Captions come from the `[INSTAGRAM REELS]` block of `social_publish.txt`. Receipts go to `publish/publish-receipts.jsonl`, and a slot with a PUBLISHED or UNKNOWN receipt is refused.
+- `shared/tools/ig_schedule.py` (`build`, `run`, `status`) keeps `publish/queue.json`: 3 slots a day in IST (08:00, 13:00, 20:00). It runs from cron on the OCI host, which serves the videos over HTTPS (host name, URL and media path are in the host's local config, not in this repo). Do not post live from this Mac without the user's go-ahead.

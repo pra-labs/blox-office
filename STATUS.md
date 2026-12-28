@@ -1,5 +1,8 @@
 # Blox Office — Autonomous Production STATUS
 
+- `track_ownership` (decided 2026-12-28): Blender/PS2 owns ep23+ and cm01+. Roblox Studio track is ep01–ep22. Roblox `.lua` in `staging/packs/ep23-*`…`ep50-*` and the cm01 Roblox `.rbxl` are legacy, archived, not active render targets.
+- `paths` (updated 2026-12-28): packs are at `staging/packs/` (`staging-packs/` is a symlink); scripts bank at `staging/scripts-bank/`; Blender track at `pipelines/blender/`; Roblox runbook at `pipelines/roblox/RUNBOOK.md`; per-episode table at `episodes/sdet_reels/INDEX.md`.
+
 - `target_total`: 50
 - `studio_mcp_lock`: released (claude) 2026-12-27; no place open. Run scope cut to ep01–ep20 by user; ep21 Studio session closed without a final render.
 - `claude_heartbeat_utc`: 2026-12-27 (ep20 complete; run stopped at 20 per user)

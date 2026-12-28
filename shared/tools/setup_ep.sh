@@ -7,8 +7,8 @@ if [[ $# -lt 1 ]]; then
 fi
 
 EP_NAME="$1"
-ROOT="/Users/abhipro/Developer/Github/blox-office"
-PACK_DIR="${ROOT}/staging-packs/${EP_NAME}"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+PACK_DIR="${ROOT}/staging/packs/${EP_NAME}"
 DEST_DIR="${ROOT}/episodes/sdet_reels/${EP_NAME}"
 EXPECTED_SHA="b5cdd2ab8a4547a559a070c1b25f3a22271817760631432814e4d43b7b1843e0"
 
