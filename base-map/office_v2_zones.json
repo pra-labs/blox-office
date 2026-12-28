@@ -30,22 +30,23 @@
       "brightness": 1.6,
       "exposure_compensation": -0.05,
       "ambient": [
-        120,
-        42,
-        42
+        95,
+        62,
+        62
       ],
       "outdoor_ambient": [
-        60,
-        20,
-        25
+        50,
+        32,
+        34
       ],
       "tint": [
         255,
-        196,
-        196
+        228,
+        228
       ],
-      "bloom_intensity": 0.55,
-      "dof_far_intensity": 0.3
+      "bloom_intensity": 0.3,
+      "dof_far_intensity": 0.3,
+      "saturation": -0.15
     },
     "dim_focus": {
       "clock_time": 19.5,
@@ -165,12 +166,13 @@
         ]
       },
       "props": [
-        "dual_monitors",
-        "keyboards",
-        "ergonomic_chairs",
+        "desk_units_4x",
+        "dual_monitors_code_text",
+        "dark_slate_feature_wall",
         "coffee_mugs",
-        "sticky_notes",
-        "desk_plants"
+        "desk_plants",
+        "chairs_no_back_leo",
+        "baseboards"
       ]
     },
     "conference_room": {
@@ -189,7 +191,7 @@
         14,
         16
       ],
-      "floor_material": "WoodPlanks",
+      "floor_material": "Fabric",
       "camera_anchors": {
         "wide": {
           "pos": [
@@ -268,10 +270,11 @@
       },
       "props": [
         "glass_partition_walls",
-        "conference_table",
+        "walnut_conference_table",
         "chairs",
-        "whiteboard",
-        "projector_wall"
+        "presentation_screen",
+        "incident_status_display",
+        "baseboards"
       ]
     },
     "server_room": {
@@ -471,7 +474,9 @@
         "espresso_counter",
         "fridge",
         "snack_shelf",
-        "pendant_lamps"
+        "pendant_lamps",
+        "high_top_table_16_28",
+        "baseboards"
       ]
     }
   },
