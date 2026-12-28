@@ -52,7 +52,7 @@ local function shake(cf, amp, t, f) f = f or 22 return cf * CFrame.new(nz(t * f)
 local function camPath(p0, p1, a0, a1, u) return look(p0:Lerp(p1, u), a0:Lerp(a1, u)) end
 
 ----------------------------------------------------------------- v2 lighting preset ("normal") + V2DepthOfField
-Lighting.Technology = Enum.Technology.Future
+pcall(function() Lighting.Technology = Enum.Technology.Future end)
 Lighting.ClockTime = 14.5
 Lighting.Brightness = 2.4
 Lighting.ExposureCompensation = 0.1
@@ -520,6 +520,7 @@ end)
 ----------------------------------------------------------------- main loop
 table.sort(shots, function(a, b) return a.t0 < b.t0 end)
 cam.CameraType = Enum.CameraType.Scriptable
+cam.FieldOfView = 54
 local cur = nil
 local t0 = os.clock()
 local startT = START_AT - (COUNTDOWN + 0.35)

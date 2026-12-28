@@ -11,6 +11,7 @@ local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
 local cam = workspace.CurrentCamera
+cam.FieldOfView = 54
 local SPEED = workspace:GetAttribute("CineSpeed") or 1
 local START_AT = workspace:GetAttribute("CineStartAt") or 0
 local COUNTDOWN = workspace:GetAttribute("Countdown") or 3
@@ -66,7 +67,7 @@ local v2Dof = ensureEffect("DepthOfFieldEffect", "V2DepthOfField")
 
 local function applyLightingState(redMix)
 	local u = clamp01(redMix or 0)
-	Lighting.Technology = Enum.Technology.Future
+	pcall(function() Lighting.Technology = Enum.Technology.Future end)
 	Lighting.ClockTime = lerp(14.5, 21.0, u)
 	Lighting.Brightness = lerp(2.4, 1.6, u)
 	Lighting.ExposureCompensation = lerp(0.1, -0.05, u)

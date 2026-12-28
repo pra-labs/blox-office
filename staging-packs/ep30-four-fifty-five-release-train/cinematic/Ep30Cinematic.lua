@@ -59,7 +59,7 @@ local function ensureEffect(className, name)
 	return ex
 end
 
-Lighting.Technology = Enum.Technology.Future
+pcall(function() Lighting.Technology = Enum.Technology.Future end)
 Lighting.ClockTime = 19.5
 Lighting.Brightness = 1.4
 Lighting.ExposureCompensation = -0.1
@@ -445,6 +445,7 @@ end)
 ----------------------------------------------------------------- main loop
 table.sort(shots, function(a, b) return a.t0 < b.t0 end)
 cam.CameraType = Enum.CameraType.Scriptable
+cam.FieldOfView = 54
 local cur = nil
 local t0 = os.clock()
 local startT = START_AT - (COUNTDOWN + 0.35)

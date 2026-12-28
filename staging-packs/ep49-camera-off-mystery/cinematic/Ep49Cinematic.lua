@@ -11,6 +11,7 @@ local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
 local cam = workspace.CurrentCamera
+cam.FieldOfView = 54
 local SPEED = workspace:GetAttribute("CineSpeed") or 1
 local START_AT = workspace:GetAttribute("CineStartAt") or 0
 local COUNTDOWN = workspace:GetAttribute("Countdown") or 3
@@ -65,7 +66,7 @@ local v2Bloom = ensureEffect("BloomEffect", "V2Bloom")
 local v2CC = ensureEffect("ColorCorrectionEffect", "V2ColorCorrection")
 local v2Dof = ensureEffect("DepthOfFieldEffect", "V2DepthOfField")
 
-Lighting.Technology = Enum.Technology.Future
+pcall(function() Lighting.Technology = Enum.Technology.Future end)
 Lighting.ClockTime = 14.5
 Lighting.Brightness = 2.4
 Lighting.ExposureCompensation = 0.1
