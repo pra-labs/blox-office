@@ -1,0 +1,36 @@
+[Script Info]
+Title: cm01 - Evening Rush Token 14
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,80,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,300,1
+Style: Brand,Arial,58,&H00FFFFFF,&H004DE1FF,&H00000000,&H99082B08,-1,0,0,0,100,100,0,0,3,8,0,8,60,60,190,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.36,Default,,0,0,0,,Shaam 7 baje.
+Dialogue: 0,0:00:02.38,0:00:03.71,Default,,0,0,0,,Reception pe bheed.
+Dialogue: 0,0:00:04.73,0:00:05.18,Default,,0,0,0,,Phone ek,
+Dialogue: 0,0:00:05.18,0:00:05.38,Default,,0,0,0,,do,
+Dialogue: 0,0:00:05.38,0:00:05.92,Default,,0,0,0,,teen!
+Dialogue: 0,0:00:06.82,0:00:08.06,Default,,0,0,0,,Caller bolti hai:
+Dialogue: 0,0:00:08.06,0:00:09.22,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Kal{\c&H00FFFFFF&} {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}shaam{\c&H00FFFFFF&} doctor
+Dialogue: 0,0:00:09.22,0:00:10.61,Default,,0,0,0,,sahab ko dikhana
+Dialogue: 0,0:00:10.61,0:00:10.97,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:11.99,0:00:12.73,Default,,0,0,0,,Main ek haath
+Dialogue: 0,0:00:12.73,0:00:13.84,Default,,0,0,0,,se notebook dhoondh
+Dialogue: 0,0:00:13.84,0:00:14.52,Default,,0,0,0,,rahi hoon,
+Dialogue: 0,0:00:14.52,0:00:16.01,Default,,0,0,0,,aur AI seedha
+Dialogue: 0,0:00:16.01,0:00:17.28,Default,,0,0,0,,bolta hai: {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Token{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.28,0:00:18.40,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}14{\c&H00FFFFFF&} booked!
+Dialogue: 0,0:00:19.54,0:00:20.52,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}WhatsApp{\c&H00FFFFFF&} pe confirmation
+Dialogue: 0,0:00:20.52,0:00:22.13,Default,,0,0,0,,bhi chala gaya.
+Dialogue: 0,0:00:23.15,0:00:24.15,Default,,0,0,0,,Counter shaant.
+Dialogue: 0,0:00:25.17,0:00:26.12,Default,,0,0,0,,Chai abhi bhi
+Dialogue: 0,0:00:26.12,0:00:26.92,Default,,0,0,0,,garam hai.
+Dialogue: 0,0:00:28.50,0:00:30.00,Brand,,0,0,0,,CallMeddy · {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Comment DEMO{\c&H00FFFFFF&}

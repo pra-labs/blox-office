@@ -1,0 +1,29 @@
+{
+  "id": "cm01",
+  "slug": "evening-rush-token-14",
+  "genre": "callmeddy_ai",
+  "title": "Evening Rush Token 14",
+  "archetype": "evening_rush_booking",
+  "duration_sec": 30,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "fov_default": 54,
+    "fov_closeup": 40
+  },
+  "audio": {
+    "loudness_lufs": -16,
+    "true_peak_dbtp": -2,
+    "vo_raw": "preview/vo.wav",
+    "vo_norm": "preview/vo_norm.wav",
+    "timing": "preview/vo_timing.json",
+    "cues": "audio/cues.csv",
+    "mix_plan": "audio/mix_plan.json"
+  },
+  "place": "cm01_evening_rush_token_14.rbxl",
+  "cinematic": "cinematic/Cm01Cinematic.lua",
+  "captions": "preview/captions.ass",
+  "branding": "genres/callmeddy_ai/branding.json",
+  "brand_beat": "Final 1.5s top-safe-area chip: 'CallMeddy · Comment DEMO'"
+}

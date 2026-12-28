@@ -1,0 +1,66 @@
+{
+  "brand": "CallMeddy",
+  "handle": "@callmeddy.ai",
+  "website": "https://www.callmeddy.com",
+  "tagline": "One call. The whole clinic, in order.",
+  "demo_phone": "+91 80655 81005",
+  "other_phones_found": ["+91 91513 37644", "+91 95699 83885"],
+  "trust_pills": [
+    "Hosted in India",
+    "No app to install",
+    "Answers day and night",
+    "Speaks 11 languages",
+    "Live demo: +91 80655 81005"
+  ],
+  "visual_tokens": {
+    "primary_teal": "#0e7490",
+    "teal_dark": "#0a5a70",
+    "navy": "#08304a",
+    "navy_2": "#0c3d5c",
+    "navy_deep": "#052436",
+    "cyan": "#22d3ee",
+    "cream": "#f6f0e4",
+    "cream_2": "#fbf7ee",
+    "butter": "#fbeec4",
+    "paper": "#fffdf8",
+    "tint": "#d7eef3",
+    "on_dark": "#a9c9d6",
+    "muted": "#5e564a",
+    "muted_2": "#8a8174",
+    "art_bg": "#fbeec4",
+    "art_blob": "#f6dd92",
+    "whatsapp_green": "#22c55e",
+    "whatsapp_bubble": "#dcf8c6",
+    "coral_accent": "#e0714f",
+    "caption_highlight": "#FFE14D",
+    "motif_note": "Instagram alt text shows editorial/retro print motifs (phone, magazine, poster, portable cassette player, crossword puzzle, telephone, UI screens)."
+  },
+  "assets": {
+    "logo_dark_local": "genres/callmeddy_ai/AI Receptionist & Clinic Operations Platform _ CallMeddy_files/logo.png",
+    "logo_light_local": "genres/callmeddy_ai/AI Receptionist & Clinic Operations Platform _ CallMeddy_files/logo-light.png",
+    "og_image_external": "https://www.callmeddy.com/og.png",
+    "inline_svg_count_in_html": 18
+  },
+  "sources": {
+    "website_html": "genres/callmeddy_ai/AI Receptionist & Clinic Operations Platform _ CallMeddy.html",
+    "website_css": "genres/callmeddy_ai/AI Receptionist & Clinic Operations Platform _ CallMeddy_files/1_fhlwbdyg2ek.css",
+    "instagram_html": "genres/callmeddy_ai/AI Receptionist for clinics & hospitals (@callmeddy.ai) • Instagram photos and videos.html"
+  },
+  "unverified_or_missing": [
+    "No standalone SVG logo file found locally (only raster logo.png and logo-light.png).",
+    "og:image (https://www.callmeddy.com/og.png) is an external URL and not saved locally.",
+    "No <meta name=\"theme-color\"> tag found in the saved website HTML."
+  ],
+  "safe_area_rules": {
+    "watermark": "Top-left or top-right corner, subtle low-opacity @callmeddy.ai; clears head BillboardGuis.",
+    "token_board_header": "Small 'CallMeddy' header badge on the wall-mounted LED Token Board SurfaceGui.",
+    "whatsapp_card_footer": "Footer line on WhatsApp confirmation/broadcast mockups ('Powered by CallMeddy').",
+    "caption_clearance": "Never place brand marks, trust pills, or CTAs in the lower-third captions.ass kinetic band (1080x1920)."
+  },
+  "end_card": {
+    "duration_sec": 2.0,
+    "cta_triggers": ["DEMO", "QUEUE"],
+    "template": "Comment {trigger} — CallMeddy ({handle}) · {tagline}",
+    "edge_case_disclaimer": "Satire / routing demo only. Not medical advice; emergencies escalate immediately."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "genre": "callmeddy_ai",
+  "version": "1.0",
+  "notes": "10-script Hinglish/English starter bank covering all 5 CallMeddy archetypes. Framed as comedy/satire.",
+  "scripts": [
+    {
+      "id": "cm01",
+      "archetype": "evening_rush_booking",
+      "title": "Evening Rush Token 14",
+      "duration_sec": 30,
+      "hook": "Shaam 7 baje. 3 phones ek saath baj rahe hain.",
+      "script": "Shaam 7 baje. Reception pe bheed. Phone ek, do, teen! Caller bolti hai: *Kal shaam* doctor sahab ko dikhana hai. Main ek haath se notebook dhoondh rahi hoon, aur AI seedha bolta hai: *Token 14* booked! WhatsApp pe confirmation bhi chala gaya. Counter shaant. Chai abhi bhi garam hai.",
+      "visual_gag": "Overhead TokenCounter jumps 13 -> 14 with green WhatsApp ping above Sunita's phone.",
+      "brand_beat": "Final 1.5s top-safe-area chip: 'CallMeddy · Comment DEMO'"
+    },
+    {
+      "id": "cm02",
+      "archetype": "evening_rush_booking",
+      "title": "Clinic Band, Phone Chalu",
+      "duration_sec": 28,
+      "hook": "Raat 11:30 baje. Clinic band hai. Phone nahi.",
+      "script": "Clinic band ho gaya. Lights off. Par phone ko kisne bataya? Caller: Kal subah ka slot milega? Normal clinic mein: missed call, lost patient. Yahan AI uthata hai, *Token 1* lock karta hai, aur subah reception ke panel pe booking ready milti hai.",
+      "visual_gag": "Darkened clinic, glowing Token Board lights up 'Token 1 Booked - Morning OPD'.",
+      "brand_beat": "Final 1.5s token-board header badge: '@callmeddy.ai · Comment DEMO'"
+    },
+    {
+      "id": "cm03",
+      "archetype": "three_question_loop",
+      "title": "The 3-Question Loop",
+      "duration_sec": 32,
+      "hook": "Har OPD receptionist ke 3 favourite sawaal.",
+      "script": "Subah se shaam tak wahi teen sawaal: *Doctor sahab baithe hain?* *Fees kitni hai?* *Mera number kab aayega?* Teesre caller ke baad chai thandi ho jaati hai. AI wahi jawab deta hai jo clinic ne set kiya hai—calm, exact, bina jhunjhlaye.",
+      "visual_gag": "Three floating question bubbles pop above reception counter in rapid succession.",
+      "brand_beat": "Final 1.5s reception plaque + CTA: 'No app to install · Comment DEMO'"
+    },
+    {
+      "id": "cm04",
+      "archetype": "three_question_loop",
+      "title": "Lunch Break Sabotage",
+      "duration_sec": 26,
+      "hook": "Lunch 2:05 par khula. 2:06 par phone baja.",
+      "script": "Lunch box khola hi tha ki phone baja: Parking hai kya? Fees cash ya UPI? Timing kya hai? Phir se tiffin band! Ab AI saare routine sawaal handle karta hai, taaki *2:05 se 2:30* asli lunch break ban sake.",
+      "visual_gag": "Priya lowers fork in slow-mo as phone rings; TokenCounter flashes 'AI Answered'.",
+      "brand_beat": "Final 1.5s top watermark chip: '@callmeddy.ai · Comment DEMO'"
+    },
+    {
+      "id": "cm05",
+      "archetype": "double_token_collision",
+      "title": "Two Token 14s Enter",
+      "duration_sec": 34,
+      "hook": "Ek waiting room. Do log. Dono ke paas Token 14.",
+      "script": "Walk-in bhaiya kehte hain: mera *Token 14* hai! Phone wali Sunita kehti hain: mera bhi *Token 14* hai! Problem? Phone aur walk-in alag-alag notebook mein chal rahe the. Ek live queue rakho, dono line ek mein—ab clash zero.",
+      "visual_gag": "Ramesh holds two conflicting clipboards while both patients stand up at 'Token 14!'.",
+      "brand_beat": "Final 2s end-card slot: 'One live queue · Comment QUEUE'"
+    },
+    {
+      "id": "cm06",
+      "archetype": "double_token_collision",
+      "title": "The Notebook Mystery",
+      "duration_sec": 27,
+      "hook": "Token 9 kahan gaya? Kisi ko nahi pata.",
+      "script": "Compounder Ramesh bolte hain: *Token 9* aaya tha, shayad chala gaya. Register mein page palta toh 9 do baar likha tha aur 11 gayab! Ek shared live queue board ho toh har token dikhta hai—walk-in ho ya call.",
+      "visual_gag": "Token Board cycles 8 -> 9 -> 9 -> 10 -> 12 before snapping cleanly to 8 -> 9 -> 10 -> 11.",
+      "brand_beat": "Final 1.5s token-board badge: 'CallMeddy · Comment QUEUE'"
+    },
+    {
+      "id": "cm07",
+      "archetype": "late_doctor_broadcast",
+      "title": "Bas Raaste Mein Hain",
+      "duration_sec": 31,
+      "hook": "5 baje se 6 baje tak, clinic ka ek hi dialogue.",
+      "script": "Patient: Doctor sahab kab aayenge? Reception: *Bas raaste mein hain.* Reality: traffic mein 40 minute late! Ek-ek ko call karne ke bajaye, ek tap: *Doctor Late*. Sab booked patients ko WhatsApp pe naya time seedha pahunch gaya.",
+      "visual_gag": "Red delay wave ripples from reception desk across all waiting bench phones.",
+      "brand_beat": "Final 1.5s WhatsApp card footer: 'Powered by CallMeddy · Comment DEMO'"
+    },
+    {
+      "id": "cm08",
+      "archetype": "late_doctor_broadcast",
+      "title": "Sitting Cancelled Smoothly",
+      "duration_sec": 29,
+      "hook": "Aaj OPD cancel hai. Crowd abhi khush hai?",
+      "script": "Jab clinic aane ke baad pata chale doctor nahi hain, gussa pakka hai. Par agar reception ek tap kare aur har patient ko ghar nikalne se pehle *WhatsApp notice* mil jaye, toh waiting room khaali aur trust intact.",
+      "visual_gag": "Occupancy light turns red; waiting bench clears cleanly as phones chime.",
+      "brand_beat": "Final 1.5s cabin nameplate chip: '@callmeddy.ai · Comment DEMO'"
+    },
+    {
+      "id": "cm09",
+      "archetype": "edge_case_routing",
+      "title": "Chest Pain Prank Test",
+      "duration_sec": 33,
+      "hook": "Humne AI ko prank call kiya. Bola: chest pain hai.",
+      "script": "Comedy test: caller ne bola mujhe *chest pain* ho raha hai, token book karo. AI ne token book nahi kiya. Seedha medical disclaimer diya aur emergency care ke liye call route kiya. Smart receptionist sirf speed nahi, *safety* bhi dekhta hai. Note: Satire demo.",
+      "visual_gag": "TokenCounter turns amber/red 'ESCALATE - EMERGENCY' instead of booking a token.",
+      "brand_beat": "Final 2s disclaimer chip + watermark: 'Satire/routing demo · @callmeddy.ai · Comment DEMO'"
+    },
+    {
+      "id": "cm10",
+      "archetype": "edge_case_routing",
+      "title": "Wrong Number, Right Calm",
+      "duration_sec": 25,
+      "hook": "Caller ne poocha: Bhaiya pizza kab aayega?",
+      "script": "Evening rush mein caller bolta hai: Ek farmhouse pizza bhejo! Gussa karne ke bajaye AI calmly bolta hai: Yeh *Sharma Clinic* hai, agar appointment chahiye toh bataiye. No drama, no lost line, next patient connected.",
+      "visual_gag": "Brief floating pizza icon vanishes; Token Board stays green and calm.",
+      "brand_beat": "Final 1.5s top-safe-area chip: 'CallMeddy · Live demo: +91 80655 81005'"
+    },
+    {
+      "id": "cm11",
+      "archetype": "trust_and_objections",
+      "title": "App Download Karna Padega?",
+      "duration_sec": 26,
+      "hook": "Ek aur app download karo? Patient phone kaat dega.",
+      "script": "*App download* karo? Auntie ne phone kaat diya. Good news: *no app* to install. Patient seedha call karta hai, *AI receptionist* Hindi ya English mein *Token 6* book karti hai, aur WhatsApp pe slip aa jaati hai. Zero friction.",
+      "visual_gag": "App Store icon pops up and shatters; WhatsApp green tick replaces it, ending on the next incoming ring.",
+      "brand_beat": "Final 1.5s top-safe-area chip: 'No app to install · @callmeddy.ai · Comment DEMO'"
+    },
+    {
+      "id": "cm12",
+      "archetype": "trust_and_objections",
+      "title": "Receptionist Ki Job Jayegi?",
+      "duration_sec": 30,
+      "hook": "AI aayega toh reception kya karegi?",
+      "script": "*Receptionist ki job* jayegi? Bilkul nahi. Phone ka *40-baar* wala drama AI uthata hai—fees, timings, *Token 12*. Priya counter pe actual patients ko smile karke handle karti hai. Counter shaant, doctor khush, aur chai ab garam rehti hai.",
+      "visual_gag": "Priya stops juggling 3 phones, sips hot chai while the overhead TokenCounter ticks cleanly on its own.",
+      "brand_beat": "Final 1.5s reception plaque chip: 'CallMeddy · Comment DEMO'"
+    },
+    {
+      "id": "cm13",
+      "archetype": "end_to_end_flow",
+      "title": "Call Se Prescription PDF Tak",
+      "duration_sec": 32,
+      "hook": "Ek call. Poora clinic line mein.",
+      "script": "*First call* se token 14 book. Phir live queue board, doctor cabin door, pharmacy window, aur seedha *WhatsApp* pe *prescription PDF*. Na parchi ghumegi, na register khoega. Subah se shaam tak ek hi flow—aur raat ko owner ke panel pe poora hisaab.",
+      "visual_gag": "Camera whip-pans reception_counter -> token_queue_board -> doctor_cabin_door -> pharmacy_lab_window, looping back to the ringing desk phone.",
+      "brand_beat": "Final 2s end-card slot: 'One call. The whole clinic, in order. · Comment DEMO'"
+    },
+    {
+      "id": "cm14",
+      "archetype": "seasonal_and_local",
+      "title": "December Flu Rush",
+      "duration_sec": 28,
+      "hook": "Delhi ki sardi. Waiting room full. Phone nonstop.",
+      "script": "*Winter flu rush* mein counter pe line bahar tak hai aur phone bhi lagatar baj raha hai. Normal clinic mein calls miss. Yahan AI *parallel calls* ek saath uthata hai, tokens lock karta hai, aur rush control mein rehta hai.",
+      "visual_gag": "Token board leaps 18 -> 19 -> 20 smoothly with zero double-token flashes as waiting bench stays orderly.",
+      "brand_beat": "Final 1.5s token-board header badge: 'CallMeddy · Comment QUEUE'"
+    },
+    {
+      "id": "cm15",
+      "archetype": "seasonal_and_local",
+      "title": "25 December Band Hai",
+      "duration_sec": 27,
+      "hook": "25 December. Clinic band hai. Phone ko kisne bataya?",
+      "script": "*Festival holiday*. Clinic lock hai, par patient call kar raha hai. Koi nahi uthata toh *new patient* doosre clinic chala jaata hai. AI jawab deta hai, *26 December* ka morning slot book karta hai—booking waiting milti hai.",
+      "visual_gag": "Darkened clinic + closed shutter sign; glowing Token 1 - 26 Dec lights up, looping back to the next ringing call.",
+      "brand_beat": "Final 1.5s top watermark chip: '@callmeddy.ai · Comment DEMO'"
+    }
+  ]
+}

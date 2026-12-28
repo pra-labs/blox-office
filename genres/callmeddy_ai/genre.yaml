@@ -1,0 +1,49 @@
+# Genre contract for callmeddy_ai. Episodes under episodes/callmeddy_ai/ inherit these defaults.
+name: callmeddy_ai
+description: Hinglish/English Indian clinic & OPD comedy Roblox Shorts. Overhead device = live queue token / missed calls counter.
+
+base_map: base-map/clinic_base_v1.rbxl     # dedicated CallMeddy clinic/OPD base map
+cast: genres/callmeddy_ai/cast.json
+zones: genres/callmeddy_ai/zone_config.json
+branding: genres/callmeddy_ai/branding.json
+
+format:
+  width: 1080
+  height: 1920
+  fps: 60
+  max_seconds: 60
+
+camera:
+  fov_default: 54
+  fov_closeup: 40
+  safe_zone_aspect: "9:16"
+
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  voice_default: am_michael                # narrator
+  voice_map:
+    DoctorSahab: am_onyx
+
+device:
+  kind: BillboardGui                       # overhead counter on Head
+  name: TokenCounter
+  attribute: Tokens                        # numeric, drives colour and text
+  client_script: shared/studio-scripts/BugCounterClient.lua
+
+captions:
+  style: word_chunks                       # 2-3 word Hinglish/English chunks, *marked* words highlighted
+  language_mode: hinglish_en_codeswitch
+  highlight_colour: "#FFE14D"
+  rules:
+    - Keep chunks 2-3 words max for 9:16 vertical readability.
+    - Romanized Hindi (Hinglish) only; no Devanagari mixing inside kinetic word chunks.
+    - Highlight punchlines, token numbers, and medical-safety triggers with *asterisks*.
+
+guardrails:
+  framing: comedy_satire
+  medical_disclaimer_required_for_edge_cases: true
+
+tools:
+  timings: shared/tools/sync_timings.py    # vo_timing.json + beats.json -> cues, shots, Timings.lua
+  scaffold: shared/tools/new_episode.py    # creates episodes/<genre>/epNN-<slug>/

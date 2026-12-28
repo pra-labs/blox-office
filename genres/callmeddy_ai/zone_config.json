@@ -1,0 +1,43 @@
+{
+  "genre": "callmeddy_ai",
+  "branding": "genres/callmeddy_ai/branding.json",
+  "target_map": "base-map/clinic_base_v1.rbxl",
+  "prototype_map": "base-map/office_base_v2_detailed.rbxl",
+  "zones": [
+    {
+      "id": "reception_counter",
+      "label": "Reception Counter",
+      "purpose": "Primary front-desk stage for Priya, incoming phone ring, walk-in check-in, and WhatsApp confirmation beats.",
+      "key_props": ["desk_phone", "reception_monitor", "walk_in_notebook", "sanitizer_bottle", "reception_brand_plaque"],
+      "sightline_notes": "Keep counter height below chest level of seated/standing R15 rigs so Head BillboardGuis stay unobstructed."
+    },
+    {
+      "id": "token_queue_board",
+      "label": "Live Token / Queue Board",
+      "purpose": "High-contrast wall-mounted SurfaceGui showing active token number, doctor status (Sitting / Late / Cancelled), and waiting count.",
+      "key_props": ["led_token_display", "status_banner_strip", "token_board_brand_badge"],
+      "sightline_notes": "Frame directly behind reception at FOV 54 so token jumps (13 -> 14 -> 15) read cleanly on 9:16 mobile."
+    },
+    {
+      "id": "waiting_bench",
+      "label": "Waiting Area & Benches",
+      "purpose": "Patient reaction stage for double-token collisions, doctor-late WhatsApp broadcasts, and waiting-room tension.",
+      "key_props": ["waiting_bench_row", "water_dispenser", "wall_poster_timings"],
+      "sightline_notes": "Leave 6+ stud camera aisle between bench and reception counter for FOV 40 close-up reaction shots."
+    },
+    {
+      "id": "doctor_cabin_door",
+      "label": "Doctor Cabin Door",
+      "purpose": "Entrance/exit beat for Doctor Sahab, 'Doctor sitting hai?' reveals, and compounder queue-calling.",
+      "key_props": ["cabin_door", "doctor_nameplate_sgui", "red_green_occupancy_light", "end_card_slot"],
+      "sightline_notes": "Place occupancy light above eye line so it registers even in tight vertical framing."
+    },
+    {
+      "id": "pharmacy_lab_window",
+      "label": "Pharmacy / Lab Window",
+      "purpose": "Hand-off beat at end of OPD flow (prescription PDF, medicine slip, test queue).",
+      "key_props": ["sliding_glass_window", "medicine_shelf", "lab_slip_tray"],
+      "sightline_notes": "Optional end-shot zone; keep warm practical light distinct from cool reception fluorescent."
+    }
+  ]
+}

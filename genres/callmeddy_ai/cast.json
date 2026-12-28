@@ -1,0 +1,48 @@
+{
+  "cast": [
+    {
+      "name": "Priya",
+      "role": "Front-Desk Receptionist (narrator, on-screen)",
+      "look": "Bun hair, headset, lanyard",
+      "outfit": {"shirt": "teal kurti", "pants": "dark"},
+      "accessories": [
+        {"name": "headset", "attach_target": "Head", "note": "Weld/Attachment-based; no Motor6D"},
+        {"name": "clinic_lanyard", "attach_target": "UpperTorso", "note": "ID badge prop"}
+      ],
+      "device_start": 0
+    },
+    {
+      "name": "DoctorSahab",
+      "role": "Senior Doctor (always running late)",
+      "look": "Grey hair, glasses, stethoscope",
+      "outfit": {"shirt": "white coat", "pants": "charcoal"},
+      "accessories": [
+        {"name": "glasses", "attach_target": "Head", "note": "Frame clears Head.face Decal"},
+        {"name": "stethoscope", "attach_target": "UpperTorso", "note": "Static collar prop"}
+      ],
+      "device_start": 0,
+      "voice": "am_onyx"
+    },
+    {
+      "name": "Ramesh",
+      "role": "Queue Runner / Compounder",
+      "look": "Moustache, clipboard, hurried walk",
+      "outfit": {"shirt": "light blue", "pants": "khaki"},
+      "accessories": [
+        {"name": "clipboard", "attach_target": "RightHand", "note": "Paper token list prop"}
+      ],
+      "device_start": 13
+    },
+    {
+      "name": "Sunita",
+      "role": "Caller / Patient",
+      "look": "Ponytail, phone in hand",
+      "outfit": {"shirt": "mustard top", "pants": "navy"},
+      "accessories": [
+        {"name": "smartphone", "attach_target": "RightHand", "note": "For call/WhatsApp reaction beats"}
+      ],
+      "device_start": 14
+    }
+  ],
+  "narrator": {"name": "Priya", "voice": "am_michael"}
+}

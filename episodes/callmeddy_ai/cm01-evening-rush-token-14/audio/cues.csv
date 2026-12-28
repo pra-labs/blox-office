@@ -1,0 +1,8 @@
+time_sec,event,zone,note
+0.00,phone_ring_triple,reception_counter,"Cold open: 3 calls at once"
+6.82,counter_crowd_beat,waiting_bench,"Rush hour tension beat"
+7.07,caller_line,reception_counter,"Kal shaam doctor sahab ko dikhana hai"
+16.92,token_chime,token_queue_board,"Token 13 -> 14 jump on TokenCounter"
+19.54,whatsapp_ping,waiting_bench,"Green confirmation ping on Sunita phone"
+25.17,chai_calm_beat,reception_counter,"Counter shaant; chai abhi bhi garam hai"
+28.50,brand_beat_cta,token_queue_board,"Final 1.5s top chip: CallMeddy · Comment DEMO"

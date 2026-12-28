@@ -1,0 +1,34 @@
+{
+  "target_lufs": -16,
+  "true_peak_dbtp": -2,
+  "duration_sec": 30.0,
+  "stems": [
+    {
+      "id": "vo",
+      "path": "preview/vo_norm.wav",
+      "gain_db": 0.0,
+      "priority": 1
+    },
+    {
+      "id": "phone_ring",
+      "cue": "phone_ring_triple",
+      "at_sec": 0.0,
+      "duration_sec": 2.2,
+      "gain_db": -12.0
+    },
+    {
+      "id": "token_chime",
+      "cue": "token_chime",
+      "at_sec": 16.92,
+      "duration_sec": 0.8,
+      "gain_db": -9.0
+    },
+    {
+      "id": "whatsapp_ping",
+      "cue": "whatsapp_ping",
+      "at_sec": 19.54,
+      "duration_sec": 0.6,
+      "gain_db": -10.0
+    }
+  ]
+}
