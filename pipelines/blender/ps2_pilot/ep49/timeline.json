@@ -1,0 +1,109 @@
+{
+ "end": 26.531,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.164,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.044,
+     "text": "Everyone agrees on the timeline, right?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.164,
+   "t1": 7.575,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.164,
+     "d": 2.291,
+     "text": "Silence. Four grey avatars staring back."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.575,
+   "t1": 11.36,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.575,
+     "d": 2.665,
+     "text": "Wait, somebody is definitely eating cereal."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.36,
+   "t1": 14.487,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.36,
+     "d": 2.007,
+     "text": "Sorry, I was on mute and squinting."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.487,
+   "t1": 17.61,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.487,
+     "d": 2.003,
+     "text": "Drop a thumbs-up if you're actually here."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.61,
+   "t1": 20.669,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.61,
+     "d": 1.94,
+     "text": "Three thumbs-up. One spoon emoji."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.669,
+   "t1": 23.355,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.669,
+     "d": 1.566,
+     "text": "Ship the plan and end the call."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.355,
+   "t1": 26.531,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.355,
+     "d": 2.056,
+     "text": "You're still sharing screen. Mute."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "episode": "ep25-the-n-plus-one-storm",
+    "duration": "28.0s",
+    "lufs_tp": "-16.5 LUFS / -2.2 dBTP",
+    "shot_check": "PASS",
+    "status": "CHECK"
+  },
+  {
+    "episode": "ep26-the-three-am-pager-crown",
+    "duration": "27.5s",
+    "lufs_tp": "-16.3 LUFS / -2.2 dBTP",
+    "shot_check": "PASS",
+    "status": "PASS"
+  },
+  {
+    "episode": "ep27-cold-cache-tax",
+    "duration": "29.0s",
+    "lufs_tp": "-16.7 LUFS / -2.2 dBTP",
+    "shot_check": "PASS",
+    "status": "CHECK"
+  },
+  {
+    "episode": "cm02-clinic-band-phone-chalu",
+    "duration": "28.0s",
+    "lufs_tp": "-16.4 LUFS / -2.2 dBTP",
+    "shot_check": "PASS",
+    "status": "CHECK"
+  },
+  {
+    "episode": "cm03-the-3-question-loop",
+    "duration": "32.0s",
+    "lufs_tp": "-16.4 LUFS / -2.2 dBTP",
+    "shot_check": "PASS",
+    "status": "CHECK"
+  }
+]

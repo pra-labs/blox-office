@@ -1,0 +1,132 @@
+{
+ "title": "ep29-expired-ssl-cert",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Sales says our site is completely down.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Ping works. HTTP is fine.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Our SSL cert expired four minutes ago.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Auto-renew failed silently ninety days back.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Forcing Certbot renewal now. Pushing edge.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Padlock is green across all regions.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Put cert expiry in alerts today.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Check the other subdomains. Hurry.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  }
+ ]
+}

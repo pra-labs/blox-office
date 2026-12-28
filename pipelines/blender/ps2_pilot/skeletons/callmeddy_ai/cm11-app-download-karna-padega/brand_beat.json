@@ -1,0 +1,17 @@
+{
+  "brand": "CallMeddy",
+  "handle": "@callmeddy.ai",
+  "tagline": "One call. The whole clinic, in order.",
+  "cta_trigger": "DEMO",
+  "placement": "top_safe_area",
+  "text": "Final 1.5s top-safe-area chip: 'No app to install · @callmeddy.ai · Comment DEMO'",
+  "start_sec": 24.5,
+  "duration_sec": 1.5,
+  "colors": {
+    "primary_teal": "#0e7490",
+    "navy": "#08304a",
+    "cyan": "#22d3ee",
+    "caption_highlight": "#FFE14D"
+  },
+  "disclaimer": null
+}

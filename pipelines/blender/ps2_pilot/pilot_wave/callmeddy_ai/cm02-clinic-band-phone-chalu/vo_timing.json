@@ -1,0 +1,60 @@
+{
+  "episode": "cm02-clinic-band-phone-chalu",
+  "duration_sec": 28.0,
+  "lines": [
+    {
+      "idx": 0,
+      "shot": "s01",
+      "who": "PRIYA",
+      "t": 0.0,
+      "planned_d": 4.33,
+      "actual_d": 1.402,
+      "text": "Clinic band ho gaya."
+    },
+    {
+      "idx": 1,
+      "shot": "s01",
+      "who": "CALLER",
+      "t": 4.33,
+      "planned_d": 4.33,
+      "actual_d": 0.892,
+      "text": "Lights off."
+    },
+    {
+      "idx": 2,
+      "shot": "s02",
+      "who": "AI",
+      "t": 8.66,
+      "planned_d": 4.33,
+      "actual_d": 1.743,
+      "text": "Par phone ko kisne bataya?"
+    },
+    {
+      "idx": 3,
+      "shot": "s02",
+      "who": "SYSTEM",
+      "t": 12.99,
+      "planned_d": 4.33,
+      "actual_d": 2.393,
+      "text": "Caller: Kal subah ka slot milega?"
+    },
+    {
+      "idx": 4,
+      "shot": "s03",
+      "who": "PRIYA",
+      "t": 17.32,
+      "planned_d": 4.33,
+      "actual_d": 3.367,
+      "text": "Normal clinic mein: missed call, lost patient."
+    },
+    {
+      "idx": 5,
+      "shot": "s03",
+      "who": "CALLER",
+      "t": 21.65,
+      "planned_d": 4.33,
+      "actual_d": 6.606,
+      "text": "Yahan AI uthata hai, Token 1 lock karta hai, aur subah reception ke panel pe booking ready milti hai."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "episode": "ep25-the-n-plus-one-storm",
+  "duration_sec": 28.0,
+  "lines": [
+    {
+      "idx": 0,
+      "shot": "s01",
+      "who": "SAM",
+      "t": 0.3,
+      "planned_d": 3.0,
+      "actual_d": 2.011,
+      "text": "Checkout just froze in staging."
+    },
+    {
+      "idx": 1,
+      "shot": "s01",
+      "who": "MIA",
+      "t": 3.5,
+      "planned_d": 3.2,
+      "actual_d": 1.658,
+      "text": "It works fine for one user."
+    },
+    {
+      "idx": 2,
+      "shot": "s02",
+      "who": "RAVI",
+      "t": 7.3,
+      "planned_d": 3.4,
+      "actual_d": 2.45,
+      "text": "Your loop is firing SQL per row."
+    },
+    {
+      "idx": 3,
+      "shot": "s02",
+      "who": "LEO",
+      "t": 11.0,
+      "planned_d": 3.2,
+      "actual_d": 2.015,
+      "text": "So we DDoS'd our own database?"
+    },
+    {
+      "idx": 4,
+      "shot": "s03",
+      "who": "SAM",
+      "t": 14.8,
+      "planned_d": 3.2,
+      "actual_d": 1.757,
+      "text": "Add one JOIN and watch it breathe."
+    },
+    {
+      "idx": 5,
+      "shot": "s03",
+      "who": "MIA",
+      "t": 18.3,
+      "planned_d": 3.4,
+      "actual_d": 2.638,
+      "text": "Three seconds later, zero queries queued."
+    },
+    {
+      "idx": 6,
+      "shot": "s04",
+      "who": "LEO",
+      "t": 22.3,
+      "planned_d": 2.5,
+      "actual_d": 1.156,
+      "text": "Ship it before Friday."
+    },
+    {
+      "idx": 7,
+      "shot": "s04",
+      "who": "RAVI",
+      "t": 25.0,
+      "planned_d": 2.6,
+      "actual_d": 2.438,
+      "text": "Wait, check prod logs. Loop."
+    }
+  ]
+}

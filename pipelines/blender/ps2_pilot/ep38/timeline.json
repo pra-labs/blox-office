@@ -1,0 +1,109 @@
+{
+ "end": 28.033,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.176,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 1.966,
+     "text": "Zero meetings left. Hello weekend."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.176,
+   "t1": 7.969,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.176,
+     "d": 2.582,
+     "text": "Don't celebrate\u2014your calendar just pinged."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.969,
+   "t1": 12.082,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.969,
+     "d": 2.903,
+     "text": "Title says 'quick.' Duration says ninety minutes."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.082,
+   "t1": 15.281,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 12.082,
+     "d": 1.989,
+     "text": "I just need five minutes of feedback."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.281,
+   "t1": 18.106,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.281,
+     "d": 1.614,
+     "text": "Moved it to Tuesday at ten AM."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.106,
+   "t1": 21.729,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.106,
+     "d": 2.414,
+     "text": "Nobody makes smart decisions at four-thirty."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.729,
+   "t1": 24.708,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.729,
+     "d": 1.769,
+     "text": "Fair. Enjoy the weekend, team."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.708,
+   "t1": 28.033,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.708,
+     "d": 2.115,
+     "text": "Close the laptop now. Defused."
+    }
+   ]
+  }
+ ]
+}

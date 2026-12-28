@@ -1,0 +1,45 @@
+{
+  "end": 29.0,
+  "archetype": "late_doctor_broadcast",
+  "brand_beat": "Final 1.5s cabin nameplate chip: '@callmeddy.ai · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 13.5,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Aaj OPD cancel hai. Crowd abhi khush hai?",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 0.0,
+          "d": 13.5,
+          "text": "Jab clinic aane ke baad pata chale doctor nahi hain, gussa pakka hai."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 13.5,
+      "t1": 27.0,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 13.5,
+          "d": 13.5,
+          "text": "Par agar reception ek tap kare aur har patient ko ghar nikalne se pehle WhatsApp notice mil jaye, toh waiting room khaali aur trust intact."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 27.0,
+      "t1": 29.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Occupancy light turns red; waiting bench clears cleanly as phones chime.",
+      "lines": []
+    }
+  ]
+}

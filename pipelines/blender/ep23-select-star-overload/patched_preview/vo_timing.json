@@ -1,0 +1,629 @@
+{
+  "id": "B09-05",
+  "voice": "am_michael",
+  "duration_sec": 53.007,
+  "sample_rate": 24000,
+  "word_count_whisper": 124,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -1.9
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.54,
+      "end": 0.94
+    },
+    {
+      "word": "balances",
+      "start": 0.94,
+      "end": 1.56
+    },
+    {
+      "word": "a",
+      "start": 1.56,
+      "end": 1.88
+    },
+    {
+      "word": "payload",
+      "start": 1.88,
+      "end": 2.2
+    },
+    {
+      "word": "crate",
+      "start": 2.2,
+      "end": 2.54
+    },
+    {
+      "word": "overhead.",
+      "start": 2.54,
+      "end": 2.9
+    },
+    {
+      "word": "Lean",
+      "start": 3.68,
+      "end": 3.82
+    },
+    {
+      "word": "queries",
+      "start": 3.82,
+      "end": 4.18
+    },
+    {
+      "word": "float",
+      "start": 4.18,
+      "end": 4.64
+    },
+    {
+      "word": "like",
+      "start": 4.64,
+      "end": 5.08
+    },
+    {
+      "word": "tiny",
+      "start": 5.08,
+      "end": 5.36
+    },
+    {
+      "word": "blue",
+      "start": 5.36,
+      "end": 5.72
+    },
+    {
+      "word": "paper",
+      "start": 5.72,
+      "end": 6.06
+    },
+    {
+      "word": "envelopes.",
+      "start": 6.06,
+      "end": 6.78
+    },
+    {
+      "word": "Sam",
+      "start": 7.22,
+      "end": 7.26
+    },
+    {
+      "word": "selects",
+      "start": 7.26,
+      "end": 7.58
+    },
+    {
+      "word": "exact",
+      "start": 7.58,
+      "end": 8.02
+    },
+    {
+      "word": "columns,",
+      "start": 8.02,
+      "end": 8.52
+    },
+    {
+      "word": "keeping",
+      "start": 8.62,
+      "end": 9.0
+    },
+    {
+      "word": "his",
+      "start": 9.0,
+      "end": 9.28
+    },
+    {
+      "word": "crate",
+      "start": 9.28,
+      "end": 9.48
+    },
+    {
+      "word": "featherlight.",
+      "start": 9.48,
+      "end": 10.1
+    },
+    {
+      "word": "Ravi",
+      "start": 10.68,
+      "end": 10.88
+    },
+    {
+      "word": "carries",
+      "start": 10.88,
+      "end": 11.2
+    },
+    {
+      "word": "cardboard",
+      "start": 11.2,
+      "end": 11.58
+    },
+    {
+      "word": "near",
+      "start": 11.58,
+      "end": 12.0
+    },
+    {
+      "word": "the",
+      "start": 12.0,
+      "end": 12.12
+    },
+    {
+      "word": "pantry",
+      "start": 12.12,
+      "end": 12.5
+    },
+    {
+      "word": "fridge.",
+      "start": 12.5,
+      "end": 12.72
+    },
+    {
+      "word": "I'm",
+      "start": 13.52,
+      "end": 13.7
+    },
+    {
+      "word": "Mia,",
+      "start": 13.7,
+      "end": 13.82
+    },
+    {
+      "word": "trimming",
+      "start": 14.22,
+      "end": 14.52
+    },
+    {
+      "word": "bloated",
+      "start": 14.52,
+      "end": 14.86
+    },
+    {
+      "word": "payloads",
+      "start": 14.86,
+      "end": 15.56
+    },
+    {
+      "word": "before",
+      "start": 15.56,
+      "end": 15.72
+    },
+    {
+      "word": "production.",
+      "start": 15.72,
+      "end": 16.18
+    },
+    {
+      "word": "Before",
+      "start": 17.04,
+      "end": 17.06
+    },
+    {
+      "word": "demo,",
+      "start": 17.06,
+      "end": 17.38
+    },
+    {
+      "word": "Leo",
+      "start": 17.8,
+      "end": 17.86
+    },
+    {
+      "word": "checks",
+      "start": 17.86,
+      "end": 18.24
+    },
+    {
+      "word": "each",
+      "start": 18.24,
+      "end": 18.52
+    },
+    {
+      "word": "user's",
+      "start": 18.52,
+      "end": 19.04
+    },
+    {
+      "word": "active",
+      "start": 19.04,
+      "end": 19.38
+    },
+    {
+      "word": "flag.",
+      "start": 19.38,
+      "end": 19.64
+    },
+    {
+      "word": "Instead",
+      "start": 20.42,
+      "end": 20.62
+    },
+    {
+      "word": "of",
+      "start": 20.62,
+      "end": 20.78
+    },
+    {
+      "word": "one",
+      "start": 20.78,
+      "end": 20.96
+    },
+    {
+      "word": "column,",
+      "start": 20.96,
+      "end": 21.34
+    },
+    {
+      "word": "he",
+      "start": 21.6,
+      "end": 21.68
+    },
+    {
+      "word": "writes",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "word": "select",
+      "start": 21.84,
+      "end": 22.24
+    },
+    {
+      "word": "star.",
+      "start": 22.24,
+      "end": 22.7
+    },
+    {
+      "word": "That",
+      "start": 23.48,
+      "end": 23.52
+    },
+    {
+      "word": "table",
+      "start": 23.52,
+      "end": 23.82
+    },
+    {
+      "word": "stores",
+      "start": 23.82,
+      "end": 24.18
+    },
+    {
+      "word": "massive",
+      "start": 24.18,
+      "end": 24.94
+    },
+    {
+      "word": "raw",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "word": "audit",
+      "start": 25.2,
+      "end": 25.62
+    },
+    {
+      "word": "blobs",
+      "start": 25.62,
+      "end": 26.08
+    },
+    {
+      "word": "inside.",
+      "start": 26.08,
+      "end": 26.38
+    },
+    {
+      "word": "Instantly,",
+      "start": 27.1,
+      "end": 27.64
+    },
+    {
+      "word": "Leo's",
+      "start": 27.82,
+      "end": 28.14
+    },
+    {
+      "word": "envelope",
+      "start": 28.14,
+      "end": 28.46
+    },
+    {
+      "word": "inflates",
+      "start": 28.46,
+      "end": 29.2
+    },
+    {
+      "word": "into",
+      "start": 29.2,
+      "end": 29.38
+    },
+    {
+      "word": "a",
+      "start": 29.38,
+      "end": 29.54
+    },
+    {
+      "word": "concrete",
+      "start": 29.54,
+      "end": 29.86
+    },
+    {
+      "word": "container.",
+      "start": 29.86,
+      "end": 30.5
+    },
+    {
+      "word": "Heavy",
+      "start": 30.98,
+      "end": 31.2
+    },
+    {
+      "word": "network",
+      "start": 31.2,
+      "end": 31.5
+    },
+    {
+      "word": "wires",
+      "start": 31.5,
+      "end": 31.98
+    },
+    {
+      "word": "groan",
+      "start": 31.98,
+      "end": 32.66
+    },
+    {
+      "word": "and",
+      "start": 32.66,
+      "end": 32.74
+    },
+    {
+      "word": "snap",
+      "start": 32.74,
+      "end": 33.0
+    },
+    {
+      "word": "across",
+      "start": 33.0,
+      "end": 33.32
+    },
+    {
+      "word": "cubicles.",
+      "start": 33.32,
+      "end": 33.9
+    },
+    {
+      "word": "Across",
+      "start": 34.46,
+      "end": 34.64
+    },
+    {
+      "word": "the",
+      "start": 34.64,
+      "end": 34.92
+    },
+    {
+      "word": "monitor",
+      "start": 34.92,
+      "end": 35.18
+    },
+    {
+      "word": "wall,",
+      "start": 35.18,
+      "end": 35.58
+    },
+    {
+      "word": "API",
+      "start": 35.84,
+      "end": 36.04
+    },
+    {
+      "word": "memory",
+      "start": 36.04,
+      "end": 36.84
+    },
+    {
+      "word": "spikes",
+      "start": 36.84,
+      "end": 37.18
+    },
+    {
+      "word": "red.",
+      "start": 37.18,
+      "end": 37.58
+    },
+    {
+      "word": "Sam",
+      "start": 38.28,
+      "end": 38.4
+    },
+    {
+      "word": "ducks",
+      "start": 38.4,
+      "end": 38.6
+    },
+    {
+      "word": "under",
+      "start": 38.6,
+      "end": 38.92
+    },
+    {
+      "word": "desks",
+      "start": 38.92,
+      "end": 39.2
+    },
+    {
+      "word": "as",
+      "start": 39.2,
+      "end": 39.58
+    },
+    {
+      "word": "Ravi",
+      "start": 39.58,
+      "end": 39.94
+    },
+    {
+      "word": "drops",
+      "start": 39.94,
+      "end": 40.26
+    },
+    {
+      "word": "snacks.",
+      "start": 40.26,
+      "end": 40.6
+    },
+    {
+      "word": "Leo",
+      "start": 41.62,
+      "end": 41.62
+    },
+    {
+      "word": "wheezes",
+      "start": 41.62,
+      "end": 42.1
+    },
+    {
+      "word": "beneath",
+      "start": 42.1,
+      "end": 42.34
+    },
+    {
+      "word": "steel.",
+      "start": 42.34,
+      "end": 42.78
+    },
+    {
+      "word": "I",
+      "start": 43.48,
+      "end": 43.5
+    },
+    {
+      "word": "checked",
+      "start": 43.5,
+      "end": 43.72
+    },
+    {
+      "word": "one",
+      "start": 43.72,
+      "end": 44.04
+    },
+    {
+      "word": "boolean.",
+      "start": 44.04,
+      "end": 44.32
+    },
+    {
+      "word": "I",
+      "start": 45.2,
+      "end": 45.26
+    },
+    {
+      "word": "rewrite",
+      "start": 45.26,
+      "end": 45.42
+    },
+    {
+      "word": "his",
+      "start": 45.42,
+      "end": 45.8
+    },
+    {
+      "word": "query,",
+      "start": 45.8,
+      "end": 46.02
+    },
+    {
+      "word": "selecting",
+      "start": 46.02,
+      "end": 46.56
+    },
+    {
+      "word": "two",
+      "start": 46.56,
+      "end": 46.94
+    },
+    {
+      "word": "columns",
+      "start": 46.94,
+      "end": 47.38
+    },
+    {
+      "word": "cleanly.",
+      "start": 47.38,
+      "end": 48.14
+    },
+    {
+      "word": "His",
+      "start": 48.64,
+      "end": 48.7
+    },
+    {
+      "word": "crushing",
+      "start": 48.7,
+      "end": 48.94
+    },
+    {
+      "word": "container",
+      "start": 48.94,
+      "end": 49.48
+    },
+    {
+      "word": "shrinks",
+      "start": 49.48,
+      "end": 50.04
+    },
+    {
+      "word": "back",
+      "start": 50.04,
+      "end": 50.28
+    },
+    {
+      "word": "into",
+      "start": 50.28,
+      "end": 50.48
+    },
+    {
+      "word": "paper.",
+      "start": 50.48,
+      "end": 50.84
+    },
+    {
+      "word": "Select",
+      "start": 51.42,
+      "end": 51.58
+    },
+    {
+      "word": "only",
+      "start": 51.58,
+      "end": 51.96
+    },
+    {
+      "word": "what",
+      "start": 51.96,
+      "end": 52.32
+    },
+    {
+      "word": "you",
+      "start": 52.32,
+      "end": 52.5
+    },
+    {
+      "word": "need.",
+      "start": 52.5,
+      "end": 52.7
+    }
+  ],
+  "patch": "line 2 respliced: 'queer is' -> 'queries' (TTS input 'kwee-reez'); lines 3+ unchanged"
+}

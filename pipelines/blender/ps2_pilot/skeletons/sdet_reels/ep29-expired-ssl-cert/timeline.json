@@ -1,0 +1,86 @@
+{
+  "end": 27.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_pan",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 3.0,
+          "text": "Sales says our site is completely down."
+        },
+        {
+          "who": "SAM",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Ping works. HTTP is fine."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "Our SSL cert expired four minutes ago."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.4,
+          "d": 3.2,
+          "text": "Auto-renew failed silently ninety days back."
+        }
+      ],
+      "visual_state": "Padlock icon shatters into red Expired banner"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.0,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 14.3,
+          "d": 3.1,
+          "text": "Forcing Certbot renewal now. Pushing edge."
+        },
+        {
+          "who": "MIA",
+          "t": 17.7,
+          "d": 3.0,
+          "text": "Padlock is green across all regions."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.0,
+      "t1": 27.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.3,
+          "d": 2.6,
+          "text": "Put cert expiry in alerts today."
+        },
+        {
+          "who": "RAVI",
+          "t": 24.1,
+          "d": 2.6,
+          "text": "Check the other subdomains. Hurry."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 27.512,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.155,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 2.034,
+     "text": "QA broke checkout in four seconds."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.155,
+   "t1": 7.72,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.155,
+     "d": 2.446,
+     "text": "I literally just entered quantity zero."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.72,
+   "t1": 11.309,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.72,
+     "d": 2.468,
+     "text": "The discount engine divided by item count."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.309,
+   "t1": 13.984,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.309,
+     "d": 1.555,
+     "text": "Who orders zero of a shirt?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.984,
+   "t1": 17.688,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.984,
+     "d": 2.584,
+     "text": "Bots, angry users, and every good tester."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.688,
+   "t1": 21.476,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.688,
+     "d": 2.669,
+     "text": "Schema validation added. Rejects below one."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.476,
+   "t1": 24.535,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 21.476,
+     "d": 1.939,
+     "text": "Nice. Now try negative five."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.535,
+   "t1": 27.512,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.535,
+     "d": 1.856,
+     "text": "Stop typing into prod. Test."
+    }
+   ]
+  }
+ ]
+}

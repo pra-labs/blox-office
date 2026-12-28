@@ -1,0 +1,86 @@
+{
+  "end": 29.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 0.3,
+          "d": 3.1,
+          "text": "Running ALTER TABLE on prod right now."
+        },
+        {
+          "who": "MIA",
+          "t": 3.7,
+          "d": 3.0,
+          "text": "Without expand-and-contract? Stop!"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 7.3,
+          "d": 3.4,
+          "text": "Every checkout write just queued behind it."
+        },
+        {
+          "who": "LEO",
+          "t": 11.0,
+          "d": 3.6,
+          "text": "How long does the table lock last?"
+        }
+      ],
+      "visual_state": "Database diagram locks solid red: 412 blocked writes"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 23.0,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 15.3,
+          "d": 3.5,
+          "text": "Kill the migration. Add the column nullable."
+        },
+        {
+          "who": "RAVI",
+          "t": 19.1,
+          "d": 3.5,
+          "text": "Backfill in batches, swap next release."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 23.0,
+      "t1": 29.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 23.3,
+          "d": 2.7,
+          "text": "Locks cleared. Writes flowing again."
+        },
+        {
+          "who": "LEO",
+          "t": 26.2,
+          "d": 2.5,
+          "text": "Next migration, rehearse twice. Ship."
+        }
+      ]
+    }
+  ]
+}

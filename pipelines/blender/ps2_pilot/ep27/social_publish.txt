@@ -1,0 +1,6 @@
+[INSTAGRAM REELS]
+Title: Cold Cache Tax
+Hook: Redis just restarted during peak traffic.
+Caption: The homepage takes twelve seconds because every request is now a cache miss. Pre-warm the top keys on deploy next time.
+Hashtags: #ps2style #softwarehumor #devlife #redis #caching #techcomedy #shorts
+CTA: Follow for the next episode, and share an outage you survived.

@@ -1,0 +1,86 @@
+{
+  "end": 26.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "low_hero",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Why did you decline my quick sync?"
+        },
+        {
+          "who": "MIA",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "No agenda, no link, ten attendees."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 13.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 6.8,
+          "d": 3.2,
+          "text": "She deployed the declined invite shield."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.2,
+          "d": 3.0,
+          "text": "My whole afternoon just opened up."
+        }
+      ],
+      "visual_state": "Calendar shield blocks 'Quick Sync', 'Touchbase', 'Brainstorm'"
+    },
+    {
+      "name": "s03",
+      "t0": 13.5,
+      "t1": 20.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 13.8,
+          "d": 3.2,
+          "text": "Fine, I put the question in Slack."
+        },
+        {
+          "who": "MIA",
+          "t": 17.3,
+          "d": 2.9,
+          "text": "Answered in twenty seconds. No call needed."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 20.5,
+      "t1": 26.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 20.8,
+          "d": 2.6,
+          "text": "Teach me that superpower."
+        },
+        {
+          "who": "RAVI",
+          "t": 23.6,
+          "d": 2.6,
+          "text": "Hit decline with pride. Shield."
+        }
+      ]
+    }
+  ]
+}

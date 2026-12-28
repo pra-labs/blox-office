@@ -1,0 +1,109 @@
+{
+ "end": 26.989,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.356,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.056,
+     "text": "Ravi's dot stayed green since seven."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.356,
+   "t1": 6.53,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.356,
+     "d": 0.874,
+     "text": "Check his desk."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.53,
+   "t1": 9.662,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 6.53,
+     "d": 1.832,
+     "text": "A coffee mug is spinning his trackpad."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.662,
+   "t1": 12.995,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 9.662,
+     "d": 2.033,
+     "text": "At least he committed the PR already."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.995,
+   "t1": 16.928,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 12.995,
+     "d": 2.633,
+     "text": "Measure shipped work, not green Slack dots."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.928,
+   "t1": 20.654,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 16.928,
+     "d": 2.426,
+     "text": "Back from lunch. Ready for code review."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.654,
+   "t1": 23.789,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.654,
+     "d": 1.835,
+     "text": "Nice mug trick. Ship the feature."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.789,
+   "t1": 26.989,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 23.789,
+     "d": 1.9,
+     "text": "Dot stays green forever. Idle."
+    }
+   ]
+  }
+ ]
+}

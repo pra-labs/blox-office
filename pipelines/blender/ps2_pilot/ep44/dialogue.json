@@ -1,0 +1,132 @@
+{
+ "title": "ep44-empty-agenda-black-hole",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Thanks for joining. What should we cover?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "You called the meeting with no agenda.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Six people staring at a blinking cursor.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "That's the empty agenda black hole.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "No agenda means auto-cancel.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Giving everyone back forty-two minutes now.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Best meeting we didn't have.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Write three bullets first. End.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.36
+  }
+ ]
+}

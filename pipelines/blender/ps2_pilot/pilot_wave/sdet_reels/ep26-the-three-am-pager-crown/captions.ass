@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,62,&H00FFFFFF&,&H004DE1FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:03.00,Default,LEO,0,0,0,,LEO: Who owns the 3AM pager crown?
+Dialogue: 0,0:00:03.30,0:00:06.30,Default,SAM,0,0,0,,SAM: My phone hasn't slept since Tuesday.
+Dialogue: 0,0:00:06.80,0:00:10.20,Default,MIA,0,0,0,,MIA: That's a false alarm from canary seven.
+Dialogue: 0,0:00:10.50,0:00:13.70,Default,RAVI,0,0,0,,RAVI: You muted Slack, not PagerDuty.
+Dialogue: 0,0:00:14.30,0:00:17.60,Default,SAM,0,0,0,,SAM: Silence the threshold before I quit.
+Dialogue: 0,0:00:17.90,0:00:21.10,Default,MIA,0,0,0,,MIA: Fixed. CPU spikes won't wake you.
+Dialogue: 0,0:00:21.80,0:00:24.40,Default,LEO,0,0,0,,LEO: Congrats, you're still on-call.
+Dialogue: 0,0:00:24.70,0:00:27.10,Default,SAM,0,0,0,,SAM: Passing the crown. Next.

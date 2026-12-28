@@ -1,0 +1,109 @@
+{
+ "end": 26.984,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.419,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.289,
+     "text": "Nobody noticed payments failed two hours?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.419,
+   "t1": 7.091,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.419,
+     "d": 1.543,
+     "text": "Dashboard stayed green all day."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.091,
+   "t1": 10.679,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.091,
+     "d": 2.458,
+     "text": "A silent catch block swallowed the exception."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.679,
+   "t1": 13.88,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.679,
+     "d": 2.071,
+     "text": "The log literally screamed since noon."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.88,
+   "t1": 17.503,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 13.88,
+     "d": 2.493,
+     "text": "Deleting empty catch blocks and routing alerts."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.503,
+   "t1": 20.993,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.503,
+     "d": 2.36,
+     "text": "Structured errors only. No more noise."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.993,
+   "t1": 23.781,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.993,
+     "d": 1.658,
+     "text": "Now we actually read the logs."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.781,
+   "t1": 26.984,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.781,
+     "d": 2.073,
+     "text": "Unread count hits zero. Check."
+    }
+   ]
+  }
+ ]
+}

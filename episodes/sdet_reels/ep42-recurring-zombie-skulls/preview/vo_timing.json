@@ -1,0 +1,658 @@
+{
+  "id": "B02-19",
+  "voice": "am_michael",
+  "duration_sec": 48.975,
+  "sample_rate": 24000,
+  "word_count_whisper": 129,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.62,
+      "end": 0.94
+    },
+    {
+      "word": "sees",
+      "start": 0.94,
+      "end": 1.36
+    },
+    {
+      "word": "dead",
+      "start": 1.36,
+      "end": 1.7
+    },
+    {
+      "word": "recurring",
+      "start": 1.7,
+      "end": 1.98
+    },
+    {
+      "word": "calls",
+      "start": 1.98,
+      "end": 2.58
+    },
+    {
+      "word": "as",
+      "start": 2.58,
+      "end": 2.84
+    },
+    {
+      "word": "green",
+      "start": 2.84,
+      "end": 3.08
+    },
+    {
+      "word": "skulls,",
+      "start": 3.08,
+      "end": 3.46
+    },
+    {
+      "word": "canceled",
+      "start": 4.08,
+      "end": 4.56
+    },
+    {
+      "word": "projects",
+      "start": 4.56,
+      "end": 4.94
+    },
+    {
+      "word": "linger",
+      "start": 4.94,
+      "end": 5.32
+    },
+    {
+      "word": "if",
+      "start": 5.32,
+      "end": 6.08
+    },
+    {
+      "word": "nobody",
+      "start": 6.08,
+      "end": 6.08
+    },
+    {
+      "word": "deletes",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "word": "the",
+      "start": 6.48,
+      "end": 6.6
+    },
+    {
+      "word": "series.",
+      "start": 6.6,
+      "end": 6.92
+    },
+    {
+      "word": "Mia",
+      "start": 7.7,
+      "end": 7.72
+    },
+    {
+      "word": "clears",
+      "start": 7.72,
+      "end": 7.98
+    },
+    {
+      "word": "her",
+      "start": 7.98,
+      "end": 8.24
+    },
+    {
+      "word": "cleanly",
+      "start": 8.24,
+      "end": 8.78
+    },
+    {
+      "word": "inside",
+      "start": 8.78,
+      "end": 9.06
+    },
+    {
+      "word": "her",
+      "start": 9.06,
+      "end": 9.34
+    },
+    {
+      "word": "cubicle.",
+      "start": 9.34,
+      "end": 9.78
+    },
+    {
+      "word": "Sam",
+      "start": 10.36,
+      "end": 10.5
+    },
+    {
+      "word": "sweeps",
+      "start": 10.5,
+      "end": 10.74
+    },
+    {
+      "word": "them",
+      "start": 10.74,
+      "end": 11.06
+    },
+    {
+      "word": "off",
+      "start": 11.06,
+      "end": 11.2
+    },
+    {
+      "word": "the",
+      "start": 11.2,
+      "end": 11.34
+    },
+    {
+      "word": "monitor",
+      "start": 11.34,
+      "end": 11.58
+    },
+    {
+      "word": "wall.",
+      "start": 11.58,
+      "end": 11.96
+    },
+    {
+      "word": "I",
+      "start": 12.68,
+      "end": 12.68
+    },
+    {
+      "word": "thought",
+      "start": 12.68,
+      "end": 12.88
+    },
+    {
+      "word": "our",
+      "start": 12.88,
+      "end": 13.02
+    },
+    {
+      "word": "cue",
+      "start": 13.02,
+      "end": 13.24
+    },
+    {
+      "word": "one",
+      "start": 13.24,
+      "end": 13.52
+    },
+    {
+      "word": "sink",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "word": "died",
+      "start": 13.84,
+      "end": 14.14
+    },
+    {
+      "word": "months",
+      "start": 14.14,
+      "end": 14.46
+    },
+    {
+      "word": "ago.",
+      "start": 14.46,
+      "end": 14.84
+    },
+    {
+      "word": "Then",
+      "start": 15.52,
+      "end": 15.54
+    },
+    {
+      "word": "Tuesday",
+      "start": 15.54,
+      "end": 15.76
+    },
+    {
+      "word": "struck",
+      "start": 15.76,
+      "end": 16.28
+    },
+    {
+      "word": "10",
+      "start": 16.28,
+      "end": 16.64
+    },
+    {
+      "word": "and",
+      "start": 16.64,
+      "end": 17.14
+    },
+    {
+      "word": "lights",
+      "start": 17.14,
+      "end": 17.3
+    },
+    {
+      "word": "flickered",
+      "start": 17.3,
+      "end": 17.84
+    },
+    {
+      "word": "cold.",
+      "start": 17.84,
+      "end": 18.1
+    },
+    {
+      "word": "A",
+      "start": 18.9,
+      "end": 18.94
+    },
+    {
+      "word": "green",
+      "start": 18.94,
+      "end": 19.16
+    },
+    {
+      "word": "skull",
+      "start": 19.16,
+      "end": 19.54
+    },
+    {
+      "word": "burst",
+      "start": 19.54,
+      "end": 19.9
+    },
+    {
+      "word": "out",
+      "start": 19.9,
+      "end": 20.2
+    },
+    {
+      "word": "of",
+      "start": 20.2,
+      "end": 20.34
+    },
+    {
+      "word": "Ravi's",
+      "start": 20.34,
+      "end": 20.78
+    },
+    {
+      "word": "pantry",
+      "start": 20.78,
+      "end": 21.22
+    },
+    {
+      "word": "mug.",
+      "start": 21.22,
+      "end": 21.4
+    },
+    {
+      "word": "More",
+      "start": 22.24,
+      "end": 22.24
+    },
+    {
+      "word": "skulls",
+      "start": 22.24,
+      "end": 22.5
+    },
+    {
+      "word": "popped",
+      "start": 22.5,
+      "end": 22.92
+    },
+    {
+      "word": "above",
+      "start": 22.92,
+      "end": 23.34
+    },
+    {
+      "word": "Leo,",
+      "start": 23.34,
+      "end": 23.58
+    },
+    {
+      "word": "Sam,",
+      "start": 23.92,
+      "end": 24.1
+    },
+    {
+      "word": "and",
+      "start": 24.32,
+      "end": 24.34
+    },
+    {
+      "word": "Mia.",
+      "start": 24.34,
+      "end": 24.5
+    },
+    {
+      "word": "Our",
+      "start": 25.16,
+      "end": 25.22
+    },
+    {
+      "word": "rolling",
+      "start": 25.22,
+      "end": 25.6
+    },
+    {
+      "word": "chairs",
+      "start": 25.6,
+      "end": 25.92
+    },
+    {
+      "word": "drifted",
+      "start": 25.92,
+      "end": 26.32
+    },
+    {
+      "word": "toward",
+      "start": 26.32,
+      "end": 26.72
+    },
+    {
+      "word": "the",
+      "start": 26.72,
+      "end": 26.92
+    },
+    {
+      "word": "meeting",
+      "start": 26.92,
+      "end": 27.08
+    },
+    {
+      "word": "zone.",
+      "start": 27.08,
+      "end": 27.4
+    },
+    {
+      "word": "Nobody",
+      "start": 27.94,
+      "end": 28.26
+    },
+    {
+      "word": "owned",
+      "start": 28.26,
+      "end": 28.68
+    },
+    {
+      "word": "it",
+      "start": 28.68,
+      "end": 28.9
+    },
+    {
+      "word": "and",
+      "start": 28.9,
+      "end": 29.04
+    },
+    {
+      "word": "nobody",
+      "start": 29.04,
+      "end": 29.26
+    },
+    {
+      "word": "knew",
+      "start": 29.26,
+      "end": 29.62
+    },
+    {
+      "word": "the",
+      "start": 29.62,
+      "end": 29.74
+    },
+    {
+      "word": "topic.",
+      "start": 29.74,
+      "end": 30.2
+    },
+    {
+      "word": "Sam",
+      "start": 30.74,
+      "end": 30.96
+    },
+    {
+      "word": "tapped",
+      "start": 30.96,
+      "end": 31.18
+    },
+    {
+      "word": "Delete",
+      "start": 31.18,
+      "end": 31.56
+    },
+    {
+      "word": "today",
+      "start": 31.56,
+      "end": 31.94
+    },
+    {
+      "word": "and",
+      "start": 31.94,
+      "end": 32.24
+    },
+    {
+      "word": "two",
+      "start": 32.24,
+      "end": 32.42
+    },
+    {
+      "word": "skulls",
+      "start": 32.42,
+      "end": 32.72
+    },
+    {
+      "word": "regrew.",
+      "start": 32.72,
+      "end": 33.28
+    },
+    {
+      "word": "Leo",
+      "start": 33.78,
+      "end": 34.02
+    },
+    {
+      "word": "hit",
+      "start": 34.02,
+      "end": 34.38
+    },
+    {
+      "word": "Leave",
+      "start": 34.38,
+      "end": 34.56
+    },
+    {
+      "word": "series",
+      "start": 34.56,
+      "end": 34.94
+    },
+    {
+      "word": "while",
+      "start": 34.94,
+      "end": 35.3
+    },
+    {
+      "word": "skulls",
+      "start": 35.3,
+      "end": 35.54
+    },
+    {
+      "word": "laughed",
+      "start": 35.54,
+      "end": 36.1
+    },
+    {
+      "word": "louder.",
+      "start": 36.1,
+      "end": 36.44
+    },
+    {
+      "word": "The",
+      "start": 37.14,
+      "end": 37.16
+    },
+    {
+      "word": "wall",
+      "start": 37.16,
+      "end": 37.34
+    },
+    {
+      "word": "flashed,",
+      "start": 37.34,
+      "end": 37.8
+    },
+    {
+      "word": "waiting",
+      "start": 38.28,
+      "end": 38.46
+    },
+    {
+      "word": "for",
+      "start": 38.46,
+      "end": 38.78
+    },
+    {
+      "word": "organizer",
+      "start": 38.78,
+      "end": 39.18
+    },
+    {
+      "word": "from",
+      "start": 39.18,
+      "end": 39.68
+    },
+    {
+      "word": "April.",
+      "start": 39.68,
+      "end": 39.86
+    },
+    {
+      "word": "Mia",
+      "start": 40.76,
+      "end": 40.76
+    },
+    {
+      "word": "grabbed",
+      "start": 40.76,
+      "end": 41.02
+    },
+    {
+      "word": "the",
+      "start": 41.02,
+      "end": 41.3
+    },
+    {
+      "word": "keyboard",
+      "start": 41.3,
+      "end": 41.62
+    },
+    {
+      "word": "and",
+      "start": 41.62,
+      "end": 41.92
+    },
+    {
+      "word": "purged",
+      "start": 41.92,
+      "end": 42.3
+    },
+    {
+      "word": "the",
+      "start": 42.3,
+      "end": 42.42
+    },
+    {
+      "word": "series.",
+      "start": 42.42,
+      "end": 42.72
+    },
+    {
+      "word": "Every",
+      "start": 43.6,
+      "end": 43.6
+    },
+    {
+      "word": "green",
+      "start": 43.6,
+      "end": 43.84
+    },
+    {
+      "word": "skull",
+      "start": 43.84,
+      "end": 44.28
+    },
+    {
+      "word": "popped",
+      "start": 44.28,
+      "end": 44.74
+    },
+    {
+      "word": "cleanly",
+      "start": 44.74,
+      "end": 45.38
+    },
+    {
+      "word": "into",
+      "start": 45.38,
+      "end": 45.6
+    },
+    {
+      "word": "thin",
+      "start": 45.6,
+      "end": 45.84
+    },
+    {
+      "word": "air.",
+      "start": 45.84,
+      "end": 46.28
+    },
+    {
+      "word": "Delete",
+      "start": 46.86,
+      "end": 47.02
+    },
+    {
+      "word": "the",
+      "start": 47.02,
+      "end": 47.26
+    },
+    {
+      "word": "series",
+      "start": 47.26,
+      "end": 47.62
+    },
+    {
+      "word": "not",
+      "start": 47.62,
+      "end": 48.04
+    },
+    {
+      "word": "just",
+      "start": 48.04,
+      "end": 48.36
+    },
+    {
+      "word": "today.",
+      "start": 48.36,
+      "end": 48.64
+    }
+  ]
+}

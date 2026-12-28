@@ -1,0 +1,86 @@
+{
+  "end": 27.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Friendly reminder, that API is still blocked."
+        },
+        {
+          "who": "SAM",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Hold on\u2014he added Leo to CC."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "That's not a reminder. That's escalation warfare."
+        },
+        {
+          "who": "LEO",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "Why am I on Monday's thread?"
+        }
+      ],
+      "visual_state": "CC field blinks red siren: 'leo@example.invalid added'"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 14.3,
+          "d": 3.4,
+          "text": "Walk over before nuking the thread."
+        },
+        {
+          "who": "RAVI",
+          "t": 18.0,
+          "d": 3.1,
+          "text": "Moving Leo back to BCC."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.5,
+      "t1": 27.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 21.8,
+          "d": 2.6,
+          "text": "Don't BCC him either."
+        },
+        {
+          "who": "LEO",
+          "t": 24.6,
+          "d": 2.6,
+          "text": "Talk directly. Drop."
+        }
+      ]
+    }
+  ]
+}

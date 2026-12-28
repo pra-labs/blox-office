@@ -1,0 +1,86 @@
+{
+  "end": 26.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Why is user search melting the CPU?"
+        },
+        {
+          "who": "SAM",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Let me run EXPLAIN right now."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 13.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 6.8,
+          "d": 3.2,
+          "text": "Zero index on the email column."
+        },
+        {
+          "who": "LEO",
+          "t": 10.2,
+          "d": 3.0,
+          "text": "Reads the whole table every keystroke?"
+        }
+      ],
+      "visual_state": "EXPLAIN plan lights up SEQ SCAN on 900K rows"
+    },
+    {
+      "name": "s03",
+      "t0": 13.5,
+      "t1": 20.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 13.8,
+          "d": 3.2,
+          "text": "Creating a concurrent index. Hold tight."
+        },
+        {
+          "who": "MIA",
+          "t": 17.3,
+          "d": 2.9,
+          "text": "Four milliseconds flat. CPU dropped sixty percent."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 20.5,
+      "t1": 26.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 20.8,
+          "d": 2.6,
+          "text": "One line saved a server upgrade."
+        },
+        {
+          "who": "RAVI",
+          "t": 23.7,
+          "d": 2.4,
+          "text": "Now index your brain. Deploy."
+        }
+      ]
+    }
+  ]
+}

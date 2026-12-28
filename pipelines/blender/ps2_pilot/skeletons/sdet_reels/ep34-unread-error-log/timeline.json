@@ -1,0 +1,86 @@
+{
+  "end": 27.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Nobody noticed payments failed two hours?"
+        },
+        {
+          "who": "SAM",
+          "t": 3.3,
+          "d": 2.9,
+          "text": "Dashboard stayed green all day."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "A silent catch block swallowed the exception."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "The log literally screamed since noon."
+        }
+      ],
+      "visual_state": "Log wall highlights 14K spam WARNs burying 1 FATAL"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.0,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 14.3,
+          "d": 3.2,
+          "text": "Deleting empty catch blocks and routing alerts."
+        },
+        {
+          "who": "MIA",
+          "t": 17.8,
+          "d": 2.9,
+          "text": "Structured errors only. No more noise."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.0,
+      "t1": 27.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.3,
+          "d": 2.6,
+          "text": "Now we actually read the logs."
+        },
+        {
+          "who": "RAVI",
+          "t": 24.1,
+          "d": 2.6,
+          "text": "Unread count hits zero. Check."
+        }
+      ]
+    }
+  ]
+}

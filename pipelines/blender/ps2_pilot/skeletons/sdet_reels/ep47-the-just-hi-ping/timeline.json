@@ -1,0 +1,86 @@
+{
+  "end": 26.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Leo just DM'd me one word: Hi."
+        },
+        {
+          "who": "MIA",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Stare back until he asks the question."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 13.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 6.8,
+          "d": 3.2,
+          "text": "Are you getting promoted or fired?"
+        },
+        {
+          "who": "SAM",
+          "t": 10.2,
+          "d": 3.0,
+          "text": "My heart rate just hit one-twenty."
+        }
+      ],
+      "visual_state": "Chat window stalls: 'Hi' + blinking '...' timer 04:00"
+    },
+    {
+      "name": "s03",
+      "t0": 13.5,
+      "t1": 20.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 13.8,
+          "d": 3.2,
+          "text": "Hey, do you have the staging link?"
+        },
+        {
+          "who": "MIA",
+          "t": 17.3,
+          "d": 2.9,
+          "text": "Could have sent that in one message."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 20.5,
+      "t1": 26.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 20.8,
+          "d": 2.6,
+          "text": "Don't say hi without context."
+        },
+        {
+          "who": "RAVI",
+          "t": 23.6,
+          "d": 2.6,
+          "text": "No hello. Ask."
+        }
+      ]
+    }
+  ]
+}

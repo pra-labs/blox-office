@@ -1,7 +1,6 @@
-"""EP25 The N+1 Storm - PS2 cutscene (27.4 s, 4 shots). Built on the EP24 v2 office set + _shared helpers.
+"""EP25 The N Plus One Storm - PS2 cutscene (28.0 s, 8 shots). Built on the EP24 v2 office set + _shared helpers.
 
 Run: blender -b --factory-startup -P story.py -- out build|preview|final
-Sam and Mia stand (left wall / window); Ravi stands at the water cooler; Leo sits behind the desk.
 """
 import bpy, sys, os, math, json
 from mathutils import Vector
@@ -20,6 +19,7 @@ kit.setup(end_t=END, out_dir=os.path.join(HERE, OUT), mode=MODE, aspect="9:16", 
 from kit import *  # noqa
 import ps2, stage, sets
 from punch_in import punch_in
+
 stage.load_timeline(os.path.join(HERE, "timeline.json"))
 
 load_library(os.path.join(SKILL, "assets", "animations", "UAL1_Standard.glb"))
@@ -53,31 +53,33 @@ stage.place("Sam", 0, SAM, look=LEO_H)
 stage.place("Mia", 0, MIA, look=LEO_H)
 stage.place("Ravi", 0, RAVI, look=LEO_H)
 
-# ================================================================== shots (one camera per timeline shot)
-stage.two_shot("s01", "Sam", "Mia", lens=28)                        # SAM froze / MIA one user
-stage.two_shot("s02", "Ravi", "Leo", lens=28)                       # RAVI loop / LEO DDoS
-stage.two_shot("s03", "Sam", "Mia", lens=28)                        # SAM JOIN / MIA zero queries
-stage.two_shot("s04", "Leo", "Ravi", lens=28)                       # LEO ship it / RAVI check logs
+# ================================================================== shots (generated: one shot per line)
+stage.single("s01", "Sam", size="medium", side=-15)
+stage.single("s02", "Mia", size="medium", side=-15)
+punch_in(bpy.context.scene.camera, 4.119, 5.019, 28, 31, hold_to=stage.span("s02")[1])
+stage.single("s03", "Ravi", size="medium", side=-15)
+stage.single("s04", "Leo", size="medium", side=-15)
+punch_in(bpy.context.scene.camera, 10.812, 11.712, 28, 31, hold_to=stage.span("s04")[1])
+stage.single("s05", "Sam", size="medium", side=-15)
+stage.single("s06", "Mia", size="medium", side=-15)
+punch_in(bpy.context.scene.camera, 17.570, 18.470, 28, 31, hold_to=stage.span("s06")[1])
+stage.single("s07", "Leo", size="medium", side=-15)
+stage.single("s08", "Ravi", size="medium", side=-15)
+punch_in(bpy.context.scene.camera, 24.450, 25.350, 28, 31, hold_to=stage.span("s08")[1])
 
-# reaction punch-ins (subtle lens push on the line that lands)
-cam = bpy.context.scene.camera
-L = {s: stage.lines(s) for s in ["s01", "s02", "s03", "s04"]}
-punch_in(cam, L["s02"][1]["t"], L["s02"][1]["t"] + 0.9, 28, 31, hold_to=stage.span("s02")[1])
-punch_in(cam, L["s04"][1]["t"], L["s04"][1]["t"] + 0.9, 28, 31, hold_to=stage.span("s04")[1])
-
-# ---- gestures (Mixamo) on the line, back to rest at the shot end
 def gesture(name, clip, t, back, shot_end, scale=1.0):
     act(name, clip, t, blend=0.25, scale=scale)
     act(name, back, shot_end, blend=0.0)
 
-gesture("Sam", "Talk_Loop", L["s01"][0]["t"], "Idle_Loop", stage.span("s01")[1])
-gesture("Mia", "Shrug", L["s01"][1]["t"] + 0.3, "Idle_Loop", stage.span("s01")[1])
-gesture("Ravi", "Argue_Loop", L["s02"][0]["t"], "Idle_Loop", stage.span("s02")[1])
-gesture("Leo", "Sitting_Talk_Loop", L["s02"][1]["t"], "Sitting_Idle_Loop", stage.span("s02")[1])
-gesture("Sam", "Talk_Loop", L["s03"][0]["t"], "Idle_Loop", stage.span("s03")[1])
-gesture("Mia", "Head_No", L["s03"][1]["t"], "Idle_Loop", stage.span("s03")[1])
-gesture("Leo", "Sitting_Talk_Loop", L["s04"][0]["t"], "Sitting_Idle_Loop", stage.span("s04")[1])
-gesture("Ravi", "Shrug", L["s04"][1]["t"] + 0.2, "Idle_Loop", END)
+# ---- gestures (Mixamo) on the line, back to rest at the shot end
+gesture("Sam", "Talk_Loop", 1.000, "Idle_Loop", stage.span("s01")[1])
+gesture("Mia", "Talk_Loop", 4.119, "Idle_Loop", stage.span("s02")[1])
+gesture("Ravi", "Talk_Loop", 7.097, "Idle_Loop", stage.span("s03")[1])
+gesture("Leo", "Sitting_Talk_Loop", 10.812, "Sitting_Idle_Loop", stage.span("s04")[1])
+gesture("Sam", "Talk_Loop", 14.465, "Idle_Loop", stage.span("s05")[1])
+gesture("Mia", "Talk_Loop", 17.570, "Idle_Loop", stage.span("s06")[1])
+gesture("Leo", "Sitting_Talk_Loop", 21.519, "Sitting_Idle_Loop", stage.span("s07")[1])
+gesture("Ravi", "Talk_Loop", 24.450, "Idle_Loop", stage.span("s08")[1])
 
 # ---- look + checks + render
 ps2.lights("office")

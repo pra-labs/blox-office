@@ -1,0 +1,72 @@
+{
+  "end": 33.0,
+  "archetype": "edge_case_routing",
+  "brand_beat": "Final 2s disclaimer chip + watermark: 'Satire/routing demo · @callmeddy.ai · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 12.4,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Humne AI ko prank call kiya. Bola: chest pain hai.",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 0.0,
+          "d": 6.2,
+          "text": "Comedy test: caller ne bola mujhe chest pain ho raha hai, token book karo."
+        },
+        {
+          "who": "AI",
+          "t": 6.2,
+          "d": 6.2,
+          "text": "AI ne token book nahi kiya."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 12.4,
+      "t1": 24.8,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "DOCTOR",
+          "t": 12.4,
+          "d": 6.2,
+          "text": "Seedha medical disclaimer diya aur emergency care ke liye call route kiya."
+        },
+        {
+          "who": "SYSTEM",
+          "t": 18.6,
+          "d": 6.2,
+          "text": "Smart receptionist sirf speed nahi, safety bhi dekhta hai."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 24.8,
+      "t1": 31.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: TokenCounter turns amber/red 'ESCALATE - EMERGENCY' instead of booking a token.",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 24.8,
+          "d": 6.2,
+          "text": "Note: Satire demo."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 31.0,
+      "t1": 33.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 2s disclaimer chip + watermark: 'Satire/routing demo · @callmeddy.ai · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

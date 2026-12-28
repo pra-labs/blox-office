@@ -1,0 +1,109 @@
+{
+ "end": 27.964,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.764,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.384,
+     "text": "Let's synergize our bandwidth and circle back."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.764,
+   "t1": 7.934,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.764,
+     "d": 1.79,
+     "text": "Can we just say we're behind schedule?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.934,
+   "t1": 11.506,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.934,
+     "d": 2.192,
+     "text": "That sentence had zero actual nouns."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.506,
+   "t1": 15.371,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.506,
+     "d": 2.485,
+     "text": "One more 'paradigm shift' hits the jackpot."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.371,
+   "t1": 18.783,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.371,
+     "d": 2.032,
+     "text": "Fine. The API is two days late."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.783,
+   "t1": 21.919,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.783,
+     "d": 1.756,
+     "text": "Was plain English really that scary?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.919,
+   "t1": 24.718,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.919,
+     "d": 1.419,
+     "text": "Now let's take this offline."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.718,
+   "t1": 27.964,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.718,
+     "d": 1.866,
+     "text": "Spin it again. Jackpot."
+    }
+   ]
+  }
+ ]
+}

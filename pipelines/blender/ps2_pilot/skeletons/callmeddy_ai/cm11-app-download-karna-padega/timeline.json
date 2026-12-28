@@ -1,0 +1,72 @@
+{
+  "end": 26.0,
+  "archetype": "trust_and_objections",
+  "brand_beat": "Final 1.5s top-safe-area chip: 'No app to install · @callmeddy.ai · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 9.6,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Ek aur app download karo? Patient phone kaat dega.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 4.8,
+          "text": "App download karo?"
+        },
+        {
+          "who": "CALLER",
+          "t": 4.8,
+          "d": 4.8,
+          "text": "Auntie ne phone kaat diya."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 9.6,
+      "t1": 19.2,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 9.6,
+          "d": 4.8,
+          "text": "Good news: no app to install."
+        },
+        {
+          "who": "SYSTEM",
+          "t": 14.4,
+          "d": 4.8,
+          "text": "Patient seedha call karta hai, AI receptionist Hindi ya English mein Token 6 book karti hai, aur WhatsApp pe slip aa jaati hai."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 19.2,
+      "t1": 24.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: App Store icon pops up and shatters; WhatsApp green tick replaces it, ending on the next incoming ring.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 19.2,
+          "d": 4.8,
+          "text": "Zero friction."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 24.0,
+      "t1": 26.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s top-safe-area chip: 'No app to install · @callmeddy.ai · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

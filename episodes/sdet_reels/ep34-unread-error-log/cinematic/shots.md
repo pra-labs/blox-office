@@ -1,0 +1,16 @@
+# EP34-UNREAD-ERROR-LOG — v2 Shot & Beat Sheet
+
+- **Duration:** 51.13s (9:16, 1080x1920)
+- **Base Map:** `base-map/office_base_v2.rbxl` (`alert_red` lighting preset)
+- **Zones:** `dev_floor` (primary), `server_room` (secondary)
+- **Overhead Device:** Floating warning triangle (`WarningTriangleBeacon`) above the head that dims cleanly when tuned or explodes into a strobe disco ball (`DiscoStrobeBall`) when muted.
+
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L3) | 0.00–10.16 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 6.2, 14]`, look_at `[0, 4.2, -4]` | Establishing push-in across `dev_floor`, FOV 54→50 | Cast row with pulsing triangles (`FocusDistance` 22→17, `InFocusRadius` 14, `FarIntensity` 0.28) | Sam `typing` at `[-10, 0, -4, 0]`, Leo `idle` at `[10, 0, -4, 0]`, Mia `typing` at `[-10, 0, 6, 180]`, Ravi `typing` at `[10, 0, 6, 180]` |
+| 2 | `02_RULE` (L4–L7) | 10.16–23.16 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `[-14, 5.0, 4]`, look_at Sam `[-10, 4.4, -4]` | Medium push-in on Sam muting channel + invisible stacked warnings, FOV 48→44 | Sam + `MutedChannelBadgeProp` (`FocusDistance` 10, `InFocusRadius` 6, `FarIntensity` 0.36) | Sam `typing` then `idle` smugly behind glowing triangle |
+| 3 | `03_INCITING` (L8–L9) | 23.16–29.98 | `server_room.aisle_push` `[42, 4.8, 6]` → `server_room.rack_closeup` `[36, 4.8, -2]`, look_at `[48, 4.6, -6]` | Tense aisle push into `PaymentDiskGaugeProp` hitting 99%→100% muted fatal alert, FOV 46 | `PaymentDiskGaugeProp` & red rack LEDs (`FocusDistance` 12→8, `InFocusRadius` 5, `FarIntensity` 0.42) | Server room empty; muted fatal pulse flashes across racks |
+| 4 | `04_ESCALATE_A` (L10–L11) | 29.98–37.30 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[-10, 5.2, -4]` → `[0, 4.2, -4]` | Snap impact shake + wide pull-back as `DiscoStrobeBall` bounces red strobes off cubicles, FOV 52 | `DiscoStrobeBall` above Sam (`FocusDistance` 11→20, `InFocusRadius` 8, `FarIntensity` 0.32) | Sam `shocked_recoil` under `DiscoExplodeBurst`; Mia & Ravi `facepalm` |
+| 5 | `04_ESCALATE_B` (L12) | 37.30–40.06 | `dev_floor` `[10, 4.8, 18]` → `[6, 5.0, 12]`, look_at Leo sprinting from `[4, 0, 30]` toward `[10, 4.5, 8]` | Low tracking pan catching Leo sprinting from `pantry` waving phone, FOV 50 | Leo sprinting in (`FocusDistance` 12, `InFocusRadius` 7, `FarIntensity` 0.34) | Leo `pointing` / waving phone in sprint |
+| 6 | `05_CLIMAX` (L13–L15) | 40.06–49.26 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `[-4, 5.0, 4]`, look_at Sam `[-10, 4.4, -4]` | Tight reaction cut: Sam yelling → Ravi pointing at `MutedChannelBadgeProp` → Mia restoring alerts, FOV 46 | Sam & Ravi (`FocusDistance` 9, `InFocusRadius` 6, `FarIntensity` 0.40) | Sam `shocked_recoil`; Ravi `pointing` at badge; Mia `typing` firing `AlertRestoreBurst` |
+| 7 | `06_ENDCARD` (L16) | 49.26–51.13 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 8.2, 22]`, look_at `[0, 4.2, -4]` | Calm centered lockoff (`Y=0.24` upper-middle safe band), FOV 54 | Whole `dev_floor` cast (`FocusDistance` 24, `InFocusRadius` 16, `FarIntensity` 0.30) | All cast `idle`; end-card motto: `Fix noisy alerts, don't mute.` |

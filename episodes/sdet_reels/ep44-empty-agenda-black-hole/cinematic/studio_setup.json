@@ -1,0 +1,33 @@
+{
+  "episode": "ep44-empty-agenda-black-hole",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "alert_red",
+  "script_file": "cinematic/Ep44Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "AgendaGlassOrb",
+    "BlackHoleVortex",
+    "FloatingMug_1..6",
+    "SwirlingStickyNote_1..8",
+    "FloatingKeyboardProp",
+    "VoidCollapseBurst",
+    "SaveSnapBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.871,
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "desk_units_4x",
+    "dual_monitors_code_text",
+    "dark_slate_feature_wall",
+    "coffee_mugs",
+    "desk_plants",
+    "chairs_no_back_leo",
+    "baseboards"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
+}

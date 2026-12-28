@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.28,
+  "MIA: QA broke checkout in four seconds."
+ ],
+ [
+  4.1,
+  6.85,
+  "RAVI: I literally just entered quantity zero."
+ ],
+ [
+  7.67,
+  10.44,
+  "SAM: The discount engine divided by item count."
+ ],
+ [
+  11.26,
+  13.11,
+  "LEO: Who orders zero of a shirt?"
+ ],
+ [
+  13.93,
+  16.82,
+  "MIA: Bots, angry users, and every good tester."
+ ],
+ [
+  17.64,
+  20.61,
+  "SAM: Schema validation added. Rejects below one."
+ ],
+ [
+  21.43,
+  23.67,
+  "RAVI: Nice. Now try negative five."
+ ],
+ [
+  24.49,
+  26.64,
+  "LEO: Stop typing into prod. Test."
+ ]
+]

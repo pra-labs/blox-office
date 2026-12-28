@@ -1,0 +1,109 @@
+{
+ "end": 27.532,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.308,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.278,
+     "text": "Container seven just OOMKilled again."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.308,
+   "t1": 7.316,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.308,
+     "d": 1.978,
+     "text": "We doubled the RAM last month."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.316,
+   "t1": 10.967,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.316,
+     "d": 2.621,
+     "text": "Adding RAM just buys a bigger balloon."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.967,
+   "t1": 14.851,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.967,
+     "d": 2.853,
+     "text": "An event listener is never unsubscribed."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.851,
+   "t1": 17.77,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.851,
+     "d": 1.889,
+     "text": "Added cleanup inside the close handler."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.77,
+   "t1": 21.272,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.77,
+     "d": 2.471,
+     "text": "Flatline at thirty percent. No drift."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.272,
+   "t1": 23.836,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.272,
+     "d": 1.535,
+     "text": "Great. Shrink the cluster back."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.836,
+   "t1": 27.532,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.836,
+     "d": 2.666,
+     "text": "Watch pod eight just in case. Watch."
+    }
+   ]
+  }
+ ]
+}

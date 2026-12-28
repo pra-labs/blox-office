@@ -1,0 +1,86 @@
+{
+  "end": 28.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.3,
+          "d": 3.0,
+          "text": "Five minutes left. Squeeze this PR in."
+        },
+        {
+          "who": "SAM",
+          "t": 3.6,
+          "d": 3.1,
+          "text": "It hasn't passed integration tests yet."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 7.3,
+          "d": 3.5,
+          "text": "Friday deploys always eat the weekend."
+        },
+        {
+          "who": "RAVI",
+          "t": 11.1,
+          "d": 3.5,
+          "text": "Pipeline skipped half the checks automatically."
+        }
+      ],
+      "visual_state": "Release board stamps 4:55 PM FORCE MERGE warning"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 15.3,
+          "d": 3.3,
+          "text": "I'm halting the train till Monday morning."
+        },
+        {
+          "who": "LEO",
+          "t": 18.9,
+          "d": 3.2,
+          "text": "Fine. One bug would ruin launch anyway."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.5,
+      "t1": 28.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 22.8,
+          "d": 2.6,
+          "text": "Best decision all week."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.7,
+          "d": 2.5,
+          "text": "Wait\u2014he merged it anyway. Run."
+        }
+      ]
+    }
+  ]
+}

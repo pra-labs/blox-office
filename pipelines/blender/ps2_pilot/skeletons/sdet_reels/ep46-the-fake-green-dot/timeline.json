@@ -1,0 +1,86 @@
+{
+  "end": 27.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_pan",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Ravi's dot stayed green since seven."
+        },
+        {
+          "who": "MIA",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Check his desk."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "A coffee mug is spinning his trackpad."
+        },
+        {
+          "who": "LEO",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "At least he committed the PR already."
+        }
+      ],
+      "visual_state": "Split view: Green 'Active' dot vs empty chair + jiggler"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 14.3,
+          "d": 3.2,
+          "text": "Measure shipped work, not green Slack dots."
+        },
+        {
+          "who": "RAVI",
+          "t": 17.8,
+          "d": 2.9,
+          "text": "Back from lunch. Ready for code review."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.0,
+      "t1": 27.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.3,
+          "d": 2.6,
+          "text": "Nice mug trick. Ship the feature."
+        },
+        {
+          "who": "SAM",
+          "t": 24.1,
+          "d": 2.6,
+          "text": "Dot stays green forever. Idle."
+        }
+      ]
+    }
+  ]
+}

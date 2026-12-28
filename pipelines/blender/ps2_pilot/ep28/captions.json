@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.49,
+  "MIA: Why is user search melting the CPU?"
+ ],
+ [
+  4.18,
+  5.97,
+  "SAM: Let me run EXPLAIN right now."
+ ],
+ [
+  6.66,
+  9.15,
+  "RAVI: Zero index on the email column."
+ ],
+ [
+  9.84,
+  12.24,
+  "LEO: Reads the whole table every keystroke?"
+ ],
+ [
+  12.93,
+  15.37,
+  "SAM: Creating a concurrent index. Hold tight."
+ ],
+ [
+  16.06,
+  19.72,
+  "MIA: Four milliseconds flat. CPU dropped sixty percent."
+ ],
+ [
+  20.41,
+  22.74,
+  "LEO: One line saved a server upgrade."
+ ],
+ [
+  23.43,
+  25.8,
+  "RAVI: Now index your brain. Deploy."
+ ]
+]

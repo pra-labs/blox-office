@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lower,Arial,76,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:01.50,Lower,,0,0,0,,{\c&H004DE1FF&}CHECKOUT{\c&H00FFFFFF&} JUST FROZE
+Dialogue: 0,0:00:01.34,0:00:01.76,Lower,,0,0,0,,CHECKOUT {\c&H004DE1FF&}JUST{\c&H00FFFFFF&} FROZE
+Dialogue: 0,0:00:01.76,0:00:02.07,Lower,,0,0,0,,CHECKOUT JUST {\c&H004DE1FF&}FROZE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.07,0:00:02.20,Lower,,0,0,0,,{\c&H004DE1FF&}IN{\c&H00FFFFFF&} STAGING.
+Dialogue: 0,0:00:01.70,0:00:02.20,Lower,,0,0,0,,IN {\c&H004DE1FF&}STAGING.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.04,0:00:04.22,Lower,,0,0,0,,{\c&H004DE1FF&}IT{\c&H00FFFFFF&} WORKS FINE
+Dialogue: 0,0:00:04.22,0:00:04.34,Lower,,0,0,0,,IT {\c&H004DE1FF&}WORKS{\c&H00FFFFFF&} FINE
+Dialogue: 0,0:00:04.34,0:00:04.70,Lower,,0,0,0,,IT WORKS {\c&H004DE1FF&}FINE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.70,0:00:04.94,Lower,,0,0,0,,{\c&H004DE1FF&}FOR{\c&H00FFFFFF&} ONE USER.
+Dialogue: 0,0:00:04.94,0:00:05.10,Lower,,0,0,0,,FOR {\c&H004DE1FF&}ONE{\c&H00FFFFFF&} USER.
+Dialogue: 0,0:00:05.10,0:00:05.46,Lower,,0,0,0,,FOR ONE {\c&H004DE1FF&}USER.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.08,0:00:07.24,Lower,,0,0,0,,{\c&H004DE1FF&}YOUR{\c&H00FFFFFF&} LOOP IS
+Dialogue: 0,0:00:07.24,0:00:07.40,Lower,,0,0,0,,YOUR {\c&H004DE1FF&}LOOP{\c&H00FFFFFF&} IS
+Dialogue: 0,0:00:07.40,0:00:07.62,Lower,,0,0,0,,YOUR LOOP {\c&H004DE1FF&}IS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.62,0:00:08.00,Lower,,0,0,0,,{\c&H004DE1FF&}FIRING{\c&H00FFFFFF&} SQL PER
+Dialogue: 0,0:00:08.00,0:00:08.40,Lower,,0,0,0,,FIRING {\c&H004DE1FF&}SQL{\c&H00FFFFFF&} PER
+Dialogue: 0,0:00:08.40,0:00:08.88,Lower,,0,0,0,,FIRING SQL {\c&H004DE1FF&}PER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.88,0:00:09.18,Lower,,0,0,0,,{\c&H004DE1FF&}ROW.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.62,0:00:10.94,Lower,,0,0,0,,{\c&H004DE1FF&}SO{\c&H00FFFFFF&} WE DDOS'D
+Dialogue: 0,0:00:10.94,0:00:11.17,Lower,,0,0,0,,SO {\c&H004DE1FF&}WE{\c&H00FFFFFF&} DDOS'D
+Dialogue: 0,0:00:11.17,0:00:11.72,Lower,,0,0,0,,SO WE {\c&H004DE1FF&}DDOS'D{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.88,0:00:12.00,Lower,,0,0,0,,{\c&H004DE1FF&}OUR{\c&H00FFFFFF&} OWN DATABASE?
+Dialogue: 0,0:00:12.00,0:00:12.22,Lower,,0,0,0,,OUR {\c&H004DE1FF&}OWN{\c&H00FFFFFF&} DATABASE?
+Dialogue: 0,0:00:12.22,0:00:12.56,Lower,,0,0,0,,OUR OWN {\c&H004DE1FF&}DATABASE?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.46,0:00:14.65,Lower,,0,0,0,,{\c&H004DE1FF&}ADD{\c&H00FFFFFF&} ONE JOIN
+Dialogue: 0,0:00:14.62,0:00:14.72,Lower,,0,0,0,,ADD {\c&H004DE1FF&}ONE{\c&H00FFFFFF&} JOIN
+Dialogue: 0,0:00:14.72,0:00:14.92,Lower,,0,0,0,,ADD ONE {\c&H004DE1FF&}JOIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.92,0:00:15.18,Lower,,0,0,0,,{\c&H004DE1FF&}AND{\c&H00FFFFFF&} WATCH IT
+Dialogue: 0,0:00:15.18,0:00:15.36,Lower,,0,0,0,,AND {\c&H004DE1FF&}WATCH{\c&H00FFFFFF&} IT
+Dialogue: 0,0:00:15.36,0:00:15.54,Lower,,0,0,0,,AND WATCH {\c&H004DE1FF&}IT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.54,0:00:15.70,Lower,,0,0,0,,{\c&H004DE1FF&}BREATHE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.57,0:00:17.93,Lower,,0,0,0,,{\c&H004DE1FF&}THREE{\c&H00FFFFFF&} SECONDS LATER,
+Dialogue: 0,0:00:17.72,0:00:17.98,Lower,,0,0,0,,THREE {\c&H004DE1FF&}SECONDS{\c&H00FFFFFF&} LATER,
+Dialogue: 0,0:00:17.98,0:00:18.34,Lower,,0,0,0,,THREE SECONDS {\c&H004DE1FF&}LATER,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.78,0:00:19.09,Lower,,0,0,0,,{\c&H004DE1FF&}ZERO{\c&H00FFFFFF&} QUERIES QUEUED.
+Dialogue: 0,0:00:19.09,0:00:19.60,Lower,,0,0,0,,ZERO {\c&H004DE1FF&}QUERIES{\c&H00FFFFFF&} QUEUED.
+Dialogue: 0,0:00:19.54,0:00:20.00,Lower,,0,0,0,,ZERO QUERIES {\c&H004DE1FF&}QUEUED.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.42,0:00:21.74,Lower,,0,0,0,,{\c&H004DE1FF&}SHIP{\c&H00FFFFFF&} IT BEFORE
+Dialogue: 0,0:00:21.74,0:00:21.90,Lower,,0,0,0,,SHIP {\c&H004DE1FF&}IT{\c&H00FFFFFF&} BEFORE
+Dialogue: 0,0:00:21.90,0:00:22.18,Lower,,0,0,0,,SHIP IT {\c&H004DE1FF&}BEFORE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.18,0:00:22.64,Lower,,0,0,0,,{\c&H004DE1FF&}FRIDAY.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.48,0:00:24.64,Lower,,0,0,0,,{\c&H004DE1FF&}WAIT,{\c&H00FFFFFF&} CHECK PROD
+Dialogue: 0,0:00:24.64,0:00:24.96,Lower,,0,0,0,,WAIT, {\c&H004DE1FF&}CHECK{\c&H00FFFFFF&} PROD
+Dialogue: 0,0:00:24.96,0:00:25.24,Lower,,0,0,0,,WAIT, CHECK {\c&H004DE1FF&}PROD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.24,0:00:26.22,Lower,,0,0,0,,{\c&H004DE1FF&}LOGS.{\c&H00FFFFFF&} LOOP.
+Dialogue: 0,0:00:26.22,0:00:26.28,Lower,,0,0,0,,LOGS. {\c&H004DE1FF&}LOOP.{\c&H00FFFFFF&}

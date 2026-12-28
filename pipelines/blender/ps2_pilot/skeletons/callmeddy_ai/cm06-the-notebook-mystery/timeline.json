@@ -1,0 +1,52 @@
+{
+  "end": 27.0,
+  "archetype": "double_token_collision",
+  "brand_beat": "Final 1.5s token-board badge: 'CallMeddy · Comment QUEUE'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 8.33,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Token 9 kahan gaya? Kisi ko nahi pata.",
+      "lines": [
+        {
+          "who": "RAMESH",
+          "t": 0.0,
+          "d": 8.33,
+          "text": "Compounder Ramesh bolte hain: Token 9 aaya tha, shayad chala gaya."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 8.33,
+      "t1": 16.66,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 8.33,
+          "d": 8.33,
+          "text": "Register mein page palta toh 9 do baar likha tha aur 11 gayab!"
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 16.66,
+      "t1": 27.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Token Board cycles 8 -> 9 -> 9 -> 10 -> 12 before snapping cleanly to 8 -> 9 -> 10 -> 11.",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 16.66,
+          "d": 8.33,
+          "text": "Ek shared live queue board ho toh har token dikhta hai—walk-in ho ya call."
+        }
+      ]
+    }
+  ]
+}

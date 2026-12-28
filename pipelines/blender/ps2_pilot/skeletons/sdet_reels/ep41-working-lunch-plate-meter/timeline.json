@@ -1,0 +1,86 @@
+{
+  "end": 26.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "It's a working lunch, bring your screen."
+        },
+        {
+          "who": "SAM",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "My sandwich just went stale watching slides."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 13.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 6.8,
+          "d": 3.2,
+          "text": "Nobody eats and nobody remembers the deck."
+        },
+        {
+          "who": "LEO",
+          "t": 10.2,
+          "d": 3.0,
+          "text": "Chew and review Q4."
+        }
+      ],
+      "visual_state": "Plate meter drains from Hot to Cold during screen-share"
+    },
+    {
+      "name": "s03",
+      "t0": 13.5,
+      "t1": 20.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 13.8,
+          "d": 3.2,
+          "text": "Blocking noon daily so people actually eat."
+        },
+        {
+          "who": "MIA",
+          "t": 17.3,
+          "d": 2.9,
+          "text": "Afternoon productivity just jumped twenty percent."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 20.5,
+      "t1": 26.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 20.8,
+          "d": 2.6,
+          "text": "Fine. I'll eat away from keyboard."
+        },
+        {
+          "who": "RAVI",
+          "t": 23.6,
+          "d": 2.6,
+          "text": "Protect the plate. Pause."
+        }
+      ]
+    }
+  ]
+}

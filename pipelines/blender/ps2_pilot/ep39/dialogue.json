@@ -1,0 +1,132 @@
+{
+ "title": "ep39-double-booked-clone-glitch",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Sam, you're muted in the design review.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "No, he's presenting in sprint planning.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Left earbud is product. Right is infra.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Bro is running multi-threaded in real life.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Pick one, send notes to the other.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Dropping planning. Sending async update.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Clones aren't in the budget.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Third invite incoming. Glitch.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.13
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "episode_folder": "ep50-the-458-calendar-invite",
+  "id": "B03-11",
+  "title": "The 4:58 PM Calendar Invite",
+  "category": "slack_email_corporate",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "v2_zone": "conference_room",
+  "v2_secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "skeleton_ready": true,
+  "duration_sec": 51.322,
+  "word_count": 125,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "cue_count": 6,
+  "studio_notes": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording.",
+    "PROP_CHECK: Script mentions 'printer' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ],
+  "v2_props": [
+    "glass_partition_walls",
+    "walnut_conference_table",
+    "chairs",
+    "presentation_screen",
+    "incident_status_display",
+    "baseboards"
+  ],
+  "blocked_shots": []
+}

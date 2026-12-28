@@ -1,0 +1,67 @@
+{
+  "end": 32.0,
+  "archetype": "end_to_end_flow",
+  "brand_beat": "Final 2s end-card slot: 'One call. The whole clinic, in order. · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.5,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Ek call. Poora clinic line mein.",
+      "lines": [
+        {
+          "who": "SYSTEM",
+          "t": 0.0,
+          "d": 7.5,
+          "text": "First call se token 14 book."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.5,
+      "t1": 15.0,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 7.5,
+          "d": 7.5,
+          "text": "Phir live queue board, doctor cabin door, pharmacy window, aur seedha WhatsApp pe prescription PDF."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.5,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Camera whip-pans reception_counter -> token_queue_board -> doctor_cabin_door -> pharmacy_lab_window, looping back to the ringing desk phone.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 15.0,
+          "d": 7.5,
+          "text": "Na parchi ghumegi, na register khoega."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.5,
+      "t1": 32.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 2s end-card slot: 'One call. The whole clinic, in order. · Comment DEMO')",
+      "lines": [
+        {
+          "who": "DOCTOR",
+          "t": 22.5,
+          "d": 7.5,
+          "text": "Subah se shaam tak ek hi flow—aur raat ko owner ke panel pe poora hisaab."
+        }
+      ]
+    }
+  ]
+}

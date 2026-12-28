@@ -84,13 +84,22 @@ def build(project, vo, timeline_path, out_path):
         for ln in shot["lines"]:
             t0, t1 = ln["t"], ln["t"] + ln["d"]
             ww = line_words(ln["text"], t0, t1, heard)
+            # Whisper word ends can run past the next word's start; force monotonic starts and clip each
+            # word to the next word's start so no two events overlap on screen.
+            starts, prev = [], 0.0
+            for (_, (ws, _)) in ww:
+                prev = max(prev, ws)
+                starts.append(prev)
             for i in range(0, len(ww), CHUNK):
                 grp = ww[i:i + CHUNK]
                 for j, (w, (s, e)) in enumerate(grp):
-                    # the window shows the whole group; the active word is highlighted for its own span
-                    s_end = grp[j + 1][1][0] if j + 1 < len(grp) else e
+                    gi = i + j
+                    s = starts[gi]
+                    s_end = starts[gi + 1] if gi + 1 < len(ww) else max(e, s + 0.05)
                     parts = [(YELLOW + x.upper() + WHITE) if k == j else x.upper() for k, (x, _) in enumerate(grp)]
-                    events.append((s, max(e, s_end), " ".join(parts)))
+                    events.append((s, max(s + 0.05, s_end), " ".join(parts)))
+    # drop zero-length events that share a start with the next event (same text flashed for <0.1 s)
+    events = [e for k, e in enumerate(events) if not (k + 1 < len(events) and abs(events[k + 1][0] - e[0]) < 1e-6)]
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(HDR)
         for s, e, txt in events:

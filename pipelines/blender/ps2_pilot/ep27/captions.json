@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.89,
+  "RAVI: Redis just restarted during peak traffic."
+ ],
+ [
+  5.01,
+  7.63,
+  "LEO: Why is the homepage taking twelve seconds?"
+ ],
+ [
+  8.75,
+  10.76,
+  "MIA: Cold cache tax hitting live."
+ ],
+ [
+  11.88,
+  13.86,
+  "SAM: Every user just became a warmer."
+ ],
+ [
+  14.98,
+  17.87,
+  "RAVI: Pre-warm top keys on deploy next time."
+ ],
+ [
+  18.99,
+  21.94,
+  "MIA: Hit rate climbing. Latency back to normal."
+ ],
+ [
+  23.06,
+  25.04,
+  "LEO: Good. Never flush prod again."
+ ],
+ [
+  26.16,
+  27.85,
+  "SAM: Who's pushing right now? Brace."
+ ]
+]

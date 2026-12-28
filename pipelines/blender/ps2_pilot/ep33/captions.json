@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.71,
+  "RAVI: It crashes every single time in prod."
+ ],
+ [
+  4.51,
+  6.44,
+  "MIA: Open the debugger and show me."
+ ],
+ [
+  7.24,
+  9.16,
+  "SAM: Wait, it vanished after one log."
+ ],
+ [
+  9.96,
+  11.72,
+  "LEO: So our fix is leaving it?"
+ ],
+ [
+  12.52,
+  16.18,
+  "MIA: Classic race condition. Your log slowed execution."
+ ],
+ [
+  16.98,
+  19.33,
+  "RAVI: Await the promise before reading state."
+ ],
+ [
+  20.13,
+  22.53,
+  "SAM: Fixed cleanly. Removed the magic log."
+ ],
+ [
+  23.33,
+  25.62,
+  "LEO: Wait, prod just blinked. Again."
+ ]
+]

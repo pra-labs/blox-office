@@ -1,77 +1,105 @@
 {
- "end": 27.382,
+ "end": 28.022,
  "shots": [
   {
    "name": "s01",
    "t0": 0.0,
-   "t1": 6.937,
+   "t1": 4.119,
    "lines": [
     {
      "who": "SAM",
      "t": 1.0,
      "d": 1.639,
      "text": "Checkout just froze in staging."
-    },
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.119,
+   "t1": 7.097,
+   "lines": [
     {
      "who": "MIA",
-     "t": 3.639,
+     "t": 4.119,
      "d": 1.498,
      "text": "It works fine for one user."
     }
    ]
   },
   {
-   "name": "s02",
-   "t0": 6.937,
-   "t1": 14.145,
+   "name": "s03",
+   "t0": 7.097,
+   "t1": 10.812,
    "lines": [
     {
      "who": "RAVI",
-     "t": 6.937,
+     "t": 7.097,
      "d": 2.235,
      "text": "Your loop is firing SQL per row."
-    },
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.812,
+   "t1": 14.465,
+   "lines": [
     {
      "who": "LEO",
-     "t": 10.172,
+     "t": 10.812,
      "d": 2.173,
      "text": "So we DDoS'd our own database?"
     }
    ]
   },
   {
-   "name": "s03",
-   "t0": 14.145,
-   "t1": 21.039,
+   "name": "s05",
+   "t0": 14.465,
+   "t1": 17.57,
    "lines": [
     {
      "who": "SAM",
-     "t": 14.145,
+     "t": 14.465,
      "d": 1.625,
      "text": "Add one JOIN and watch it breathe."
-    },
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.57,
+   "t1": 21.519,
+   "lines": [
     {
      "who": "MIA",
-     "t": 16.77,
+     "t": 17.57,
      "d": 2.469,
      "text": "Three seconds later, zero queries queued."
     }
    ]
   },
   {
-   "name": "s04",
-   "t0": 21.039,
-   "t1": 27.382,
+   "name": "s07",
+   "t0": 21.519,
+   "t1": 24.45,
    "lines": [
     {
      "who": "LEO",
-     "t": 21.039,
+     "t": 21.519,
      "d": 1.451,
      "text": "Ship it before Friday."
-    },
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.45,
+   "t1": 28.022,
+   "lines": [
     {
      "who": "RAVI",
-     "t": 23.49,
+     "t": 24.45,
      "d": 2.092,
      "text": "Wait, check prod logs. Loop."
     }

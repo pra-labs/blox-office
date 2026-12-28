@@ -1,0 +1,86 @@
+{
+  "end": 28.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.3,
+          "d": 3.1,
+          "text": "Let's synergize our bandwidth and circle back."
+        },
+        {
+          "who": "SAM",
+          "t": 3.7,
+          "d": 3.0,
+          "text": "Can we just say we're behind schedule?"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 7.3,
+          "d": 3.5,
+          "text": "That sentence had zero actual nouns."
+        },
+        {
+          "who": "RAVI",
+          "t": 11.1,
+          "d": 3.5,
+          "text": "One more 'paradigm shift' hits the jackpot."
+        }
+      ],
+      "visual_state": "Buzzword slot reels lock on three red jargon icons"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.0,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 15.3,
+          "d": 3.1,
+          "text": "Fine. The API is two days late."
+        },
+        {
+          "who": "SAM",
+          "t": 18.7,
+          "d": 3.0,
+          "text": "Was plain English really that scary?"
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.0,
+      "t1": 28.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 22.3,
+          "d": 2.6,
+          "text": "Now let's take this offline."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.1,
+          "d": 2.6,
+          "text": "Spin it again. Jackpot."
+        }
+      ]
+    }
+  ]
+}

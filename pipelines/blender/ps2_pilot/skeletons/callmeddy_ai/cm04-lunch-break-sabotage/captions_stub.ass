@@ -1,0 +1,19 @@
+[Script Info]
+Title: cm04 - Lunch Break Sabotage
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.80,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Lunch box khola hi tha ki phone baja: Parking hai kya?
+Dialogue: 0,0:00:04.80,0:00:09.60,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Fees cash ya UPI?
+Dialogue: 0,0:00:09.60,0:00:14.40,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Timing kya hai?
+Dialogue: 0,0:00:14.40,0:00:19.20,Kinetic,SYSTEM,0,0,0,,{\c&H004DE1FF&}Phir se tiffin band!
+Dialogue: 0,0:00:19.20,0:00:24.00,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Ab AI saare routine sawaal handle karta hai, taaki 2:05 se 2:30 asli lunch break ban sake.

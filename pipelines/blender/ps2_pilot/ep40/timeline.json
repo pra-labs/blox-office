@@ -1,0 +1,109 @@
+{
+ "end": 28.003,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.702,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.442,
+     "text": "Great meeting. Sam will handle the follow-up."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.702,
+   "t1": 7.719,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.702,
+     "d": 1.757,
+     "text": "Wait, that's four separate projects."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.719,
+   "t1": 11.38,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.719,
+     "d": 2.401,
+     "text": "Every meeting turns into Sam's anvil stack."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.38,
+   "t1": 14.883,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.38,
+     "d": 2.243,
+     "text": "Nobody else even opened the doc."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.883,
+   "t1": 18.244,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.883,
+     "d": 2.101,
+     "text": "Reassigning two to infra, one to design."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.244,
+   "t1": 21.344,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.244,
+     "d": 1.84,
+     "text": "Okay, we'll split the load properly."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.344,
+   "t1": 24.592,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.344,
+     "d": 1.988,
+     "text": "Clear owners beat volunteer guilt."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.592,
+   "t1": 28.003,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.592,
+     "d": 2.151,
+     "text": "One anvil left\u2014yours. Lift."
+    }
+   ]
+  }
+ ]
+}

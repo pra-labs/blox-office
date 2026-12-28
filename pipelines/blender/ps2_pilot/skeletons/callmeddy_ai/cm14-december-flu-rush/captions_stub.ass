@@ -1,0 +1,17 @@
+[Script Info]
+Title: cm14 - December Flu Rush
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:08.67,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Winter flu rush mein counter pe line bahar tak hai aur phone bhi lagatar baj raha hai.
+Dialogue: 0,0:00:08.67,0:00:17.34,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Normal clinic mein calls miss.
+Dialogue: 0,0:00:17.34,0:00:26.01,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Yahan AI parallel calls ek saath uthata hai, tokens lock karta hai, aur rush control mein rehta hai.

@@ -1,0 +1,132 @@
+{
+ "title": "ep37-declined-invite-shield",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Why did you decline my quick sync?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "No agenda, no link, ten attendees.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "She deployed the declined invite shield.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "My whole afternoon just opened up.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Fine, I put the question in Slack.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Answered in twenty seconds. No call needed.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Teach me that superpower.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Hit decline with pride. Shield.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.2
+  }
+ ]
+}

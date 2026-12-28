@@ -1,0 +1,86 @@
+{
+  "end": 28.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "low_hero",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.3,
+          "d": 3.1,
+          "text": "Great meeting. Sam will handle the follow-up."
+        },
+        {
+          "who": "SAM",
+          "t": 3.7,
+          "d": 3.0,
+          "text": "Wait, that's four separate projects."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 7.3,
+          "d": 3.4,
+          "text": "Every meeting turns into Sam's anvil stack."
+        },
+        {
+          "who": "RAVI",
+          "t": 11.0,
+          "d": 3.6,
+          "text": "Nobody else even opened the doc."
+        }
+      ],
+      "visual_state": "5 action-item anvils slam down onto Sam's column"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 15.3,
+          "d": 3.2,
+          "text": "Reassigning two to infra, one to design."
+        },
+        {
+          "who": "LEO",
+          "t": 18.8,
+          "d": 2.9,
+          "text": "Okay, we'll split the load properly."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.0,
+      "t1": 28.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 22.3,
+          "d": 2.6,
+          "text": "Clear owners beat volunteer guilt."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.1,
+          "d": 2.6,
+          "text": "One anvil left\u2014yours. Lift."
+        }
+      ]
+    }
+  ]
+}

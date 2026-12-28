@@ -1,0 +1,132 @@
+{
+ "title": "ep42-recurring-zombie-skulls",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Why are we still in this weekly sync?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "The project launched eighteen months ago.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "The organizer left the company last spring.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Thought we waited on someone's update.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Deleting the series for everyone.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Sixty engineering hours saved every single quarter.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Audit the rest of Tuesday.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Kill the zombies. Delete.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.33
+  }
+ ]
+}

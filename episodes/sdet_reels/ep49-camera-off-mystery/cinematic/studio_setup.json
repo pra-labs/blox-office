@@ -1,0 +1,30 @@
+{
+  "episode": "ep49-camera-off-mystery",
+  "script_file": "cinematic/Ep49Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "conference_room",
+  "secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "ResolutionBadgeBeacon",
+    "ProjectorAllHandsWall",
+    "LeoGreyCubeProp",
+    "PolygonShedBurst",
+    "PantrySnackProp"
+  ],
+  "cues_synced": true,
+  "duration_sec": 50.085,
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "glass_partition_walls",
+    "walnut_conference_table",
+    "chairs",
+    "presentation_screen",
+    "incident_status_display",
+    "baseboards"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
+}

@@ -1,0 +1,16 @@
+# EP35-ZERO-EDGE-CASE-API — v2 Shot & Beat Sheet
+
+- **Duration:** 53.18s (9:16, 1080x1920)
+- **Base Map:** `base-map/office_base_v2.rbxl` (`normal` lighting preset)
+- **Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Overhead Device:** Floating glowing boundary arch (`BoundaryArchBeacon`) above the head that stays solid steel when validated or shatters into coin rain (`GoldCoinRainBurst`) when unchecked.
+
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L3) | 0.00–10.66 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 6.2, 14]`, look_at `[0, 4.2, -4]` | Smooth dolly push-in showing steel boundary arches overhead, FOV 54→50 | Cast ensemble (`FocusDistance` 24→18, `InFocusRadius` 14, `FarIntensity` 0.22) | Sam `typing` at `[-10, 0, -4, 0]`, Leo `idle` at `[10, 0, -4, 0]`, Mia `typing` at `[-10, 0, 6, 180]`, Ravi `typing` at `[10, 0, 6, 180]` |
+| 2 | `02_RULE` (L4–L6) | 10.66–20.26 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `[6, 4.8, 12]`, look_at Ravi `[10, 4.8, 6]` | Medium push onto Ravi's fragile soap-bubble arch, FOV 48→44 | Ravi's `BoundaryArchBeacon` (`FocusDistance` 9, `InFocusRadius` 6, `FarIntensity` 0.34) | Ravi `typing` grinning smugly; bubble arch shimmering overhead |
+| 3 | `03_INCITING` (L7–L9) | 20.26–31.20 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `[-4, 4.8, 12]`, look_at Leo `[10, 4.4, -4]` → Mia `[-10, 4.4, 6]` | Two-beat angle: Leo leaning over Ravi → tight push onto Mia sending `-500` on `Minus500TerminalProp`, FOV 46 | `Minus500TerminalProp` (`FocusDistance` 8, `InFocusRadius` 5, `FarIntensity` 0.38) | Leo `pointing` leaning; Ravi `idle` grinning; Mia `typing` `-500` |
+| 4 | `04_ESCALATE_A` (L10–L12) | 31.20–41.20 | `dev_floor.closeup_monitor` `[0, 4.8, -1]` → `dev_floor.wide` `[0, 6.2, 14]`, look_at `[0, 4.6, -12]` → `[-10, 4.4, -4]` | Whip-pan from Ravi's `GoldCoinRainBurst` up to `WalletDrainWallProp` and Sam watching wallet drain, FOV 52 | `WalletDrainWallProp` (`FocusDistance` 11→16, `InFocusRadius` 8, `FarIntensity` 0.28) | Ravi `shocked_recoil`; Sam `facepalm` watching negative orders drain |
+| 5 | `04_ESCALATE_B` (L13–L14) | 41.20–48.06 | `pantry.espresso_counter` `[0, 4.8, 39]` → `pantry.reaction_cu` `[6, 5.0, 31]`, look_at `[0, 4.4, 26]` → `[6, 4.6, 36]` | Cut to `pantry` beside `CoffeeMachineProp` (`[0, 3.8, 24.5]`), tight reaction close-up, FOV 44 | Ravi mid-sip beside `CoffeeMachineProp` (`FocusDistance` 7, `InFocusRadius` 5, `FarIntensity` 0.40) | Ravi `sipping_coffee` frozen mid-sip → `shocked_recoil` |
+| 6 | `05_CLIMAX` (L15) | 48.06–51.16 | `dev_floor.medium_sam` `[-10, 5.2, 6]` → `[-6, 4.9, 12]`, look_at Mia `[-10, 4.6, 6]` | Determined hero push-in as Mia slams strict server limits (`ServerLockBurst`), FOV 46 | Mia & solid steel `BoundaryArchBeacon` (`FocusDistance` 8, `InFocusRadius` 6, `FarIntensity` 0.35) | Mia `pointing` locking server limits |
+| 7 | `06_ENDCARD` (L16) | 51.16–53.18 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 8.2, 22]`, look_at `[0, 4.2, -4]` | Smooth lockoff pull-back (`Y=0.24` upper-middle safe band), FOV 54 | `dev_floor` ensemble (`FocusDistance` 24, `InFocusRadius` 16, `FarIntensity` 0.22) | All cast `idle`; end-card motto: `Never trust raw client inputs.` |

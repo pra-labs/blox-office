@@ -1,0 +1,17 @@
+[Script Info]
+Title: cm06 - The Notebook Mystery
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:08.33,Kinetic,RAMESH,0,0,0,,{\c&H004DE1FF&}Compounder Ramesh bolte hain: Token 9 aaya tha, shayad chala gaya.
+Dialogue: 0,0:00:08.33,0:00:16.66,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Register mein page palta toh 9 do baar likha tha aur 11 gayab!
+Dialogue: 0,0:00:16.66,0:00:24.99,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Ek shared live queue board ho toh har token dikhta hai—walk-in ho ya call.

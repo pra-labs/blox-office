@@ -1,0 +1,648 @@
+{
+  "id": "B01-20",
+  "voice": "am_michael",
+  "duration_sec": 51.471,
+  "sample_rate": 24000,
+  "word_count_whisper": 127,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "trails",
+      "start": 0.96,
+      "end": 1.4
+    },
+    {
+      "word": "a",
+      "start": 1.4,
+      "end": 1.64
+    },
+    {
+      "word": "RAM",
+      "start": 1.64,
+      "end": 2.24
+    },
+    {
+      "word": "balloon",
+      "start": 2.24,
+      "end": 2.62
+    },
+    {
+      "word": "overhead.",
+      "start": 2.62,
+      "end": 3.06
+    },
+    {
+      "word": "Clean",
+      "start": 3.76,
+      "end": 3.92
+    },
+    {
+      "word": "memory",
+      "start": 3.92,
+      "end": 4.36
+    },
+    {
+      "word": "keeps",
+      "start": 4.36,
+      "end": 4.66
+    },
+    {
+      "word": "it",
+      "start": 4.66,
+      "end": 4.88
+    },
+    {
+      "word": "smaller",
+      "start": 4.88,
+      "end": 5.18
+    },
+    {
+      "word": "than",
+      "start": 5.18,
+      "end": 5.54
+    },
+    {
+      "word": "a",
+      "start": 5.54,
+      "end": 5.6
+    },
+    {
+      "word": "teacup.",
+      "start": 5.6,
+      "end": 6.06
+    },
+    {
+      "word": "I",
+      "start": 6.54,
+      "end": 6.64
+    },
+    {
+      "word": "stress",
+      "start": 6.64,
+      "end": 6.86
+    },
+    {
+      "word": "-test",
+      "start": 6.86,
+      "end": 7.12
+    },
+    {
+      "word": "every",
+      "start": 7.12,
+      "end": 7.46
+    },
+    {
+      "word": "pop",
+      "start": 7.46,
+      "end": 7.74
+    },
+    {
+      "word": "-up",
+      "start": 7.74,
+      "end": 7.96
+    },
+    {
+      "word": "opening",
+      "start": 7.96,
+      "end": 8.36
+    },
+    {
+      "word": "it",
+      "start": 8.36,
+      "end": 8.54
+    },
+    {
+      "word": "50",
+      "start": 8.54,
+      "end": 8.74
+    },
+    {
+      "word": "times.",
+      "start": 8.74,
+      "end": 9.28
+    },
+    {
+      "word": "Sam",
+      "start": 9.9,
+      "end": 10.12
+    },
+    {
+      "word": "adds",
+      "start": 10.12,
+      "end": 10.44
+    },
+    {
+      "word": "a",
+      "start": 10.44,
+      "end": 10.58
+    },
+    {
+      "word": "live",
+      "start": 10.58,
+      "end": 10.78
+    },
+    {
+      "word": "chart",
+      "start": 10.78,
+      "end": 11.16
+    },
+    {
+      "word": "inside",
+      "start": 11.16,
+      "end": 11.5
+    },
+    {
+      "word": "settings.",
+      "start": 11.5,
+      "end": 12.14
+    },
+    {
+      "word": "He",
+      "start": 12.68,
+      "end": 12.84
+    },
+    {
+      "word": "forgets",
+      "start": 12.84,
+      "end": 13.18
+    },
+    {
+      "word": "closing",
+      "start": 13.18,
+      "end": 13.44
+    },
+    {
+      "word": "the",
+      "start": 13.44,
+      "end": 13.8
+    },
+    {
+      "word": "stream",
+      "start": 13.8,
+      "end": 14.08
+    },
+    {
+      "word": "when",
+      "start": 14.08,
+      "end": 14.38
+    },
+    {
+      "word": "users",
+      "start": 14.38,
+      "end": 14.64
+    },
+    {
+      "word": "exit.",
+      "start": 14.64,
+      "end": 14.98
+    },
+    {
+      "word": "He",
+      "start": 15.72,
+      "end": 15.74
+    },
+    {
+      "word": "shrugs,",
+      "start": 15.74,
+      "end": 16.3
+    },
+    {
+      "word": "nobody",
+      "start": 16.52,
+      "end": 16.88
+    },
+    {
+      "word": "opens",
+      "start": 16.88,
+      "end": 17.2
+    },
+    {
+      "word": "settings",
+      "start": 17.2,
+      "end": 17.66
+    },
+    {
+      "word": "twice",
+      "start": 17.66,
+      "end": 18.0
+    },
+    {
+      "word": "anyway.",
+      "start": 18.0,
+      "end": 18.46
+    },
+    {
+      "word": "His",
+      "start": 19.28,
+      "end": 19.3
+    },
+    {
+      "word": "tiny",
+      "start": 19.3,
+      "end": 19.56
+    },
+    {
+      "word": "balloon",
+      "start": 19.56,
+      "end": 20.08
+    },
+    {
+      "word": "floats",
+      "start": 20.08,
+      "end": 20.42
+    },
+    {
+      "word": "peacefully",
+      "start": 20.42,
+      "end": 21.0
+    },
+    {
+      "word": "above",
+      "start": 21.0,
+      "end": 21.46
+    },
+    {
+      "word": "blue",
+      "start": 21.46,
+      "end": 21.7
+    },
+    {
+      "word": "fabric.",
+      "start": 21.7,
+      "end": 22.14
+    },
+    {
+      "word": "Then",
+      "start": 22.88,
+      "end": 23.0
+    },
+    {
+      "word": "I",
+      "start": 23.0,
+      "end": 23.16
+    },
+    {
+      "word": "run",
+      "start": 23.16,
+      "end": 23.38
+    },
+    {
+      "word": "an",
+      "start": 23.38,
+      "end": 23.52
+    },
+    {
+      "word": "automated",
+      "start": 23.52,
+      "end": 24.08
+    },
+    {
+      "word": "20",
+      "start": 24.08,
+      "end": 24.52
+    },
+    {
+      "word": "-click",
+      "start": 24.52,
+      "end": 24.84
+    },
+    {
+      "word": "stress",
+      "start": 24.84,
+      "end": 25.08
+    },
+    {
+      "word": "test.",
+      "start": 25.08,
+      "end": 25.46
+    },
+    {
+      "word": "Each",
+      "start": 26.06,
+      "end": 26.26
+    },
+    {
+      "word": "click",
+      "start": 26.26,
+      "end": 26.46
+    },
+    {
+      "word": "swells",
+      "start": 26.46,
+      "end": 26.9
+    },
+    {
+      "word": "Sam's",
+      "start": 26.9,
+      "end": 27.46
+    },
+    {
+      "word": "balloon",
+      "start": 27.46,
+      "end": 27.74
+    },
+    {
+      "word": "bigger",
+      "start": 27.74,
+      "end": 28.1
+    },
+    {
+      "word": "and",
+      "start": 28.1,
+      "end": 28.34
+    },
+    {
+      "word": "darker.",
+      "start": 28.34,
+      "end": 28.6
+    },
+    {
+      "word": "Soon",
+      "start": 29.14,
+      "end": 29.46
+    },
+    {
+      "word": "the",
+      "start": 29.46,
+      "end": 29.7
+    },
+    {
+      "word": "giant",
+      "start": 29.7,
+      "end": 30.02
+    },
+    {
+      "word": "purple",
+      "start": 30.02,
+      "end": 30.24
+    },
+    {
+      "word": "sphere",
+      "start": 30.24,
+      "end": 30.7
+    },
+    {
+      "word": "blocks",
+      "start": 30.7,
+      "end": 31.0
+    },
+    {
+      "word": "the",
+      "start": 31.0,
+      "end": 31.3
+    },
+    {
+      "word": "hallway.",
+      "start": 31.3,
+      "end": 31.5
+    },
+    {
+      "word": "Leo",
+      "start": 32.26,
+      "end": 32.42
+    },
+    {
+      "word": "gets",
+      "start": 32.42,
+      "end": 32.74
+    },
+    {
+      "word": "squished",
+      "start": 32.74,
+      "end": 33.28
+    },
+    {
+      "word": "against",
+      "start": 33.28,
+      "end": 33.48
+    },
+    {
+      "word": "the",
+      "start": 33.48,
+      "end": 33.72
+    },
+    {
+      "word": "glass",
+      "start": 33.72,
+      "end": 33.88
+    },
+    {
+      "word": "meeting",
+      "start": 33.88,
+      "end": 34.3
+    },
+    {
+      "word": "wall.",
+      "start": 34.3,
+      "end": 34.66
+    },
+    {
+      "word": "Across",
+      "start": 35.08,
+      "end": 35.3
+    },
+    {
+      "word": "the",
+      "start": 35.3,
+      "end": 35.6
+    },
+    {
+      "word": "monitor",
+      "start": 35.6,
+      "end": 35.86
+    },
+    {
+      "word": "wall,",
+      "start": 35.86,
+      "end": 36.28
+    },
+    {
+      "word": "customer",
+      "start": 36.46,
+      "end": 36.84
+    },
+    {
+      "word": "tabs",
+      "start": 36.84,
+      "end": 37.1
+    },
+    {
+      "word": "freeze",
+      "start": 37.1,
+      "end": 37.58
+    },
+    {
+      "word": "dead.",
+      "start": 37.58,
+      "end": 38.0
+    },
+    {
+      "word": "Bang,",
+      "start": 38.7,
+      "end": 38.76
+    },
+    {
+      "word": "the",
+      "start": 39.36,
+      "end": 39.48
+    },
+    {
+      "word": "overstuffed",
+      "start": 39.48,
+      "end": 40.02
+    },
+    {
+      "word": "balloon",
+      "start": 40.02,
+      "end": 40.34
+    },
+    {
+      "word": "pops",
+      "start": 40.34,
+      "end": 40.78
+    },
+    {
+      "word": "over",
+      "start": 40.78,
+      "end": 41.16
+    },
+    {
+      "word": "Ravi's",
+      "start": 41.16,
+      "end": 41.64
+    },
+    {
+      "word": "keyboard.",
+      "start": 41.64,
+      "end": 41.84
+    },
+    {
+      "word": "Sam",
+      "start": 42.92,
+      "end": 42.92
+    },
+    {
+      "word": "blinks",
+      "start": 42.92,
+      "end": 43.3
+    },
+    {
+      "word": "through",
+      "start": 43.3,
+      "end": 43.52
+    },
+    {
+      "word": "confetti",
+      "start": 43.52,
+      "end": 44.04
+    },
+    {
+      "word": "and",
+      "start": 44.04,
+      "end": 44.26
+    },
+    {
+      "word": "opens",
+      "start": 44.26,
+      "end": 44.6
+    },
+    {
+      "word": "his",
+      "start": 44.6,
+      "end": 44.8
+    },
+    {
+      "word": "code.",
+      "start": 44.8,
+      "end": 45.04
+    },
+    {
+      "word": "I",
+      "start": 45.88,
+      "end": 45.9
+    },
+    {
+      "word": "add",
+      "start": 45.9,
+      "end": 46.12
+    },
+    {
+      "word": "one",
+      "start": 46.12,
+      "end": 46.38
+    },
+    {
+      "word": "teardown",
+      "start": 46.38,
+      "end": 46.92
+    },
+    {
+      "word": "hook",
+      "start": 46.92,
+      "end": 47.2
+    },
+    {
+      "word": "verifying",
+      "start": 47.2,
+      "end": 47.5
+    },
+    {
+      "word": "zero",
+      "start": 47.5,
+      "end": 48.34
+    },
+    {
+      "word": "leaks.",
+      "start": 48.34,
+      "end": 48.66
+    },
+    {
+      "word": "Always",
+      "start": 49.42,
+      "end": 49.66
+    },
+    {
+      "word": "clean",
+      "start": 49.66,
+      "end": 49.98
+    },
+    {
+      "word": "up",
+      "start": 49.98,
+      "end": 50.26
+    },
+    {
+      "word": "open",
+      "start": 50.26,
+      "end": 50.44
+    },
+    {
+      "word": "listeners.",
+      "start": 50.44,
+      "end": 50.9
+    }
+  ]
+}

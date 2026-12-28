@@ -1,0 +1,86 @@
+{
+  "end": 27.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_pan",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Sam, you're muted in the design review."
+        },
+        {
+          "who": "MIA",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "No, he's presenting in sprint planning."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "Left earbud is product. Right is infra."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "Bro is running multi-threaded in real life."
+        }
+      ],
+      "visual_state": "2:00 PM slot splits Sam into two glitching clones"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.0,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 14.3,
+          "d": 3.2,
+          "text": "Pick one, send notes to the other."
+        },
+        {
+          "who": "SAM",
+          "t": 17.8,
+          "d": 2.9,
+          "text": "Dropping planning. Sending async update."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.0,
+      "t1": 27.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.3,
+          "d": 2.6,
+          "text": "Clones aren't in the budget."
+        },
+        {
+          "who": "RAVI",
+          "t": 24.1,
+          "d": 2.6,
+          "text": "Third invite incoming. Glitch."
+        }
+      ]
+    }
+  ]
+}

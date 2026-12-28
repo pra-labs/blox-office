@@ -1,0 +1,16 @@
+# EP33-HEISENBUG-VANISH — v2 Shot & Beat Sheet
+
+- **Duration:** 52.18s (9:16, 1080x1920)
+- **Base Map:** `base-map/office_base_v2.rbxl` (`dim_focus` lighting preset)
+- **Zones:** `dev_floor` (primary), `pantry` (secondary)
+- **Overhead Device:** Floating radar screen (`RadarBeacon`) above the head with blinking red bug blips that vanish whenever a debugger gets close.
+
+| Shot | Beat / Lines | Time (s) | Zone & Anchor Coordinates | Camera Motion | DepthOfField Target (`V2DepthOfField`) | Character Pose (`pose_helpers`) |
+|---|---|---:|---|---|---|---|
+| 1 | `01_HOOK` (L1–L3) | 0.00–10.98 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 6.0, 14]`, look_at `[0, 4.2, -4]` | Slow dolly push-in, FOV 54→50 | Center `dev_floor` cluster (`FocusDistance` 24→18, `InFocusRadius` 14, `FarIntensity` 0.34) | Sam `typing` at `[-10, 0, -4, 0]`, Leo `idle` at `[10, 0, -4, 0]`, Mia `typing` at `[-10, 0, 6, 180]`, Ravi `typing` at `[10, 0, 6, 180]` |
+| 2 | `02_RULE` (L4–L6) | 10.98–19.28 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `[6, 5.0, 12]`, look_at Ravi `[10, 4.8, 6]` → `[10, 4.5, 6]` | Tight arc onto Ravi + giant red blip, FOV 48 | Ravi head & `RadarBeacon` (`FocusDistance` 9, `InFocusRadius` 6, `FarIntensity` 0.42) | Ravi `shocked_recoil` waving Mia over; Mia `pointing` toward Ravi |
+| 3 | `03_INCITING` (L7–L9) | 19.28–30.16 | `dev_floor.closeup_monitor` `[0, 4.8, -1]` → `[6, 5.0, 11]`, look_at `[10, 4.6, 6]` / `[0, 4.6, -12]` | Over-shoulder push-in as Mia attaches `DebuggerTetherProp`, FOV 44 | Debugger tether & Ravi's clean `RadarBeacon` (`FocusDistance` 7, `InFocusRadius` 5, `FarIntensity` 0.45) | Mia `pointing` behind Ravi's chair; Ravi `idle` staring at zero errors |
+| 4 | `04_ESCALATE_A` (L10–L11) | 30.16–35.66 | `dev_floor` → `pantry.wide` `[-14, 6.5, 42]` tracking Mia walking toward `[0, 0, 30]`, look_at `[4, 4.2, 30]` | Tracking dolly from `dev_floor` aisle into `pantry`, FOV 52 | Mia walking into `pantry` (`FocusDistance` 13, `InFocusRadius` 8, `FarIntensity` 0.36) | Ravi `facepalm` by wall `[10, 0, 6, 180]`; Mia `idle` walking toward `pantry` `[-4, 0, 30, 0]` |
+| 5 | `04_ESCALATE_B` (L12) | 35.66–39.72 | `pantry.reaction_cu` `[6, 5.0, 31]` whip-pan back to `dev_floor` `[10, 4.8, 6]`, look_at `[10, 5.0, 6]` | Quick whip-pan + impact shake on 5 red blips exploding, FOV 50 | Ravi's 5 exploding red radar blips (`FocusDistance` 10, `InFocusRadius` 6, `FarIntensity` 0.42) | Ravi `shocked_recoil` under `RadarBlipExplodeBurst` |
+| 6 | `05_CLIMAX` (L13–L15) | 39.72–49.58 | `dev_floor.medium_leo` `[10, 5.2, 6]` → `closeup_monitor` `[0, 4.8, -1]`, look_at Leo `[10, 4.2, -4]` → `[0, 4.6, -12]` | Two-beat reaction cut: Leo laughing → Mia swapping to `TimestampLogBadgeProp`, FOV 46 | Leo (`FocusDistance` 10) → Timestamp log stream (`FocusDistance` 11, `InFocusRadius` 6, `FarIntensity` 0.44) | Leo `idle` laughing at `[10, 0, -4, 0]`; Mia `typing` revealing timing bug |
+| 7 | `06_ENDCARD` (L16) | 49.58–52.18 | `dev_floor.wide` `[0, 6.2, 14]` → `[0, 8.2, 22]`, look_at `[0, 4.2, -4]` | Smooth centered lockoff pull-back under dark dim card (`Y=0.24` upper-middle safe band), FOV 54 | `dev_floor` cast ensemble (`FocusDistance` 24, `InFocusRadius` 16, `FarIntensity` 0.30) | All cast `idle`; end-card motto: `Inspecting timing changes timing bugs.` |

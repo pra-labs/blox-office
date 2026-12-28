@@ -1,0 +1,52 @@
+{
+  "end": 25.0,
+  "archetype": "edge_case_routing",
+  "brand_beat": "Final 1.5s top-safe-area chip: 'CallMeddy · Live demo: +91 80655 81005'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.67,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Caller ne poocha: Bhaiya pizza kab aayega?",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 0.0,
+          "d": 7.67,
+          "text": "Evening rush mein caller bolta hai: Ek farmhouse pizza bhejo!"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.67,
+      "t1": 15.34,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 7.67,
+          "d": 7.67,
+          "text": "Gussa karne ke bajaye AI calmly bolta hai: Yeh Sharma Clinic hai, agar appointment chahiye toh bataiye."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 15.34,
+      "t1": 25.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Brief floating pizza icon vanishes; Token Board stays green and calm.",
+      "lines": [
+        {
+          "who": "DOCTOR",
+          "t": 15.34,
+          "d": 7.67,
+          "text": "No drama, no lost line, next patient connected."
+        }
+      ]
+    }
+  ]
+}

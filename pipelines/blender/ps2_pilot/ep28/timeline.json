@@ -1,0 +1,109 @@
+{
+ "end": 26.535,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.232,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 2.242,
+     "text": "Why is user search melting the CPU?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.232,
+   "t1": 6.711,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.232,
+     "d": 1.488,
+     "text": "Let me run EXPLAIN right now."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.711,
+   "t1": 9.886,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 6.711,
+     "d": 2.186,
+     "text": "Zero index on the email column."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.886,
+   "t1": 12.981,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 9.886,
+     "d": 2.105,
+     "text": "Reads the whole table every keystroke?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.981,
+   "t1": 16.112,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.981,
+     "d": 2.141,
+     "text": "Creating a concurrent index. Hold tight."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.112,
+   "t1": 20.462,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 16.112,
+     "d": 3.36,
+     "text": "Four milliseconds flat. CPU dropped sixty percent."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.462,
+   "t1": 23.484,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.462,
+     "d": 2.033,
+     "text": "One line saved a server upgrade."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.484,
+   "t1": 26.535,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.484,
+     "d": 2.061,
+     "text": "Now index your brain. Deploy."
+    }
+   ]
+  }
+ ]
+}

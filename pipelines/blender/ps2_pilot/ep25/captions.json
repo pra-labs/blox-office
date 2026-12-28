@@ -5,38 +5,38 @@
   "SAM: Checkout just froze in staging."
  ],
  [
-  3.59,
-  5.39,
+  4.07,
+  5.87,
   "MIA: It works fine for one user."
  ],
  [
-  6.89,
-  9.42,
+  7.05,
+  9.58,
   "RAVI: Your loop is firing SQL per row."
  ],
  [
-  10.12,
-  12.59,
+  10.76,
+  13.23,
   "LEO: So we DDoS'd our own database?"
  ],
  [
-  14.09,
-  16.02,
+  14.41,
+  16.34,
   "SAM: Add one JOIN and watch it breathe."
  ],
  [
-  16.72,
-  19.49,
+  17.52,
+  20.29,
   "MIA: Three seconds later, zero queries queued."
  ],
  [
-  20.99,
-  22.74,
+  21.47,
+  23.22,
   "LEO: Ship it before Friday."
  ],
  [
-  23.44,
-  25.83,
+  24.4,
+  26.79,
   "RAVI: Wait, check prod logs. Loop."
  ]
 ]

@@ -1,0 +1,72 @@
+{
+  "end": 31.0,
+  "archetype": "late_doctor_broadcast",
+  "brand_beat": "Final 1.5s WhatsApp card footer: 'Powered by CallMeddy · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 11.6,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: 5 baje se 6 baje tak, clinic ka ek hi dialogue.",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 0.0,
+          "d": 5.8,
+          "text": "Patient: Doctor sahab kab aayenge?"
+        },
+        {
+          "who": "PRIYA",
+          "t": 5.8,
+          "d": 5.8,
+          "text": "Reception: Bas raaste mein hain."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 11.6,
+      "t1": 23.2,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 11.6,
+          "d": 5.8,
+          "text": "Reality: traffic mein 40 minute late!"
+        },
+        {
+          "who": "SYSTEM",
+          "t": 17.4,
+          "d": 5.8,
+          "text": "Ek-ek ko call karne ke bajaye, ek tap: Doctor Late."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 23.2,
+      "t1": 29.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Red delay wave ripples from reception desk across all waiting bench phones.",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 23.2,
+          "d": 5.8,
+          "text": "Sab booked patients ko WhatsApp pe naya time seedha pahunch gaya."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 29.0,
+      "t1": 31.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s WhatsApp card footer: 'Powered by CallMeddy · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

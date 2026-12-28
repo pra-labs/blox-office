@@ -1,0 +1,86 @@
+{
+  "end": 27.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Why are we still in this weekly sync?"
+        },
+        {
+          "who": "SAM",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "The project launched eighteen months ago."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "The organizer left the company last spring."
+        },
+        {
+          "who": "LEO",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "Thought we waited on someone's update."
+        }
+      ],
+      "visual_state": "42 recurring zombie invites pulse with skull icons"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 14.3,
+          "d": 3.4,
+          "text": "Deleting the series for everyone."
+        },
+        {
+          "who": "SAM",
+          "t": 18.0,
+          "d": 3.1,
+          "text": "Sixty engineering hours saved every single quarter."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.5,
+      "t1": 27.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.8,
+          "d": 2.6,
+          "text": "Audit the rest of Tuesday."
+        },
+        {
+          "who": "RAVI",
+          "t": 24.6,
+          "d": 2.6,
+          "text": "Kill the zombies. Delete."
+        }
+      ]
+    }
+  ]
+}

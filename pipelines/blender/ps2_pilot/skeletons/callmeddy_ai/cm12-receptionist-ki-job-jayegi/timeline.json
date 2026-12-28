@@ -1,0 +1,72 @@
+{
+  "end": 30.0,
+  "archetype": "trust_and_objections",
+  "brand_beat": "Final 1.5s reception plaque chip: 'CallMeddy · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 11.2,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: AI aayega toh reception kya karegi?",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 5.6,
+          "text": "Receptionist ki job jayegi?"
+        },
+        {
+          "who": "CALLER",
+          "t": 5.6,
+          "d": 5.6,
+          "text": "Bilkul nahi."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 11.2,
+      "t1": 22.4,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 11.2,
+          "d": 5.6,
+          "text": "Phone ka 40-baar wala drama AI uthata hai—fees, timings, Token 12."
+        },
+        {
+          "who": "SYSTEM",
+          "t": 16.8,
+          "d": 5.6,
+          "text": "Priya counter pe actual patients ko smile karke handle karti hai."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 22.4,
+      "t1": 28.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Priya stops juggling 3 phones, sips hot chai while the overhead TokenCounter ticks cleanly on its own.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 22.4,
+          "d": 5.6,
+          "text": "Counter shaant, doctor khush, aur chai ab garam rehti hai."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 28.0,
+      "t1": 30.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s reception plaque chip: 'CallMeddy · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

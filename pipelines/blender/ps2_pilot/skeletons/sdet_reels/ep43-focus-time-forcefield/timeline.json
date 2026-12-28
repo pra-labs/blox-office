@@ -1,0 +1,86 @@
+{
+  "end": 26.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "low_hero",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Focus block active. Two hours, zero interruptions."
+        },
+        {
+          "who": "RAVI",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Bold move. Watch Leo walk over anyway."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 13.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 6.8,
+          "d": 3.2,
+          "text": "Quick question about the Q3 slide deck."
+        },
+        {
+          "who": "MIA",
+          "t": 10.2,
+          "d": 3.0,
+          "text": "Respect the purple block. Try at three."
+        }
+      ],
+      "visual_state": "Forcefield dome deflects 3 'Got a sec?' bubbles"
+    },
+    {
+      "name": "s03",
+      "t0": 13.5,
+      "t1": 20.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 13.8,
+          "d": 3.2,
+          "text": "Shipped the refactor, zero context switches."
+        },
+        {
+          "who": "LEO",
+          "t": 17.3,
+          "d": 2.9,
+          "text": "Okay, maybe focus time actually works."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 20.5,
+      "t1": 26.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 20.8,
+          "d": 2.6,
+          "text": "Putting myself in purple tomorrow too."
+        },
+        {
+          "who": "RAVI",
+          "t": 23.6,
+          "d": 2.6,
+          "text": "Shields up. Code."
+        }
+      ]
+    }
+  ]
+}

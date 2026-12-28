@@ -1,0 +1,19 @@
+[Script Info]
+Title: cm05 - Two Token 14s Enter
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.40,Kinetic,RAMESH,0,0,0,,{\c&H004DE1FF&}Walk-in bhaiya kehte hain: mera Token 14 hai!
+Dialogue: 0,0:00:06.40,0:00:12.80,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Phone wali Sunita kehti hain: mera bhi Token 14 hai!
+Dialogue: 0,0:00:12.80,0:00:19.20,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Problem?
+Dialogue: 0,0:00:19.20,0:00:25.60,Kinetic,SYSTEM,0,0,0,,{\c&H004DE1FF&}Phone aur walk-in alag-alag notebook mein chal rahe the.
+Dialogue: 0,0:00:25.60,0:00:32.00,Kinetic,RAMESH,0,0,0,,{\c&H004DE1FF&}Ek live queue rakho, dono line ek mein—ab clash zero.

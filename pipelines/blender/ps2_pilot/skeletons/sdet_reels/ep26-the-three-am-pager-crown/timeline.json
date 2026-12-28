@@ -1,0 +1,86 @@
+{
+  "end": 27.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "low_hero",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 2.8,
+          "text": "Who owns the 3AM pager crown?"
+        },
+        {
+          "who": "SAM",
+          "t": 3.3,
+          "d": 3.0,
+          "text": "My phone hasn't slept since Tuesday."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 6.8,
+          "d": 3.4,
+          "text": "That's a false alarm from canary seven."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.5,
+          "d": 3.2,
+          "text": "You muted Slack, not PagerDuty."
+        }
+      ],
+      "visual_state": "Incident board rotates crown onto Sam's name, 47 alerts"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.5,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 14.3,
+          "d": 3.3,
+          "text": "Silence the threshold before I quit."
+        },
+        {
+          "who": "MIA",
+          "t": 17.9,
+          "d": 3.2,
+          "text": "Fixed. CPU spikes won't wake you."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.5,
+      "t1": 27.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.8,
+          "d": 2.6,
+          "text": "Congrats, you're still on-call."
+        },
+        {
+          "who": "SAM",
+          "t": 24.7,
+          "d": 2.4,
+          "text": "Passing the crown. Next."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+cue_file,start_seconds,gain_db
+sfx/whoosh_in.wav,0.0,-6.0
+sfx/pop_ui.wav,8.99,-6.0
+sfx/alert_ping.wav,17.98,-6.0
+sfx/alarm_rise.wav,28.96,-6.0
+sfx/impact_punch.wav,38.95,-6.0
+sfx/end_card_sting.wav,47.34,-6.0

@@ -1,0 +1,109 @@
+{
+ "end": 28.462,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.816,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.456,
+     "text": "Five minutes left. Squeeze this PR in."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.816,
+   "t1": 7.999,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.816,
+     "d": 1.823,
+     "text": "It hasn't passed integration tests yet."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.999,
+   "t1": 11.535,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.999,
+     "d": 2.176,
+     "text": "Friday deploys always eat the weekend."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.535,
+   "t1": 15.379,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.535,
+     "d": 2.485,
+     "text": "Pipeline skipped half the checks automatically."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.379,
+   "t1": 18.648,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.379,
+     "d": 1.909,
+     "text": "I'm halting the train till Monday morning."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.648,
+   "t1": 22.364,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.648,
+     "d": 2.356,
+     "text": "Fine. One bug would ruin launch anyway."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.364,
+   "t1": 25.05,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.364,
+     "d": 1.325,
+     "text": "Best decision all week."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.05,
+   "t1": 28.462,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 25.05,
+     "d": 2.052,
+     "text": "Wait\u2014he merged it anyway. Run."
+    }
+   ]
+  }
+ ]
+}

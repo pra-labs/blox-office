@@ -1,0 +1,109 @@
+{
+ "end": 27.525,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.516,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 3.166,
+     "text": "Friendly reminder, that API is still blocked."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.516,
+   "t1": 8.609,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.516,
+     "d": 1.744,
+     "text": "Hold on\u2014he added Leo to CC."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.609,
+   "t1": 12.782,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 8.609,
+     "d": 2.822,
+     "text": "That's not a reminder. That's escalation warfare."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.782,
+   "t1": 15.735,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 12.782,
+     "d": 1.603,
+     "text": "Why am I on Monday's thread?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.735,
+   "t1": 18.717,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.735,
+     "d": 1.632,
+     "text": "Walk over before nuking the thread."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.717,
+   "t1": 21.995,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 18.717,
+     "d": 1.928,
+     "text": "Moving Leo back to BCC."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.995,
+   "t1": 24.719,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.995,
+     "d": 1.374,
+     "text": "Don't BCC him either."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.719,
+   "t1": 27.525,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.719,
+     "d": 1.456,
+     "text": "Talk directly. Drop."
+    }
+   ]
+  }
+ ]
+}

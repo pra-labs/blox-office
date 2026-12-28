@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.46,
+  "LEO: Who owns the 3AM pager crown?"
+ ],
+ [
+  4.54,
+  6.71,
+  "SAM: My phone hasn't slept since Tuesday."
+ ],
+ [
+  7.79,
+  10.3,
+  "MIA: That's a false alarm from canary seven."
+ ],
+ [
+  11.38,
+  13.84,
+  "RAVI: You muted Slack, not PagerDuty."
+ ],
+ [
+  14.92,
+  17.02,
+  "SAM: Silence the threshold before I quit."
+ ],
+ [
+  18.1,
+  20.74,
+  "MIA: Fixed. CPU spikes won't wake you."
+ ],
+ [
+  21.82,
+  23.72,
+  "LEO: Congrats, you're still on-call."
+ ],
+ [
+  24.8,
+  26.39,
+  "SAM: Passing the crown. Next."
+ ]
+]

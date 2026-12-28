@@ -1,0 +1,109 @@
+{
+ "end": 26.471,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.565,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 2.465,
+     "text": "It crashes every single time in prod."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.565,
+   "t1": 7.288,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.565,
+     "d": 1.623,
+     "text": "Open the debugger and show me."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.288,
+   "t1": 10.014,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.288,
+     "d": 1.626,
+     "text": "Wait, it vanished after one log."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.014,
+   "t1": 12.567,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 10.014,
+     "d": 1.453,
+     "text": "So our fix is leaving it?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.567,
+   "t1": 17.026,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 12.567,
+     "d": 3.358,
+     "text": "Classic race condition. Your log slowed execution."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.026,
+   "t1": 20.184,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.026,
+     "d": 2.058,
+     "text": "Await the promise before reading state."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.184,
+   "t1": 23.383,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.184,
+     "d": 2.099,
+     "text": "Fixed cleanly. Removed the magic log."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.383,
+   "t1": 26.471,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.383,
+     "d": 1.988,
+     "text": "Wait, prod just blinked. Again."
+    }
+   ]
+  }
+ ]
+}

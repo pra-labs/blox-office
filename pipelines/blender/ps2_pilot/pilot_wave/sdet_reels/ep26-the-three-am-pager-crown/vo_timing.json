@@ -1,0 +1,78 @@
+{
+  "episode": "ep26-the-three-am-pager-crown",
+  "duration_sec": 27.5,
+  "lines": [
+    {
+      "idx": 0,
+      "shot": "s01",
+      "who": "LEO",
+      "t": 0.2,
+      "planned_d": 2.8,
+      "actual_d": 2.038,
+      "text": "Who owns the 3AM pager crown?"
+    },
+    {
+      "idx": 1,
+      "shot": "s01",
+      "who": "SAM",
+      "t": 3.3,
+      "planned_d": 3.0,
+      "actual_d": 2.395,
+      "text": "My phone hasn't slept since Tuesday."
+    },
+    {
+      "idx": 2,
+      "shot": "s02",
+      "who": "MIA",
+      "t": 6.8,
+      "planned_d": 3.4,
+      "actual_d": 2.252,
+      "text": "That's a false alarm from canary seven."
+    },
+    {
+      "idx": 3,
+      "shot": "s02",
+      "who": "RAVI",
+      "t": 10.5,
+      "planned_d": 3.2,
+      "actual_d": 2.508,
+      "text": "You muted Slack, not PagerDuty."
+    },
+    {
+      "idx": 4,
+      "shot": "s03",
+      "who": "SAM",
+      "t": 14.3,
+      "planned_d": 3.3,
+      "actual_d": 2.323,
+      "text": "Silence the threshold before I quit."
+    },
+    {
+      "idx": 5,
+      "shot": "s03",
+      "who": "MIA",
+      "t": 17.9,
+      "planned_d": 3.2,
+      "actual_d": 2.673,
+      "text": "Fixed. CPU spikes won't wake you."
+    },
+    {
+      "idx": 6,
+      "shot": "s04",
+      "who": "LEO",
+      "t": 21.8,
+      "planned_d": 2.6,
+      "actual_d": 1.663,
+      "text": "Congrats, you're still on-call."
+    },
+    {
+      "idx": 7,
+      "shot": "s04",
+      "who": "SAM",
+      "t": 24.7,
+      "planned_d": 2.4,
+      "actual_d": 2.055,
+      "text": "Passing the crown. Next."
+    }
+  ]
+}

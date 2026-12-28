@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,62,&H00FFFFFF&,&H004DE1FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.30,Default,SAM,0,0,0,,SAM: Checkout just froze in staging.
+Dialogue: 0,0:00:03.50,0:00:06.70,Default,MIA,0,0,0,,MIA: It works fine for one user.
+Dialogue: 0,0:00:07.30,0:00:10.70,Default,RAVI,0,0,0,,RAVI: Your loop is firing SQL per row.
+Dialogue: 0,0:00:11.00,0:00:14.20,Default,LEO,0,0,0,,LEO: So we DDoS'd our own database?
+Dialogue: 0,0:00:14.80,0:00:18.00,Default,SAM,0,0,0,,SAM: Add one JOIN and watch it breathe.
+Dialogue: 0,0:00:18.30,0:00:21.70,Default,MIA,0,0,0,,MIA: Three seconds later, zero queries queued.
+Dialogue: 0,0:00:22.30,0:00:24.80,Default,LEO,0,0,0,,LEO: Ship it before Friday.
+Dialogue: 0,0:00:25.00,0:00:27.60,Default,RAVI,0,0,0,,RAVI: Wait, check prod logs. Loop.

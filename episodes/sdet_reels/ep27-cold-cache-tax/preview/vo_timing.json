@@ -1,0 +1,618 @@
+{
+  "id": "B08-01",
+  "voice": "am_michael",
+  "duration_sec": 49.231,
+  "sample_rate": 24000,
+  "word_count_whisper": 121,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "this",
+      "start": 0.1,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "carries",
+      "start": 0.96,
+      "end": 1.42
+    },
+    {
+      "word": "a",
+      "start": 1.42,
+      "end": 1.66
+    },
+    {
+      "word": "build",
+      "start": 1.66,
+      "end": 1.88
+    },
+    {
+      "word": "hourglass",
+      "start": 1.88,
+      "end": 2.5
+    },
+    {
+      "word": "overhead.",
+      "start": 2.5,
+      "end": 2.9
+    },
+    {
+      "word": "Warm",
+      "start": 3.66,
+      "end": 3.9
+    },
+    {
+      "word": "caches",
+      "start": 3.9,
+      "end": 4.28
+    },
+    {
+      "word": "keep",
+      "start": 4.28,
+      "end": 4.74
+    },
+    {
+      "word": "cyan",
+      "start": 4.74,
+      "end": 5.02
+    },
+    {
+      "word": "sand",
+      "start": 5.02,
+      "end": 5.56
+    },
+    {
+      "word": "trickling",
+      "start": 5.56,
+      "end": 6.04
+    },
+    {
+      "word": "smoothly.",
+      "start": 6.04,
+      "end": 6.38
+    },
+    {
+      "word": "Sam",
+      "start": 7.4,
+      "end": 7.4
+    },
+    {
+      "word": "cruises",
+      "start": 7.4,
+      "end": 7.92
+    },
+    {
+      "word": "through",
+      "start": 7.92,
+      "end": 8.18
+    },
+    {
+      "word": "cubicle",
+      "start": 8.18,
+      "end": 8.6
+    },
+    {
+      "word": "builds",
+      "start": 8.6,
+      "end": 8.92
+    },
+    {
+      "word": "in",
+      "start": 8.92,
+      "end": 9.2
+    },
+    {
+      "word": "90",
+      "start": 9.2,
+      "end": 9.42
+    },
+    {
+      "word": "seconds.",
+      "start": 9.42,
+      "end": 9.9
+    },
+    {
+      "word": "Ravi",
+      "start": 10.58,
+      "end": 10.78
+    },
+    {
+      "word": "naps",
+      "start": 10.78,
+      "end": 11.18
+    },
+    {
+      "word": "in",
+      "start": 11.18,
+      "end": 11.4
+    },
+    {
+      "word": "the",
+      "start": 11.4,
+      "end": 11.48
+    },
+    {
+      "word": "pantry",
+      "start": 11.48,
+      "end": 11.88
+    },
+    {
+      "word": "while",
+      "start": 11.88,
+      "end": 12.08
+    },
+    {
+      "word": "builds",
+      "start": 12.08,
+      "end": 12.42
+    },
+    {
+      "word": "fly.",
+      "start": 12.42,
+      "end": 12.7
+    },
+    {
+      "word": "I'm",
+      "start": 13.54,
+      "end": 13.72
+    },
+    {
+      "word": "Mia,",
+      "start": 13.72,
+      "end": 13.84
+    },
+    {
+      "word": "and",
+      "start": 14.14,
+      "end": 14.22
+    },
+    {
+      "word": "my",
+      "start": 14.22,
+      "end": 14.38
+    },
+    {
+      "word": "glass",
+      "start": 14.38,
+      "end": 14.64
+    },
+    {
+      "word": "never",
+      "start": 14.64,
+      "end": 15.06
+    },
+    {
+      "word": "stalls.",
+      "start": 15.06,
+      "end": 15.44
+    },
+    {
+      "word": "Until",
+      "start": 16.44,
+      "end": 16.44
+    },
+    {
+      "word": "Leo",
+      "start": 16.44,
+      "end": 16.68
+    },
+    {
+      "word": "edits",
+      "start": 16.68,
+      "end": 17.1
+    },
+    {
+      "word": "one",
+      "start": 17.1,
+      "end": 17.44
+    },
+    {
+      "word": "build",
+      "start": 17.44,
+      "end": 17.8
+    },
+    {
+      "word": "line",
+      "start": 17.8,
+      "end": 18.08
+    },
+    {
+      "word": "before",
+      "start": 18.08,
+      "end": 18.44
+    },
+    {
+      "word": "noon.",
+      "start": 18.44,
+      "end": 18.68
+    },
+    {
+      "word": "He",
+      "start": 19.48,
+      "end": 19.5
+    },
+    {
+      "word": "renames",
+      "start": 19.5,
+      "end": 19.8
+    },
+    {
+      "word": "the",
+      "start": 19.8,
+      "end": 20.04
+    },
+    {
+      "word": "global",
+      "start": 20.04,
+      "end": 20.34
+    },
+    {
+      "word": "cache",
+      "start": 20.34,
+      "end": 20.72
+    },
+    {
+      "word": "key.",
+      "start": 20.72,
+      "end": 21.1
+    },
+    {
+      "word": "Everyone",
+      "start": 21.78,
+      "end": 21.98
+    },
+    {
+      "word": "hits",
+      "start": 21.98,
+      "end": 22.36
+    },
+    {
+      "word": "merge",
+      "start": 22.36,
+      "end": 22.68
+    },
+    {
+      "word": "at",
+      "start": 22.68,
+      "end": 22.94
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.04
+    },
+    {
+      "word": "exact",
+      "start": 23.04,
+      "end": 23.26
+    },
+    {
+      "word": "same",
+      "start": 23.26,
+      "end": 23.72
+    },
+    {
+      "word": "second.",
+      "start": 23.72,
+      "end": 24.02
+    },
+    {
+      "word": "Instantly,",
+      "start": 24.68,
+      "end": 25.1
+    },
+    {
+      "word": "Leo's",
+      "start": 25.32,
+      "end": 25.64
+    },
+    {
+      "word": "hourglass",
+      "start": 25.64,
+      "end": 26.1
+    },
+    {
+      "word": "freezes",
+      "start": 26.1,
+      "end": 26.48
+    },
+    {
+      "word": "into",
+      "start": 26.48,
+      "end": 26.96
+    },
+    {
+      "word": "a",
+      "start": 26.96,
+      "end": 27.12
+    },
+    {
+      "word": "red",
+      "start": 27.12,
+      "end": 27.28
+    },
+    {
+      "word": "iceberg.",
+      "start": 27.28,
+      "end": 27.68
+    },
+    {
+      "word": "A",
+      "start": 27.68,
+      "end": 28.14
+    },
+    {
+      "word": "45",
+      "start": 28.14,
+      "end": 28.86
+    },
+    {
+      "word": "minute",
+      "start": 28.86,
+      "end": 29.5
+    },
+    {
+      "word": "timer",
+      "start": 29.5,
+      "end": 29.84
+    },
+    {
+      "word": "blinks",
+      "start": 29.84,
+      "end": 30.34
+    },
+    {
+      "word": "across",
+      "start": 30.34,
+      "end": 30.58
+    },
+    {
+      "word": "the",
+      "start": 30.58,
+      "end": 30.82
+    },
+    {
+      "word": "monitor",
+      "start": 30.82,
+      "end": 31.1
+    },
+    {
+      "word": "wall.",
+      "start": 31.1,
+      "end": 31.5
+    },
+    {
+      "word": "Frost",
+      "start": 31.98,
+      "end": 32.22
+    },
+    {
+      "word": "locks",
+      "start": 32.22,
+      "end": 32.58
+    },
+    {
+      "word": "up",
+      "start": 32.58,
+      "end": 32.86
+    },
+    {
+      "word": "Sam's",
+      "start": 32.86,
+      "end": 33.34
+    },
+    {
+      "word": "cubicle",
+      "start": 33.34,
+      "end": 33.76
+    },
+    {
+      "word": "keyboard",
+      "start": 33.76,
+      "end": 34.12
+    },
+    {
+      "word": "solid.",
+      "start": 34.12,
+      "end": 34.52
+    },
+    {
+      "word": "Ravi",
+      "start": 35.24,
+      "end": 35.42
+    },
+    {
+      "word": "wakes",
+      "start": 35.42,
+      "end": 35.7
+    },
+    {
+      "word": "up",
+      "start": 35.7,
+      "end": 35.9
+    },
+    {
+      "word": "clutching",
+      "start": 35.9,
+      "end": 36.14
+    },
+    {
+      "word": "a",
+      "start": 36.14,
+      "end": 36.44
+    },
+    {
+      "word": "frozen",
+      "start": 36.44,
+      "end": 36.76
+    },
+    {
+      "word": "coffee",
+      "start": 36.76,
+      "end": 37.14
+    },
+    {
+      "word": "mug.",
+      "start": 37.14,
+      "end": 37.58
+    },
+    {
+      "word": "Leo",
+      "start": 38.2,
+      "end": 38.36
+    },
+    {
+      "word": "shrugs,",
+      "start": 38.36,
+      "end": 39.06
+    },
+    {
+      "word": "downloading",
+      "start": 39.24,
+      "end": 39.56
+    },
+    {
+      "word": "the",
+      "start": 39.56,
+      "end": 39.9
+    },
+    {
+      "word": "whole",
+      "start": 39.9,
+      "end": 40.06
+    },
+    {
+      "word": "internet",
+      "start": 40.06,
+      "end": 40.4
+    },
+    {
+      "word": "again.",
+      "start": 40.4,
+      "end": 40.82
+    },
+    {
+      "word": "16",
+      "start": 41.74,
+      "end": 41.74
+    },
+    {
+      "word": "runners",
+      "start": 41.74,
+      "end": 42.1
+    },
+    {
+      "word": "scream",
+      "start": 42.1,
+      "end": 42.52
+    },
+    {
+      "word": "while",
+      "start": 42.52,
+      "end": 42.9
+    },
+    {
+      "word": "zero",
+      "start": 42.9,
+      "end": 43.16
+    },
+    {
+      "word": "tests",
+      "start": 43.16,
+      "end": 43.6
+    },
+    {
+      "word": "start.",
+      "start": 43.6,
+      "end": 44.06
+    },
+    {
+      "word": "I",
+      "start": 44.74,
+      "end": 44.76
+    },
+    {
+      "word": "tape",
+      "start": 44.76,
+      "end": 44.96
+    },
+    {
+      "word": "the",
+      "start": 44.96,
+      "end": 45.22
+    },
+    {
+      "word": "old",
+      "start": 45.22,
+      "end": 45.42
+    },
+    {
+      "word": "key",
+      "start": 45.42,
+      "end": 45.72
+    },
+    {
+      "word": "to",
+      "start": 45.72,
+      "end": 45.9
+    },
+    {
+      "word": "his",
+      "start": 45.9,
+      "end": 46.06
+    },
+    {
+      "word": "forehead.",
+      "start": 46.06,
+      "end": 46.32
+    },
+    {
+      "word": "Respect",
+      "start": 47.36,
+      "end": 47.36
+    },
+    {
+      "word": "the",
+      "start": 47.36,
+      "end": 47.6
+    },
+    {
+      "word": "cache",
+      "start": 47.6,
+      "end": 47.82
+    },
+    {
+      "word": "key,",
+      "start": 47.82,
+      "end": 48.2
+    },
+    {
+      "word": "keep",
+      "start": 48.46,
+      "end": 48.56
+    },
+    {
+      "word": "lunch.",
+      "start": 48.56,
+      "end": 48.86
+    }
+  ]
+}

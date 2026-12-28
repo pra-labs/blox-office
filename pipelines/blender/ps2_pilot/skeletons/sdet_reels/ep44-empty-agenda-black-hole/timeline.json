@@ -1,0 +1,86 @@
+{
+  "end": 27.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Thanks for joining. What should we cover?"
+        },
+        {
+          "who": "MIA",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "You called the meeting with no agenda."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "Six people staring at a blinking cursor."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "That's the empty agenda black hole."
+        }
+      ],
+      "visual_state": "Blank doc collapses into black hole: 45 min lost"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 14.3,
+          "d": 3.4,
+          "text": "No agenda means auto-cancel."
+        },
+        {
+          "who": "LEO",
+          "t": 18.0,
+          "d": 3.1,
+          "text": "Giving everyone back forty-two minutes now."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.5,
+      "t1": 27.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 21.8,
+          "d": 2.6,
+          "text": "Best meeting we didn't have."
+        },
+        {
+          "who": "RAVI",
+          "t": 24.6,
+          "d": 2.6,
+          "text": "Write three bullets first. End."
+        }
+      ]
+    }
+  ]
+}

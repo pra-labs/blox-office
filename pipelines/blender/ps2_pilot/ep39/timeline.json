@@ -1,0 +1,109 @@
+{
+ "end": 26.991,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.317,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.188,
+     "text": "Sam, you're muted in the design review."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.317,
+   "t1": 7.655,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.317,
+     "d": 2.208,
+     "text": "No, he's presenting in sprint planning."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.655,
+   "t1": 10.942,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.655,
+     "d": 2.157,
+     "text": "Left earbud is product. Right is infra."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.942,
+   "t1": 14.968,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.942,
+     "d": 2.897,
+     "text": "Bro is running multi-threaded in real life."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.968,
+   "t1": 17.98,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.968,
+     "d": 1.882,
+     "text": "Pick one, send notes to the other."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.98,
+   "t1": 21.137,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.98,
+     "d": 2.027,
+     "text": "Dropping planning. Sending async update."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.137,
+   "t1": 23.661,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.137,
+     "d": 1.393,
+     "text": "Clones aren't in the budget."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.661,
+   "t1": 26.991,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.661,
+     "d": 2.2,
+     "text": "Third invite incoming. Glitch."
+    }
+   ]
+  }
+ ]
+}

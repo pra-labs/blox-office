@@ -1,0 +1,33 @@
+{
+  "episode": "ep26-the-three-am-pager-crown",
+  "track": "sdet_reels",
+  "resolution": "1080x1920",
+  "shot_count": 4,
+  "shot_check": "PASS",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "low_hero"
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.5,
+      "camera": "over_shoulder"
+    },
+    {
+      "name": "s04",
+      "t0": 21.5,
+      "t1": 27.5,
+      "camera": "close_loop"
+    }
+  ]
+}

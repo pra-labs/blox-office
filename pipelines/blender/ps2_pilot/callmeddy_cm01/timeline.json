@@ -1,0 +1,15 @@
+{
+  "source": "episodes/callmeddy_ai/cm01-evening-rush-token-14/preview/vo_timing.json (cm01 VO is the locked timing; not re-recorded here)",
+  "end": 30.0,
+  "shots": [
+    {"name": "s01_open",     "t0": 0.0,  "t1": 2.2,  "lines": [{"who": "NARR", "t": 0.0,   "d": 1.26, "text": "Shaam 7 baje."}]},
+    {"name": "s02_crowd",    "t0": 2.2,  "t1": 4.5,  "lines": [{"who": "NARR", "t": 2.38,  "d": 1.23, "text": "Reception pe bheed."}]},
+    {"name": "s03_phones",   "t0": 4.5,  "t1": 6.6,  "lines": [{"who": "NARR", "t": 4.73,  "d": 1.22, "text": "Phone ek, do, teen!"}]},
+    {"name": "s04_caller",   "t0": 6.6,  "t1": 11.5, "lines": [{"who": "NARR", "t": 7.07,  "d": 3.8,  "text": "Caller bolti hai: Kal shaam doctor sahab ko dikhana hai."}]},
+    {"name": "s05_notebook", "t0": 11.5, "t1": 16.5, "lines": [{"who": "NARR", "t": 11.99, "d": 4.4,  "text": "Main ek haath se notebook dhoondh rahi hoon,"}]},
+    {"name": "s06_token",    "t0": 16.5, "t1": 18.9, "lines": [{"who": "NARR", "t": 16.9,  "d": 1.5,  "text": "aur AI seedha bolta hai: Token 14 booked!"}]},
+    {"name": "s07_whatsapp", "t0": 18.9, "t1": 22.6, "lines": [{"who": "NARR", "t": 19.54, "d": 2.5,  "text": "WhatsApp pe confirmation bhi chala gaya."}]},
+    {"name": "s08_calm",     "t0": 22.6, "t1": 27.4, "lines": [{"who": "NARR", "t": 23.15, "d": 3.7,  "text": "Counter shaant. Chai abhi bhi garam hai."}]},
+    {"name": "s09_brand",    "t0": 27.4, "t1": 30.0, "lines": [{"who": "CHIP", "t": 28.5,  "d": 1.5,  "text": "CallMeddy · Comment DEMO"}]}
+  ]
+}

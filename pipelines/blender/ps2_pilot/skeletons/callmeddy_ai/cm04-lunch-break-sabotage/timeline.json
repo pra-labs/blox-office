@@ -1,0 +1,72 @@
+{
+  "end": 26.0,
+  "archetype": "three_question_loop",
+  "brand_beat": "Final 1.5s top watermark chip: '@callmeddy.ai · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 9.6,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Lunch 2:05 par khula. 2:06 par phone baja.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 4.8,
+          "text": "Lunch box khola hi tha ki phone baja: Parking hai kya?"
+        },
+        {
+          "who": "CALLER",
+          "t": 4.8,
+          "d": 4.8,
+          "text": "Fees cash ya UPI?"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 9.6,
+      "t1": 19.2,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 9.6,
+          "d": 4.8,
+          "text": "Timing kya hai?"
+        },
+        {
+          "who": "SYSTEM",
+          "t": 14.4,
+          "d": 4.8,
+          "text": "Phir se tiffin band!"
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 19.2,
+      "t1": 24.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Priya lowers fork in slow-mo as phone rings; TokenCounter flashes 'AI Answered'.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 19.2,
+          "d": 4.8,
+          "text": "Ab AI saare routine sawaal handle karta hai, taaki 2:05 se 2:30 asli lunch break ban sake."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 24.0,
+      "t1": 26.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s top watermark chip: '@callmeddy.ai · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

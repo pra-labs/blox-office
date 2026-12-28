@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.53,
+  "SAM: Container seven just OOMKilled again."
+ ],
+ [
+  4.26,
+  6.54,
+  "LEO: We doubled the RAM last month."
+ ],
+ [
+  7.27,
+  10.19,
+  "MIA: Adding RAM just buys a bigger balloon."
+ ],
+ [
+  10.92,
+  14.07,
+  "RAVI: An event listener is never unsubscribed."
+ ],
+ [
+  14.8,
+  16.99,
+  "SAM: Added cleanup inside the close handler."
+ ],
+ [
+  17.72,
+  20.49,
+  "MIA: Flatline at thirty percent. No drift."
+ ],
+ [
+  21.22,
+  23.06,
+  "LEO: Great. Shrink the cluster back."
+ ],
+ [
+  23.79,
+  26.75,
+  "RAVI: Watch pod eight just in case. Watch."
+ ]
+]

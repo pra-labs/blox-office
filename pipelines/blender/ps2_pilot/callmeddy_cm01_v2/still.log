@@ -1,0 +1,22 @@
+00:00.175  blend            | Read blend: "/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/callmeddy_cm01_v2.blend"
+00:00.878  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_001.61.png'
+00:01.101  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_004.99.png'
+00:01.291  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_008.58.png'
+00:01.490  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_012.32.png'
+00:01.692  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_016.13.png'
+00:01.898  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_019.57.png'
+00:02.101  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_022.67.png'
+00:02.276  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_025.31.png'
+00:02.486  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/out/stills/s_027.20.png'
+STILL 1.61
+STILL 4.99
+STILL 8.58
+STILL 12.32
+STILL 16.13
+STILL 19.57
+STILL 22.67
+STILL 25.31
+STILL 27.2
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

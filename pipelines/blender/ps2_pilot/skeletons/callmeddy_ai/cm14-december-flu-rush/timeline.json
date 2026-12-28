@@ -1,0 +1,52 @@
+{
+  "end": 28.0,
+  "archetype": "seasonal_and_local",
+  "brand_beat": "Final 1.5s token-board header badge: 'CallMeddy · Comment QUEUE'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 8.67,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Delhi ki sardi. Waiting room full. Phone nonstop.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 8.67,
+          "text": "Winter flu rush mein counter pe line bahar tak hai aur phone bhi lagatar baj raha hai."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 8.67,
+      "t1": 17.34,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 8.67,
+          "d": 8.67,
+          "text": "Normal clinic mein calls miss."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 17.34,
+      "t1": 28.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Token board leaps 18 -> 19 -> 20 smoothly with zero double-token flashes as waiting bench stays orderly.",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 17.34,
+          "d": 8.67,
+          "text": "Yahan AI parallel calls ek saath uthata hai, tokens lock karta hai, aur rush control mein rehta hai."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "end": 26.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "It crashes every single time in prod."
+        },
+        {
+          "who": "MIA",
+          "t": 3.4,
+          "d": 2.8,
+          "text": "Open the debugger and show me."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 13.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 6.8,
+          "d": 3.2,
+          "text": "Wait, it vanished after one log."
+        },
+        {
+          "who": "LEO",
+          "t": 10.2,
+          "d": 3.0,
+          "text": "So our fix is leaving it?"
+        }
+      ],
+      "visual_state": "Error badge blinks out when Debug Mode turns ON"
+    },
+    {
+      "name": "s03",
+      "t0": 13.5,
+      "t1": 20.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 13.8,
+          "d": 3.2,
+          "text": "Classic race condition. Your log slowed execution."
+        },
+        {
+          "who": "RAVI",
+          "t": 17.3,
+          "d": 2.9,
+          "text": "Await the promise before reading state."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 20.5,
+      "t1": 26.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 20.8,
+          "d": 2.6,
+          "text": "Fixed cleanly. Removed the magic log."
+        },
+        {
+          "who": "LEO",
+          "t": 23.6,
+          "d": 2.6,
+          "text": "Wait, prod just blinked. Again."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "shot": "s01",
+    "t0": 0.0,
+    "t1": 6.5,
+    "type": "hook",
+    "visual": "tight_pan framing with active speaker reaction",
+    "caption_safe_zone": "bottom_22pct_clear"
+  },
+  {
+    "shot": "s02",
+    "t0": 6.5,
+    "t1": 14.0,
+    "type": "board_state",
+    "visual": "2:00 PM slot splits Sam into two glitching clones",
+    "caption_safe_zone": "bottom_22pct_clear"
+  },
+  {
+    "shot": "s03",
+    "t0": 14.0,
+    "t1": 21.0,
+    "type": "escalation",
+    "visual": "over_shoulder framing with active speaker reaction",
+    "caption_safe_zone": "bottom_22pct_clear"
+  },
+  {
+    "shot": "s04",
+    "t0": 21.0,
+    "t1": 27.0,
+    "type": "loop_cta",
+    "visual": "close_loop framing with active speaker reaction",
+    "caption_safe_zone": "bottom_22pct_clear"
+  }
+]

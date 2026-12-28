@@ -1,0 +1,132 @@
+{
+ "title": "ep35-zero-edge-case-api",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "QA broke checkout in four seconds.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "I literally just entered quantity zero.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "The discount engine divided by item count.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Who orders zero of a shirt?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Bots, angry users, and every good tester.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Schema validation added. Rejects below one.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Nice. Now try negative five.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Stop typing into prod. Test.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  }
+ ]
+}

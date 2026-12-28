@@ -1,0 +1,34 @@
+{
+  "episode": "ep26-the-three-am-pager-crown",
+  "script_file": "cinematic/Ep26Cinematic.lua",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "dev_floor",
+  "secondary_zone": "pantry",
+  "lighting_preset": "dim_focus",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "PagerCrown",
+    "PagerSirenBeacon",
+    "PagerSirenBeam",
+    "ColdCoffeeCup",
+    "PagerWallBleedProp",
+    "CrownSnapBurst",
+    "SirenEruptBurst",
+    "SirenDoubleBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 49.637,
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "desk_units_4x",
+    "dual_monitors_code_text",
+    "dark_slate_feature_wall",
+    "coffee_mugs",
+    "desk_plants",
+    "chairs_no_back_leo",
+    "baseboards"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
+}

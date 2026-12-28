@@ -1,0 +1,86 @@
+{
+  "end": 27.5,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.5,
+      "camera": "low_hero",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 0.2,
+          "d": 2.9,
+          "text": "Container seven just OOMKilled again."
+        },
+        {
+          "who": "LEO",
+          "t": 3.4,
+          "d": 2.9,
+          "text": "We doubled the RAM last month."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.5,
+      "t1": 14.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 6.8,
+          "d": 3.3,
+          "text": "Adding RAM just buys a bigger balloon."
+        },
+        {
+          "who": "RAVI",
+          "t": 10.4,
+          "d": 3.3,
+          "text": "An event listener is never unsubscribed."
+        }
+      ],
+      "visual_state": "Sawtooth RAM graph swells into red OOM spike"
+    },
+    {
+      "name": "s03",
+      "t0": 14.0,
+      "t1": 21.5,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 14.3,
+          "d": 3.4,
+          "text": "Added cleanup inside the close handler."
+        },
+        {
+          "who": "MIA",
+          "t": 18.0,
+          "d": 3.1,
+          "text": "Flatline at thirty percent. No drift."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 21.5,
+      "t1": 27.5,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 21.8,
+          "d": 2.6,
+          "text": "Great. Shrink the cluster back."
+        },
+        {
+          "who": "RAVI",
+          "t": 24.6,
+          "d": 2.6,
+          "text": "Watch pod eight just in case. Watch."
+        }
+      ]
+    }
+  ]
+}

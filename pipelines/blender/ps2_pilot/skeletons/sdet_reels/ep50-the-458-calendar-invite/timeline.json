@@ -1,0 +1,86 @@
+{
+  "end": 28.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "tight_pan",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 0.3,
+          "d": 3.0,
+          "text": "Backpack zipped. Coat on. Freedom ahead."
+        },
+        {
+          "who": "MIA",
+          "t": 3.6,
+          "d": 3.1,
+          "text": "Stop. Incoming invite at four fifty-eight."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 7.3,
+          "d": 3.4,
+          "text": "No description. Just 'Urgent Chat.'"
+        },
+        {
+          "who": "LEO",
+          "t": 11.0,
+          "d": 3.6,
+          "text": "Hey, can you rotate the footer logo?"
+        }
+      ],
+      "visual_state": "4:58 PM alert slams red 'Quick Chat' onto 5:00 PM"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 15.3,
+          "d": 3.1,
+          "text": "Declining with a note for nine AM."
+        },
+        {
+          "who": "MIA",
+          "t": 18.7,
+          "d": 3.0,
+          "text": "Nobody ever needs a footer fix at five."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.0,
+      "t1": 28.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 22.3,
+          "d": 2.6,
+          "text": "Fair. See you all tomorrow morning."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.1,
+          "d": 2.6,
+          "text": "Walk out fast. Tomorrow."
+        }
+      ]
+    }
+  ]
+}

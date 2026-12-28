@@ -1,0 +1,109 @@
+{
+ "end": 26.517,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.981,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 1.781,
+     "text": "Why did you decline my quick sync?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.981,
+   "t1": 7.57,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.981,
+     "d": 2.389,
+     "text": "No agenda, no link, ten attendees."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.57,
+   "t1": 10.628,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.57,
+     "d": 1.857,
+     "text": "She deployed the declined invite shield."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.628,
+   "t1": 14.001,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.628,
+     "d": 2.173,
+     "text": "My whole afternoon just opened up."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.001,
+   "t1": 17.103,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.001,
+     "d": 1.902,
+     "text": "Fine, I put the question in Slack."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.103,
+   "t1": 20.851,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.103,
+     "d": 2.548,
+     "text": "Answered in twenty seconds. No call needed."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.851,
+   "t1": 23.303,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.851,
+     "d": 1.252,
+     "text": "Teach me that superpower."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.303,
+   "t1": 26.517,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.303,
+     "d": 2.015,
+     "text": "Hit decline with pride. Shield."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[Script Info]
+Title: cm08 - Sitting Cancelled Smoothly
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:13.50,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Jab clinic aane ke baad pata chale doctor nahi hain, gussa pakka hai.
+Dialogue: 0,0:00:13.50,0:00:27.00,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Par agar reception ek tap kare aur har patient ko ghar nikalne se pehle WhatsApp notice mil jaye, toh waiting room khaali aur trust intact.

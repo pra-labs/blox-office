@@ -1,0 +1,9 @@
+== ep26 start 12:15:30
+CHECK OK: no motion across cuts
+RENDER DONE
+wrote ./captions_v2.ass: 44 events, whisper words=48
+    I:         -16.1 LUFS
+    Peak:       -2.0 dBFS
+$ /opt/homebrew/opt/ffmpeg-full/bin/ffmpeg -hide_banner -loglevel error -y -i /Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep26/ep26_final.mp4 -vf select='not(mod(n\,90))',sca
+FINAL /Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep26/ep26_final.mp4 QA /Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep26/ep26_final_qa_strip.png
+== ep26 done in 11 min

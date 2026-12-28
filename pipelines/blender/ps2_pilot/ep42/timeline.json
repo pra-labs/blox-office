@@ -1,0 +1,109 @@
+{
+ "end": 27.535,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.986,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 1.656,
+     "text": "Why are we still in this weekly sync?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.986,
+   "t1": 7.225,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 3.986,
+     "d": 1.908,
+     "text": "The project launched eighteen months ago."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.225,
+   "t1": 11.265,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.225,
+     "d": 2.71,
+     "text": "The organizer left the company last spring."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.265,
+   "t1": 14.599,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.265,
+     "d": 2.004,
+     "text": "Thought we waited on someone's update."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.599,
+   "t1": 17.541,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.599,
+     "d": 1.613,
+     "text": "Deleting the series for everyone."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.541,
+   "t1": 21.79,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.541,
+     "d": 2.919,
+     "text": "Sixty engineering hours saved every single quarter."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.79,
+   "t1": 24.606,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.79,
+     "d": 1.487,
+     "text": "Audit the rest of Tuesday."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.606,
+   "t1": 27.535,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.606,
+     "d": 1.599,
+     "text": "Kill the zombies. Delete."
+    }
+   ]
+  }
+ ]
+}

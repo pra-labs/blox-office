@@ -1,0 +1,109 @@
+{
+ "end": 29.016,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.788,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 2.538,
+     "text": "Running ALTER TABLE on prod right now."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.788,
+   "t1": 8.32,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.788,
+     "d": 2.281,
+     "text": "Without expand-and-contract? Stop!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.32,
+   "t1": 11.706,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.32,
+     "d": 2.136,
+     "text": "Every checkout write just queued behind it."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.706,
+   "t1": 14.977,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.706,
+     "d": 2.022,
+     "text": "How long does the table lock last?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.977,
+   "t1": 18.793,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.977,
+     "d": 2.566,
+     "text": "Kill the migration. Add the column nullable."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.793,
+   "t1": 22.572,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 18.793,
+     "d": 2.529,
+     "text": "Backfill in batches, swap next release."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.572,
+   "t1": 25.481,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.572,
+     "d": 1.659,
+     "text": "Locks cleared. Writes flowing again."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.481,
+   "t1": 29.016,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.481,
+     "d": 2.285,
+     "text": "Next migration, rehearse twice. Ship."
+    }
+   ]
+  }
+ ]
+}

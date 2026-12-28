@@ -1,0 +1,618 @@
+{
+  "id": "B02-08",
+  "voice": "am_michael",
+  "duration_sec": 50.853,
+  "sample_rate": 24000,
+  "word_count_whisper": 121,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "this",
+      "start": 0.1,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "carries",
+      "start": 0.96,
+      "end": 1.48
+    },
+    {
+      "word": "an",
+      "start": 1.48,
+      "end": 1.7
+    },
+    {
+      "word": "RSVP",
+      "start": 1.7,
+      "end": 2.36
+    },
+    {
+      "word": "shield",
+      "start": 2.36,
+      "end": 2.86
+    },
+    {
+      "word": "overhead.",
+      "start": 2.86,
+      "end": 3.2
+    },
+    {
+      "word": "Clicking",
+      "start": 3.94,
+      "end": 4.28
+    },
+    {
+      "word": "decline",
+      "start": 4.28,
+      "end": 4.54
+    },
+    {
+      "word": "raises",
+      "start": 4.54,
+      "end": 5.24
+    },
+    {
+      "word": "an",
+      "start": 5.24,
+      "end": 5.48
+    },
+    {
+      "word": "unbreakable",
+      "start": 5.48,
+      "end": 6.16
+    },
+    {
+      "word": "blue",
+      "start": 6.16,
+      "end": 6.42
+    },
+    {
+      "word": "barrier.",
+      "start": 6.42,
+      "end": 6.84
+    },
+    {
+      "word": "Sam",
+      "start": 7.52,
+      "end": 7.66
+    },
+    {
+      "word": "keeps",
+      "start": 7.66,
+      "end": 7.92
+    },
+    {
+      "word": "his",
+      "start": 7.92,
+      "end": 8.16
+    },
+    {
+      "word": "shield",
+      "start": 8.16,
+      "end": 8.42
+    },
+    {
+      "word": "gleaming",
+      "start": 8.42,
+      "end": 8.84
+    },
+    {
+      "word": "all",
+      "start": 8.84,
+      "end": 9.14
+    },
+    {
+      "word": "week",
+      "start": 9.14,
+      "end": 9.38
+    },
+    {
+      "word": "long.",
+      "start": 9.38,
+      "end": 9.74
+    },
+    {
+      "word": "Mia",
+      "start": 10.38,
+      "end": 10.42
+    },
+    {
+      "word": "blocks",
+      "start": 10.42,
+      "end": 10.66
+    },
+    {
+      "word": "morning",
+      "start": 10.66,
+      "end": 11.08
+    },
+    {
+      "word": "brainstorms",
+      "start": 11.08,
+      "end": 11.74
+    },
+    {
+      "word": "inside",
+      "start": 11.74,
+      "end": 12.24
+    },
+    {
+      "word": "her",
+      "start": 12.24,
+      "end": 12.44
+    },
+    {
+      "word": "cubicle.",
+      "start": 12.44,
+      "end": 12.88
+    },
+    {
+      "word": "I",
+      "start": 13.5,
+      "end": 13.54
+    },
+    {
+      "word": "polish",
+      "start": 13.54,
+      "end": 13.86
+    },
+    {
+      "word": "mine",
+      "start": 13.86,
+      "end": 14.12
+    },
+    {
+      "word": "over",
+      "start": 14.12,
+      "end": 14.52
+    },
+    {
+      "word": "coffee",
+      "start": 14.52,
+      "end": 14.84
+    },
+    {
+      "word": "in",
+      "start": 14.84,
+      "end": 15.06
+    },
+    {
+      "word": "the",
+      "start": 15.06,
+      "end": 15.14
+    },
+    {
+      "word": "pantry",
+      "start": 15.14,
+      "end": 15.6
+    },
+    {
+      "word": "until",
+      "start": 15.94,
+      "end": 16.26
+    },
+    {
+      "word": "Friday",
+      "start": 16.26,
+      "end": 16.64
+    },
+    {
+      "word": "when",
+      "start": 16.64,
+      "end": 16.98
+    },
+    {
+      "word": "shadows",
+      "start": 16.98,
+      "end": 17.28
+    },
+    {
+      "word": "cross",
+      "start": 17.28,
+      "end": 17.62
+    },
+    {
+      "word": "the",
+      "start": 17.62,
+      "end": 17.9
+    },
+    {
+      "word": "monitor",
+      "start": 17.9,
+      "end": 18.14
+    },
+    {
+      "word": "wall.",
+      "start": 18.14,
+      "end": 18.54
+    },
+    {
+      "word": "Leo",
+      "start": 19.28,
+      "end": 19.42
+    },
+    {
+      "word": "sent",
+      "start": 19.42,
+      "end": 19.82
+    },
+    {
+      "word": "an",
+      "start": 19.82,
+      "end": 20.04
+    },
+    {
+      "word": "invite",
+      "start": 20.04,
+      "end": 20.36
+    },
+    {
+      "word": "-marked",
+      "start": 20.36,
+      "end": 20.8
+    },
+    {
+      "word": "mandatory,",
+      "start": 20.8,
+      "end": 21.42
+    },
+    {
+      "word": "optional",
+      "start": 21.82,
+      "end": 22.28
+    },
+    {
+      "word": "attendance.",
+      "start": 22.28,
+      "end": 22.58
+    },
+    {
+      "word": "Sam",
+      "start": 23.66,
+      "end": 23.78
+    },
+    {
+      "word": "laughed,",
+      "start": 23.78,
+      "end": 24.02
+    },
+    {
+      "word": "tapped",
+      "start": 24.74,
+      "end": 24.74
+    },
+    {
+      "word": "decline,",
+      "start": 24.74,
+      "end": 25.16
+    },
+    {
+      "word": "and",
+      "start": 25.46,
+      "end": 25.52
+    },
+    {
+      "word": "leaned",
+      "start": 25.52,
+      "end": 25.66
+    },
+    {
+      "word": "back.",
+      "start": 25.66,
+      "end": 26.04
+    },
+    {
+      "word": "Suddenly,",
+      "start": 26.58,
+      "end": 26.86
+    },
+    {
+      "word": "purple",
+      "start": 27.06,
+      "end": 27.26
+    },
+    {
+      "word": "cracks",
+      "start": 27.26,
+      "end": 27.58
+    },
+    {
+      "word": "split",
+      "start": 27.58,
+      "end": 28.04
+    },
+    {
+      "word": "down",
+      "start": 28.04,
+      "end": 28.34
+    },
+    {
+      "word": "his",
+      "start": 28.34,
+      "end": 28.52
+    },
+    {
+      "word": "blue",
+      "start": 28.52,
+      "end": 28.72
+    },
+    {
+      "word": "shield,",
+      "start": 28.72,
+      "end": 29.08
+    },
+    {
+      "word": "Ravi's",
+      "start": 29.8,
+      "end": 30.2
+    },
+    {
+      "word": "barrier",
+      "start": 30.2,
+      "end": 30.56
+    },
+    {
+      "word": "shattered",
+      "start": 30.56,
+      "end": 30.86
+    },
+    {
+      "word": "into",
+      "start": 30.86,
+      "end": 31.18
+    },
+    {
+      "word": "pixels",
+      "start": 31.18,
+      "end": 31.56
+    },
+    {
+      "word": "by",
+      "start": 31.56,
+      "end": 31.88
+    },
+    {
+      "word": "the",
+      "start": 31.88,
+      "end": 31.98
+    },
+    {
+      "word": "fridge.",
+      "start": 31.98,
+      "end": 32.26
+    },
+    {
+      "word": "Mia",
+      "start": 32.98,
+      "end": 33.1
+    },
+    {
+      "word": "braced",
+      "start": 33.1,
+      "end": 33.5
+    },
+    {
+      "word": "her",
+      "start": 33.5,
+      "end": 33.66
+    },
+    {
+      "word": "keyboard",
+      "start": 33.66,
+      "end": 33.98
+    },
+    {
+      "word": "as",
+      "start": 33.98,
+      "end": 34.34
+    },
+    {
+      "word": "her",
+      "start": 34.34,
+      "end": 34.46
+    },
+    {
+      "word": "shield",
+      "start": 34.46,
+      "end": 34.74
+    },
+    {
+      "word": "exploded.",
+      "start": 34.74,
+      "end": 35.06
+    },
+    {
+      "word": "A",
+      "start": 35.94,
+      "end": 36.0
+    },
+    {
+      "word": "red",
+      "start": 36.0,
+      "end": 36.2
+    },
+    {
+      "word": "beam",
+      "start": 36.2,
+      "end": 36.5
+    },
+    {
+      "word": "dragged",
+      "start": 36.5,
+      "end": 36.9
+    },
+    {
+      "word": "four",
+      "start": 36.9,
+      "end": 37.3
+    },
+    {
+      "word": "chairs",
+      "start": 37.3,
+      "end": 37.72
+    },
+    {
+      "word": "toward",
+      "start": 37.72,
+      "end": 38.12
+    },
+    {
+      "word": "Leo.",
+      "start": 38.12,
+      "end": 38.34
+    },
+    {
+      "word": "He",
+      "start": 39.08,
+      "end": 39.1
+    },
+    {
+      "word": "waited",
+      "start": 39.1,
+      "end": 39.3
+    },
+    {
+      "word": "calmly",
+      "start": 39.3,
+      "end": 39.7
+    },
+    {
+      "word": "holding",
+      "start": 39.7,
+      "end": 40.2
+    },
+    {
+      "word": "a",
+      "start": 40.2,
+      "end": 40.42
+    },
+    {
+      "word": "whiteboard",
+      "start": 40.42,
+      "end": 40.88
+    },
+    {
+      "word": "marker.",
+      "start": 40.88,
+      "end": 41.14
+    },
+    {
+      "word": "Sam",
+      "start": 41.94,
+      "end": 42.16
+    },
+    {
+      "word": "gasped,",
+      "start": 42.16,
+      "end": 42.42
+    },
+    {
+      "word": "hey,",
+      "start": 42.82,
+      "end": 42.94
+    },
+    {
+      "word": "the",
+      "start": 43.14,
+      "end": 43.18
+    },
+    {
+      "word": "title",
+      "start": 43.18,
+      "end": 43.4
+    },
+    {
+      "word": "said",
+      "start": 43.4,
+      "end": 43.76
+    },
+    {
+      "word": "optional.",
+      "start": 43.76,
+      "end": 44.02
+    },
+    {
+      "word": "Leo",
+      "start": 45.04,
+      "end": 45.06
+    },
+    {
+      "word": "smiled",
+      "start": 45.06,
+      "end": 45.38
+    },
+    {
+      "word": "at",
+      "start": 45.38,
+      "end": 45.84
+    },
+    {
+      "word": "the",
+      "start": 45.84,
+      "end": 45.92
+    },
+    {
+      "word": "glass,",
+      "start": 45.92,
+      "end": 46.16
+    },
+    {
+      "word": "optional",
+      "start": 46.66,
+      "end": 47.0
+    },
+    {
+      "word": "means",
+      "start": 47.0,
+      "end": 47.26
+    },
+    {
+      "word": "expected.",
+      "start": 47.26,
+      "end": 47.74
+    },
+    {
+      "word": "Optional",
+      "start": 48.68,
+      "end": 48.96
+    },
+    {
+      "word": "never",
+      "start": 48.96,
+      "end": 49.38
+    },
+    {
+      "word": "really",
+      "start": 49.38,
+      "end": 49.66
+    },
+    {
+      "word": "means",
+      "start": 49.66,
+      "end": 50.1
+    },
+    {
+      "word": "optional.",
+      "start": 50.1,
+      "end": 50.38
+    }
+  ]
+}

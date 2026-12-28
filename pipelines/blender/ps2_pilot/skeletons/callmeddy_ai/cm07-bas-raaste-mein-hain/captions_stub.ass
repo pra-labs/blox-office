@@ -1,0 +1,19 @@
+[Script Info]
+Title: cm07 - Bas Raaste Mein Hain
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.80,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Patient: Doctor sahab kab aayenge?
+Dialogue: 0,0:00:05.80,0:00:11.60,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Reception: Bas raaste mein hain.
+Dialogue: 0,0:00:11.60,0:00:17.40,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Reality: traffic mein 40 minute late!
+Dialogue: 0,0:00:17.40,0:00:23.20,Kinetic,SYSTEM,0,0,0,,{\c&H004DE1FF&}Ek-ek ko call karne ke bajaye, ek tap: Doctor Late.
+Dialogue: 0,0:00:23.20,0:00:29.00,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Sab booked patients ko WhatsApp pe naya time seedha pahunch gaya.

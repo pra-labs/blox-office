@@ -1,0 +1,19 @@
+[Script Info]
+Title: cm11 - App Download Karna Padega?
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.80,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}App download karo?
+Dialogue: 0,0:00:04.80,0:00:09.60,Kinetic,CALLER,0,0,0,,{\c&H004DE1FF&}Auntie ne phone kaat diya.
+Dialogue: 0,0:00:09.60,0:00:14.40,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Good news: no app to install.
+Dialogue: 0,0:00:14.40,0:00:19.20,Kinetic,SYSTEM,0,0,0,,{\c&H004DE1FF&}Patient seedha call karta hai, AI receptionist Hindi ya English mein Token 6 book karti hai, aur WhatsApp pe slip aa jaati hai.
+Dialogue: 0,0:00:19.20,0:00:24.00,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Zero friction.

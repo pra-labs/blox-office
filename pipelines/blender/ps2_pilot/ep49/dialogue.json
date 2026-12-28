@@ -1,0 +1,132 @@
+{
+ "title": "ep49-camera-off-mystery",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Everyone agrees on the timeline, right?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Silence. Four grey avatars staring back.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Wait, somebody is definitely eating cereal.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Sorry, I was on mute and squinting.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Drop a thumbs-up if you're actually here.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Three thumbs-up. One spoon emoji.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Ship the plan and end the call.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "You're still sharing screen. Mute.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  }
+ ]
+}

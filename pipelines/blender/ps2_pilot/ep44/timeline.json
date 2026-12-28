@@ -1,0 +1,109 @@
+{
+ "end": 27.466,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.341,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 1.981,
+     "text": "Thanks for joining. What should we cover?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.341,
+   "t1": 7.606,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.341,
+     "d": 1.905,
+     "text": "You called the meeting with no agenda."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.606,
+   "t1": 11.066,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.606,
+     "d": 2.1,
+     "text": "Six people staring at a blinking cursor."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.066,
+   "t1": 14.58,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.066,
+     "d": 2.154,
+     "text": "That's the empty agenda black hole."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.58,
+   "t1": 17.725,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.58,
+     "d": 1.784,
+     "text": "No agenda means auto-cancel."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.725,
+   "t1": 21.394,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.725,
+     "d": 2.31,
+     "text": "Giving everyone back forty-two minutes now."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.394,
+   "t1": 24.024,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 21.394,
+     "d": 1.269,
+     "text": "Best meeting we didn't have."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.024,
+   "t1": 27.466,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.024,
+     "d": 2.082,
+     "text": "Write three bullets first. End."
+    }
+   ]
+  }
+ ]
+}

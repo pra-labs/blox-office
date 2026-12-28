@@ -1,0 +1,33 @@
+{
+  "track": "sdet_reels",
+  "episode": "ep49-camera-off-mystery",
+  "duration_sec": 26.5,
+  "target_lufs": -16.0,
+  "true_peak_dbtp": -1.5,
+  "stems": [
+    "vo",
+    "sfx",
+    "ambience",
+    "music_bed"
+  ],
+  "sfx_cues": [
+    {
+      "t": 0.1,
+      "cue": "hook_whoosh_hit",
+      "gain_db": -9.0
+    },
+    {
+      "t": 6.5,
+      "cue": "board_state_chime_flip",
+      "gain_db": -10.0
+    },
+    {
+      "t": 20.5,
+      "cue": "loop_cta_sting",
+      "gain_db": -11.0
+    }
+  ],
+  "loudnorm": "I=-16.0:TP=-2.0:LRA=11",
+  "loudnorm_passes": 2,
+  "true_peak_max_dbtp": -2.0
+}

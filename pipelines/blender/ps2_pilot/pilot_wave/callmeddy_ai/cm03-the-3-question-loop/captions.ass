@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,62,&H00FFFFFF&,&H004DE1FF&,&H00000000&,&H80000000&,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.00,Default,PRIYA,0,0,0,,PRIYA: Subah se shaam tak wahi teen sawaal: Doctor sahab baithe hain?
+Dialogue: 0,0:00:06.00,0:00:12.00,Default,CALLER,0,0,0,,CALLER: Fees kitni hai?
+Dialogue: 0,0:00:12.00,0:00:18.00,Default,AI,0,0,0,,AI: Mera number kab aayega?
+Dialogue: 0,0:00:18.00,0:00:24.00,Default,SYSTEM,0,0,0,,SYSTEM: Teesre caller ke baad chai thandi ho jaati hai.
+Dialogue: 0,0:00:24.00,0:00:30.00,Default,PRIYA,0,0,0,,PRIYA: AI wahi jawab deta hai jo clinic ne set kiya hai—calm, exact, bina jhunjhlaye.

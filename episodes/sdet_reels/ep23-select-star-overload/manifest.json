@@ -1,0 +1,40 @@
+{
+  "episode_folder": "ep23-select-star-overload",
+  "id": "B09-05",
+  "title": "Select Star Overload",
+  "category": "data_infra_sql",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "v2_zone": "dev_floor",
+  "v2_secondary_zone": "pantry",
+  "lighting_preset": "normal",
+  "skeleton_ready": true,
+  "duration_sec": 53.007,
+  "word_count": 123,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -1.9
+  },
+  "cue_count": 6,
+  "studio_notes": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording.",
+    "PROP_CHECK: Script mentions 'fridge' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ],
+  "v2_props": [
+    "desk_units_4x",
+    "dual_monitors_code_text",
+    "dark_slate_feature_wall",
+    "coffee_mugs",
+    "desk_plants",
+    "chairs_no_back_leo",
+    "baseboards"
+  ],
+  "blocked_shots": []
+}

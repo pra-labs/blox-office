@@ -1,0 +1,648 @@
+{
+  "id": "B01-25",
+  "voice": "am_michael",
+  "duration_sec": 53.178,
+  "sample_rate": 24000,
+  "word_count_whisper": 127,
+  "loudness": {
+    "lufs": -17.1,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.74,
+      "end": 1.06
+    },
+    {
+      "word": "builds",
+      "start": 1.06,
+      "end": 1.56
+    },
+    {
+      "word": "a",
+      "start": 1.56,
+      "end": 1.68
+    },
+    {
+      "word": "boundary",
+      "start": 1.68,
+      "end": 2.02
+    },
+    {
+      "word": "arch",
+      "start": 2.02,
+      "end": 2.38
+    },
+    {
+      "word": "overhead.",
+      "start": 2.38,
+      "end": 2.86
+    },
+    {
+      "word": "Strict",
+      "start": 3.46,
+      "end": 3.7
+    },
+    {
+      "word": "input",
+      "start": 3.7,
+      "end": 3.94
+    },
+    {
+      "word": "validation",
+      "start": 3.94,
+      "end": 4.46
+    },
+    {
+      "word": "turns",
+      "start": 4.46,
+      "end": 5.08
+    },
+    {
+      "word": "that",
+      "start": 5.08,
+      "end": 5.34
+    },
+    {
+      "word": "arch",
+      "start": 5.34,
+      "end": 5.58
+    },
+    {
+      "word": "solid",
+      "start": 5.58,
+      "end": 6.0
+    },
+    {
+      "word": "steel.",
+      "start": 6.0,
+      "end": 6.46
+    },
+    {
+      "word": "I",
+      "start": 7.18,
+      "end": 7.2
+    },
+    {
+      "word": "test",
+      "start": 7.2,
+      "end": 7.4
+    },
+    {
+      "word": "every",
+      "start": 7.4,
+      "end": 7.8
+    },
+    {
+      "word": "API",
+      "start": 7.8,
+      "end": 8.06
+    },
+    {
+      "word": "using",
+      "start": 8.06,
+      "end": 8.88
+    },
+    {
+      "word": "negative",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "word": "numbers",
+      "start": 9.2,
+      "end": 9.7
+    },
+    {
+      "word": "daily.",
+      "start": 9.7,
+      "end": 9.98
+    },
+    {
+      "word": "Ravi",
+      "start": 10.66,
+      "end": 10.84
+    },
+    {
+      "word": "ships",
+      "start": 10.84,
+      "end": 11.1
+    },
+    {
+      "word": "our",
+      "start": 11.1,
+      "end": 11.32
+    },
+    {
+      "word": "coupon",
+      "start": 11.32,
+      "end": 11.5
+    },
+    {
+      "word": "service",
+      "start": 11.5,
+      "end": 12.0
+    },
+    {
+      "word": "in",
+      "start": 12.0,
+      "end": 12.32
+    },
+    {
+      "word": "one",
+      "start": 12.32,
+      "end": 12.48
+    },
+    {
+      "word": "hour.",
+      "start": 12.48,
+      "end": 12.9
+    },
+    {
+      "word": "He",
+      "start": 13.36,
+      "end": 13.44
+    },
+    {
+      "word": "assumes",
+      "start": 13.44,
+      "end": 13.64
+    },
+    {
+      "word": "coupons",
+      "start": 13.64,
+      "end": 14.12
+    },
+    {
+      "word": "are",
+      "start": 14.12,
+      "end": 14.48
+    },
+    {
+      "word": "always",
+      "start": 14.48,
+      "end": 14.86
+    },
+    {
+      "word": "positive",
+      "start": 14.86,
+      "end": 15.42
+    },
+    {
+      "word": "uppercase",
+      "start": 15.42,
+      "end": 15.98
+    },
+    {
+      "word": "codes.",
+      "start": 15.98,
+      "end": 16.26
+    },
+    {
+      "word": "His",
+      "start": 17.0,
+      "end": 17.08
+    },
+    {
+      "word": "boundary",
+      "start": 17.08,
+      "end": 17.36
+    },
+    {
+      "word": "arch",
+      "start": 17.36,
+      "end": 17.8
+    },
+    {
+      "word": "looks",
+      "start": 17.8,
+      "end": 18.04
+    },
+    {
+      "word": "thin",
+      "start": 18.04,
+      "end": 18.46
+    },
+    {
+      "word": "as",
+      "start": 18.46,
+      "end": 18.74
+    },
+    {
+      "word": "soap",
+      "start": 18.74,
+      "end": 18.94
+    },
+    {
+      "word": "bubbles.",
+      "start": 18.94,
+      "end": 19.32
+    },
+    {
+      "word": "Leo",
+      "start": 20.26,
+      "end": 20.26
+    },
+    {
+      "word": "leans",
+      "start": 20.26,
+      "end": 20.52
+    },
+    {
+      "word": "over",
+      "start": 20.52,
+      "end": 20.9
+    },
+    {
+      "word": "asking",
+      "start": 20.9,
+      "end": 21.28
+    },
+    {
+      "word": "about",
+      "start": 21.28,
+      "end": 21.64
+    },
+    {
+      "word": "server",
+      "start": 21.64,
+      "end": 21.98
+    },
+    {
+      "word": "validation",
+      "start": 21.98,
+      "end": 22.44
+    },
+    {
+      "word": "checks.",
+      "start": 22.44,
+      "end": 23.02
+    },
+    {
+      "word": "Ravi",
+      "start": 23.76,
+      "end": 24.04
+    },
+    {
+      "word": "Grins",
+      "start": 24.04,
+      "end": 24.38
+    },
+    {
+      "word": "are",
+      "start": 24.38,
+      "end": 24.82
+    },
+    {
+      "word": "drop",
+      "start": 24.82,
+      "end": 25.04
+    },
+    {
+      "word": "down",
+      "start": 25.04,
+      "end": 25.34
+    },
+    {
+      "word": "only",
+      "start": 25.34,
+      "end": 25.66
+    },
+    {
+      "word": "sends",
+      "start": 25.66,
+      "end": 26.02
+    },
+    {
+      "word": "valid",
+      "start": 26.02,
+      "end": 26.4
+    },
+    {
+      "word": "numbers.",
+      "start": 26.4,
+      "end": 26.88
+    },
+    {
+      "word": "I",
+      "start": 27.24,
+      "end": 27.6
+    },
+    {
+      "word": "open",
+      "start": 27.6,
+      "end": 27.92
+    },
+    {
+      "word": "my",
+      "start": 27.92,
+      "end": 28.14
+    },
+    {
+      "word": "API",
+      "start": 28.14,
+      "end": 28.42
+    },
+    {
+      "word": "tool",
+      "start": 28.42,
+      "end": 29.08
+    },
+    {
+      "word": "sending",
+      "start": 29.08,
+      "end": 29.46
+    },
+    {
+      "word": "minus",
+      "start": 29.46,
+      "end": 29.84
+    },
+    {
+      "word": "500.",
+      "start": 29.84,
+      "end": 30.34
+    },
+    {
+      "word": "Instantly,",
+      "start": 31.2,
+      "end": 31.72
+    },
+    {
+      "word": "Ravi's",
+      "start": 31.94,
+      "end": 32.4
+    },
+    {
+      "word": "bubble",
+      "start": 32.4,
+      "end": 32.6
+    },
+    {
+      "word": "arch",
+      "start": 32.6,
+      "end": 32.98
+    },
+    {
+      "word": "pops",
+      "start": 32.98,
+      "end": 33.28
+    },
+    {
+      "word": "into",
+      "start": 33.28,
+      "end": 33.58
+    },
+    {
+      "word": "gold",
+      "start": 33.58,
+      "end": 33.84
+    },
+    {
+      "word": "coins.",
+      "start": 33.84,
+      "end": 34.22
+    },
+    {
+      "word": "On",
+      "start": 35.1,
+      "end": 35.1
+    },
+    {
+      "word": "the",
+      "start": 35.1,
+      "end": 35.2
+    },
+    {
+      "word": "monitor",
+      "start": 35.2,
+      "end": 35.46
+    },
+    {
+      "word": "wall,",
+      "start": 35.46,
+      "end": 35.8
+    },
+    {
+      "word": "our",
+      "start": 35.98,
+      "end": 36.06
+    },
+    {
+      "word": "store",
+      "start": 36.06,
+      "end": 36.28
+    },
+    {
+      "word": "pays",
+      "start": 36.28,
+      "end": 36.68
+    },
+    {
+      "word": "customers.",
+      "start": 36.68,
+      "end": 37.06
+    },
+    {
+      "word": "Sam",
+      "start": 38.02,
+      "end": 38.02
+    },
+    {
+      "word": "watches",
+      "start": 38.02,
+      "end": 38.36
+    },
+    {
+      "word": "negative",
+      "start": 38.36,
+      "end": 38.8
+    },
+    {
+      "word": "orders",
+      "start": 38.8,
+      "end": 39.26
+    },
+    {
+      "word": "drain",
+      "start": 39.26,
+      "end": 39.66
+    },
+    {
+      "word": "our",
+      "start": 39.66,
+      "end": 39.96
+    },
+    {
+      "word": "test",
+      "start": 39.96,
+      "end": 40.16
+    },
+    {
+      "word": "wallet.",
+      "start": 40.16,
+      "end": 40.56
+    },
+    {
+      "word": "Ravi",
+      "start": 41.2,
+      "end": 41.44
+    },
+    {
+      "word": "freezes",
+      "start": 41.44,
+      "end": 41.88
+    },
+    {
+      "word": "midsip",
+      "start": 41.88,
+      "end": 42.44
+    },
+    {
+      "word": "beside",
+      "start": 42.44,
+      "end": 42.66
+    },
+    {
+      "word": "the",
+      "start": 42.66,
+      "end": 42.96
+    },
+    {
+      "word": "coffee",
+      "start": 42.96,
+      "end": 43.12
+    },
+    {
+      "word": "machine.",
+      "start": 43.12,
+      "end": 43.52
+    },
+    {
+      "word": "He",
+      "start": 44.18,
+      "end": 44.22
+    },
+    {
+      "word": "squeaks.",
+      "start": 44.22,
+      "end": 44.7
+    },
+    {
+      "word": "Users",
+      "start": 45.48,
+      "end": 45.48
+    },
+    {
+      "word": "can",
+      "start": 45.48,
+      "end": 45.7
+    },
+    {
+      "word": "bypass",
+      "start": 45.7,
+      "end": 46.0
+    },
+    {
+      "word": "our",
+      "start": 46.0,
+      "end": 46.38
+    },
+    {
+      "word": "drop",
+      "start": 46.38,
+      "end": 46.6
+    },
+    {
+      "word": "down",
+      "start": 46.6,
+      "end": 46.9
+    },
+    {
+      "word": "menu.",
+      "start": 46.9,
+      "end": 47.16
+    },
+    {
+      "word": "I",
+      "start": 48.06,
+      "end": 48.08
+    },
+    {
+      "word": "enforce",
+      "start": 48.08,
+      "end": 48.42
+    },
+    {
+      "word": "strict",
+      "start": 48.42,
+      "end": 48.84
+    },
+    {
+      "word": "server",
+      "start": 48.84,
+      "end": 49.26
+    },
+    {
+      "word": "limits",
+      "start": 49.26,
+      "end": 49.58
+    },
+    {
+      "word": "on",
+      "start": 49.58,
+      "end": 49.92
+    },
+    {
+      "word": "every",
+      "start": 49.92,
+      "end": 50.12
+    },
+    {
+      "word": "field.",
+      "start": 50.12,
+      "end": 50.68
+    },
+    {
+      "word": "Never",
+      "start": 51.16,
+      "end": 51.32
+    },
+    {
+      "word": "trust",
+      "start": 51.32,
+      "end": 51.68
+    },
+    {
+      "word": "raw",
+      "start": 51.68,
+      "end": 51.94
+    },
+    {
+      "word": "client",
+      "start": 51.94,
+      "end": 52.32
+    },
+    {
+      "word": "inputs.",
+      "start": 52.32,
+      "end": 52.72
+    }
+  ]
+}

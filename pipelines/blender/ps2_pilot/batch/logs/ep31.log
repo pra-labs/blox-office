@@ -1,0 +1,10 @@
+== ep31 start 12:39:38
+Error: Shadow 08:01.590  render           | Saved: '/Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep31/out/f_0575.png'
+CHECK OK: no motion across cuts
+RENDER DONE
+wrote ./captions_v2.ass: 47 events, whisper words=48
+    I:         -15.9 LUFS
+    Peak:       -2.0 dBFS
+$ /opt/homebrew/opt/ffmpeg-full/bin/ffmpeg -hide_banner -loglevel error -y -i /Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep31/ep31_final.mp4 -vf select='not(mod(n\,90))',sca
+FINAL /Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep31/ep31_final.mp4 QA /Users/abhipro/Developer/Github/blox-office/pipelines/blender/ps2_pilot/ep31/ep31_final_qa_strip.png
+== ep31 done in 12 min

@@ -1,0 +1,86 @@
+{
+  "end": 29.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "tight_pan",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 0.3,
+          "d": 3.1,
+          "text": "Redis just restarted during peak traffic."
+        },
+        {
+          "who": "LEO",
+          "t": 3.7,
+          "d": 3.0,
+          "text": "Why is the homepage taking twelve seconds?"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 7.3,
+          "d": 3.5,
+          "text": "Cold cache tax hitting live."
+        },
+        {
+          "who": "SAM",
+          "t": 11.1,
+          "d": 3.5,
+          "text": "Every user just became a warmer."
+        }
+      ],
+      "visual_state": "Cache gauge drops 99% -> 0% HIT rate"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 23.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 15.3,
+          "d": 3.4,
+          "text": "Pre-warm top keys on deploy next time."
+        },
+        {
+          "who": "MIA",
+          "t": 19.0,
+          "d": 3.6,
+          "text": "Hit rate climbing. Latency back to normal."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 23.0,
+      "t1": 29.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 23.3,
+          "d": 2.7,
+          "text": "Good. Never flush prod again."
+        },
+        {
+          "who": "SAM",
+          "t": 26.2,
+          "d": 2.5,
+          "text": "Who's pushing right now? Brace."
+        }
+      ]
+    }
+  ]
+}

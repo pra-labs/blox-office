@@ -1,0 +1,86 @@
+{
+  "end": 28.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 0.3,
+          "d": 3.0,
+          "text": "Checkout just froze in staging."
+        },
+        {
+          "who": "MIA",
+          "t": 3.5,
+          "d": 3.2,
+          "text": "It works fine for one user."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 14.5,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 7.3,
+          "d": 3.4,
+          "text": "Your loop is firing SQL per row."
+        },
+        {
+          "who": "LEO",
+          "t": 11.0,
+          "d": 3.2,
+          "text": "So we DDoS'd our own database?"
+        }
+      ],
+      "visual_state": "DB panel flashes: 10,001 SELECTs per page load"
+    },
+    {
+      "name": "s03",
+      "t0": 14.5,
+      "t1": 22.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 14.8,
+          "d": 3.2,
+          "text": "Add one JOIN and watch it breathe."
+        },
+        {
+          "who": "MIA",
+          "t": 18.3,
+          "d": 3.4,
+          "text": "Three seconds later, zero queries queued."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.0,
+      "t1": 28.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 22.3,
+          "d": 2.5,
+          "text": "Ship it before Friday."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.0,
+          "d": 2.6,
+          "text": "Wait, check prod logs. Loop."
+        }
+      ]
+    }
+  ]
+}

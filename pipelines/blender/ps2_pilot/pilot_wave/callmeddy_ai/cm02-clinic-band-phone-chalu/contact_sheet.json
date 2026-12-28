@@ -1,0 +1,33 @@
+{
+  "episode": "cm02-clinic-band-phone-chalu",
+  "track": "callmeddy_ai",
+  "resolution": "1080x1920",
+  "shot_count": 4,
+  "shot_check": "PASS",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 8.66,
+      "camera": "wide_reception_establishing"
+    },
+    {
+      "name": "s02",
+      "t0": 8.66,
+      "t1": 17.32,
+      "camera": "closeup_phone_and_counter"
+    },
+    {
+      "name": "s03",
+      "t0": 17.32,
+      "t1": 25.98,
+      "camera": "over_shoulder_token_board"
+    },
+    {
+      "name": "s04",
+      "t0": 25.98,
+      "t1": 28.0,
+      "camera": "loop_payoff_top_safe"
+    }
+  ]
+}

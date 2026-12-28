@@ -1,0 +1,633 @@
+{
+  "id": "B09-06",
+  "voice": "am_michael",
+  "duration_sec": 51.919,
+  "sample_rate": 24000,
+  "word_count_whisper": 124,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.48
+    },
+    {
+      "word": "everyone",
+      "start": 0.48,
+      "end": 0.94
+    },
+    {
+      "word": "trails",
+      "start": 0.94,
+      "end": 1.34
+    },
+    {
+      "word": "a",
+      "start": 1.34,
+      "end": 1.54
+    },
+    {
+      "word": "query",
+      "start": 1.54,
+      "end": 1.8
+    },
+    {
+      "word": "drone",
+      "start": 1.8,
+      "end": 2.14
+    },
+    {
+      "word": "overhead.",
+      "start": 2.14,
+      "end": 2.54
+    },
+    {
+      "word": "One",
+      "start": 3.34,
+      "end": 3.46
+    },
+    {
+      "word": "smart",
+      "start": 3.46,
+      "end": 3.72
+    },
+    {
+      "word": "join",
+      "start": 3.72,
+      "end": 4.14
+    },
+    {
+      "word": "keeps",
+      "start": 4.14,
+      "end": 4.54
+    },
+    {
+      "word": "a",
+      "start": 4.54,
+      "end": 4.76
+    },
+    {
+      "word": "single",
+      "start": 4.76,
+      "end": 5.06
+    },
+    {
+      "word": "orb",
+      "start": 5.06,
+      "end": 5.42
+    },
+    {
+      "word": "humming.",
+      "start": 5.42,
+      "end": 5.8
+    },
+    {
+      "word": "Sam's",
+      "start": 6.32,
+      "end": 6.74
+    },
+    {
+      "word": "blue",
+      "start": 6.74,
+      "end": 6.9
+    },
+    {
+      "word": "orb",
+      "start": 6.9,
+      "end": 7.3
+    },
+    {
+      "word": "floats",
+      "start": 7.3,
+      "end": 7.56
+    },
+    {
+      "word": "calmly",
+      "start": 7.56,
+      "end": 8.06
+    },
+    {
+      "word": "beside",
+      "start": 8.06,
+      "end": 8.52
+    },
+    {
+      "word": "his",
+      "start": 8.52,
+      "end": 8.74
+    },
+    {
+      "word": "cubicle.",
+      "start": 8.74,
+      "end": 9.14
+    },
+    {
+      "word": "Ravi",
+      "start": 9.78,
+      "end": 10.0
+    },
+    {
+      "word": "dodges",
+      "start": 10.0,
+      "end": 10.48
+    },
+    {
+      "word": "three",
+      "start": 10.48,
+      "end": 10.74
+    },
+    {
+      "word": "yellow",
+      "start": 10.74,
+      "end": 11.08
+    },
+    {
+      "word": "drones",
+      "start": 11.08,
+      "end": 11.5
+    },
+    {
+      "word": "near",
+      "start": 11.5,
+      "end": 11.84
+    },
+    {
+      "word": "the",
+      "start": 11.84,
+      "end": 11.98
+    },
+    {
+      "word": "pantry.",
+      "start": 11.98,
+      "end": 12.38
+    },
+    {
+      "word": "I'm",
+      "start": 12.98,
+      "end": 13.16
+    },
+    {
+      "word": "Mia,",
+      "start": 13.16,
+      "end": 13.28
+    },
+    {
+      "word": "checking",
+      "start": 13.62,
+      "end": 14.0
+    },
+    {
+      "word": "SQL",
+      "start": 14.0,
+      "end": 14.3
+    },
+    {
+      "word": "counts",
+      "start": 14.3,
+      "end": 14.8
+    },
+    {
+      "word": "on",
+      "start": 14.8,
+      "end": 15.16
+    },
+    {
+      "word": "every",
+      "start": 15.16,
+      "end": 15.42
+    },
+    {
+      "word": "endpoint.",
+      "start": 15.42,
+      "end": 15.74
+    },
+    {
+      "word": "Today,",
+      "start": 16.7,
+      "end": 16.84
+    },
+    {
+      "word": "Leo",
+      "start": 17.3,
+      "end": 17.5
+    },
+    {
+      "word": "ships",
+      "start": 17.5,
+      "end": 17.86
+    },
+    {
+      "word": "the",
+      "start": 17.86,
+      "end": 18.16
+    },
+    {
+      "word": "Order",
+      "start": 18.16,
+      "end": 18.32
+    },
+    {
+      "word": "History",
+      "start": 18.32,
+      "end": 18.76
+    },
+    {
+      "word": "dashboard.",
+      "start": 18.76,
+      "end": 19.06
+    },
+    {
+      "word": "He",
+      "start": 19.9,
+      "end": 19.96
+    },
+    {
+      "word": "loads",
+      "start": 19.96,
+      "end": 20.12
+    },
+    {
+      "word": "500",
+      "start": 20.12,
+      "end": 20.68
+    },
+    {
+      "word": "orders",
+      "start": 20.68,
+      "end": 21.34
+    },
+    {
+      "word": "than",
+      "start": 21.34,
+      "end": 21.68
+    },
+    {
+      "word": "Loops",
+      "start": 21.68,
+      "end": 21.98
+    },
+    {
+      "word": "customers.",
+      "start": 21.98,
+      "end": 22.3
+    },
+    {
+      "word": "Each",
+      "start": 23.18,
+      "end": 23.32
+    },
+    {
+      "word": "loop",
+      "start": 23.32,
+      "end": 23.5
+    },
+    {
+      "word": "fires",
+      "start": 23.5,
+      "end": 23.92
+    },
+    {
+      "word": "a",
+      "start": 23.92,
+      "end": 24.16
+    },
+    {
+      "word": "brand",
+      "start": 24.16,
+      "end": 24.34
+    },
+    {
+      "word": "new",
+      "start": 24.34,
+      "end": 24.7
+    },
+    {
+      "word": "query",
+      "start": 24.7,
+      "end": 24.94
+    },
+    {
+      "word": "for",
+      "start": 24.94,
+      "end": 25.28
+    },
+    {
+      "word": "names.",
+      "start": 25.28,
+      "end": 25.48
+    },
+    {
+      "word": "Instantly,",
+      "start": 26.32,
+      "end": 26.72
+    },
+    {
+      "word": "Leo's",
+      "start": 26.9,
+      "end": 27.22
+    },
+    {
+      "word": "orb",
+      "start": 27.22,
+      "end": 27.42
+    },
+    {
+      "word": "splits",
+      "start": 27.42,
+      "end": 27.78
+    },
+    {
+      "word": "into",
+      "start": 27.78,
+      "end": 28.08
+    },
+    {
+      "word": "500",
+      "start": 28.08,
+      "end": 28.48
+    },
+    {
+      "word": "red",
+      "start": 28.48,
+      "end": 28.98
+    },
+    {
+      "word": "wasps.",
+      "start": 28.98,
+      "end": 29.58
+    },
+    {
+      "word": "The",
+      "start": 30.08,
+      "end": 30.16
+    },
+    {
+      "word": "buzzing",
+      "start": 30.16,
+      "end": 30.4
+    },
+    {
+      "word": "swarm",
+      "start": 30.4,
+      "end": 30.82
+    },
+    {
+      "word": "floods",
+      "start": 30.82,
+      "end": 31.18
+    },
+    {
+      "word": "aisles",
+      "start": 31.18,
+      "end": 31.78
+    },
+    {
+      "word": "past",
+      "start": 31.78,
+      "end": 32.06
+    },
+    {
+      "word": "the",
+      "start": 32.06,
+      "end": 32.28
+    },
+    {
+      "word": "monitor",
+      "start": 32.28,
+      "end": 32.5
+    },
+    {
+      "word": "wall.",
+      "start": 32.5,
+      "end": 32.92
+    },
+    {
+      "word": "Database",
+      "start": 33.44,
+      "end": 33.72
+    },
+    {
+      "word": "connections",
+      "start": 33.72,
+      "end": 34.26
+    },
+    {
+      "word": "spike",
+      "start": 34.26,
+      "end": 34.78
+    },
+    {
+      "word": "red",
+      "start": 34.78,
+      "end": 35.14
+    },
+    {
+      "word": "while",
+      "start": 35.14,
+      "end": 35.38
+    },
+    {
+      "word": "pages",
+      "start": 35.38,
+      "end": 35.6
+    },
+    {
+      "word": "hang.",
+      "start": 35.6,
+      "end": 36.06
+    },
+    {
+      "word": "Sam",
+      "start": 36.94,
+      "end": 36.94
+    },
+    {
+      "word": "waves",
+      "start": 36.94,
+      "end": 37.14
+    },
+    {
+      "word": "notebooks,",
+      "start": 37.14,
+      "end": 37.6
+    },
+    {
+      "word": "Ravi",
+      "start": 38.18,
+      "end": 38.34
+    },
+    {
+      "word": "hides",
+      "start": 38.34,
+      "end": 38.74
+    },
+    {
+      "word": "behind",
+      "start": 38.74,
+      "end": 39.06
+    },
+    {
+      "word": "espresso",
+      "start": 39.06,
+      "end": 39.34
+    },
+    {
+      "word": "bags.",
+      "start": 39.34,
+      "end": 39.86
+    },
+    {
+      "word": "Leo",
+      "start": 40.74,
+      "end": 40.74
+    },
+    {
+      "word": "shouts",
+      "start": 40.74,
+      "end": 41.02
+    },
+    {
+      "word": "through",
+      "start": 41.02,
+      "end": 41.42
+    },
+    {
+      "word": "wings,",
+      "start": 41.42,
+      "end": 41.66
+    },
+    {
+      "word": "the",
+      "start": 42.22,
+      "end": 42.24
+    },
+    {
+      "word": "ORM",
+      "start": 42.24,
+      "end": 42.8
+    },
+    {
+      "word": "looked",
+      "start": 42.8,
+      "end": 43.0
+    },
+    {
+      "word": "clean.",
+      "start": 43.0,
+      "end": 43.36
+    },
+    {
+      "word": "I",
+      "start": 44.16,
+      "end": 44.2
+    },
+    {
+      "word": "swap",
+      "start": 44.2,
+      "end": 44.4
+    },
+    {
+      "word": "his",
+      "start": 44.4,
+      "end": 44.62
+    },
+    {
+      "word": "loop",
+      "start": 44.62,
+      "end": 44.8
+    },
+    {
+      "word": "for",
+      "start": 44.8,
+      "end": 45.04
+    },
+    {
+      "word": "one",
+      "start": 45.04,
+      "end": 45.26
+    },
+    {
+      "word": "eager",
+      "start": 45.26,
+      "end": 45.48
+    },
+    {
+      "word": "join.",
+      "start": 45.48,
+      "end": 45.76
+    },
+    {
+      "word": "500",
+      "start": 46.52,
+      "end": 46.76
+    },
+    {
+      "word": "wasps",
+      "start": 46.76,
+      "end": 47.6
+    },
+    {
+      "word": "collapse",
+      "start": 47.6,
+      "end": 47.74
+    },
+    {
+      "word": "into",
+      "start": 47.74,
+      "end": 48.24
+    },
+    {
+      "word": "one",
+      "start": 48.24,
+      "end": 48.48
+    },
+    {
+      "word": "blue",
+      "start": 48.48,
+      "end": 48.72
+    },
+    {
+      "word": "orb.",
+      "start": 48.72,
+      "end": 49.1
+    },
+    {
+      "word": "Join",
+      "start": 49.74,
+      "end": 49.9
+    },
+    {
+      "word": "once,",
+      "start": 49.9,
+      "end": 50.22
+    },
+    {
+      "word": "never",
+      "start": 50.76,
+      "end": 50.9
+    },
+    {
+      "word": "loop",
+      "start": 50.9,
+      "end": 51.14
+    },
+    {
+      "word": "queries.",
+      "start": 51.14,
+      "end": 51.4
+    }
+  ]
+}

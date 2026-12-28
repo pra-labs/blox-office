@@ -1,0 +1,67 @@
+{
+  "end": 27.0,
+  "archetype": "seasonal_and_local",
+  "brand_beat": "Final 1.5s top watermark chip: '@callmeddy.ai · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 6.25,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: 25 December. Clinic band hai. Phone ko kisne bataya?",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 6.25,
+          "text": "Festival holiday."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 6.25,
+      "t1": 12.5,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "CALLER",
+          "t": 6.25,
+          "d": 6.25,
+          "text": "Clinic lock hai, par patient call kar raha hai."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 12.5,
+      "t1": 18.75,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Darkened clinic + closed shutter sign; glowing Token 1 - 26 Dec lights up, looping back to the next ringing call.",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 12.5,
+          "d": 6.25,
+          "text": "Koi nahi uthata toh new patient doosre clinic chala jaata hai."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 18.75,
+      "t1": 27.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s top watermark chip: '@callmeddy.ai · Comment DEMO')",
+      "lines": [
+        {
+          "who": "SYSTEM",
+          "t": 18.75,
+          "d": 6.25,
+          "text": "AI jawab deta hai, 26 December ka morning slot book karta hai—booking waiting milti hai."
+        }
+      ]
+    }
+  ]
+}

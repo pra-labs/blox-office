@@ -1,0 +1,18 @@
+[Script Info]
+Title: cm13 - Call Se Prescription PDF Tak
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kinetic,Montserrat ExtraBold,64,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:07.50,Kinetic,SYSTEM,0,0,0,,{\c&H004DE1FF&}First call se token 14 book.
+Dialogue: 0,0:00:07.50,0:00:15.00,Kinetic,AI,0,0,0,,{\c&H004DE1FF&}Phir live queue board, doctor cabin door, pharmacy window, aur seedha WhatsApp pe prescription PDF.
+Dialogue: 0,0:00:15.00,0:00:22.50,Kinetic,PRIYA,0,0,0,,{\c&H004DE1FF&}Na parchi ghumegi, na register khoega.
+Dialogue: 0,0:00:22.50,0:00:30.00,Kinetic,DOCTOR,0,0,0,,{\c&H004DE1FF&}Subah se shaam tak ek hi flow—aur raat ko owner ke panel pe poora hisaab.

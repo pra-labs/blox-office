@@ -1,0 +1,59 @@
+11:06:08 | INFO: Data are loaded, start creating Blender stuff
+11:06:08 | INFO: Blender create Mesh node Mannequin
+11:06:08 | INFO: glTF import finished in 0.46s
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+MOCAP 13 Mixamo clips mapped
+LIBRARY 69 clips
+11:06:15 | INFO: Data are loaded, start creating Blender stuff
+11:06:15 | INFO: Blender create Mesh node tripo_mesh_295246ed-d99d-4519-b0bc-d5c8d7e35cf9
+11:06:15 | INFO: glTF import finished in 0.02s
+FACING Priya: turned -90 deg to face -Y
+11:06:17 | INFO: Data are loaded, start creating Blender stuff
+11:06:17 | INFO: Blender create Mesh node tripo_mesh_df8b9c77-937b-4852-babd-870e46d1709c
+11:06:17 | INFO: glTF import finished in 0.02s
+FACING Sahab: turned -90 deg to face -Y
+11:06:20 | INFO: Data are loaded, start creating Blender stuff
+11:06:20 | INFO: Blender create Mesh node tripo_mesh_85d18652-b992-4617-9869-864cda9c9d59
+11:06:20 | INFO: glTF import finished in 0.02s
+FACING Ramesh: turned -90 deg to face -Y
+11:06:22 | INFO: Data are loaded, start creating Blender stuff
+11:06:22 | INFO: Blender create Mesh node tripo_mesh_27941faa-0650-4c90-aee6-eb326f69b77e
+11:06:22 | INFO: glTF import finished in 0.02s
+FACING Sunita: turned -90 deg to face -Y
+11:06:25 | INFO: Data are loaded, start creating Blender stuff
+11:06:25 | INFO: Blender create Mesh node tripo_mesh_f7ef9852-f5e9-4d05-b8b3-37db934534b8
+11:06:25 | INFO: glTF import finished in 0.02s
+FACING Patient: turned -90 deg to face -Y
+11:06:25 | INFO: Data are loaded, start creating Blender stuff
+11:06:25 | INFO: Blender create Mesh node 0
+11:06:25 | INFO: glTF import finished in 0.02s
+11:06:25 | INFO: Data are loaded, start creating Blender stuff
+11:06:25 | INFO: Blender create Mesh node 0
+11:06:25 | INFO: glTF import finished in 0.02s
+11:06:25 | INFO: Data are loaded, start creating Blender stuff
+11:06:25 | INFO: Blender create Mesh node 0
+11:06:25 | INFO: glTF import finished in 0.02s
+11:06:25 | INFO: Data are loaded, start creating Blender stuff
+11:06:25 | INFO: Blender create Mesh node 0
+11:06:25 | INFO: glTF import finished in 0.02s
+/Users/abhipro/Developer/Github/blox-office/blender-pilot/ps2_pilot/callmeddy_cm01_v2/story.py:49: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree
+PS2IFY None 6000 1024
+CHECK OK: no motion across cuts
+Info: Saved as "callmeddy_cm01_v2.blend"
+BUILD DONE 540 960
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

@@ -1,0 +1,39 @@
+{
+  "episode_folder": "ep41-working-lunch-plate-meter",
+  "id": "B02-17",
+  "title": "The Working Lunch",
+  "category": "meetings_calendar",
+  "status": "STAGED_READY_FOR_STUDIO",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "v2_zone": "pantry",
+  "v2_secondary_zone": "dev_floor",
+  "lighting_preset": "normal",
+  "skeleton_ready": true,
+  "duration_sec": 47.546,
+  "word_count": 121,
+  "line_count": 16,
+  "loudness": {
+    "lufs": -17.2,
+    "true_peak_db": -2.0
+  },
+  "cue_count": 6,
+  "studio_notes": [
+    "WARNING: References character 'Mia' \u2014 verify Mia rig exists in base-map or swap/import before recording.",
+    "PROP_CHECK: Script mentions 'microwave' \u2014 confirm availability in office_base.rbxl or substitute simple Luau primitive."
+  ],
+  "handoff_checklist": [
+    "Build/sync overhead device in Roblox Studio",
+    "Verify cast/props noted in studio_notes",
+    "Record 9:16 1080x1920 video matching cinematic/shots.md",
+    "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
+  ],
+  "v2_props": [
+    "espresso_counter",
+    "fridge",
+    "snack_shelf",
+    "pendant_lamps",
+    "high_top_table_16_28",
+    "baseboards"
+  ],
+  "blocked_shots": []
+}

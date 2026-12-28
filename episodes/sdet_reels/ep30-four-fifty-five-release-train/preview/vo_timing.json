@@ -1,0 +1,653 @@
+{
+  "id": "B08-10",
+  "voice": "am_michael",
+  "duration_sec": 54.245,
+  "sample_rate": 24000,
+  "word_count_whisper": 128,
+  "loudness": {
+    "lufs": -17.3,
+    "true_peak_db": -2.0
+  },
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "this",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "world,",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "word": "everyone",
+      "start": 0.7,
+      "end": 1.06
+    },
+    {
+      "word": "rides",
+      "start": 1.06,
+      "end": 1.52
+    },
+    {
+      "word": "under",
+      "start": 1.52,
+      "end": 1.9
+    },
+    {
+      "word": "a",
+      "start": 1.9,
+      "end": 2.02
+    },
+    {
+      "word": "steam",
+      "start": 2.02,
+      "end": 2.24
+    },
+    {
+      "word": "gauge",
+      "start": 2.24,
+      "end": 2.62
+    },
+    {
+      "word": "overhead.",
+      "start": 2.62,
+      "end": 3.08
+    },
+    {
+      "word": "Small",
+      "start": 3.84,
+      "end": 4.06
+    },
+    {
+      "word": "daily",
+      "start": 4.06,
+      "end": 4.34
+    },
+    {
+      "word": "releases",
+      "start": 4.34,
+      "end": 4.92
+    },
+    {
+      "word": "puff",
+      "start": 4.92,
+      "end": 5.22
+    },
+    {
+      "word": "-com",
+      "start": 5.22,
+      "end": 5.5
+    },
+    {
+      "word": "white",
+      "start": 5.5,
+      "end": 5.88
+    },
+    {
+      "word": "mist",
+      "start": 5.88,
+      "end": 6.16
+    },
+    {
+      "word": "across",
+      "start": 6.16,
+      "end": 6.48
+    },
+    {
+      "word": "cubicles.",
+      "start": 6.48,
+      "end": 7.12
+    },
+    {
+      "word": "Mia",
+      "start": 7.68,
+      "end": 7.78
+    },
+    {
+      "word": "Stamps",
+      "start": 7.78,
+      "end": 8.18
+    },
+    {
+      "word": "boarding",
+      "start": 8.18,
+      "end": 8.6
+    },
+    {
+      "word": "passes",
+      "start": 8.6,
+      "end": 8.98
+    },
+    {
+      "word": "beside",
+      "start": 8.98,
+      "end": 9.48
+    },
+    {
+      "word": "the",
+      "start": 9.48,
+      "end": 9.66
+    },
+    {
+      "word": "monitor",
+      "start": 9.66,
+      "end": 9.92
+    },
+    {
+      "word": "wall.",
+      "start": 9.92,
+      "end": 10.26
+    },
+    {
+      "word": "Sam",
+      "start": 10.9,
+      "end": 11.08
+    },
+    {
+      "word": "boards",
+      "start": 11.08,
+      "end": 11.42
+    },
+    {
+      "word": "early",
+      "start": 11.42,
+      "end": 11.88
+    },
+    {
+      "word": "with",
+      "start": 11.88,
+      "end": 12.18
+    },
+    {
+      "word": "two",
+      "start": 12.18,
+      "end": 12.4
+    },
+    {
+      "word": "tested",
+      "start": 12.4,
+      "end": 12.86
+    },
+    {
+      "word": "commits.",
+      "start": 12.86,
+      "end": 13.16
+    },
+    {
+      "word": "Ravi",
+      "start": 13.94,
+      "end": 14.16
+    },
+    {
+      "word": "stalls",
+      "start": 14.16,
+      "end": 14.42
+    },
+    {
+      "word": "until",
+      "start": 14.42,
+      "end": 14.92
+    },
+    {
+      "word": "closing",
+      "start": 14.92,
+      "end": 15.36
+    },
+    {
+      "word": "time",
+      "start": 15.36,
+      "end": 15.72
+    },
+    {
+      "word": "in",
+      "start": 15.72,
+      "end": 15.98
+    },
+    {
+      "word": "the",
+      "start": 15.98,
+      "end": 16.06
+    },
+    {
+      "word": "pantry.",
+      "start": 16.06,
+      "end": 16.52
+    },
+    {
+      "word": "At",
+      "start": 17.08,
+      "end": 17.12
+    },
+    {
+      "word": "4",
+      "start": 17.12,
+      "end": 17.32
+    },
+    {
+      "word": ".55,",
+      "start": 17.32,
+      "end": 17.82
+    },
+    {
+      "word": "the",
+      "start": 18.44,
+      "end": 18.58
+    },
+    {
+      "word": "final",
+      "start": 18.58,
+      "end": 18.9
+    },
+    {
+      "word": "Friday",
+      "start": 18.9,
+      "end": 19.3
+    },
+    {
+      "word": "train",
+      "start": 19.3,
+      "end": 19.64
+    },
+    {
+      "word": "loads.",
+      "start": 19.64,
+      "end": 19.98
+    },
+    {
+      "word": "12",
+      "start": 20.76,
+      "end": 20.96
+    },
+    {
+      "word": "engineers",
+      "start": 20.96,
+      "end": 21.28
+    },
+    {
+      "word": "suddenly",
+      "start": 21.28,
+      "end": 21.92
+    },
+    {
+      "word": "shove",
+      "start": 21.92,
+      "end": 22.2
+    },
+    {
+      "word": "massive,",
+      "start": 22.2,
+      "end": 22.7
+    },
+    {
+      "word": "unmerged",
+      "start": 22.7,
+      "end": 23.58
+    },
+    {
+      "word": "branches",
+      "start": 23.58,
+      "end": 24.02
+    },
+    {
+      "word": "aboard.",
+      "start": 24.02,
+      "end": 24.26
+    },
+    {
+      "word": "Ravi",
+      "start": 25.12,
+      "end": 25.36
+    },
+    {
+      "word": "tosses",
+      "start": 25.36,
+      "end": 25.9
+    },
+    {
+      "word": "in",
+      "start": 25.9,
+      "end": 26.08
+    },
+    {
+      "word": "a",
+      "start": 26.08,
+      "end": 26.16
+    },
+    {
+      "word": "sneaky",
+      "start": 26.16,
+      "end": 26.46
+    },
+    {
+      "word": "database",
+      "start": 26.46,
+      "end": 27.0
+    },
+    {
+      "word": "schema",
+      "start": 27.0,
+      "end": 27.5
+    },
+    {
+      "word": "change.",
+      "start": 27.5,
+      "end": 27.88
+    },
+    {
+      "word": "Instantly,",
+      "start": 28.44,
+      "end": 29.02
+    },
+    {
+      "word": "every",
+      "start": 29.02,
+      "end": 29.32
+    },
+    {
+      "word": "needle",
+      "start": 29.32,
+      "end": 29.68
+    },
+    {
+      "word": "slams",
+      "start": 29.68,
+      "end": 29.94
+    },
+    {
+      "word": "into",
+      "start": 29.94,
+      "end": 30.34
+    },
+    {
+      "word": "screaming",
+      "start": 30.34,
+      "end": 30.78
+    },
+    {
+      "word": "red",
+      "start": 30.78,
+      "end": 31.12
+    },
+    {
+      "word": "pressure.",
+      "start": 31.12,
+      "end": 31.56
+    },
+    {
+      "word": "Black",
+      "start": 32.08,
+      "end": 32.32
+    },
+    {
+      "word": "steam",
+      "start": 32.32,
+      "end": 32.62
+    },
+    {
+      "word": "clouds",
+      "start": 32.62,
+      "end": 33.02
+    },
+    {
+      "word": "erupt",
+      "start": 33.02,
+      "end": 33.46
+    },
+    {
+      "word": "across",
+      "start": 33.46,
+      "end": 33.86
+    },
+    {
+      "word": "the",
+      "start": 33.86,
+      "end": 34.08
+    },
+    {
+      "word": "monitor",
+      "start": 34.08,
+      "end": 34.38
+    },
+    {
+      "word": "wall.",
+      "start": 34.38,
+      "end": 34.78
+    },
+    {
+      "word": "Merge",
+      "start": 35.34,
+      "end": 35.52
+    },
+    {
+      "word": "trains",
+      "start": 35.52,
+      "end": 35.84
+    },
+    {
+      "word": "derail",
+      "start": 35.84,
+      "end": 36.26
+    },
+    {
+      "word": "straight",
+      "start": 36.26,
+      "end": 36.72
+    },
+    {
+      "word": "through",
+      "start": 36.72,
+      "end": 37.08
+    },
+    {
+      "word": "three",
+      "start": 37.08,
+      "end": 37.34
+    },
+    {
+      "word": "neighboring",
+      "start": 37.34,
+      "end": 37.76
+    },
+    {
+      "word": "cubicles.",
+      "start": 37.76,
+      "end": 38.26
+    },
+    {
+      "word": "Nobody",
+      "start": 38.88,
+      "end": 39.14
+    },
+    {
+      "word": "knows",
+      "start": 39.14,
+      "end": 39.46
+    },
+    {
+      "word": "which",
+      "start": 39.46,
+      "end": 39.76
+    },
+    {
+      "word": "of",
+      "start": 39.76,
+      "end": 39.88
+    },
+    {
+      "word": "40",
+      "start": 39.88,
+      "end": 40.14
+    },
+    {
+      "word": "changes",
+      "start": 40.14,
+      "end": 40.68
+    },
+    {
+      "word": "broke",
+      "start": 40.68,
+      "end": 40.98
+    },
+    {
+      "word": "checkout.",
+      "start": 40.98,
+      "end": 41.3
+    },
+    {
+      "word": "Leo",
+      "start": 42.32,
+      "end": 42.32
+    },
+    {
+      "word": "wipes",
+      "start": 42.32,
+      "end": 42.62
+    },
+    {
+      "word": "it",
+      "start": 42.62,
+      "end": 42.9
+    },
+    {
+      "word": "off",
+      "start": 42.9,
+      "end": 43.02
+    },
+    {
+      "word": "glasses,",
+      "start": 43.02,
+      "end": 43.36
+    },
+    {
+      "word": "who",
+      "start": 43.5,
+      "end": 43.84
+    },
+    {
+      "word": "pushed",
+      "start": 43.84,
+      "end": 44.06
+    },
+    {
+      "word": "last.",
+      "start": 44.06,
+      "end": 44.38
+    },
+    {
+      "word": "12",
+      "start": 45.22,
+      "end": 45.22
+    },
+    {
+      "word": "fingers",
+      "start": 45.22,
+      "end": 45.7
+    },
+    {
+      "word": "point",
+      "start": 45.7,
+      "end": 45.98
+    },
+    {
+      "word": "straight",
+      "start": 45.98,
+      "end": 46.36
+    },
+    {
+      "word": "toward",
+      "start": 46.36,
+      "end": 46.68
+    },
+    {
+      "word": "the",
+      "start": 46.68,
+      "end": 46.9
+    },
+    {
+      "word": "pantry",
+      "start": 46.9,
+      "end": 47.28
+    },
+    {
+      "word": "door.",
+      "start": 47.28,
+      "end": 47.46
+    },
+    {
+      "word": "I",
+      "start": 48.2,
+      "end": 48.22
+    },
+    {
+      "word": "pull",
+      "start": 48.22,
+      "end": 48.42
+    },
+    {
+      "word": "the",
+      "start": 48.42,
+      "end": 48.64
+    },
+    {
+      "word": "emergency",
+      "start": 48.64,
+      "end": 49.08
+    },
+    {
+      "word": "brake",
+      "start": 49.08,
+      "end": 49.54
+    },
+    {
+      "word": "and",
+      "start": 49.54,
+      "end": 49.84
+    },
+    {
+      "word": "split",
+      "start": 49.84,
+      "end": 50.12
+    },
+    {
+      "word": "trains.",
+      "start": 50.12,
+      "end": 50.42
+    },
+    {
+      "word": "Small",
+      "start": 51.48,
+      "end": 51.48
+    },
+    {
+      "word": "trains",
+      "start": 51.48,
+      "end": 51.86
+    },
+    {
+      "word": "arrive,",
+      "start": 51.86,
+      "end": 52.32
+    },
+    {
+      "word": "giant",
+      "start": 52.88,
+      "end": 53.04
+    },
+    {
+      "word": "trains",
+      "start": 53.04,
+      "end": 53.46
+    },
+    {
+      "word": "derail.",
+      "start": 53.46,
+      "end": 53.76
+    }
+  ]
+}

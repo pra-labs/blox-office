@@ -1,0 +1,109 @@
+{
+ "end": 29.02,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.059,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 2.639,
+     "text": "Redis just restarted during peak traffic."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.059,
+   "t1": 8.805,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 5.059,
+     "d": 2.326,
+     "text": "Why is the homepage taking twelve seconds?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.805,
+   "t1": 11.926,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 8.805,
+     "d": 1.702,
+     "text": "Cold cache tax hitting live."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.926,
+   "t1": 15.03,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.926,
+     "d": 1.684,
+     "text": "Every user just became a warmer."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.03,
+   "t1": 19.035,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.03,
+     "d": 2.585,
+     "text": "Pre-warm top keys on deploy next time."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.035,
+   "t1": 23.111,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.035,
+     "d": 2.656,
+     "text": "Hit rate climbing. Latency back to normal."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.111,
+   "t1": 26.206,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.111,
+     "d": 1.676,
+     "text": "Good. Never flush prod again."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.206,
+   "t1": 29.02,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.206,
+     "d": 1.394,
+     "text": "Who's pushing right now? Brace."
+    }
+   ]
+  }
+ ]
+}

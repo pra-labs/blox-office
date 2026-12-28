@@ -1,0 +1,51 @@
+{
+  "id": "B02-08",
+  "target_lufs": -16.0,
+  "target_true_peak_db": -2.0,
+  "vo_file": "preview/vo_norm.wav",
+  "vo_duration_sec": 50.853,
+  "cues": [
+    {
+      "timestamp_sec": 0.0,
+      "sfx_id": "whoosh_in",
+      "beat": "01_HOOK",
+      "note": "Lead-in chime & overhead device spawn",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 9.15,
+      "sfx_id": "pop_ui",
+      "beat": "02_RULE",
+      "note": "World rule visual highlight",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 18.31,
+      "sfx_id": "alert_ping",
+      "beat": "03_INCITING",
+      "note": "Inciting moment trigger",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 29.49,
+      "sfx_id": "alarm_rise",
+      "beat": "04_ESCALATE",
+      "note": "Escalation & overhead state shift",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 39.67,
+      "sfx_id": "impact_punch",
+      "beat": "05_CLIMAX",
+      "note": "Climax punchline / shatter",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 48.25,
+      "sfx_id": "end_card_sting",
+      "beat": "06_ENDCARD",
+      "note": "Crisp end card lock",
+      "gain_db": -6.0
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "end": 28.0,
+  "archetype": "evening_rush_booking",
+  "brand_beat": "Final 1.5s token-board header badge: '@callmeddy.ai · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 8.66,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Raat 11:30 baje. Clinic band hai. Phone nahi.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 4.33,
+          "text": "Clinic band ho gaya."
+        },
+        {
+          "who": "CALLER",
+          "t": 4.33,
+          "d": 4.33,
+          "text": "Lights off."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 8.66,
+      "t1": 17.32,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 8.66,
+          "d": 4.33,
+          "text": "Par phone ko kisne bataya?"
+        },
+        {
+          "who": "SYSTEM",
+          "t": 12.99,
+          "d": 4.33,
+          "text": "Caller: Kal subah ka slot milega?"
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 17.32,
+      "t1": 25.98,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Darkened clinic, glowing Token Board lights up 'Token 1 Booked - Morning OPD'.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 17.32,
+          "d": 4.33,
+          "text": "Normal clinic mein: missed call, lost patient."
+        },
+        {
+          "who": "CALLER",
+          "t": 21.65,
+          "d": 4.33,
+          "text": "Yahan AI uthata hai, Token 1 lock karta hai, aur subah reception ke panel pe booking ready milti hai."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 25.98,
+      "t1": 28.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s token-board header badge: '@callmeddy.ai · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

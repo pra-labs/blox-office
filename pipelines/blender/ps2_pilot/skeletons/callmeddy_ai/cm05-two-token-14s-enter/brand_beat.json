@@ -1,0 +1,17 @@
+{
+  "brand": "CallMeddy",
+  "handle": "@callmeddy.ai",
+  "tagline": "One call. The whole clinic, in order.",
+  "cta_trigger": "QUEUE",
+  "placement": "top_safe_area",
+  "text": "Final 2s end-card slot: 'One live queue · Comment QUEUE'",
+  "start_sec": 32.0,
+  "duration_sec": 2.0,
+  "colors": {
+    "primary_teal": "#0e7490",
+    "navy": "#08304a",
+    "cyan": "#22d3ee",
+    "caption_highlight": "#FFE14D"
+  },
+  "disclaimer": null
+}

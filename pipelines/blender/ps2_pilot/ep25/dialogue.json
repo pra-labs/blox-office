@@ -1,5 +1,5 @@
 {
- "title": "EP25 The N+1 Storm",
+ "title": "ep25-the-n-plus-one-storm",
  "cast": {
   "LEO": {
    "elevenlabs": "pNInz6obpgDQGcFmaJgB",
@@ -46,63 +46,87 @@
      "who": "SAM",
      "text": "Checkout just froze in staging.",
      "pre": 0.0
-    },
-    {
-     "who": "MIA",
-     "text": "It works fine for one user.",
-     "pre": 1.0
     }
    ],
-   "after": 1.8,
+   "after": 1.48,
    "lead": 1.0
   },
   {
    "name": "s02",
    "lines": [
     {
-     "who": "RAVI",
-     "text": "Your loop is firing SQL per row.",
+     "who": "MIA",
+     "text": "It works fine for one user.",
      "pre": 0.0
-    },
-    {
-     "who": "LEO",
-     "text": "So we DDoS'd our own database?",
-     "pre": 1.0
     }
    ],
-   "after": 1.8
+   "after": 1.48
   },
   {
    "name": "s03",
    "lines": [
     {
-     "who": "SAM",
-     "text": "Add one JOIN and watch it breathe.",
+     "who": "RAVI",
+     "text": "Your loop is firing SQL per row.",
      "pre": 0.0
-    },
-    {
-     "who": "MIA",
-     "text": "Three seconds later, zero queries queued.",
-     "pre": 1.0
     }
    ],
-   "after": 1.8
+   "after": 1.48
   },
   {
    "name": "s04",
    "lines": [
     {
      "who": "LEO",
+     "text": "So we DDoS'd our own database?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.48
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Add one JOIN and watch it breathe.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.48
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Three seconds later, zero queries queued.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.48
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
      "text": "Ship it before Friday.",
      "pre": 0.0
-    },
+    }
+   ],
+   "after": 1.48
+  },
+  {
+   "name": "s08",
+   "lines": [
     {
      "who": "RAVI",
      "text": "Wait, check prod logs. Loop.",
-     "pre": 1.0
+     "pre": 0.0
     }
    ],
-   "after": 1.8
+   "after": 1.48
   }
  ]
 }

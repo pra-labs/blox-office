@@ -1,0 +1,141 @@
+{
+ "title": "cm01 v2 Evening Rush Token 14",
+ "cast": {
+  "PRIYA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "SUNITA": {
+   "kokoro": "af_heart",
+   "settings": [
+    0.45,
+    0.8,
+    0.4
+   ]
+  },
+  "RAMESH": {
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAHAB": {
+   "kokoro": "am_onyx",
+   "settings": [
+    0.55,
+    0.8,
+    0.2
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01_hook",
+   "lines": [
+    {
+     "who": "SUNITA",
+     "text": "Kal shaam doctor sahab ko dikhana hai! Abhi!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.3,
+   "note": "wide, phones ringing, Sunita at counter"
+  },
+  {
+   "name": "s02_minute",
+   "lines": [
+    {
+     "who": "PRIYA",
+     "text": "Ek minute, Sunita ji. Teen phone ek saath.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.3,
+   "note": "Priya single, deadpan"
+  },
+  {
+   "name": "s03_number",
+   "lines": [
+    {
+     "who": "RAMESH",
+     "text": "Mera number kab aayega? Main teen ghante se khada hoon.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.3,
+   "note": "Ramesh single, clipboard"
+  },
+  {
+   "name": "s04_token",
+   "lines": [
+    {
+     "who": "PRIYA",
+     "text": "Token fourteen booked. Kal shaam, saat baje.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.4,
+   "note": "Priya close, token chime cue"
+  },
+  {
+   "name": "s05_itni",
+   "lines": [
+    {
+     "who": "SUNITA",
+     "text": "Itni jaldi? WhatsApp pe confirmation bhi aayega?",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.4,
+   "note": "Sunita single, phone in hand, ping"
+  },
+  {
+   "name": "s06_late",
+   "lines": [
+    {
+     "who": "SAHAB",
+     "text": "Main late hoon. Chai laao, aur file bhi.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.3,
+   "note": "doctor enters, back-door consult"
+  },
+  {
+   "name": "s07_sahab",
+   "lines": [
+    {
+     "who": "PRIYA",
+     "text": "Sahab, aap hamesha late hain. Hamesha.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.5,
+   "note": "Priya close, deadpan push-in"
+  },
+  {
+   "name": "s08_chai",
+   "lines": [
+    {
+     "who": "RAMESH",
+     "text": "Chai abhi bhi garam hai.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.5,
+   "note": "Ramesh shrug, push-in"
+  },
+  {
+   "name": "s09_beat",
+   "lines": [],
+   "after": 1.6,
+   "note": "wide silent beat, CTA chip top band"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "title": "ep46-the-fake-green-dot",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Ravi's dot stayed green since seven.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Check his desk.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "A coffee mug is spinning his trackpad.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "At least he committed the PR already.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Measure shipped work, not green Slack dots.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Back from lunch. Ready for code review.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Nice mug trick. Ship the feature.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Dot stays green forever. Idle.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.3
+  }
+ ]
+}

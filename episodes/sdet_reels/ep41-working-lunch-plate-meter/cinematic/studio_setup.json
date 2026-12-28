@@ -1,0 +1,33 @@
+{
+  "episode": "ep41-working-lunch-plate-meter",
+  "base_map": "base-map/office_base_v2.rbxl",
+  "zone": "pantry",
+  "secondary_zone": "dev_floor",
+  "lighting_preset": "normal",
+  "script_file": "cinematic/Ep41Cinematic.lua",
+  "remove_base_counters": true,
+  "runtime_cinefx_props": [
+    "LunchPlateGui",
+    "PantryMicrowaveProp",
+    "SamSandwichProp",
+    "MeltingForkProp",
+    "BurritoProp",
+    "MonitorNoonBlockProp",
+    "GreyDustCrumbleBurst",
+    "PlateShoveBurst"
+  ],
+  "cues_synced": true,
+  "duration_sec": 47.546,
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "espresso_counter",
+    "fridge",
+    "snack_shelf",
+    "pendant_lamps",
+    "high_top_table_16_28",
+    "baseboards"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
+}

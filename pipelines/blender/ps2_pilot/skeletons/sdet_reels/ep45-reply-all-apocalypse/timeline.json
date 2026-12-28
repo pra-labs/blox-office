@@ -1,0 +1,86 @@
+{
+  "end": 28.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "over_shoulder",
+      "lines": [
+        {
+          "who": "RAVI",
+          "t": 0.3,
+          "d": 3.1,
+          "text": "Someone just emailed all twelve thousand staff."
+        },
+        {
+          "who": "SAM",
+          "t": 3.7,
+          "d": 3.0,
+          "text": "Don't reply all to leave!"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 7.3,
+          "d": 3.4,
+          "text": "Too late. Forty typed 'Unsubscribe.'"
+        },
+        {
+          "who": "LEO",
+          "t": 11.0,
+          "d": 3.6,
+          "text": "My laptop fan sounds like a jet engine."
+        }
+      ],
+      "visual_state": "Inbox counter rockets past 4,200 unread Reply-Alls"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 15.3,
+          "d": 3.1,
+          "text": "IT just locked the distribution list globally."
+        },
+        {
+          "who": "MIA",
+          "t": 18.7,
+          "d": 3.0,
+          "text": "Silence finally returned to the inbox."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.0,
+      "t1": 28.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 22.3,
+          "d": 2.6,
+          "text": "Always use BCC for company-wide."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.1,
+          "d": 2.6,
+          "text": "Oops, I hit reply all. Brace."
+        }
+      ]
+    }
+  ]
+}

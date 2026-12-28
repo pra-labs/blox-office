@@ -1,0 +1,72 @@
+{
+  "end": 32.0,
+  "archetype": "three_question_loop",
+  "brand_beat": "Final 1.5s reception plaque + CTA: 'No app to install · Comment DEMO'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 12.0,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Har OPD receptionist ke 3 favourite sawaal.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 0.0,
+          "d": 6.0,
+          "text": "Subah se shaam tak wahi teen sawaal: Doctor sahab baithe hain?"
+        },
+        {
+          "who": "CALLER",
+          "t": 6.0,
+          "d": 6.0,
+          "text": "Fees kitni hai?"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 12.0,
+      "t1": 24.0,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 12.0,
+          "d": 6.0,
+          "text": "Mera number kab aayega?"
+        },
+        {
+          "who": "SYSTEM",
+          "t": 18.0,
+          "d": 6.0,
+          "text": "Teesre caller ke baad chai thandi ho jaati hai."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 24.0,
+      "t1": 30.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Three floating question bubbles pop above reception counter in rapid succession.",
+      "lines": [
+        {
+          "who": "PRIYA",
+          "t": 24.0,
+          "d": 6.0,
+          "text": "AI wahi jawab deta hai jo clinic ne set kiya hai—calm, exact, bina jhunjhlaye."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 30.0,
+      "t1": 32.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 1.5s reception plaque + CTA: 'No app to install · Comment DEMO')",
+      "lines": []
+    }
+  ]
+}

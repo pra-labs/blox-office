@@ -1,0 +1,109 @@
+{
+ "end": 27.981,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.015,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 2.975,
+     "text": "Someone just emailed all twelve thousand staff."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.015,
+   "t1": 7.313,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.015,
+     "d": 1.258,
+     "text": "Don't reply all to leave!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.313,
+   "t1": 10.764,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.313,
+     "d": 2.411,
+     "text": "Too late. Forty typed 'Unsubscribe.'"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.764,
+   "t1": 14.189,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 10.764,
+     "d": 2.385,
+     "text": "My laptop fan sounds like a jet engine."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.189,
+   "t1": 17.946,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.189,
+     "d": 2.718,
+     "text": "IT just locked the distribution list globally."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.946,
+   "t1": 21.298,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.946,
+     "d": 2.311,
+     "text": "Silence finally returned to the inbox."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.298,
+   "t1": 24.697,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.298,
+     "d": 2.359,
+     "text": "Always use BCC for company-wide."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.697,
+   "t1": 27.981,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.697,
+     "d": 2.244,
+     "text": "Oops, I hit reply all. Brace."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "end": 34.0,
+  "archetype": "double_token_collision",
+  "brand_beat": "Final 2s end-card slot: 'One live queue · Comment QUEUE'",
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 12.8,
+      "camera": "wide_reception_establishing",
+      "visual_state": "Hook state: Ek waiting room. Do log. Dono ke paas Token 14.",
+      "lines": [
+        {
+          "who": "RAMESH",
+          "t": 0.0,
+          "d": 6.4,
+          "text": "Walk-in bhaiya kehte hain: mera Token 14 hai!"
+        },
+        {
+          "who": "CALLER",
+          "t": 6.4,
+          "d": 6.4,
+          "text": "Phone wali Sunita kehti hain: mera bhi Token 14 hai!"
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 12.8,
+      "t1": 25.6,
+      "camera": "closeup_phone_and_counter",
+      "visual_state": "Active call / clinic tension rising",
+      "lines": [
+        {
+          "who": "AI",
+          "t": 12.8,
+          "d": 6.4,
+          "text": "Problem?"
+        },
+        {
+          "who": "SYSTEM",
+          "t": 19.2,
+          "d": 6.4,
+          "text": "Phone aur walk-in alag-alag notebook mein chal rahe the."
+        }
+      ]
+    },
+    {
+      "name": "s03",
+      "t0": 25.6,
+      "t1": 32.0,
+      "camera": "over_shoulder_token_board",
+      "visual_state": "Visual gag: Ramesh holds two conflicting clipboards while both patients stand up at 'Token 14!'.",
+      "lines": [
+        {
+          "who": "RAMESH",
+          "t": 25.6,
+          "d": 6.4,
+          "text": "Ek live queue rakho, dono line ek mein—ab clash zero."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 32.0,
+      "t1": 34.0,
+      "camera": "loop_payoff_top_safe",
+      "visual_state": "Resolved state + brand beat (Final 2s end-card slot: 'One live queue · Comment QUEUE')",
+      "lines": []
+    }
+  ]
+}

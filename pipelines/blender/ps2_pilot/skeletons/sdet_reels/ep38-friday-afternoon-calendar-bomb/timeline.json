@@ -1,0 +1,86 @@
+{
+  "end": 28.0,
+  "shots": [
+    {
+      "name": "s01",
+      "t0": 0.0,
+      "t1": 7.0,
+      "camera": "tight_two_shot",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 0.3,
+          "d": 3.0,
+          "text": "Zero meetings left. Hello weekend."
+        },
+        {
+          "who": "RAVI",
+          "t": 3.6,
+          "d": 3.1,
+          "text": "Don't celebrate\u2014your calendar just pinged."
+        }
+      ]
+    },
+    {
+      "name": "s02",
+      "t0": 7.0,
+      "t1": 15.0,
+      "camera": "overhead_board",
+      "lines": [
+        {
+          "who": "MIA",
+          "t": 7.3,
+          "d": 3.4,
+          "text": "Title says 'quick.' Duration says ninety minutes."
+        },
+        {
+          "who": "LEO",
+          "t": 11.0,
+          "d": 3.6,
+          "text": "I just need five minutes of feedback."
+        }
+      ],
+      "visual_state": "Friday 4:30 PM cell flashes red: 'Quick Retro + Align'"
+    },
+    {
+      "name": "s03",
+      "t0": 15.0,
+      "t1": 22.0,
+      "camera": "wide_desk",
+      "lines": [
+        {
+          "who": "SAM",
+          "t": 15.3,
+          "d": 3.1,
+          "text": "Moved it to Tuesday at ten AM."
+        },
+        {
+          "who": "MIA",
+          "t": 18.7,
+          "d": 3.0,
+          "text": "Nobody makes smart decisions at four-thirty."
+        }
+      ]
+    },
+    {
+      "name": "s04",
+      "t0": 22.0,
+      "t1": 28.0,
+      "camera": "close_loop",
+      "lines": [
+        {
+          "who": "LEO",
+          "t": 22.3,
+          "d": 2.6,
+          "text": "Fair. Enjoy the weekend, team."
+        },
+        {
+          "who": "RAVI",
+          "t": 25.1,
+          "d": 2.6,
+          "text": "Close the laptop now. Defused."
+        }
+      ]
+    }
+  ]
+}

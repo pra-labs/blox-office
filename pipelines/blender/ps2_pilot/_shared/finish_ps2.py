@@ -61,8 +61,9 @@ def main():
     print("\n".join([l for l in eb.splitlines() if l.strip().startswith(("I:", "Peak:"))][-2:]))
     strip = os.path.join(P, os.path.splitext(a.name)[0] + "_qa_strip.png")
     run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", final, "-vf",
-         "select='not(mod(n\\,max(1\\,floor(N/9))))',scale=216:384,tile=9x1", "-frames:v", "1", strip])
-    shutil.rmtree(frames, ignore_errors=True)
+         "select='not(mod(n\\,90))',scale=216:384,tile=9x1", "-frames:v", "1", strip])
+    for f in glob.glob(os.path.join(frames, "f_*.png")):   # frames only; the .blend and stills stay
+        os.remove(f)
     print("FINAL", final, "QA", strip)
 
 

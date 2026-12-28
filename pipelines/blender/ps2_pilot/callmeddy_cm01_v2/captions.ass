@@ -1,0 +1,73 @@
+[Script Info]
+Title: cm01 v2 - Evening Rush Token 14
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,80,&H00FFFFFF,&H004DE1FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.35,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Kal{\c&H00FFFFFF&} shaam doctor sahab ko dikhana hai! Abhi!
+Dialogue: 0,0:00:00.35,0:00:00.75,Default,,0,0,0,,Kal {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}shaam{\c&H00FFFFFF&} doctor sahab ko dikhana hai! Abhi!
+Dialogue: 0,0:00:00.75,0:00:01.16,Default,,0,0,0,,Kal shaam {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}doctor{\c&H00FFFFFF&} sahab ko dikhana hai! Abhi!
+Dialogue: 0,0:00:01.16,0:00:01.56,Default,,0,0,0,,Kal shaam doctor {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}sahab{\c&H00FFFFFF&} ko dikhana hai! Abhi!
+Dialogue: 0,0:00:01.56,0:00:01.96,Default,,0,0,0,,Kal shaam doctor sahab {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}ko{\c&H00FFFFFF&} dikhana hai! Abhi!
+Dialogue: 0,0:00:01.96,0:00:02.37,Default,,0,0,0,,Kal shaam doctor sahab ko {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}dikhana{\c&H00FFFFFF&} hai! Abhi!
+Dialogue: 0,0:00:02.37,0:00:02.77,Default,,0,0,0,,Kal shaam doctor sahab ko dikhana {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}hai!{\c&H00FFFFFF&} Abhi!
+Dialogue: 0,0:00:02.77,0:00:03.17,Default,,0,0,0,,Kal shaam doctor sahab ko dikhana hai! {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Abhi!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.37,0:00:03.79,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Ek{\c&H00FFFFFF&} minute, Sunita ji. Teen phone ek saath.
+Dialogue: 0,0:00:03.79,0:00:04.21,Default,,0,0,0,,Ek {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}minute,{\c&H00FFFFFF&} Sunita ji. Teen phone ek saath.
+Dialogue: 0,0:00:04.21,0:00:04.63,Default,,0,0,0,,Ek minute, {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Sunita{\c&H00FFFFFF&} ji. Teen phone ek saath.
+Dialogue: 0,0:00:04.63,0:00:05.04,Default,,0,0,0,,Ek minute, Sunita {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}ji.{\c&H00FFFFFF&} Teen phone ek saath.
+Dialogue: 0,0:00:05.04,0:00:05.46,Default,,0,0,0,,Ek minute, Sunita ji. {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Teen{\c&H00FFFFFF&} phone ek saath.
+Dialogue: 0,0:00:05.46,0:00:05.88,Default,,0,0,0,,Ek minute, Sunita ji. Teen {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}phone{\c&H00FFFFFF&} ek saath.
+Dialogue: 0,0:00:05.88,0:00:06.30,Default,,0,0,0,,Ek minute, Sunita ji. Teen phone {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}ek{\c&H00FFFFFF&} saath.
+Dialogue: 0,0:00:06.30,0:00:06.72,Default,,0,0,0,,Ek minute, Sunita ji. Teen phone ek {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}saath.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.92,0:00:07.26,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Mera{\c&H00FFFFFF&} number kab aayega? Main teen ghante se khada hoon.
+Dialogue: 0,0:00:07.26,0:00:07.60,Default,,0,0,0,,Mera {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}number{\c&H00FFFFFF&} kab aayega? Main teen ghante se khada hoon.
+Dialogue: 0,0:00:07.60,0:00:07.95,Default,,0,0,0,,Mera number {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}kab{\c&H00FFFFFF&} aayega? Main teen ghante se khada hoon.
+Dialogue: 0,0:00:07.95,0:00:08.29,Default,,0,0,0,,Mera number kab {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}aayega?{\c&H00FFFFFF&} Main teen ghante se khada hoon.
+Dialogue: 0,0:00:08.29,0:00:08.63,Default,,0,0,0,,Mera number kab aayega? {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Main{\c&H00FFFFFF&} teen ghante se khada hoon.
+Dialogue: 0,0:00:08.63,0:00:08.97,Default,,0,0,0,,Mera number kab aayega? Main {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}teen{\c&H00FFFFFF&} ghante se khada hoon.
+Dialogue: 0,0:00:08.97,0:00:09.31,Default,,0,0,0,,Mera number kab aayega? Main teen {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}ghante{\c&H00FFFFFF&} se khada hoon.
+Dialogue: 0,0:00:09.31,0:00:09.66,Default,,0,0,0,,Mera number kab aayega? Main teen ghante {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}se{\c&H00FFFFFF&} khada hoon.
+Dialogue: 0,0:00:09.66,0:00:10.00,Default,,0,0,0,,Mera number kab aayega? Main teen ghante se {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}khada{\c&H00FFFFFF&} hoon.
+Dialogue: 0,0:00:10.00,0:00:10.34,Default,,0,0,0,,Mera number kab aayega? Main teen ghante se khada {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}hoon.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.54,0:00:11.05,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Token{\c&H00FFFFFF&} 14 booked. Kal shaam, saat baje.
+Dialogue: 0,0:00:11.05,0:00:11.55,Default,,0,0,0,,Token {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}14{\c&H00FFFFFF&} booked. Kal shaam, saat baje.
+Dialogue: 0,0:00:11.55,0:00:12.06,Default,,0,0,0,,Token 14 {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}booked.{\c&H00FFFFFF&} Kal shaam, saat baje.
+Dialogue: 0,0:00:12.06,0:00:12.57,Default,,0,0,0,,Token 14 booked. {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Kal{\c&H00FFFFFF&} shaam, saat baje.
+Dialogue: 0,0:00:12.57,0:00:13.08,Default,,0,0,0,,Token 14 booked. Kal {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}shaam,{\c&H00FFFFFF&} saat baje.
+Dialogue: 0,0:00:13.08,0:00:13.58,Default,,0,0,0,,Token 14 booked. Kal shaam, {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}saat{\c&H00FFFFFF&} baje.
+Dialogue: 0,0:00:13.58,0:00:14.09,Default,,0,0,0,,Token 14 booked. Kal shaam, saat {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}baje.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.39,0:00:14.89,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Itni{\c&H00FFFFFF&} jaldi? WhatsApp pe confirmation bhi aayega?
+Dialogue: 0,0:00:14.89,0:00:15.39,Default,,0,0,0,,Itni {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}jaldi?{\c&H00FFFFFF&} WhatsApp pe confirmation bhi aayega?
+Dialogue: 0,0:00:15.39,0:00:15.89,Default,,0,0,0,,Itni jaldi? {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}WhatsApp{\c&H00FFFFFF&} pe confirmation bhi aayega?
+Dialogue: 0,0:00:15.89,0:00:16.38,Default,,0,0,0,,Itni jaldi? WhatsApp {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}pe{\c&H00FFFFFF&} confirmation bhi aayega?
+Dialogue: 0,0:00:16.38,0:00:16.88,Default,,0,0,0,,Itni jaldi? WhatsApp pe {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}confirmation{\c&H00FFFFFF&} bhi aayega?
+Dialogue: 0,0:00:16.88,0:00:17.38,Default,,0,0,0,,Itni jaldi? WhatsApp pe confirmation {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}bhi{\c&H00FFFFFF&} aayega?
+Dialogue: 0,0:00:17.38,0:00:17.88,Default,,0,0,0,,Itni jaldi? WhatsApp pe confirmation bhi {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}aayega?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.18,0:00:18.54,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Main{\c&H00FFFFFF&} late hoon. Chai laao, aur file bhi.
+Dialogue: 0,0:00:18.54,0:00:18.90,Default,,0,0,0,,Main {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}late{\c&H00FFFFFF&} hoon. Chai laao, aur file bhi.
+Dialogue: 0,0:00:18.90,0:00:19.26,Default,,0,0,0,,Main late {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}hoon.{\c&H00FFFFFF&} Chai laao, aur file bhi.
+Dialogue: 0,0:00:19.26,0:00:19.62,Default,,0,0,0,,Main late hoon. {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Chai{\c&H00FFFFFF&} laao, aur file bhi.
+Dialogue: 0,0:00:19.62,0:00:19.98,Default,,0,0,0,,Main late hoon. Chai {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}laao,{\c&H00FFFFFF&} aur file bhi.
+Dialogue: 0,0:00:19.98,0:00:20.34,Default,,0,0,0,,Main late hoon. Chai laao, {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}aur{\c&H00FFFFFF&} file bhi.
+Dialogue: 0,0:00:20.34,0:00:20.70,Default,,0,0,0,,Main late hoon. Chai laao, aur {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}file{\c&H00FFFFFF&} bhi.
+Dialogue: 0,0:00:20.70,0:00:21.06,Default,,0,0,0,,Main late hoon. Chai laao, aur file {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}bhi.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.26,0:00:21.71,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Sahab,{\c&H00FFFFFF&} aap hamesha late hain. Hamesha.
+Dialogue: 0,0:00:21.71,0:00:22.17,Default,,0,0,0,,Sahab, {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}aap{\c&H00FFFFFF&} hamesha late hain. Hamesha.
+Dialogue: 0,0:00:22.17,0:00:22.62,Default,,0,0,0,,Sahab, aap {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}hamesha{\c&H00FFFFFF&} late hain. Hamesha.
+Dialogue: 0,0:00:22.62,0:00:23.07,Default,,0,0,0,,Sahab, aap hamesha {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}late{\c&H00FFFFFF&} hain. Hamesha.
+Dialogue: 0,0:00:23.07,0:00:23.53,Default,,0,0,0,,Sahab, aap hamesha late {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}hain.{\c&H00FFFFFF&} Hamesha.
+Dialogue: 0,0:00:23.53,0:00:23.98,Default,,0,0,0,,Sahab, aap hamesha late hain. {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Hamesha.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.38,0:00:24.73,Default,,0,0,0,,{\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}Chai{\c&H00FFFFFF&} abhi bhi garam hai.
+Dialogue: 0,0:00:24.73,0:00:25.09,Default,,0,0,0,,Chai {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}abhi{\c&H00FFFFFF&} bhi garam hai.
+Dialogue: 0,0:00:25.09,0:00:25.44,Default,,0,0,0,,Chai abhi {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}bhi{\c&H00FFFFFF&} garam hai.
+Dialogue: 0,0:00:25.44,0:00:25.80,Default,,0,0,0,,Chai abhi bhi {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}garam{\c&H00FFFFFF&} hai.
+Dialogue: 0,0:00:25.80,0:00:26.15,Default,,0,0,0,,Chai abhi bhi garam {\c&H004DE1FF&\fscx112\fscy112\t(0,140,\fscx100\fscy100)}hai.{\c&H00FFFFFF&}

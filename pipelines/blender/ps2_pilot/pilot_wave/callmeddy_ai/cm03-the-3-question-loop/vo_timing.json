@@ -1,0 +1,51 @@
+{
+  "episode": "cm03-the-3-question-loop",
+  "duration_sec": 32.0,
+  "lines": [
+    {
+      "idx": 0,
+      "shot": "s01",
+      "who": "PRIYA",
+      "t": 0.0,
+      "planned_d": 6.0,
+      "actual_d": 4.408,
+      "text": "Subah se shaam tak wahi teen sawaal: Doctor sahab baithe hain?"
+    },
+    {
+      "idx": 1,
+      "shot": "s01",
+      "who": "CALLER",
+      "t": 6.0,
+      "planned_d": 6.0,
+      "actual_d": 1.203,
+      "text": "Fees kitni hai?"
+    },
+    {
+      "idx": 2,
+      "shot": "s02",
+      "who": "AI",
+      "t": 12.0,
+      "planned_d": 6.0,
+      "actual_d": 1.491,
+      "text": "Mera number kab aayega?"
+    },
+    {
+      "idx": 3,
+      "shot": "s02",
+      "who": "SYSTEM",
+      "t": 18.0,
+      "planned_d": 6.0,
+      "actual_d": 2.997,
+      "text": "Teesre caller ke baad chai thandi ho jaati hai."
+    },
+    {
+      "idx": 4,
+      "shot": "s03",
+      "who": "PRIYA",
+      "t": 24.0,
+      "planned_d": 6.0,
+      "actual_d": 5.945,
+      "text": "AI wahi jawab deta hai jo clinic ne set kiya hai\u2014calm, exact, bina jhunjhlaye."
+    }
+  ]
+}

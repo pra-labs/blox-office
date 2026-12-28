@@ -1,0 +1,78 @@
+{
+  "episode": "ep27-cold-cache-tax",
+  "duration_sec": 29.0,
+  "lines": [
+    {
+      "idx": 0,
+      "shot": "s01",
+      "who": "RAVI",
+      "t": 0.3,
+      "planned_d": 3.1,
+      "actual_d": 2.819,
+      "text": "Redis just restarted during peak traffic."
+    },
+    {
+      "idx": 1,
+      "shot": "s01",
+      "who": "LEO",
+      "t": 3.7,
+      "planned_d": 3.0,
+      "actual_d": 2.079,
+      "text": "Why is the homepage taking twelve seconds?"
+    },
+    {
+      "idx": 2,
+      "shot": "s02",
+      "who": "MIA",
+      "t": 7.3,
+      "planned_d": 3.5,
+      "actual_d": 1.671,
+      "text": "Cold cache tax hitting live."
+    },
+    {
+      "idx": 3,
+      "shot": "s02",
+      "who": "SAM",
+      "t": 11.1,
+      "planned_d": 3.5,
+      "actual_d": 1.977,
+      "text": "Every user just became a warmer."
+    },
+    {
+      "idx": 4,
+      "shot": "s03",
+      "who": "RAVI",
+      "t": 15.3,
+      "planned_d": 3.4,
+      "actual_d": 2.672,
+      "text": "Pre-warm top keys on deploy next time."
+    },
+    {
+      "idx": 5,
+      "shot": "s03",
+      "who": "MIA",
+      "t": 19.0,
+      "planned_d": 3.6,
+      "actual_d": 2.645,
+      "text": "Hit rate climbing. Latency back to normal."
+    },
+    {
+      "idx": 6,
+      "shot": "s04",
+      "who": "LEO",
+      "t": 23.3,
+      "planned_d": 2.7,
+      "actual_d": 1.997,
+      "text": "Good. Never flush prod again."
+    },
+    {
+      "idx": 7,
+      "shot": "s04",
+      "who": "SAM",
+      "t": 26.2,
+      "planned_d": 2.5,
+      "actual_d": 2.334,
+      "text": "Who's pushing right now? Brace."
+    }
+  ]
+}

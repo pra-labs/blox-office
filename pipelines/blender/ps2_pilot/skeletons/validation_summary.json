@@ -1,0 +1,64 @@
+{
+  "total_created": 40,
+  "total_passed": 40,
+  "tracks": {
+    "sdet_reels": {
+      "track": "sdet_reels",
+      "count": 26,
+      "passed": 26,
+      "out_of_bounds": [],
+      "schema_errors": [],
+      "cast_issues": [],
+      "secret_or_pii_hits": [
+        {
+          "episode": "ep48-ccd-the-boss",
+          "file": "script.md",
+          "kind": "email:CEO@company.com"
+        },
+        {
+          "episode": "ep48-ccd-the-boss",
+          "file": "timeline.json",
+          "kind": "email:leo@company.com"
+        },
+        {
+          "episode": "ep48-ccd-the-boss",
+          "file": "beats.json",
+          "kind": "email:leo@company.com"
+        }
+      ],
+      "archetypes_seen": [],
+      "missing_required_archetypes": []
+    },
+    "callmeddy_ai": {
+      "track": "callmeddy_ai",
+      "count": 14,
+      "passed": 14,
+      "out_of_bounds": [],
+      "schema_errors": [],
+      "cast_issues": [],
+      "secret_or_pii_hits": [],
+      "archetypes_seen": [
+        "double_token_collision",
+        "edge_case_routing",
+        "end_to_end_flow",
+        "evening_rush_booking",
+        "late_doctor_broadcast",
+        "seasonal_and_local",
+        "three_question_loop",
+        "trust_and_objections"
+      ],
+      "missing_required_archetypes": []
+    }
+  },
+  "total_skeletons": 40,
+  "passed": 40,
+  "errors": [],
+  "ep24_v2_upgrade_pass": {
+    "prop_edits_fridge_to_water_cooler": 0,
+    "email_hygiene_edits": 0,
+    "camera_ots_to_medium_edits": 0,
+    "captions_margin_v_300_edits": 0,
+    "mix_plan_two_pass_loudnorm_updated": 26,
+    "p0_p1_blockers": 0
+  }
+}

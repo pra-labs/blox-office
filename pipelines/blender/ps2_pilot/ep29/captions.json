@@ -1,0 +1,42 @@
+[
+ [
+  0.95,
+  3.52,
+  "LEO: Sales says our site is completely down."
+ ],
+ [
+  4.2,
+  6.35,
+  "SAM: Ping works. HTTP is fine."
+ ],
+ [
+  7.03,
+  9.85,
+  "MIA: Our SSL cert expired four minutes ago."
+ ],
+ [
+  10.53,
+  13.62,
+  "RAVI: Auto-renew failed silently ninety days back."
+ ],
+ [
+  14.3,
+  17.09,
+  "SAM: Forcing Certbot renewal now. Pushing edge."
+ ],
+ [
+  17.77,
+  20.21,
+  "MIA: Padlock is green across all regions."
+ ],
+ [
+  20.89,
+  23.22,
+  "LEO: Put cert expiry in alerts today."
+ ],
+ [
+  23.9,
+  26.29,
+  "RAVI: Check the other subdomains. Hurry."
+ ]
+]
