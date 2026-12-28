@@ -98,7 +98,7 @@ local ZONES = {
 }
 
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local office = workspace:FindFirstChild("OfficeBase") or workspace:FindFirstChild("OfficeV2") or workspace:FindFirstChild("Office") or workspace
 local officeV2 = workspace:FindFirstChild("OfficeV2")
 local castColors = {
 	Sam = Color3.fromRGB(34, 64, 128),

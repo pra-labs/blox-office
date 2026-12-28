@@ -106,7 +106,7 @@ local ZONES = {
 }
 
 local castF = workspace:WaitForChild("Cast")
-local office = workspace:WaitForChild("OfficeBase")
+local office = workspace:FindFirstChild("OfficeBase") or workspace:FindFirstChild("OfficeV2") or workspace:FindFirstChild("Office") or workspace
 local officeV2 = workspace:FindFirstChild("OfficeV2")
 local castColors = {
 	Sam = Color3.fromRGB(34, 64, 128),
@@ -354,7 +354,7 @@ shot(L[1], function()
 	for _, n in ipairs(ALL) do play(n, "typing") end
 end, function(t, lt, d)
 	cam.FieldOfView = 54
-	cam.CFrame = camPath(V(0, 6.2, 14), V(-2, 6.2, 14), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-2, 6.2, 14), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 	updateDof(V(0, 4.5, -4), 14, 0.22, lt)
 end)
 

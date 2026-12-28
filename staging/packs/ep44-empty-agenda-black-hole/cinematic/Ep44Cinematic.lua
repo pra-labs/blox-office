@@ -361,7 +361,7 @@ shot(L[1], function()
 end, function(t, lt, d)
 	cam.FieldOfView = 56
 	setDof(20, 10, 0.24, 0.2)
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.0, 14), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(0, 6.0, 14), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 end)
 
 shot(MIA_REJECT, function()
@@ -419,7 +419,7 @@ shot(END_CARD, function()
 end, function(t, lt, d)
 	cam.FieldOfView = 56
 	setDof(18, 10, 0.45, 0.2)
-	cam.CFrame = camPath(V(0, 6.0, 14), V(0, 6.2, 14), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(0, 6.0, 14), V(-10, 5.8, 17), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 end)
 
 ----------------------------------------------------------------- main loop

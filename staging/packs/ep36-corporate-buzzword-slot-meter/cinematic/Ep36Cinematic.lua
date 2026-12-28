@@ -316,7 +316,7 @@ shot(L[1], function()
 end, function(t, lt, d)
 	local u = smooth(lt / d)
 	cam.FieldOfView = 54
-	cam.CFrame = camPath(V(-32, 6.2, 10), V(0, 6.2, 14), V(-44, 4.2, -2), V(0, 4.2, -4), u)
+	cam.CFrame = camPath(V(-32, 6.2, 10), V(-10, 5.8, 17), V(-44, 4.2, -2), V(-10, 5.3, 6), u)
 	setDof(18, 12, 0.24)
 end)
 
@@ -392,6 +392,7 @@ end)
 ----------------------------------------------------------------- main loop
 table.sort(shots, function(a, b) return a.t0 < b.t0 end)
 cam.CameraType = Enum.CameraType.Scriptable
+cam.FieldOfView = 54
 local cur = nil
 local t0 = os.clock()
 local startT = START_AT - (COUNTDOWN + 0.35)

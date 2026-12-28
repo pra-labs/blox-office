@@ -16,5 +16,16 @@
   ],
   "cues_synced": true,
   "duration_sec": 48.975,
-  "luac_syntax_ok": true
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "glass_partition_walls",
+    "walnut_conference_table",
+    "chairs",
+    "presentation_screen",
+    "incident_status_display",
+    "baseboards"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
 }

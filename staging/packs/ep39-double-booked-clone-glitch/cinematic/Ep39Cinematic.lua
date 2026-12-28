@@ -357,7 +357,7 @@ shot(L[1], function()
 end, function(t, lt, d)
 	cam.FieldOfView = 56
 	setDof(22, 12, 0.18, 0.2)
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 14), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-10, 5.8, 17), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 end)
 
 shot(MIA_DECLINE, function()
@@ -421,12 +421,13 @@ shot(END_CARD, function()
 end, function(t, lt, d)
 	cam.FieldOfView = 56
 	setDof(18, 10, 0.45, 0.2)
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 14), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-10, 5.8, 17), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 end)
 
 ----------------------------------------------------------------- main loop
 table.sort(shots, function(a, b) return a.t0 < b.t0 end)
 cam.CameraType = Enum.CameraType.Scriptable
+cam.FieldOfView = 54
 local cur = nil
 local t0 = os.clock()
 local startT = START_AT - (COUNTDOWN + 0.35)

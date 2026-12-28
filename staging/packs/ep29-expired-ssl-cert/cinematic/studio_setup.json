@@ -16,5 +16,14 @@
   ],
   "cues_synced": true,
   "duration_sec": 49.189,
-  "luac_syntax_ok": true
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "server_racks",
+    "blinking_leds",
+    "cable_trays",
+    "emergency_strobes"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
 }

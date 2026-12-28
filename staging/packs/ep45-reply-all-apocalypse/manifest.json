@@ -26,5 +26,15 @@
     "Verify cast/props noted in studio_notes",
     "Record 9:16 1080x1920 video matching cinematic/shots.md",
     "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
-  ]
+  ],
+  "v2_props": [
+    "desk_units_4x",
+    "dual_monitors_code_text",
+    "dark_slate_feature_wall",
+    "coffee_mugs",
+    "desk_plants",
+    "chairs_no_back_leo",
+    "baseboards"
+  ],
+  "blocked_shots": []
 }

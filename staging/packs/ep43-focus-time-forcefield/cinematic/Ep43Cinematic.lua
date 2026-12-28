@@ -344,7 +344,7 @@ shot(L[1], function()
 end, function(t, lt, d)
 	cam.FieldOfView = 56
 	setDof(19, 10, 0.32, 0.2)
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 5.8, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(0, 5.8, 13), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 end)
 
 shot(MIA_CUBICLE, function()
@@ -412,7 +412,7 @@ shot(END_CARD, function()
 end, function(t, lt, d)
 	cam.FieldOfView = 56
 	setDof(18, 10, 0.46, 0.2)
-	cam.CFrame = camPath(V(0, 5.8, 13), V(0, 6.2, 14), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(0, 5.8, 13), V(-10, 5.8, 17), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 end)
 
 ----------------------------------------------------------------- main loop

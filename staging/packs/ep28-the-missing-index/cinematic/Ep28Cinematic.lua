@@ -372,7 +372,7 @@ shot(L[1], function()
 end, function(t, lt, d)
 	local u = smooth(lt / d)
 	cam.FieldOfView = lerp(54, 46, u)
-	cam.CFrame = camPath(V(0, 6.2, 14), V(-10, 5.2, 6), V(0, 4.2, -4), V(-10, 4.2, -6), u)
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-10, 5.2, 6), V(-10, 5.3, 6), V(-10, 4.2, -6), u)
 	setDof(lerp(22, 11, u), lerp(12, 7, u), 0.34)
 end)
 
@@ -409,7 +409,7 @@ end, function(t, lt, d)
 		setDof(11, 8, 0.36)
 	elseif t < CPU_RED then
 		cam.FieldOfView = 58
-		cam.CFrame = camPath(V(10, 5.2, 6), V(0, 6.2, 14), V(10, 4.4, -4), V(0, 4.2, -4), smooth((t - SWEEP) / (CPU_RED - SWEEP)))
+		cam.CFrame = camPath(V(10, 5.2, 6), V(-10, 5.8, 17), V(10, 4.4, -4), V(-10, 5.3, 6), smooth((t - SWEEP) / (CPU_RED - SWEEP)))
 		setDof(20, 10, 0.36)
 	else
 		cam.FieldOfView = 48
@@ -444,7 +444,7 @@ shot(L[15], function()
 end, function(t, lt, d)
 	local u = smooth(lt / d)
 	cam.FieldOfView = lerp(48, 54, u)
-	cam.CFrame = camPath(V(10, 5.2, 6), V(0, 6.2, 14), V(10, 4.4, -4), V(0, 4.2, -4), u)
+	cam.CFrame = camPath(V(10, 5.2, 6), V(-10, 5.8, 17), V(10, 4.4, -4), V(-10, 5.3, 6), u)
 	setDof(lerp(10, 22, u), 10, 0.34)
 	if t >= VANISH then once("index_fixed", function() burst(headPos("Leo") + V(0, 3, 0), 55, GREEN, "BTreeFixBurst") end) end
 end)
@@ -455,7 +455,7 @@ shot(L[16], function()
 end, function(t, lt, d)
 	local u = smooth(lt / d)
 	cam.FieldOfView = 56
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 8.2, 22), V(0, 4.2, -4), V(0, 4.2, -4), u)
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(0, 8.2, 22), V(-10, 5.3, 6), V(-10, 5.3, 6), u)
 	setDof(24, 16, 0.32)
 end)
 

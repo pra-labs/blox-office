@@ -26,5 +26,14 @@
     "Verify cast/props noted in studio_notes",
     "Record 9:16 1080x1920 video matching cinematic/shots.md",
     "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
-  ]
+  ],
+  "v2_props": [
+    "espresso_counter",
+    "fridge",
+    "snack_shelf",
+    "pendant_lamps",
+    "high_top_table_16_28",
+    "baseboards"
+  ],
+  "blocked_shots": []
 }

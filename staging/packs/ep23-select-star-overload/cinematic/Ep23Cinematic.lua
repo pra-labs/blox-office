@@ -453,8 +453,8 @@ local function noop() end
 -- 01_HOOK: dev_floor.wide push-in
 shot(L[1], noop, function(t, lt, d)
 	cam.FieldOfView = 54
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
-	setDof(V(0, 4.2, -4), 16, 0.18, 0)
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-10, 5.6, 15), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
+	setDof(headPos("Mia"), 8, 0.22, 0)
 end)
 
 -- 02_RULE (9.54): pantry.wide framing Ravi near Fridge -> dev_floor.medium_sam framing Mia
@@ -472,7 +472,7 @@ end)
 -- 03_INCITING (19.08): dev_floor.medium_leo tight push-in
 shot(19.08, noop, function(t, lt, d)
 	cam.FieldOfView = 44
-	cam.CFrame = camPath(V(10, 5.2, 6), V(12.5, 4.8, 2), V(10, 4.2, -6), headPos("Leo"), smooth(lt / d))
+	cam.CFrame = camPath(V(16, 5.6, -6.2), V(14.2, 5.2, -6), headPos("Leo"), headPos("Leo") - V(0, 0.3, 0), smooth(lt / d))
 	setDof(headPos("Leo"), 6, 0.34, 0)
 end)
 
@@ -494,7 +494,7 @@ end)
 -- 06_PANTRY_DROP (38.28): pantry.reaction_cu -> table_chat as Ravi drops snack box
 shot(DUCK_SNACKS, noop, function(t, lt, d)
 	cam.FieldOfView = 48
-	cam.CFrame = camPath(V(6, 5.0, 31), V(-10, 4.8, 36), V(0, 4.6, 35), snackProp.Position, smooth(lt / d))
+	cam.CFrame = camPath(V(2, 5.0, 45), V(4, 4.8, 44), headPos("Ravi") - V(0, 0.6, 0), headPos("Ravi") - V(0, 0.8, 0), smooth(lt / d))
 	setDof(headPos("Ravi"), 7, 0.34, 0)
 end)
 
@@ -504,9 +504,12 @@ shot(41.35, noop, function(t, lt, d)
 	if t < CLEAN_TWO then
 		cam.CFrame = camPath(V(10, 5.2, 6), V(11.5, 4.6, 3), concreteCrate.Position, headPos("Leo"), smooth((t - 41.35) / (CLEAN_TWO - 41.35)))
 		setDof(headPos("Leo"), 6, 0.36, 0)
-	else
-		cam.CFrame = camPath(V(-10, 5.2, 14), V(0, 5.4, 12), headPos("Mia"), headPos("Leo") + V(0, 1.5, 0), smooth((t - CLEAN_TWO) / (50.41 - CLEAN_TWO)))
+	elseif t < SHRINK then
+		cam.CFrame = camPath(V(-10, 5.4, 16), V(-10, 5.2, 14), headPos("Mia"), headPos("Mia"), smooth((t - CLEAN_TWO) / (SHRINK - CLEAN_TWO)))
 		setDof(headPos("Mia"), 7, 0.34, 0)
+	else
+		cam.CFrame = camPath(V(14, 5.6, -6.4), V(16, 6.0, -6.2), headPos("Leo") + V(0, 0.8, 0), headPos("Leo") + V(0, 0.8, 0), smooth((t - SHRINK) / (50.41 - SHRINK)))
+		setDof(headPos("Leo"), 7, 0.34, 0)
 	end
 end)
 

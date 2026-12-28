@@ -18,5 +18,16 @@
   ],
   "cues_synced": true,
   "duration_sec": 47.546,
-  "luac_syntax_ok": true
+  "luac_syntax_ok": true,
+  "v2_props": [
+    "espresso_counter",
+    "fridge",
+    "snack_shelf",
+    "pendant_lamps",
+    "high_top_table_16_28",
+    "baseboards"
+  ],
+  "lighting_preset_overrides": {
+    "alert_red_tuned": true
+  }
 }

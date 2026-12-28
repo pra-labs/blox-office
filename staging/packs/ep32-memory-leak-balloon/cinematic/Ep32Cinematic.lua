@@ -377,7 +377,7 @@ shot(L[1], function()
 end, function(t, lt, d)
 	local u = smooth(lt / d)
 	cam.FieldOfView = lerp(54, 48, u)
-	cam.CFrame = camPath(V(0, 6.2, 14), V(-10, 5.2, 6), V(0, 4.2, -4), V(-10, 4.2, 6), u)
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-10, 5.2, 6), V(-10, 5.3, 6), V(-10, 4.2, 6), u)
 	setDof(lerp(22, 10, u), lerp(12, 7, u), 0.22)
 end)
 
@@ -438,7 +438,7 @@ end, function(t, lt, d)
 	if t >= TEARDOWN then once("teardown_clean", function() burst(headPos("Mia") + V(0, 2.6, 0), 45, GREEN, "TeardownCleanBurst") end) end
 	local u = smooth(lt / d)
 	cam.FieldOfView = lerp(48, 54, u)
-	cam.CFrame = camPath(V(-10, 5.2, 6), V(0, 6.2, 14), V(-10, 4.2, -4), V(0, 4.2, -4), u)
+	cam.CFrame = camPath(V(-10, 5.2, 6), V(-10, 5.8, 17), V(-10, 4.2, -4), V(-10, 5.3, 6), u)
 	setDof(lerp(10, 20, u), 10, 0.28)
 end)
 

@@ -454,7 +454,7 @@ local function noop() end
 -- 01_HOOK: dev_floor.wide push-in
 shot(L[1], noop, function(t, lt, d)
 	cam.FieldOfView = 54
-	cam.CFrame = camPath(V(0, 6.2, 14), V(0, 6.2, 13), V(0, 4.2, -4), V(0, 4.2, -4), smooth(lt / d))
+	cam.CFrame = camPath(V(-10, 5.8, 17), V(-10, 5.6, 15), V(-10, 5.3, 6), V(-10, 5.3, 6), smooth(lt / d))
 	setDof(V(0, 4.2, -4), 15, 0.30, 0)
 end)
 

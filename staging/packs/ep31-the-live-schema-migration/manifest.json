@@ -25,5 +25,12 @@
     "Verify cast/props noted in studio_notes",
     "Record 9:16 1080x1920 video matching cinematic/shots.md",
     "Mux preview/vo_norm.wav + preview/captions.ass + audio/cues.csv SFX"
-  ]
+  ],
+  "v2_props": [
+    "server_racks",
+    "blinking_leds",
+    "cable_trays",
+    "emergency_strobes"
+  ],
+  "blocked_shots": []
 }
