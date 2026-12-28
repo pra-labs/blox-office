@@ -31,9 +31,12 @@ if not sps then
 	sps.Parent = sp
 end
 
--- Remove any prior cinematic LocalScripts
+-- Replace a same-named script; a new cinematic also replaces any other episode's cinematic
+local isCinematic = string.match(scriptName, "^Ep%d+Cinematic") ~= nil
 for _, child in ipairs(sps:GetChildren()) do
-	if child.ClassName == "LocalScript" and string.match(child.Name, "^Ep%d+Cinematic") then
+	if child.ClassName == "LocalScript"
+		and (child.Name == scriptName or (isCinematic and string.match(child.Name, "^Ep%d+Cinematic")))
+	then
 		child:Destroy()
 	end
 end

@@ -60,6 +60,18 @@ done
 RBXL_NAME="${EP_NAME//-/_}.rbxl"
 cp "${BASE_MAP}" "${DEST_DIR}/${RBXL_NAME}"
 
+# 4a. Inject the episode cinematic (and ChairFollow on OfficeV2 maps)
+if command -v lune >/dev/null 2>&1; then
+  for lua in "${DEST_DIR}"/cinematic/Ep*Cinematic.lua; do
+    [[ -f "${lua}" ]] || continue
+    lune run "${ROOT}/shared/tools/inject_cinematic.luau" "${DEST_DIR}/${RBXL_NAME}" "${lua}"
+  done
+  if [[ "$(basename "${BASE_MAP}")" == office_base_v2* ]]; then
+    lune run "${ROOT}/shared/tools/inject_cinematic.luau" "${DEST_DIR}/${RBXL_NAME}" \
+      "${ROOT}/shared/studio-scripts/ChairFollow.client.lua" ChairFollow
+  fi
+fi
+
 # 4b. Mandatory Lune pre-flight gate before opening Studio
 if command -v lune >/dev/null 2>&1; then
   lune run "${ROOT}/shared/tools/validate_rbxl.luau" "${DEST_DIR}/${RBXL_NAME}"

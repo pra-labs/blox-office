@@ -1,0 +1,143 @@
+{
+ "title": "EP24 v2 Midnight Cert Bomb",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Checkout is down! The certificate expired at midnight!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.35,
+   "lead": 1.2
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Who paused auto-renew?",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Ravi. Last Tuesday. He called it a test.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "A test? Ravi, get out from behind the cooler!",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "It was a test!",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "I'm running certbot live and locking renewal forever.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Forever? That's a ninety day certificate!",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Forever is ninety days in this office.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  },
+  {
+   "name": "s09",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Fine. Automate renewals before clocks strike zero.",
+     "pre": 0.2
+    }
+   ],
+   "after": 0.35
+  }
+ ]
+}

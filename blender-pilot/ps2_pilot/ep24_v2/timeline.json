@@ -1,0 +1,122 @@
+{
+ "end": 26.594,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.369,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.2,
+     "d": 2.819,
+     "text": "Checkout is down! The certificate expired at midnight!"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.369,
+   "t1": 6.28,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.569,
+     "d": 1.361,
+     "text": "Who paused auto-renew?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.28,
+   "t1": 9.428,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 6.48,
+     "d": 2.598,
+     "text": "Ravi. Last Tuesday. He called it a test."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.428,
+   "t1": 12.307,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 9.628,
+     "d": 2.329,
+     "text": "A test? Ravi, get out from behind the cooler!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.307,
+   "t1": 14.291,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 12.507,
+     "d": 0.984,
+     "text": "It was a test!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 14.291,
+   "t1": 17.961,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.491,
+     "d": 3.12,
+     "text": "I'm running certbot live and locking renewal forever."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 17.961,
+   "t1": 20.449,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.161,
+     "d": 1.938,
+     "text": "Forever? That's a ninety day certificate!"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 20.449,
+   "t1": 23.102,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.649,
+     "d": 2.102,
+     "text": "Forever is ninety days in this office."
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "t0": 23.102,
+   "t1": 26.594,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.302,
+     "d": 2.943,
+     "text": "Fine. Automate renewals before clocks strike zero."
+    }
+   ]
+  }
+ ]
+}

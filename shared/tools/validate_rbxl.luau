@@ -11,8 +11,22 @@ local roblox = require("@lune/roblox")
 
 local path = process.args[1]
 if not path then
-	print("Usage: lune run shared/tools/validate_rbxl.luau <place.rbxl>")
+	print("Usage: lune run shared/tools/validate_rbxl.luau <place.rbxl> [--cast Name1,Name2,...]")
 	process.exit(1)
+end
+
+-- Optional --cast Name1,Name2,... override (defaults to sdet_reels cast)
+local expectedCast = {"Sam", "Leo", "Mia", "Ravi"}
+for i = 2, #process.args do
+	if process.args[i] == "--cast" and process.args[i + 1] then
+		expectedCast = {}
+		for name in string.gmatch(process.args[i + 1], "[^,]+") do
+			local trimmed = string.gsub(name, "^%s*(.-)%s*$", "%1")
+			if trimmed ~= "" then
+				table.insert(expectedCast, trimmed)
+			end
+		end
+	end
 end
 
 local bytes = fs.readFile(path)
@@ -49,7 +63,7 @@ local cast = workspace:FindFirstChild("Cast")
 if not cast then
 	table.insert(errors, "Missing Workspace.Cast folder")
 else
-	for _, name in ipairs({"Sam", "Leo", "Mia", "Ravi"}) do
+	for _, name in ipairs(expectedCast) do
 		local rig = cast:FindFirstChild(name)
 		if not rig then
 			table.insert(errors, "Missing cast rig: " .. name)

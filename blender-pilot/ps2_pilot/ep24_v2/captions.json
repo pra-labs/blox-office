@@ -1,0 +1,47 @@
+[
+ [
+  1.15,
+  4.27,
+  "SAM: Checkout is down! The certificate expired at midnight!"
+ ],
+ [
+  4.52,
+  6.18,
+  "LEO: Who paused auto-renew?"
+ ],
+ [
+  6.43,
+  9.33,
+  "MIA: Ravi. Last Tuesday. He called it a test."
+ ],
+ [
+  9.58,
+  12.21,
+  "LEO: A test? Ravi, get out from behind the cooler!"
+ ],
+ [
+  12.46,
+  13.74,
+  "RAVI: It was a test!"
+ ],
+ [
+  14.44,
+  17.86,
+  "MIA: I'm running certbot live and locking renewal forever."
+ ],
+ [
+  18.11,
+  20.35,
+  "SAM: Forever? That's a ninety day certificate!"
+ ],
+ [
+  20.6,
+  23.0,
+  "MIA: Forever is ninety days in this office."
+ ],
+ [
+  23.25,
+  26.49,
+  "LEO: Fine. Automate renewals before clocks strike zero."
+ ]
+]
