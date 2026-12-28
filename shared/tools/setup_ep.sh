@@ -14,6 +14,8 @@ EXPECTED_SHA="b5cdd2ab8a4547a559a070c1b25f3a22271817760631432814e4d43b7b1843e0"
 
 if [[ -n "${2:-}" ]]; then
   BASE_MAP="$2"
+elif [[ -f "${ROOT}/base-map/office_base_v2_detailed.rbxl" ]]; then
+  BASE_MAP="${ROOT}/base-map/office_base_v2_detailed.rbxl"
 elif [[ -f "${ROOT}/base-map/office_base_v2.rbxl" ]]; then
   BASE_MAP="${ROOT}/base-map/office_base_v2.rbxl"
 else
