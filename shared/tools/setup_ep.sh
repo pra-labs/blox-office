@@ -58,6 +58,13 @@ done
 RBXL_NAME="${EP_NAME//-/_}.rbxl"
 cp "${BASE_MAP}" "${DEST_DIR}/${RBXL_NAME}"
 
+# 4b. Mandatory Lune pre-flight gate before opening Studio
+if command -v lune >/dev/null 2>&1; then
+  lune run "${ROOT}/shared/tools/validate_rbxl.luau" "${DEST_DIR}/${RBXL_NAME}"
+else
+  echo "WARN: lune not found; skipping headless .rbxl pre-flight check" >&2
+fi
+
 # 5. Re-verify canonical office_base.rbxl SHA-256
 AFTER_SHA="$(shasum -a 256 "${ROOT}/base-map/office_base.rbxl" | awk '{print $1}')"
 if [[ "${AFTER_SHA}" != "${EXPECTED_SHA}" ]]; then

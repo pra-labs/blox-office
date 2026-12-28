@@ -11,6 +11,7 @@ local Debris = game:GetService("Debris")
 
 local player = Players.LocalPlayer
 local cam = workspace.CurrentCamera
+cam.FieldOfView = 54
 local SPEED = workspace:GetAttribute("CineSpeed") or 1
 local START_AT = workspace:GetAttribute("CineStartAt") or 0
 local COUNTDOWN = workspace:GetAttribute("Countdown") or 3
