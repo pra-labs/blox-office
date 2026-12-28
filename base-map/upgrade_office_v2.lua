@@ -267,4 +267,60 @@ for _, d in ipairs(desks) do
 	end
 end
 
+-- 6. Optional PBR material pass (uses shared/materials/OfficeMaterials.luau when loaded into Studio)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerStorage = game:GetService("ServerStorage")
+local omModule = ReplicatedStorage:FindFirstChild("OfficeMaterials") or ServerStorage:FindFirstChild("OfficeMaterials")
+if omModule and omModule:IsA("ModuleScript") then
+	local okOM, OfficeMaterials = pcall(require, omModule)
+	if okOM and type(OfficeMaterials) == "table" and type(OfficeMaterials.applyToPart) == "function" then
+		local prefixRules = {
+			{ "MonL_", "MonitorFrame" },
+			{ "MonR_", "MonitorFrame" },
+			{ "ChairSeat_", "ChairBase" },
+			{ "ChairPost_", "ChairBase" },
+			{ "ChairBaseX_", "ChairBase" },
+			{ "ChairBaseZ_", "ChairBase" },
+			{ "ChairBack_", "ChairBase" },
+			{ "Desk_", "DeskSurface" },
+			{ "NorthWall_", "FloorConcrete" },
+		}
+		local exactRules = {
+			Ceiling_Main = "FloorConcrete",
+			WestWall = "FloorConcrete",
+			EastWall = "FloorConcrete",
+			SouthWall = "FloorConcrete",
+			WalnutConferenceTable = "DeskSurface",
+			HighTopTable = "DeskSurface",
+			GlassPartition_East = "GlassPartition",
+			IncidentStatusDisplay = "Chalkboard",
+			PresentationScreen = "Chalkboard",
+			DarkSlateFeatureWall = "Chalkboard",
+			SnackShelf = "ShippingBox",
+		}
+		for _, inst in ipairs(Workspace:GetDescendants()) do
+			if inst:IsA("BasePart") then
+				local specKey = exactRules[inst.Name]
+				if not specKey then
+					for _, rule in ipairs(prefixRules) do
+						if string.sub(inst.Name, 1, #rule[1]) == rule[1] then
+							specKey = rule[2]
+							break
+						end
+					end
+				end
+				if not specKey and inst.Name == "Floor" and inst.Parent then
+					if inst.Parent.Name == "Zone_DevFloor" or inst.Parent.Name == "Zone_ConferenceRoom" then
+						specKey = "CubicleFabric"
+					end
+				end
+				if specKey then
+					OfficeMaterials.applyToPart(inst, specKey)
+				end
+			end
+		end
+		print("[OfficeV2] Applied OfficeMaterials PBR pass.")
+	end
+end
+
 print("[OfficeV2] Upgraded v2 shell, R15 cast, toned alert_red, props, and baseboards ready.")
