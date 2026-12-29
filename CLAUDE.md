@@ -51,7 +51,10 @@ Workflow and tools live in the `instagram-reels-publish` skill. Never print `sha
 
 ## PS2 / Blender render pipeline (S2–S5)
 
+Current state (render, storage and posting counts): `pipelines/blender/RENDERED.md`. Keep it updated after each batch.
+
 - Season packs: `staging/scripts-bank/ps2_s2_s5_prep/{s2,s3,s4,s5}/` (read-only inputs; `beats_stub.json` `backend` decides the track: `ps2_reels`, `blender_roblox`, or `roblox_studio` = held).
+- `roblox_studio` packs are held: never render, post or copy them from the season banks. Only `ps2_reels` and `blender_roblox` are active.
 - PS2 episodes: build with `python3 pipelines/blender/ps2_pilot/batch/build_season.py <s2|s3|s4|s5> <epNNN>` (cast from the script's "Cast mapping" line, else a deterministic rotation; writes `cast_resolved.json`), then render with `batch/render_one.sh <epNNN>`. Renders run in `pipelines/blender/ps2_pilot/epNNN/`, and finishing (captions, loudnorm, frames deleted) is in `_shared/finish_ps2.py`.
 - blender_roblox packs render through `pipelines/blender/render_episode.py --pack <pack> --render`, which needs `preview/vo_timing.json`, `vo_norm.wav` and `captions.ass` in the pack.
 - Limits: at most 2 concurrent Blender workers (17 GB RAM). Delete intermediate `out/f_*.png` frames after each encode. Keep ~6 GB disk free before pausing.
@@ -60,6 +63,7 @@ Workflow and tools live in the `instagram-reels-publish` skill. Never print `sha
 ## YouTube uploads (Blox Office channel)
 
 - The uploader and the 30-minute public job run on OCI only, from `~/yt_queue/` (`yt_queue_upload.py`, `yt_queue_publish.py`, `queue.json`, logs under `~/yt_queue/logs/`). Credentials live in `~/.config/blox-office/youtube/` on OCI (`client_secret.json`, `token.json`); locally, `shared/tools/youtube_*.json` (gitignored).
+- Counts change over time, so check `~/yt_queue/queue.json` on OCI for the current totals rather than trusting this file. As of 2026-12-30: 9 public, 88 pending.
 - Google's upload limit observed on this channel is about 9 uploads a day. Uploads are private until you publish them; the public job flips one uploaded reel to public every 30 minutes.
 - Re-sign-in weekly while the app is in Testing: `~/.roblox-shorts-venv/bin/python shared/tools/youtube_signin.py`, then copy `shared/tools/youtube_token.json` to OCI.
 - `shared/tools/youtube_publish.py` is a single-video dry-run-first uploader (used for ep01).
