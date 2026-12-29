@@ -15,7 +15,20 @@ Track ownership (decided by the user, 2026-12-28):
 - **Roblox Studio track is ep01–ep22** (ep01 locked, ep21 paused, ep22 ready for Studio). Runbook: `formats/roblox_studio/RUNBOOK.md`.
 - **Legacy, archived, not active render targets:** the Roblox `.lua` cinematic files in `staging/packs/ep23-*` … `ep50-*` (pre-pivot), and the cm01 Roblox place `episodes/callmeddy_ai/cm01-evening-rush-token-14/cm01_evening_rush_token_14.rbxl`. Do not render from them. They stay in place for reference.
 
-Repo-local skills live in `.agents/skills/` (see the list in `pipelines/README.md`). The `roblox-*` packs in that folder are external and not versioned.
+Repo-local skills live in `.agents/skills/` (index: `.agents/skills/README.md`). The `roblox-*` packs in that folder are external and not versioned.
+
+## How the pieces connect
+
+- An episode is a **genre** (`genres/<name>/`: `genre.yaml`, `cast.json`, branding, base map) rendered through a **format** (`formats/<engine>/`, each with a `format.yaml`; index `formats/README.md`). Episode folders live under `episodes/<genre>/`.
+- Stages, in order: script and beats → timings (`shared/tools/sync_timings.py` writes `audio/cues.csv`) → voiceover (`roblox-story-shorts` skill) → render (Blender via `formats/blender_roblox/render_episode.py`, PS2 via `formats/ps2/batch/`, or Roblox Studio) → captions (`captions.ass`) → loudness-normalised mix → final MP4 (`*_final.mp4`) → OCI upload queue or Instagram publishing.
+
+## Checks
+
+There is no build, lint or test suite (no `package.json`, `pyproject.toml` or `Makefile`). Useful checks:
+- Compile the renderer: `~/.roblox-shorts-venv/bin/python -m py_compile formats/blender_roblox/render_episode.py`
+- Base map unchanged: `shasum -a 256 base-map/office_base.rbxl` must start `b5cdd2ab`.
+- Timing check: `shared/tools/sync_timings.py --check` exits 1 for ep01 by design.
+- Queue file is valid JSON (on OCI): `python3 -m json.tool ~/yt_queue/queue.json > /dev/null`.
 
 ## Setup
 
@@ -29,11 +42,11 @@ Second genre: `callmeddy_ai` (clinic/OPD comedy Shorts). Its base is `base-map/c
 
 Episode 1 is **approved and locked**. Do not re-render `ep01_final.mp4` or change `script.md`, `vo_norm.wav`, `vo_timing.json`, `captions.ass` or `audio/cues.csv`.
 
-Git: `main` tracks `origin` (pra-labs/blox-office). Commit with the pra-labs org identity (`pralabs24`; set `user.name` and `user.email` from the local git config, not from this file). `.gitignore` excludes media (`*.mp4`, `*.wav`, `*.png`, `*.mov`), `publish/*` (except its README), `shared/tools/ig.env`, `staging/scripts-bank/`, saved browser dumps under `genres/callmeddy_ai/`, `formats/blender_roblox/assets/`, `pipelines/_archive/` and external `.agents/skills/roblox-*/`. Only commit when asked.
+Git: `main` tracks `origin` (pra-labs/blox-office). Commit with the pra-labs org identity (`pralabs24`). This clone has no local git identity, so pass it per commit: `git -c user.name=pralabs24 -c user.email=pralabs24@gmail.com commit ...`. `.gitignore` excludes media (`*.mp4`, `*.wav`, `*.png`, `*.mov`), `publish/*` (except its README), `shared/tools/ig.env`, `staging/scripts-bank/`, saved browser dumps under `genres/callmeddy_ai/`, `formats/blender_roblox/assets/`, `pipelines/_archive/` and external `.agents/skills/roblox-*/`. Only commit when asked.
 
 Two generations of the office exist:
 - **v1** (`base-map/office_base.rbxl`, canonical SHA-256 `b5cdd2ab…`): used by ep01–ep21. Never modify it.
-- **v2** (`base-map/office_base_v2.rbxl`, built from `base-map/upgrade_office_v2.lua` + `office_v2_zones.json`): main map from ep22 on. The v1 `Workspace.OfficeBase` is removed, the world is `Workspace.OfficeV2` (zones `Zone_DevFloor`, `Zone_ConferenceRoom`, `Zone_ServerRoom`, `Zone_Pantry`, a `Shell`, and a `Props` folder). The saved `.rbxl` is the source of truth: it has hand-added props and a skyline window that the script does not build, so the script refuses to run when `Props` exists. `base-map/office_base_v2_detailed.rbxl` is a copy with cast-facing monitors, fill lights, classic-mesh heads and cast accessories; `setup_ep.sh` clones the detailed copy (it falls back to `office_base_v2.rbxl`, then v1). The detailed copy's desks are aligned to the cast slots, so the v2 base is not interchangeable with it for camera framing.
+- **v2** (`base-map/office_base_v2.rbxl`): main map from ep22 on. Zones, the `Props` folder, the build script and the detailed copy are described in `docs/office_base_v2.md`. Do not swap the v2 bases for camera framing; the detailed copy's desks are aligned to cast slots.
 
 ## Episode build
 
@@ -43,9 +56,14 @@ Build, preview, mix and capture commands, the per-episode scaffold and the timin
 
 Studio rules (camera anchors, lighting `pcall`, rig format, place moves, callmeddy framing and cast rigs) are in `formats/roblox_studio/RUNBOOK.md`. Read it before touching a place.
 
-## Media storage (moved to the Pi)
+## Media storage
 
-To save local disk, the rendered reel MP4s (55 files, ~1.3 GB, paths preserved) were copied to the Pi at `/data/Work/blox-office/` on 2026-12-28. The copy was checked file by file for path and byte size. The repo clone on the Pi is at `/data/Work/blox-office` (git clone of `pra-labs/blox-office`). Media is gitignored, so it never reaches git. Pull it from the Pi when you need a local file.
+Reels are gitignored and kept in three places:
+- Mac: finals in each episode folder.
+- Pi (`/data/Work/blox-office`, clone of `pra-labs/blox-office`): 241 MP4s under `formats/`, moved on 2026-12-30 (see the handoff record in `STATUS.md`). Pull a file from the Pi when you need it locally.
+- OCI (`oci-pralabs-arm`): `~/reels_backup/`, plus `~/reels_backup/queue_only/` (74 finals copied 2026-12-30).
+
+`formats/blender_roblox/RENDERED.md` records where each reel is.
 
 ## Instagram publishing (Reels)
 

@@ -15,8 +15,10 @@ episodes/sdet_reels/           ep01–ep50 folders; INDEX.md is the status table
 episodes/callmeddy_ai/         cm01 pilot (cm02–cm15 on hold); INDEX.md
 staging/packs/                 AGY staging packs (read-only for us). staging-packs/ is a compatibility symlink.
 staging/scripts-bank/          generated script candidates (untracked)
-pipelines/roblox/              Roblox Studio runbook (ep01–ep22, cm01 pilot)
-pipelines/blender/             Blender/PS2 renderer and pilots (ep23 onward)
+formats/roblox_studio/         Roblox Studio runbook (ep01–ep22, cm01 pilot)
+formats/blender_roblox/        Blender renderer and pilots (ep23 onward)
+formats/ps2/                   PS2 renderer, batch builder and episodes
+pipelines/                     compatibility symlinks to formats/ (local, not committed)
 pipelines/_archive/            packaged skill zips (untracked)
 publish/                       Instagram queue and receipts (only README is versioned)
 docs/                          architecture, pipeline design, research notes
