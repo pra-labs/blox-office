@@ -1,0 +1,20 @@
+format: local_3d
+status: experimental
+status_reason: "Blender renderer with preflight checks; no audio stage; no production episodes"
+location: formats/local_3d
+engine: "Blender bpy, BLENDER_EEVEE (render_local_3d.py); ffmpeg for contact sheets"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: null
+  true_peak_dbtp: null
+  note: "null: render_local_3d.py has no audio or loudnorm stage"
+audio_only: false
+loop: false
+voice: "none"
+entrypoints:
+  - render_local_3d.py
+docs: []
+known_deviations:
+  - "No audio or loudnorm stage; the output is video only"

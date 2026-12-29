@@ -1,0 +1,28 @@
+format: ps2
+status: active
+status_reason: "PS2 season track: S2-S5 batch builder (build_season.py) and render_one.sh"
+location: formats/ps2
+engine: "Blender EEVEE (kit.py from ~/.claude/skills/ps2-story-shorts); finished with ffmpeg in _shared/finish_ps2.py"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  note: "Two-pass loudnorm in _shared/finish_ps2.py; video is remuxed untouched"
+audio_only: false
+loop: false
+voice: "Kokoro (dialogue.py --engine kokoro); VoiceStudio :3900 is not called"
+entrypoints:
+  - batch/build_season.py
+  - batch/render_one.sh
+  - _shared/finish_ps2.py
+docs:
+  - batch/blender_prep_report.md
+  - batch/adapt_report.md
+  - batch/zone_gap_proposal.md
+known_deviations:
+  - "fps 30; genres/callmeddy_ai contract says 60 (cm01+ runs on this track per CLAUDE.md)"
+  - "Renders depend on ~/.claude/skills/ps2-story-shorts/scripts (kit.py, dialogue.py), which is outside the repo"
+  - "sample_ep114/ is a sample, not a production episode"
+  - "batch/adapt_dialogue.py and make_skeleton.py still list ElevenLabs voice IDs; the build_season.py path uses Kokoro only"

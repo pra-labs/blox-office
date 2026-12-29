@@ -64,3 +64,59 @@
 | `ep48` | READY | PENDING | PACK_READY_NEEDS_LUA | -17.2 / -2.0 | 2 prop/cast warn |
 | `ep49` | READY | PENDING | PACK_READY_NEEDS_LUA | -17.1 / -2.0 | 1 prop/cast warn |
 | `ep50` | READY | PENDING | PACK_READY_NEEDS_LUA | -17.1 / -2.0 | 2 prop/cast warn |
+
+## Layout change (2026-12-30)
+
+Render engines moved into `formats/`. `formats/README.md` is the index. `pipelines/` now holds compatibility links only, plus the untracked `_archive/`.
+
+Moves (old -> new):
+- `pipelines/blender/` -> `formats/blender_roblox/`
+- `pipelines/blender/ps2_pilot/` -> `formats/ps2/`
+- `pipelines/roblox/` -> `formats/roblox_studio/`
+- `pipelines/code_kinetic/` -> `formats/code_kinetic/`
+- `pipelines/local_3d_reel/` -> `formats/local_3d/`
+- `pipelines/realistic_reel/` -> `formats/realistic/`
+- `pipelines/blender/assets/` (untracked CC0 cache) -> `formats/blender_roblox/assets/`
+- root `assets/` -> `shared/assets/`
+- `formats/PLAYBOOK.md`, `formats/paper_cutout/`, `formats/dark_tech/` are docs now under `formats/` (untracked, so git has no rename record)
+
+Compatibility links: the `pipelines/*` symlinks, `formats/blender_roblox/ps2_pilot` -> `../ps2`, and the root `assets` symlink are local only. They are NOT committed.
+
+RENDERED.md's OCI paths still reflect the OCI layout (`pipelines/...`) until OCI is migrated. Do not rewrite them early.
+
+Open items:
+- `formats/README.md` (the index that CLAUDE.md points to) was not in the tree when this section was written.
+- Old paths left on purpose: `formats/blender_roblox/render_episode.py` docstring and one comment, `.agents/skills/blender-shorts-pipeline/references/camera-pacing-compositing.md`, the `blender-pilot/` paths in `_colab_bench/` (remote Colab layout), and the bundle layout in `_colab_bench/ep45_50_feasibility.md`.
+- The `Blender track at pipelines/blender/` line in the `paths` entry above is the 2026-12-28 state. It is not edited.
+
+### Pi pre-pull steps (run once, before git pull on the Pi clone)
+
+Written, NOT tested on the Pi. The Pi was unreachable at the last check. Before step 3, check `rsync --version` and confirm it is GNU or BSD rsync.
+
+```bash
+# Written, NOT tested on the Pi (unreachable at the last check).
+# Before step 3: rsync --version must show GNU or BSD rsync.
+cd /data/Work/blox-office
+git status --short                      # must print nothing
+mkdir -p formats
+# 1. move gitignored reel MP4s to their new paths (git does not track them)
+find pipelines/blender/ps2_pilot -name '*.mp4' -print0 | while IFS= read -r -d '' f; do n="formats/ps2/${f#pipelines/blender/ps2_pilot/}"; mkdir -p "$(dirname "$n")"; mv "$f" "$n"; done
+find pipelines/blender -name '*.mp4' -print0 | while IFS= read -r -d '' f; do n="formats/blender_roblox/${f#pipelines/blender/}"; mkdir -p "$(dirname "$n")"; mv "$f" "$n"; done
+# 2. pull the refactor (Git moves tracked files)
+git pull --ff-only
+# 3. move leftover untracked files; never overwrite tracked files
+rsync -a --ignore-existing --remove-source-files pipelines/blender/ps2_pilot/ formats/ps2/
+rsync -a --ignore-existing --remove-source-files --exclude=ps2_pilot/ pipelines/blender/ formats/blender_roblox/
+find pipelines -mindepth 1 -type d -empty -delete
+# 4. compatibility links
+ln -s ../formats/blender_roblox pipelines/blender
+ln -s ../formats/roblox_studio pipelines/roblox
+ln -s ../formats/code_kinetic pipelines/code_kinetic
+ln -s ../formats/local_3d pipelines/local_3d_reel
+ln -s ../formats/realistic pipelines/realistic_reel
+ln -s ../ps2 formats/blender_roblox/ps2_pilot
+ln -s shared/assets assets
+git status --short | head              # reel MP4s stay ignored; only R/ D/ entries from the pull
+```
+
+Caveat for step 3: `--ignore-existing` skips files that already exist at the destination, and it leaves them in place. If `ls -A pipelines/blender` still lists anything before step 4, stop. Otherwise `ln -s ../formats/blender_roblox pipelines/blender` creates a link inside the existing directory instead of replacing it.

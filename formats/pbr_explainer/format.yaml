@@ -1,0 +1,24 @@
+format: pbr_explainer
+status: experimental
+status_reason: "Samples only (counterweight/, sdet_sample/); no production episodes"
+location: formats/pbr_explainer
+engine: "Blender BLENDER_EEVEE (scene.py) driven by build.sh with ffmpeg-full"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  note: "Per-sample audio/mix.sh, two-pass loudnorm I=-16 TP=-2 LRA=11"
+audio_only: false
+loop: false
+voice: "not in repo; vo.py fits an external vo_raw.wav and word-times it with faster-whisper"
+entrypoints:
+  - counterweight/build.sh
+  - counterweight/scene.py
+  - sdet_sample/build.sh
+  - sdet_sample/scene.py
+docs: []
+known_deviations:
+  - "Samples only; counterweight/scene_v1.py is an older scene kept beside scene.py"
+  - "The TTS engine that produced vo_raw.wav is not in the repo"

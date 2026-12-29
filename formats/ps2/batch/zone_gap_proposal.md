@@ -1,6 +1,6 @@
 # Zone Gap Proposal — S2–S5 Prep Packs
 
-Existing zones in `pipelines/blender/ps2_pilot/batch/zones.py`:
+Existing zones in `formats/ps2/batch/zones.py`:
 - `dev_floor`
 - `server_room`
 - `conference_room`

@@ -9,8 +9,8 @@ Reads locked timing/audio/captions dynamically from --pack <dir>:
 Writes ALL outputs strictly inside pipelines/blender/<pack_name>/.
 
 Usage:
-  blender --background --python pipelines/blender/render_episode.py -- --pack episodes/sdet_reels/ep01-friday-deploy --sheet
-  blender --background --python pipelines/blender/render_episode.py -- --pack episodes/sdet_reels/ep01-friday-deploy --render
+  blender --background --python formats/blender_roblox/render_episode.py -- --pack episodes/sdet_reels/ep01-friday-deploy --sheet
+  blender --background --python formats/blender_roblox/render_episode.py -- --pack episodes/sdet_reels/ep01-friday-deploy --render
 """
 import argparse
 import json

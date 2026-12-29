@@ -1,0 +1,24 @@
+format: roblox_studio
+status: active
+status_reason: "Roblox Studio track: ep01-ep22 (ep01 locked); cm01 Roblox place archived"
+location: formats/roblox_studio
+engine: "Roblox Studio deterministic cinematic (LocalScript); Studio video_capture is preview-only, final take captured externally; audio mixed with ffmpeg-full"
+width: 1080
+height: 1920
+fps: 60
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  note: "Per-episode audio/mix.sh, two-pass loudnorm (episodes/sdet_reels/*/audio/mix.sh)"
+audio_only: false
+loop: false
+voice: "Kokoro-82M via kokoro-onnx (~/.claude/skills/roblox-story-shorts/scripts/voiceover.py)"
+entrypoints: []
+docs:
+  - README.md
+  - RUNBOOK.md
+known_deviations:
+  - "fps 60 comes from genres/sdet_reels and genres/callmeddy_ai; RUNBOOK.md states no fps"
+  - "Tools are in repo-root shared/tools and shared/studio-scripts, outside this folder, so entrypoints is empty"
+  - "Preview tooling (roblox-story-shorts make_preview.sh) encodes 30 fps; Studio video_capture is about 10 fps and stops at 30 s"
+  - "The final 60 fps take is recorded outside the repo (OBS); no capture step is versioned"

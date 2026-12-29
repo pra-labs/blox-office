@@ -16,15 +16,15 @@
 
 ## Phase 2 — Proposed New Code-Native Reel Formats for `blox-office`
 
-1. **Kinetic Card + Telemetry Meter (Implemented):** `pipelines/code_kinetic/render_kinetic_card.py` — dark editorial UI card, speaker color pill, word-level active-word highlight, animated top progress bar, live deterministic waveform bars, 0.8s loop-seam hook echo, raw Pillow→`ffmpeg-full` piping with `-16 LUFS / -1.5 dBTP` loudness normalization.
+1. **Kinetic Card + Telemetry Meter (Implemented):** `formats/code_kinetic/render_kinetic_card.py` — dark editorial UI card, speaker color pill, word-level active-word highlight, animated top progress bar, live deterministic waveform bars, 0.8s loop-seam hook echo, raw Pillow→`ffmpeg-full` piping with `-16 LUFS / -1.5 dBTP` loudness normalization.
 2. **Kinetic Terminal / Diff & Receipt Cards (Proposed):** Side-by-side red/green diff highlighting for engineering incident packs (`ep201`, `ep206`, `ep229`), advancing line-by-line on beat cuts.
 3. **Procedural SVG/Canvas State-Machine Reels (Proposed):** Animated flowcharts, overhead meter gauges, and decision trees derived directly from `beats_stub.json` for `blender_roblox` and explainer packs.
 
 ## Phase 3 — Sample Renders (Unrendered Scripts)
 
 Rendered 3 diverse unrendered scripts from `staging/scripts-bank/ps2_s2_s5_prep/`:
-- `pipelines/code_kinetic/samples/ep151_kinetic_card.mp4` (`s3/ep151-oat-milk-shortage`)
-- `pipelines/code_kinetic/samples/ep201_kinetic_card.mp4` (`s4/ep201-deleted-lockfile-explosion`)
-- `pipelines/code_kinetic/samples/ep203_kinetic_card.mp4` (`s4/ep203-zombie-feature-flag`)
+- `formats/code_kinetic/samples/ep151_kinetic_card.mp4` (`s3/ep151-oat-milk-shortage`)
+- `formats/code_kinetic/samples/ep201_kinetic_card.mp4` (`s4/ep201-deleted-lockfile-explosion`)
+- `formats/code_kinetic/samples/ep203_kinetic_card.mp4` (`s4/ep203-zombie-feature-flag`)
 
 All 3 render at **1080×1920, 30 fps, 15.2 s (6 beats + 0.8 s loop seam), H.264/AAC 48 kHz** normalized via `loudnorm=I=-16:TP=-1.5:LRA=11`.

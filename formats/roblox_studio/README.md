@@ -1,4 +1,4 @@
-# pipelines/roblox
+# formats/roblox_studio
 
 Roblox Studio track: ep01–ep22. The cm01 Roblox place is legacy (archived, since 2026-12-28); cm01+ is Blender/PS2.
 

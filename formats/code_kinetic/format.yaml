@@ -1,0 +1,24 @@
+format: code_kinetic
+status: experimental
+status_reason: "Renderers work; samples only, no production episodes"
+location: formats/code_kinetic
+engine: "Python Pillow frames piped to ffmpeg (procedural, no diffusion)"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  note: "loudnorm I=-16 TP=-2.0 in render_state_meter.py and render_terminal_diff.py; render_kinetic_card.py uses TP=-1.5"
+audio_only: false
+loop: false
+voice: "none; procedural audio bed built from beat times (build_audio_bed), no narration"
+entrypoints:
+  - render_kinetic_card.py
+  - render_state_meter.py
+  - render_terminal_diff.py
+docs:
+  - RESEARCH_REPORT.md
+known_deviations:
+  - "render_kinetic_card.py uses true peak -1.5 dBTP; the other two renderers use -2.0"
+  - "samples/ holds one contact sheet (ep201_contact_sheet.jpg), no video sample"

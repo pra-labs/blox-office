@@ -4,13 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Narrated Roblox office / SDET-humor Shorts (9:16, ~50 s; Ep01 is 47 s), built with the `roblox-story-shorts` skill (`~/.claude/skills/roblox-story-shorts/`; read its `references/gotchas.md` before touching Studio). Free assets only (Creator Store / catalog, no ForgeGUI).
 
-Read-only for us: `staging/packs/` (`staging-packs/` is a symlink to it). Untracked: `staging/scripts-bank/`, `pipelines/_archive/`, `pipelines/blender/assets/`. Only `publish/README.md` is versioned.
+Read-only for us: `staging/packs/` (`staging-packs/` is a symlink to it). Untracked: `staging/scripts-bank/`, `pipelines/_archive/`, `formats/blender_roblox/assets/`. Only `publish/README.md` is versioned.
 
 Current state lives in this file, `episodes/*/INDEX.md`, and `STATUS.md` (the autonomous-run log). `README.md` is the ep01–ep13 history.
 
+Render engines live in `formats/<engine>/` (index: `formats/README.md`). `pipelines/` holds compatibility symlinks to them, so old paths still resolve; the symlinks are local and not committed.
+
 Track ownership (decided by the user, 2026-12-28):
-- **Blender/PS2 owns ep23 onward and cm01 onward.** This is the active render track. Runbook: `pipelines/blender/README.md`.
-- **Roblox Studio track is ep01–ep22** (ep01 locked, ep21 paused, ep22 ready for Studio). Runbook: `pipelines/roblox/RUNBOOK.md`.
+- **Blender/PS2 owns ep23 onward and cm01 onward.** This is the active render track. Runbook: `formats/blender_roblox/README.md`.
+- **Roblox Studio track is ep01–ep22** (ep01 locked, ep21 paused, ep22 ready for Studio). Runbook: `formats/roblox_studio/RUNBOOK.md`.
 - **Legacy, archived, not active render targets:** the Roblox `.lua` cinematic files in `staging/packs/ep23-*` … `ep50-*` (pre-pivot), and the cm01 Roblox place `episodes/callmeddy_ai/cm01-evening-rush-token-14/cm01_evening_rush_token_14.rbxl`. Do not render from them. They stay in place for reference.
 
 Repo-local skills live in `.agents/skills/` (see the list in `pipelines/README.md`). The `roblox-*` packs in that folder are external and not versioned.
@@ -23,11 +25,11 @@ Repo-local skills live in `.agents/skills/` (see the list in `pipelines/README.m
 - Voiceover script: `~/.claude/skills/roblox-story-shorts/scripts/voiceover.py`.
 - Studio: the `Roblox_Studio` MCP.
 
-Second genre: `callmeddy_ai` (clinic/OPD comedy Shorts). Its base is `base-map/clinic_base_v1.rbxl`, and its pilot is `episodes/callmeddy_ai/cm01-evening-rush-token-14/`. cm02–cm15 stay on hold until cm01's framing sign-off. See `episodes/callmeddy_ai/INDEX.md` and `pipelines/roblox/RUNBOOK.md`. Do not touch `genres/sdet_reels/`, `episodes/sdet_reels/` or `base-map/office_base*.rbxl` from callmeddy work.
+Second genre: `callmeddy_ai` (clinic/OPD comedy Shorts). Its base is `base-map/clinic_base_v1.rbxl`, and its pilot is `episodes/callmeddy_ai/cm01-evening-rush-token-14/`. cm02–cm15 stay on hold until cm01's framing sign-off. See `episodes/callmeddy_ai/INDEX.md` and `formats/roblox_studio/RUNBOOK.md`. Do not touch `genres/sdet_reels/`, `episodes/sdet_reels/` or `base-map/office_base*.rbxl` from callmeddy work.
 
 Episode 1 is **approved and locked**. Do not re-render `ep01_final.mp4` or change `script.md`, `vo_norm.wav`, `vo_timing.json`, `captions.ass` or `audio/cues.csv`.
 
-Git: `main` tracks `origin` (pra-labs/blox-office). Commit with the pra-labs org identity (`pralabs24`; set `user.name` and `user.email` from the local git config, not from this file). `.gitignore` excludes media (`*.mp4`, `*.wav`, `*.png`, `*.mov`), `publish/*` (except its README), `shared/tools/ig.env`, `staging/scripts-bank/`, saved browser dumps under `genres/callmeddy_ai/`, `pipelines/blender/assets/`, `pipelines/_archive/` and external `.agents/skills/roblox-*/`. Only commit when asked.
+Git: `main` tracks `origin` (pra-labs/blox-office). Commit with the pra-labs org identity (`pralabs24`; set `user.name` and `user.email` from the local git config, not from this file). `.gitignore` excludes media (`*.mp4`, `*.wav`, `*.png`, `*.mov`), `publish/*` (except its README), `shared/tools/ig.env`, `staging/scripts-bank/`, saved browser dumps under `genres/callmeddy_ai/`, `formats/blender_roblox/assets/`, `pipelines/_archive/` and external `.agents/skills/roblox-*/`. Only commit when asked.
 
 Two generations of the office exist:
 - **v1** (`base-map/office_base.rbxl`, canonical SHA-256 `b5cdd2ab…`): used by ep01–ep21. Never modify it.
@@ -39,11 +41,11 @@ Build, preview, mix and capture commands, the per-episode scaffold and the timin
 
 ## Roblox Studio
 
-Studio rules (camera anchors, lighting `pcall`, rig format, place moves, callmeddy framing and cast rigs) are in `pipelines/roblox/RUNBOOK.md`. Read it before touching a place.
+Studio rules (camera anchors, lighting `pcall`, rig format, place moves, callmeddy framing and cast rigs) are in `formats/roblox_studio/RUNBOOK.md`. Read it before touching a place.
 
-## Media storage (moved to raspi)
+## Media storage (moved to the Pi)
 
-To save local disk, the rendered reel MP4s (55 files, ~1.3 GB, paths preserved) were copied to `raspi:/data/Work/blox-office/` on 2026-12-28. The copy was checked file by file for path and byte size. The repo clone on raspi is at `/data/Work/blox-office` (git clone of `pra-labs/blox-office`). Media is gitignored, so it never reaches git. Pull it from raspi when you need a local file.
+To save local disk, the rendered reel MP4s (55 files, ~1.3 GB, paths preserved) were copied to the Pi at `/data/Work/blox-office/` on 2026-12-28. The copy was checked file by file for path and byte size. The repo clone on the Pi is at `/data/Work/blox-office` (git clone of `pra-labs/blox-office`). Media is gitignored, so it never reaches git. Pull it from the Pi when you need a local file.
 
 ## Instagram publishing (Reels)
 
@@ -51,12 +53,12 @@ Workflow and tools live in the `instagram-reels-publish` skill. Never print `sha
 
 ## PS2 / Blender render pipeline (S2–S5)
 
-Current state (render, storage and posting counts): `pipelines/blender/RENDERED.md`. Keep it updated after each batch.
+Current state (render, storage and posting counts): `formats/blender_roblox/RENDERED.md`. Keep it updated after each batch.
 
 - Season packs: `staging/scripts-bank/ps2_s2_s5_prep/{s2,s3,s4,s5}/` (read-only inputs; `beats_stub.json` `backend` decides the track: `ps2_reels`, `blender_roblox`, or `roblox_studio` = held).
 - `roblox_studio` packs are held: never render, post or copy them from the season banks. Only `ps2_reels` and `blender_roblox` are active.
-- PS2 episodes: build with `python3 pipelines/blender/ps2_pilot/batch/build_season.py <s2|s3|s4|s5> <epNNN>` (cast from the script's "Cast mapping" line, else a deterministic rotation; writes `cast_resolved.json`), then render with `batch/render_one.sh <epNNN>`. Renders run in `pipelines/blender/ps2_pilot/epNNN/`, and finishing (captions, loudnorm, frames deleted) is in `_shared/finish_ps2.py`.
-- blender_roblox packs render through `pipelines/blender/render_episode.py --pack <pack> --render`, which needs `preview/vo_timing.json`, `vo_norm.wav` and `captions.ass` in the pack.
+- PS2 episodes: build with `python3 formats/ps2/batch/build_season.py <s2|s3|s4|s5> <epNNN>` (cast from the script's "Cast mapping" line, else a deterministic rotation; writes `cast_resolved.json`), then render with `batch/render_one.sh <epNNN>`. Renders run in `formats/ps2/epNNN/`, and finishing (captions, loudnorm, frames deleted) is in `_shared/finish_ps2.py`.
+- blender_roblox packs render through `formats/blender_roblox/render_episode.py --pack <pack> --render`, which needs `preview/vo_timing.json`, `vo_norm.wav` and `captions.ass` in the pack.
 - Limits: at most 2 concurrent Blender workers (17 GB RAM). Delete intermediate `out/f_*.png` frames after each encode. Keep ~6 GB disk free before pausing.
 - Status and QA notes: `staging/scripts-bank/ps2_s2_s5_prep/s2/STATUS.md`.
 

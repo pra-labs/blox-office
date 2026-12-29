@@ -1,0 +1,20 @@
+format: dark_tech
+status: blocked
+status_reason: "spec only; no renderer in repo"
+location: formats/dark_tech
+engine: "none in repo"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: null
+  true_peak_dbtp: -0.5
+  note: "Spec gives a ~-0.5 dBFS soft-limit peak, not a true-peak or LUFS target; spec also says 48 kHz stereo AAC"
+audio_only: false
+loop: false
+voice: "none in repo"
+entrypoints: []
+docs:
+  - MASTER_SKILLS_REEL_EDITING.md
+known_deviations:
+  - "Spec only: no renderer, scripts or samples in repo"

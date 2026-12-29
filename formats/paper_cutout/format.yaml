@@ -1,0 +1,21 @@
+format: paper_cutout
+status: blocked
+status_reason: "PAPER_CUTOUT_SKILL.md cites 7 scripts that are absent from the repo and ~/.claude/skills; no renderer"
+location: formats/paper_cutout
+engine: "none in repo (doc describes a Python vector-rig engine that is absent)"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: null
+  true_peak_dbtp: null
+  note: "Not specified in the doc; doc says ZERO BGM, SFX-only"
+audio_only: false
+loop: false
+voice: "none in repo; the doc's Hindi TTS step names no engine"
+entrypoints: []
+docs:
+  - PAPER_CUTOUT_SKILL.md
+known_deviations:
+  - "Absent scripts: scripts/cutout_engine.py, vector_rig_v7.py, vector_rig_v8.py, paper_transitions.py, dialogue_sync.py, sprite_animator.py, helper.js"
+  - "Doc also specifies 16:9 1920x1080 long-form; this file records 9:16 only"

@@ -1,0 +1,24 @@
+format: blender_roblox
+status: active
+status_reason: "Blender track for sdet_reels packs (ep23 onward) via render_episode.py --pack"
+location: formats/blender_roblox
+engine: "Blender bpy, BLENDER_EEVEE (render_episode.py); audio via per-pack audio/mix.sh with ffmpeg-full"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -2
+  note: "Per-pack audio/mix.sh two-pass loudnorm; a pack without mix.sh falls back to vo_norm.wav with no loudnorm"
+audio_only: false
+loop: false
+voice: "none in this format; VO comes from the pack's preview/vo_norm.wav and vo_timing.json (engine set upstream)"
+entrypoints:
+  - render_episode.py
+docs:
+  - README.md
+  - RENDERED.md
+known_deviations:
+  - "sdet_reels genre contract says fps 60; render_episode.py renders 30"
+  - "Episode packs live in episodes/sdet_reels/, outside this folder; this folder holds build_scene and test outputs"
+  - "ps2_pilot/ is a compat symlink to ../ps2; the PS2 engine lives in formats/ps2"

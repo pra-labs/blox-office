@@ -22,8 +22,13 @@ genres/callmeddy_ai/*.html
 genres/callmeddy_ai/*_files/
 
 # Blender pipeline: CC0 PBR cache and archived skill zips
-pipelines/blender/assets/
+formats/blender_roblox/assets/
 pipelines/_archive/
+
+# Blender scene files and bundles: local working copies, far too large for git
+*.blend
+*.blend1
+*.tar.gz
 
 # external skill packs: canonical copies live in agent-workspace/skills
 .agents/skills/roblox-*/

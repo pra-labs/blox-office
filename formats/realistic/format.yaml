@@ -1,0 +1,27 @@
+format: realistic
+status: experimental
+status_reason: "Compositor works; shots and VO are external inputs; samples only"
+location: formats/realistic
+engine: "Python compositor with ffmpeg (compose_realistic_reel.py); shots are externally generated stills"
+width: 1080
+height: 1920
+fps: 30
+audio:
+  loudness_lufs: -16
+  true_peak_dbtp: -1.5
+  note: "loudnorm I=-16 TP=-1.5 LRA=11 with apad in compose_realistic_reel.py"
+audio_only: false
+loop: false
+voice: "none in scripts; VO is an input file (sample audio/ep201_* timing came from VoiceStudio :3900)"
+entrypoints:
+  - compose_realistic_reel.py
+  - generate_realistic_shots.py
+docs:
+  - AI_SKITS_WORKFLOW.md
+  - MASTER_SKILLS_REEL_EDITING.md
+  - IDEA_AND_SCRIPT_PBR_3D.md
+  - RUSTY_DECODED_V9_1_SKILL.md
+known_deviations:
+  - "True peak -1.5 dBTP; the repo standard is -2"
+  - "generate_realistic_shots.py writes shot prompts only; it does not render"
+  - "VO engine is not called by these scripts; AI_SKITS_WORKFLOW.md names ElevenLabs v3 as an option only"
