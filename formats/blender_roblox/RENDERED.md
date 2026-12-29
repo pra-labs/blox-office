@@ -4,10 +4,10 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 
 ## Summary
 
-- Table rows: **174** (one per episode × format). Status: final 37, queued 60, posted 9, needs_backup 64, local_only 3, broken 1.
+- Table rows: **174** (one per episode × format). Status: final 100, queued 60, posted 9, local_only 3, broken 1, superseded 1.
 - OCI `reels_backup`: 173 MP4s. 93 are finals, 1 is ambiguous (see review), 3 are code_kinetic samples, and 76 are intermediates. The intermediates are removed from this table.
 - OCI YouTube queue: `queue.json` has 96 entries after removing ep65 (9 public, 87 pending). The `ep65.mp4` file is still on disk. The media folder has 80 files.
-- Rows marked `needs_backup` exist only in the OCI queue or media folder. They are not in `reels_backup`.
+- The 74 queue/media-only finals were copied to `reels_backup/queue_only/` on OCI (`cp -n`, sizes verified). They are marked `queue_only` in the OCI Backup column.
 - Instagram: 74 slots published (per the publish records; not tracked per episode here).
 - Local: no reel MP4s are stored on the Mac. `Local = scene` means the `.blend` scene is kept under `formats/ps2/<ep>/out/`.
 - Raspi copy: not re-verified in this pass (the Pi was unreachable).
@@ -16,8 +16,8 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 
 - **Episode**: episode id. **Genre**: `*` means inferred from the episode number, because no episode folder exists for it. **Format**: folder under `formats/`.
 - **Filename**: the OCI file. OCI paths still use the pre-refactor layout (`reels_backup/pipelines/...`) until OCI is migrated.
-- **OCI Backup**: present in `reels_backup`. **Queue/Media**: `yt` = YouTube queue folder, `media` = Instagram media folder.
-- **Status**: `posted` = YouTube public. `queued` = in YouTube queue and backed up. `needs_backup` = not in `reels_backup`. `final` = backed up, not queued. `local_only` = local pilot with no OCI copy.
+- **OCI Backup**: `yes` = in `reels_backup`. `queue_only` = in `reels_backup/queue_only/`. `superseded/` = moved into the episode folder’s `superseded/` subfolder. **Queue/Media**: `yt` = YouTube queue folder, `media` = Instagram media folder.
+- **Status**: `posted` = YouTube public. `queued` = in YouTube queue and backed up. `final` = backed up. `broken` = unusable file, removed from queue. `superseded` = duplicate kept in OCI `superseded/`. `local_only` = local pilot with no OCI copy.
 
 | Episode | Genre | Format | Filename | OCI Backup | Queue/Media | Local | Status |
 |---|---|---|---|---|---|---|---|
@@ -26,53 +26,53 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 | ep151 | samples | code_kinetic | `ep151_kinetic_card.mp4` | yes | — | no | final |
 | ep201 | samples | code_kinetic | `ep201_kinetic_card.mp4` | yes | — | no | final |
 | ep203 | samples | code_kinetic | `ep203_kinetic_card.mp4` | yes | — | no | final |
-| ep01 | sdet_reels | roblox_studio | `ep01_final.mp4` | no | media | no | needs_backup |
-| ep02 | sdet_reels | roblox_studio | `ep02_final.mp4` | no | media | no | needs_backup |
-| ep03 | sdet_reels | roblox_studio | `ep03_final.mp4` | no | media | no | needs_backup |
-| ep04 | sdet_reels | roblox_studio | `ep04_final.mp4` | no | media | no | needs_backup |
-| ep05 | sdet_reels | roblox_studio | `ep05_final.mp4` | no | media | no | needs_backup |
-| ep06 | sdet_reels | roblox_studio | `ep06_final.mp4` | no | media | no | needs_backup |
-| ep07 | sdet_reels | roblox_studio | `ep07_final.mp4` | no | media | no | needs_backup |
-| ep08 | sdet_reels | roblox_studio | `ep08_final.mp4` | no | media | no | needs_backup |
-| ep09 | sdet_reels | roblox_studio | `ep09_final.mp4` | no | media | no | needs_backup |
-| ep10 | sdet_reels | roblox_studio | `ep10_final.mp4` | no | media | no | needs_backup |
-| ep11 | sdet_reels | roblox_studio | `ep11_final.mp4` | no | media | no | needs_backup |
-| ep12 | sdet_reels | roblox_studio | `ep12_final.mp4` | no | media | no | needs_backup |
-| ep13 | sdet_reels | roblox_studio | `ep13_final.mp4` | no | media | no | needs_backup |
-| ep14 | sdet_reels | roblox_studio | `ep14_final.mp4` | no | media | no | needs_backup |
-| ep15 | sdet_reels | roblox_studio | `ep15_final.mp4` | no | media | no | needs_backup |
-| ep16 | sdet_reels | roblox_studio | `ep16_final.mp4` | no | media | no | needs_backup |
-| ep17 | sdet_reels | roblox_studio | `ep17_final.mp4` | no | media | no | needs_backup |
-| ep18 | sdet_reels | roblox_studio | `ep18_final.mp4` | no | media | no | needs_backup |
-| ep19 | sdet_reels | roblox_studio | `ep19_final.mp4` | no | media | no | needs_backup |
-| ep20 | sdet_reels | roblox_studio | `ep20_final.mp4` | no | media | no | needs_backup |
+| ep01 | sdet_reels | roblox_studio | `ep01_final.mp4` | queue_only | media | no | final |
+| ep02 | sdet_reels | roblox_studio | `ep02_final.mp4` | queue_only | media | no | final |
+| ep03 | sdet_reels | roblox_studio | `ep03_final.mp4` | queue_only | media | no | final |
+| ep04 | sdet_reels | roblox_studio | `ep04_final.mp4` | queue_only | media | no | final |
+| ep05 | sdet_reels | roblox_studio | `ep05_final.mp4` | queue_only | media | no | final |
+| ep06 | sdet_reels | roblox_studio | `ep06_final.mp4` | queue_only | media | no | final |
+| ep07 | sdet_reels | roblox_studio | `ep07_final.mp4` | queue_only | media | no | final |
+| ep08 | sdet_reels | roblox_studio | `ep08_final.mp4` | queue_only | media | no | final |
+| ep09 | sdet_reels | roblox_studio | `ep09_final.mp4` | queue_only | media | no | final |
+| ep10 | sdet_reels | roblox_studio | `ep10_final.mp4` | queue_only | media | no | final |
+| ep11 | sdet_reels | roblox_studio | `ep11_final.mp4` | queue_only | media | no | final |
+| ep12 | sdet_reels | roblox_studio | `ep12_final.mp4` | queue_only | media | no | final |
+| ep13 | sdet_reels | roblox_studio | `ep13_final.mp4` | queue_only | media | no | final |
+| ep14 | sdet_reels | roblox_studio | `ep14_final.mp4` | queue_only | media | no | final |
+| ep15 | sdet_reels | roblox_studio | `ep15_final.mp4` | queue_only | media | no | final |
+| ep16 | sdet_reels | roblox_studio | `ep16_final.mp4` | queue_only | media | no | final |
+| ep17 | sdet_reels | roblox_studio | `ep17_final.mp4` | queue_only | media | no | final |
+| ep18 | sdet_reels | roblox_studio | `ep18_final.mp4` | queue_only | media | no | final |
+| ep19 | sdet_reels | roblox_studio | `ep19_final.mp4` | queue_only | media | no | final |
+| ep20 | sdet_reels | roblox_studio | `ep20_final.mp4` | queue_only | media | no | final |
 | ep24_v2 | sdet_reels | ps2 | — | no | — | scene | local_only |
-| ep25 | sdet_reels | ps2 | `ps2_ep25_final.mp4` | no | media | scene | needs_backup |
-| ep26 | sdet_reels | ps2 | `ps2_ep26_final.mp4` | no | media | scene | needs_backup |
-| ep27 | sdet_reels | ps2 | `ps2_ep27_final.mp4` | no | media | scene | needs_backup |
-| ep28 | sdet_reels | ps2 | `ps2_ep28_final.mp4` | no | media | scene | needs_backup |
-| ep29 | sdet_reels | ps2 | `ps2_ep29_final.mp4` | no | media | scene | needs_backup |
-| ep30 | sdet_reels | ps2 | `ps2_ep30_final.mp4` | no | media | scene | needs_backup |
-| ep31 | sdet_reels | ps2 | `ps2_ep31_final.mp4` | no | media | scene | needs_backup |
-| ep32 | sdet_reels | ps2 | `ps2_ep32_final.mp4` | no | media | scene | needs_backup |
-| ep33 | sdet_reels | ps2 | `ps2_ep33_final.mp4` | no | media | scene | needs_backup |
-| ep34 | sdet_reels | ps2 | `ps2_ep34_final.mp4` | no | media | scene | needs_backup |
-| ep35 | sdet_reels | ps2 | `ps2_ep35_final.mp4` | no | media | scene | needs_backup |
-| ep36 | sdet_reels | ps2 | `ps2_ep36_final.mp4` | no | media | scene | needs_backup |
-| ep37 | sdet_reels | ps2 | `ps2_ep37_final.mp4` | no | media | scene | needs_backup |
-| ep38 | sdet_reels | ps2 | `ps2_ep38_final.mp4` | no | media | scene | needs_backup |
-| ep39 | sdet_reels | ps2 | `ps2_ep39_final.mp4` | no | media | scene | needs_backup |
-| ep40 | sdet_reels | ps2 | `ps2_ep40_final.mp4` | no | media | scene | needs_backup |
-| ep41 | sdet_reels | ps2 | `ps2_ep41_final.mp4` | no | media | scene | needs_backup |
-| ep42 | sdet_reels | ps2 | `ep42.mp4` | no | yt | scene | posted |
-| ep43 | sdet_reels | ps2 | `ep43.mp4` | no | yt | scene | posted |
-| ep44 | sdet_reels | ps2 | `ep44.mp4` | no | yt | scene | posted |
-| ep45 | sdet_reels | ps2 | `ep45.mp4` | no | yt | scene | posted |
-| ep46 | sdet_reels | ps2 | `ep46.mp4` | no | yt | scene | posted |
-| ep47 | sdet_reels | ps2 | `ep47.mp4` | no | yt | scene | posted |
-| ep48 | sdet_reels | ps2 | `ep48.mp4` | no | yt | scene | posted |
-| ep49 | sdet_reels | ps2 | `ep49.mp4` | no | yt | scene | posted |
-| ep50 | sdet_reels | ps2 | `ep50.mp4` | no | yt | scene | posted |
+| ep25 | sdet_reels | ps2 | `ps2_ep25_final.mp4` | queue_only | media | scene | final |
+| ep26 | sdet_reels | ps2 | `ps2_ep26_final.mp4` | queue_only | media | scene | final |
+| ep27 | sdet_reels | ps2 | `ps2_ep27_final.mp4` | queue_only | media | scene | final |
+| ep28 | sdet_reels | ps2 | `ps2_ep28_final.mp4` | queue_only | media | scene | final |
+| ep29 | sdet_reels | ps2 | `ps2_ep29_final.mp4` | queue_only | media | scene | final |
+| ep30 | sdet_reels | ps2 | `ps2_ep30_final.mp4` | queue_only | media | scene | final |
+| ep31 | sdet_reels | ps2 | `ps2_ep31_final.mp4` | queue_only | media | scene | final |
+| ep32 | sdet_reels | ps2 | `ps2_ep32_final.mp4` | queue_only | media | scene | final |
+| ep33 | sdet_reels | ps2 | `ps2_ep33_final.mp4` | queue_only | media | scene | final |
+| ep34 | sdet_reels | ps2 | `ps2_ep34_final.mp4` | queue_only | media | scene | final |
+| ep35 | sdet_reels | ps2 | `ps2_ep35_final.mp4` | queue_only | media | scene | final |
+| ep36 | sdet_reels | ps2 | `ps2_ep36_final.mp4` | queue_only | media | scene | final |
+| ep37 | sdet_reels | ps2 | `ps2_ep37_final.mp4` | queue_only | media | scene | final |
+| ep38 | sdet_reels | ps2 | `ps2_ep38_final.mp4` | queue_only | media | scene | final |
+| ep39 | sdet_reels | ps2 | `ps2_ep39_final.mp4` | queue_only | media | scene | final |
+| ep40 | sdet_reels | ps2 | `ps2_ep40_final.mp4` | queue_only | media | scene | final |
+| ep41 | sdet_reels | ps2 | `ps2_ep41_final.mp4` | queue_only | media | scene | final |
+| ep42 | sdet_reels | ps2 | `ep42.mp4` | queue_only | yt | scene | posted |
+| ep43 | sdet_reels | ps2 | `ep43.mp4` | queue_only | yt | scene | posted |
+| ep44 | sdet_reels | ps2 | `ep44.mp4` | queue_only | yt | scene | posted |
+| ep45 | sdet_reels | ps2 | `ep45.mp4` | queue_only | yt | scene | posted |
+| ep46 | sdet_reels | ps2 | `ep46.mp4` | queue_only | yt | scene | posted |
+| ep47 | sdet_reels | ps2 | `ep47.mp4` | queue_only | yt | scene | posted |
+| ep48 | sdet_reels | ps2 | `ep48.mp4` | queue_only | yt | scene | posted |
+| ep49 | sdet_reels | ps2 | `ep49.mp4` | queue_only | yt | scene | posted |
+| ep50 | sdet_reels | ps2 | `ep50.mp4` | queue_only | yt | scene | posted |
 | ep51 | sdet_reels* | ps2 | `ep51_final.mp4` | yes | media | scene | final |
 | ep52 | sdet_reels* | ps2 | `ep52_final.mp4` | yes | media | scene | final |
 | ep53 | sdet_reels* | ps2 | `ep53_final.mp4` | yes | media | scene | final |
@@ -83,34 +83,34 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 | ep58 | sdet_reels* | ps2 | `ep58_final.mp4` | yes | media | scene | final |
 | ep59 | sdet_reels* | ps2 | `ep59_final.mp4` | yes | media | scene | final |
 | ep60 | sdet_reels* | ps2 | `ep60_final.mp4` | yes | media | scene | final |
-| ep61 | sdet_reels* | ps2 | `ep61.mp4` | no | yt | scene | needs_backup |
-| ep62 | sdet_reels* | ps2 | `ep62.mp4` | no | yt | scene | needs_backup |
-| ep63 | sdet_reels* | ps2 | `ep63.mp4` | no | yt | scene | needs_backup |
-| ep64 | sdet_reels* | ps2 | `ep64.mp4` | no | yt | scene | needs_backup |
-| ep65 | sdet_reels* | ps2 | `ep65.mp4` | no | removed_from_queue | scene | broken |
-| ep66 | sdet_reels* | ps2 | `ep66.mp4` | no | yt | scene | needs_backup |
-| ep67 | sdet_reels* | ps2 | `ep67.mp4` | no | yt | scene | needs_backup |
-| ep68 | sdet_reels* | ps2 | `ep68.mp4` | no | yt | scene | needs_backup |
-| ep69 | sdet_reels* | ps2 | `ep69.mp4` | no | yt | scene | needs_backup |
-| ep70 | sdet_reels* | ps2 | `ep70.mp4` | no | yt | scene | needs_backup |
-| ep71 | sdet_reels* | ps2 | `ep71.mp4` | no | yt | scene | needs_backup |
-| ep72 | sdet_reels* | ps2 | `ep72.mp4` | no | yt | scene | needs_backup |
-| ep73 | sdet_reels* | ps2 | `ep73.mp4` | no | yt | scene | needs_backup |
-| ep74 | sdet_reels* | ps2 | `ep74.mp4` | no | yt | scene | needs_backup |
-| ep75 | sdet_reels* | ps2 | `ep75.mp4` | no | yt | scene | needs_backup |
-| ep76 | sdet_reels* | ps2 | `ep76.mp4` | no | yt | scene | needs_backup |
-| ep77 | sdet_reels* | ps2 | `ep77.mp4` | no | yt | scene | needs_backup |
-| ep78 | sdet_reels* | ps2 | `ep78.mp4` | no | yt | scene | needs_backup |
-| ep79 | sdet_reels* | ps2 | `ep79.mp4` | no | yt | scene | needs_backup |
-| ep80 | sdet_reels* | ps2 | `ep80.mp4` | no | yt | scene | needs_backup |
-| ep81 | sdet_reels* | ps2 | `ep81.mp4` | no | yt | scene | needs_backup |
-| ep82 | sdet_reels* | ps2 | `ep82.mp4` | no | yt | scene | needs_backup |
-| ep83 | sdet_reels* | ps2 | `ep83.mp4` | no | yt | scene | needs_backup |
-| ep84 | sdet_reels* | ps2 | `ep84.mp4` | no | yt | scene | needs_backup |
-| ep85 | sdet_reels* | ps2 | `ep85.mp4` | no | yt | scene | needs_backup |
-| ep86 | sdet_reels* | ps2 | `ep86.mp4` | no | yt | scene | needs_backup |
-| ep87 | sdet_reels* | ps2 | `ep87.mp4` | no | yt | scene | needs_backup |
-| ep88 | sdet_reels* | ps2 | `ep88.mp4` | no | yt | scene | needs_backup |
+| ep61 | sdet_reels* | ps2 | `ep61.mp4` | queue_only | yt | scene | final |
+| ep62 | sdet_reels* | ps2 | `ep62.mp4` | queue_only | yt | scene | final |
+| ep63 | sdet_reels* | ps2 | `ep63.mp4` | queue_only | yt | scene | final |
+| ep64 | sdet_reels* | ps2 | `ep64.mp4` | queue_only | yt | scene | final |
+| ep65 | sdet_reels* | ps2 | `ep65.mp4` | queue_only | removed_from_queue | scene | broken |
+| ep66 | sdet_reels* | ps2 | `ep66.mp4` | queue_only | yt | scene | final |
+| ep67 | sdet_reels* | ps2 | `ep67.mp4` | queue_only | yt | scene | final |
+| ep68 | sdet_reels* | ps2 | `ep68.mp4` | queue_only | yt | scene | final |
+| ep69 | sdet_reels* | ps2 | `ep69.mp4` | queue_only | yt | scene | final |
+| ep70 | sdet_reels* | ps2 | `ep70.mp4` | queue_only | yt | scene | final |
+| ep71 | sdet_reels* | ps2 | `ep71.mp4` | queue_only | yt | scene | final |
+| ep72 | sdet_reels* | ps2 | `ep72.mp4` | queue_only | yt | scene | final |
+| ep73 | sdet_reels* | ps2 | `ep73.mp4` | queue_only | yt | scene | final |
+| ep74 | sdet_reels* | ps2 | `ep74.mp4` | queue_only | yt | scene | final |
+| ep75 | sdet_reels* | ps2 | `ep75.mp4` | queue_only | yt | scene | final |
+| ep76 | sdet_reels* | ps2 | `ep76.mp4` | queue_only | yt | scene | final |
+| ep77 | sdet_reels* | ps2 | `ep77.mp4` | queue_only | yt | scene | final |
+| ep78 | sdet_reels* | ps2 | `ep78.mp4` | queue_only | yt | scene | final |
+| ep79 | sdet_reels* | ps2 | `ep79.mp4` | queue_only | yt | scene | final |
+| ep80 | sdet_reels* | ps2 | `ep80.mp4` | queue_only | yt | scene | final |
+| ep81 | sdet_reels* | ps2 | `ep81.mp4` | queue_only | yt | scene | final |
+| ep82 | sdet_reels* | ps2 | `ep82.mp4` | queue_only | yt | scene | final |
+| ep83 | sdet_reels* | ps2 | `ep83.mp4` | queue_only | yt | scene | final |
+| ep84 | sdet_reels* | ps2 | `ep84.mp4` | queue_only | yt | scene | final |
+| ep85 | sdet_reels* | ps2 | `ep85.mp4` | queue_only | yt | scene | final |
+| ep86 | sdet_reels* | ps2 | `ep86.mp4` | queue_only | yt | scene | final |
+| ep87 | sdet_reels* | ps2 | `ep87.mp4` | queue_only | yt | scene | final |
+| ep88 | sdet_reels* | ps2 | `ep88.mp4` | queue_only | yt | scene | final |
 | ep89 | sdet_reels* | ps2 | `ep89_final.mp4` | yes | yt | scene | queued |
 | ep90 | sdet_reels* | ps2 | `ep90_final.mp4` | yes | yt | scene | queued |
 | ep91 | sdet_reels* | ps2 | `ep91_final.mp4` | yes | yt | scene | queued |
@@ -124,8 +124,8 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 | ep99 | sdet_reels* | ps2 | `ep99_final.mp4` | yes | yt | scene | queued |
 | ep100 | sdet_reels* | ps2 | `ep100_final.mp4` | yes | yt | scene | queued |
 | ep101 | sdet_reels* | ps2 | `ep101_final.mp4` | yes | yt+media | scene | queued |
-| ep102 | sdet_reels* | blender_roblox | `ep102-timezone-chaos_blender.mp4` | yes | — | no | final |
-| ep102 | sdet_reels* | blender_roblox | `ep102_blender_final.mp4 †` | yes | — | no | final |
+| ep102 | sdet_reels* | blender_roblox | `ep102-timezone-chaos_blender.mp4` | superseded/ | — | no | superseded |
+| ep102 | sdet_reels* | blender_roblox | `ep102_blender_final.mp4` | yes | — | no | final |
 | ep102 | sdet_reels* | ps2 | `ep102_final.mp4` | yes | yt+media | scene | queued |
 | ep103 | sdet_reels* | ps2 | `ep103_final.mp4` | yes | yt+media | scene | queued |
 | ep104 | sdet_reels* | blender_roblox | `ep104-console-log-cleanup_blender.mp4` | yes | — | no | final |
@@ -198,7 +198,7 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 
 ## Review (manual)
 
-- **ep102 blender**: two different files in `reels_backup` (`ep102-timezone-chaos_blender.mp4`, 29.5 MB, and `ep102_blender_final.mp4`, 29.7 MB). Neither is in the queue. Decide which one is the deliverable. Both rows are marked †.
+- **ep102 blender: resolved.** The two `reels_backup` files have identical video streams and differ only in audio. Canonical: `ep102_blender_final.mp4` (48 kHz stereo, −16.1 LUFS). Superseded: `ep102-timezone-chaos_blender.mp4` (24 kHz mono), moved to `superseded/`, not deleted. Previously: two different files in `reels_backup` (`ep102-timezone-chaos_blender.mp4`, 29.5 MB, and `ep102_blender_final.mp4`, 29.7 MB). Neither is in the queue. Decide which one is the deliverable. Both rows are marked †.
 - **ep65 (ps2)**: `Status: broken`, `removed_from_queue`. ffprobe on OCI shows 1.3 s of 1080×1920 h264 + aac (763 KB), not a full reel. Removed from the YouTube queue (`queue.json` backed up to `queue.json.bak.ep65`). The file is kept on disk, is the only copy, and needs a re-render.
 - **ep151**: a code_kinetic sample shares the id with blender ep151. Rows are separate by format.
 - **Same id, two formats** (ep102, ep104, ep106, ...): ps2 and blender renders have different scripts. Rows are separate.
