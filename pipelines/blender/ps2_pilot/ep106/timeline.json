@@ -1,0 +1,109 @@
+{
+ "end": 25.642,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.492,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.682,
+     "text": "Mia spots her padlock fast inside her cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.492,
+   "t1": 6.38,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 3.492,
+     "d": 2.229,
+     "text": "I verify mine on the monitor wall first."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.38,
+   "t1": 9.862,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 6.38,
+     "d": 2.822,
+     "text": "He stood tall with dramatic hands raised high."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.862,
+   "t1": 12.585,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 9.862,
+     "d": 2.163,
+     "text": "Not one word reached anyone's office headset."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.585,
+   "t1": 16.236,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 12.585,
+     "d": 2.991,
+     "text": "His locked bubble swelled, rattling against the ceiling."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.236,
+   "t1": 19.771,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 16.236,
+     "d": 2.875,
+     "text": "Mia typed in huge letters, LEO, UNMUTE YOURSELF."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 19.771,
+   "t1": 23.423,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 19.771,
+     "d": 2.992,
+     "text": "The padlock burst open into dead awkward silence."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.423,
+   "t1": 25.642,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 23.423,
+     "d": 1.458,
+     "text": "Unmute before your big speech."
+    }
+   ]
+  }
+ ]
+}

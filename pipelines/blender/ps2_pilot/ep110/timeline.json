@@ -1,0 +1,109 @@
+{
+ "end": 27.245,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.503,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.333,
+     "text": "When calls wrap up, bars fill toward green."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.503,
+   "t1": 6.857,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.503,
+     "d": 2.474,
+     "text": "Sam hovers over Leave inside his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.857,
+   "t1": 10.191,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 6.857,
+     "d": 2.454,
+     "text": "Ravi backs slowly toward the pantry pot."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.191,
+   "t1": 13.7,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.191,
+     "d": 2.629,
+     "text": "Every exit bar climbed to ninety-nine percent."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.7,
+   "t1": 17.739,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.7,
+     "d": 3.019,
+     "text": "Then Leo unmuted: Actually, one quick last thing."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.739,
+   "t1": 20.851,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.739,
+     "d": 2.383,
+     "text": "Sam's waving hand froze like plastic."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.851,
+   "t1": 24.387,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 20.851,
+     "d": 2.656,
+     "text": "Ravi's smile vanished near the pantry sink."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.387,
+   "t1": 27.245,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 24.387,
+     "d": 1.728,
+     "text": "Never say one quick last thing."
+    }
+   ]
+  }
+ ]
+}

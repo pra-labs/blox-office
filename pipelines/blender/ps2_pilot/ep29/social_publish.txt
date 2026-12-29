@@ -1,6 +1,7 @@
 [INSTAGRAM REELS]
 Title: Expired SSL Cert
 Hook: Sales says our site is completely down.
-Caption: Ping works and HTTP is fine, but the certificate expired four minutes ago. The auto-renew failed quietly ninety days earlier.
+Caption:
+Ping works and HTTP is fine, but the certificate expired four minutes ago. The auto-renew failed quietly ninety days earlier.
 Hashtags: #ps2style #softwarehumor #devlife #ssl #sysadmin #techcomedy #shorts
 CTA: Follow for the next episode, and check your certificate expiry dates today.

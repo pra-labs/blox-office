@@ -1,0 +1,126 @@
+{
+  "duration_sec": 9.152,
+  "source": "voicestudio_127.0.0.1:3900",
+  "words": [
+    {
+      "word": "Locked",
+      "start": 0.15,
+      "end": 0.519
+    },
+    {
+      "word": "links",
+      "start": 0.519,
+      "end": 0.888
+    },
+    {
+      "word": "pin",
+      "start": 0.888,
+      "end": 1.257
+    },
+    {
+      "word": "package",
+      "start": 1.257,
+      "end": 1.625
+    },
+    {
+      "word": "versions",
+      "start": 1.625,
+      "end": 1.994
+    },
+    {
+      "word": "steady",
+      "start": 1.994,
+      "end": 2.363
+    },
+    {
+      "word": "across",
+      "start": 2.363,
+      "end": 2.732
+    },
+    {
+      "word": "builds.",
+      "start": 2.732,
+      "end": 3.101
+    },
+    {
+      "word": "Sam's",
+      "start": 3.101,
+      "end": 3.47
+    },
+    {
+      "word": "links",
+      "start": 3.47,
+      "end": 3.838
+    },
+    {
+      "word": "gleam",
+      "start": 3.838,
+      "end": 4.207
+    },
+    {
+      "word": "blue",
+      "start": 4.207,
+      "end": 4.576
+    },
+    {
+      "word": "over",
+      "start": 4.576,
+      "end": 4.945
+    },
+    {
+      "word": "his",
+      "start": 4.945,
+      "end": 5.314
+    },
+    {
+      "word": "quiet",
+      "start": 5.314,
+      "end": 5.683
+    },
+    {
+      "word": "cubicle.",
+      "start": 5.683,
+      "end": 6.051
+    },
+    {
+      "word": "I'm",
+      "start": 6.051,
+      "end": 6.42
+    },
+    {
+      "word": "Mia,",
+      "start": 6.42,
+      "end": 6.789
+    },
+    {
+      "word": "and",
+      "start": 6.789,
+      "end": 7.158
+    },
+    {
+      "word": "repeatable",
+      "start": 7.158,
+      "end": 7.527
+    },
+    {
+      "word": "builds",
+      "start": 7.527,
+      "end": 7.896
+    },
+    {
+      "word": "keep",
+      "start": 7.896,
+      "end": 8.264
+    },
+    {
+      "word": "tests",
+      "start": 8.264,
+      "end": 8.633
+    },
+    {
+      "word": "sane.",
+      "start": 8.633,
+      "end": 9.002
+    }
+  ]
+}

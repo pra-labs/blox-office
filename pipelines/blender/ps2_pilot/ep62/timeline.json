@@ -1,0 +1,109 @@
+{
+ "end": 26.13,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.519,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 1.589,
+     "text": "Got two minutes for a quick sync?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.519,
+   "t1": 6.588,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.519,
+     "d": 2.139,
+     "text": "Sure, heading back to the cooler after."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.588,
+   "t1": 10.78,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 6.588,
+     "d": 3.263,
+     "text": "Cool, opening forty slides on Q4 architecture."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.78,
+   "t1": 13.55,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 10.78,
+     "d": 1.839,
+     "text": "Ravi, blink twice if you need rescue."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.55,
+   "t1": 16.961,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.55,
+     "d": 2.482,
+     "text": "Twenty minutes gone. His coffee went cold."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.961,
+   "t1": 20.281,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 16.961,
+     "d": 2.39,
+     "text": "Almost done. Just one more tiny thing."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.281,
+   "t1": 23.088,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.281,
+     "d": 1.876,
+     "text": "Ringing the pantry bell. Fire drill!"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.088,
+   "t1": 26.13,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.088,
+     "d": 2.112,
+     "text": "Saved! Catch you never. Quick sync?"
+    }
+   ]
+  }
+ ]
+}

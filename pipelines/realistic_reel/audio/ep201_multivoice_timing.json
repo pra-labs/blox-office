@@ -1,0 +1,155 @@
+{
+  "duration_sec": 9.228,
+  "voice_map": {
+    "RAVI": "ash",
+    "MIA": "nova",
+    "LEO": "onyx",
+    "SAM": "alloy"
+  },
+  "words": [
+    {
+      "word": "Locked",
+      "who": "MIA",
+      "start": 0.0,
+      "end": 0.416
+    },
+    {
+      "word": "links",
+      "who": "MIA",
+      "start": 0.416,
+      "end": 0.832
+    },
+    {
+      "word": "pin",
+      "who": "MIA",
+      "start": 0.832,
+      "end": 1.248
+    },
+    {
+      "word": "package",
+      "who": "MIA",
+      "start": 1.248,
+      "end": 1.665
+    },
+    {
+      "word": "versions",
+      "who": "MIA",
+      "start": 1.665,
+      "end": 2.081
+    },
+    {
+      "word": "steady",
+      "who": "MIA",
+      "start": 2.081,
+      "end": 2.497
+    },
+    {
+      "word": "across",
+      "who": "MIA",
+      "start": 2.497,
+      "end": 2.913
+    },
+    {
+      "word": "builds.",
+      "who": "MIA",
+      "start": 2.913,
+      "end": 3.329
+    },
+    {
+      "word": "Sam's",
+      "who": "RAVI",
+      "start": 3.449,
+      "end": 3.804
+    },
+    {
+      "word": "links",
+      "who": "RAVI",
+      "start": 3.804,
+      "end": 4.16
+    },
+    {
+      "word": "gleam",
+      "who": "RAVI",
+      "start": 4.16,
+      "end": 4.515
+    },
+    {
+      "word": "blue",
+      "who": "RAVI",
+      "start": 4.515,
+      "end": 4.871
+    },
+    {
+      "word": "over",
+      "who": "RAVI",
+      "start": 4.871,
+      "end": 5.226
+    },
+    {
+      "word": "his",
+      "who": "RAVI",
+      "start": 5.226,
+      "end": 5.581
+    },
+    {
+      "word": "quiet",
+      "who": "RAVI",
+      "start": 5.581,
+      "end": 5.937
+    },
+    {
+      "word": "cubicle.",
+      "who": "RAVI",
+      "start": 5.937,
+      "end": 6.292
+    },
+    {
+      "word": "I'm",
+      "who": "MIA",
+      "start": 6.412,
+      "end": 6.764
+    },
+    {
+      "word": "Mia,",
+      "who": "MIA",
+      "start": 6.764,
+      "end": 7.116
+    },
+    {
+      "word": "and",
+      "who": "MIA",
+      "start": 7.116,
+      "end": 7.468
+    },
+    {
+      "word": "repeatable",
+      "who": "MIA",
+      "start": 7.468,
+      "end": 7.82
+    },
+    {
+      "word": "builds",
+      "who": "MIA",
+      "start": 7.82,
+      "end": 8.172
+    },
+    {
+      "word": "keep",
+      "who": "MIA",
+      "start": 8.172,
+      "end": 8.524
+    },
+    {
+      "word": "tests",
+      "who": "MIA",
+      "start": 8.524,
+      "end": 8.876
+    },
+    {
+      "word": "sane.",
+      "who": "MIA",
+      "start": 8.876,
+      "end": 9.228
+    }
+  ]
+}

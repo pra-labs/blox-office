@@ -1,0 +1,109 @@
+{
+ "end": 29.505,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.747,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 0.4,
+     "d": 2.827,
+     "text": "Inside, code sparkles only when servers run it."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.747,
+   "t1": 7.56,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.747,
+     "d": 3.043,
+     "text": "Sam keeps his globe clear across cubicle servers."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.56,
+   "t1": 11.701,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.56,
+     "d": 3.371,
+     "text": "Today, Ravi opens a rewrite crashing staging instantly."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.701,
+   "t1": 15.514,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.701,
+     "d": 3.042,
+     "text": "Ravi marches from pantry holding his laptop high."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.514,
+   "t1": 18.725,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.514,
+     "d": 2.441,
+     "text": "I check line eight inside his config diff."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.725,
+   "t1": 22.672,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.725,
+     "d": 3.177,
+     "text": "Instantly, his cozy snowglobe shatters into glass shards."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.672,
+   "t1": 26.617,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.672,
+     "d": 3.175,
+     "text": "Sam chuckles while Leo closes Ravi's laptop lid."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.617,
+   "t1": 29.505,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.617,
+     "d": 1.948,
+     "text": "Staging doesn't live on your laptop."
+    }
+   ]
+  }
+ ]
+}

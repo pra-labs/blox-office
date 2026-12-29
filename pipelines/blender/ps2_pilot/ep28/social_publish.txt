@@ -1,6 +1,7 @@
 [INSTAGRAM REELS]
 Title: The Missing Index
 Hook: Why is user search melting the CPU?
-Caption: The query reads the whole table on every keystroke because the email column has no index. One concurrent index later, the query plan is green.
+Caption:
+The query reads the whole table on every keystroke because the email column has no index. One concurrent index later, the query plan is green.
 Hashtags: #ps2style #softwarehumor #devlife #databases #sql #techcomedy #shorts
 CTA: Follow for more, and check your slowest query before the next deploy.

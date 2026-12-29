@@ -1,0 +1,109 @@
+{
+ "end": 25.584,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.34,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.47,
+     "text": "Mia and Sam spent three days beading release."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.34,
+   "t1": 6.38,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.34,
+     "d": 2.43,
+     "text": "Everyone stood ready to ship before dinner."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.38,
+   "t1": 9.736,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 6.38,
+     "d": 2.635,
+     "text": "Then Leo spots two ugly messages to tidy."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.736,
+   "t1": 12.658,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 9.736,
+     "d": 2.312,
+     "text": "He ignores the flashing red warning box."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.658,
+   "t1": 15.78,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 12.658,
+     "d": 2.402,
+     "text": "Three days of Mia's and Sam's beads vanish."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 15.78,
+   "t1": 19.253,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.78,
+     "d": 2.753,
+     "text": "Sam stares at empty logs; Mia grips coffee."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 19.253,
+   "t1": 22.258,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.253,
+     "d": 2.394,
+     "text": "Ravi whispers, \"Leo, where did Tuesday go?\""
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 22.258,
+   "t1": 25.584,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.258,
+     "d": 2.426,
+     "text": "Never rewrite history on shared branches."
+    }
+   ]
+  }
+ ]
+}

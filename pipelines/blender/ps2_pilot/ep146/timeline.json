@@ -1,0 +1,109 @@
+{
+ "end": 28.265,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.157,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.917,
+     "text": "Cool blue means calm focus through long meetings."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.157,
+   "t1": 7.575,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.157,
+     "d": 2.488,
+     "text": "Sam hums cheerfully waiting inside the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.575,
+   "t1": 11.054,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.575,
+     "d": 2.549,
+     "text": "Ravi just wants warm soup before noon."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.054,
+   "t1": 14.446,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.054,
+     "d": 2.302,
+     "text": "Leo heats his mug for thirty quick seconds."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.446,
+   "t1": 17.586,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.446,
+     "d": 2.209,
+     "text": "He walks away without ever pressing clear."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.586,
+   "t1": 21.913,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.586,
+     "d": 3.238,
+     "text": "She spots zero-zero-one blinking instead of the clock."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.913,
+   "t1": 25.377,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.913,
+     "d": 2.374,
+     "text": "Leo peeks around asking, Did it finish heating?"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.377,
+   "t1": 28.265,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.377,
+     "d": 1.708,
+     "text": "Always hit clear on the microwave."
+    }
+   ]
+  }
+ ]
+}

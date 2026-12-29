@@ -1,0 +1,138 @@
+{
+ "title": "ep121-sorry-for-the-delay",
+ "season": "s2",
+ "seed": 1421328070,
+ "cast": {
+  "LEO": {
+   "archetype": "boss",
+   "kokoro": "am_adam",
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "MIA": {
+   "archetype": "young_woman",
+   "kokoro": "af_heart",
+   "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "archetype": "jersey_guy",
+   "kokoro": "am_onyx",
+   "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  },
+  "SAM": {
+   "archetype": "office_guy",
+   "kokoro": "am_puck",
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia replies fast, keeping her scale perfectly level.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.74,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Leo watches scales wobble near the monitor wall.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.99
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Sam finally pinged him across the cubicles.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Ravi felt zero guilt, munching a pantry cookie.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.99
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Instantly, Ravi's overhead scale tipped violently sideways.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "The excuse pan overflowed with heavy red bricks.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.99
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ravi sighed and finally clicked Approve.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.7
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "The scale always spots fake apologies.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.11
+  }
+ ]
+}

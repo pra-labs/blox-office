@@ -834,6 +834,15 @@ def main():
     scene, engine, total_frames, total_sec = build_scene(pack_dir)
     print(f"BLENDER_VERSION={bpy.app.version_string} ENGINE={engine} PACK={pack_name} FRAMES={total_frames}")
     if args.sheet:
+        shared_dir = os.path.join(PILOT_ROOT, "ps2_pilot", "_shared")
+        if shared_dir not in sys.path:
+            sys.path.insert(0, shared_dir)
+        try:
+            import scene_audit
+            audit = scene_audit.audit_scene()
+            print("SCENE_AUDIT:", json.dumps(audit))
+        except Exception as exc:
+            print(f"SCENE_AUDIT_WARN: {exc}")
         sheet_times = EP23_SHEET_TIMES if "ep23" in pack_name.lower() else None
         render_contact_sheet(scene, out_dir, total_sec, sheet_times)
     if args.render:

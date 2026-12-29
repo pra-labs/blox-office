@@ -1,0 +1,109 @@
+{
+ "end": 30.29,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.701,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 3.901,
+     "text": "Alert bell chimed twice. Probably staging noise again."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.701,
+   "t1": 9.145,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 5.701,
+     "d": 2.644,
+     "text": "Fix that noisy service before it hides fires."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 9.145,
+   "t1": 12.981,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 9.145,
+     "d": 3.036,
+     "text": "Tuesday night duck noises. Ignored fifty pings."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.981,
+   "t1": 16.915,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.981,
+     "d": 3.134,
+     "text": "Two AM Friday. Alarm chimed and Ravi snoozed."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 16.915,
+   "t1": 20.922,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 16.915,
+     "d": 3.207,
+     "text": "Monitor wall just went black. Zero traffic served!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 20.922,
+   "t1": 24.214,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 20.922,
+     "d": 2.492,
+     "text": "Wait, this false alarm actually had teeth?!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 24.214,
+   "t1": 26.955,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 24.214,
+     "d": 1.942,
+     "text": "Running into the server room without shoes."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.955,
+   "t1": 30.29,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.955,
+     "d": 2.535,
+     "text": "Muted fifty warnings. Ready to tune alerts?"
+    }
+   ]
+  }
+ ]
+}

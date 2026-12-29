@@ -1,0 +1,109 @@
+{
+ "end": 30.173,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.452,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.512,
+     "text": "Mia targets broken queries; Sam catches memory leaks."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.452,
+   "t1": 8.032,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.452,
+     "d": 2.79,
+     "text": "Today, Ravi opens a database update for review."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.032,
+   "t1": 11.85,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.032,
+     "d": 3.028,
+     "text": "Line forty names a list getData over fetchItems."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.85,
+   "t1": 15.864,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.85,
+     "d": 3.223,
+     "text": "Sam joins him, narrowing his spotlight beside Leo's."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.864,
+   "t1": 19.524,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.864,
+     "d": 2.99,
+     "text": "Unclosed connections flood the floor, crashing memory."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.524,
+   "t1": 23.378,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.524,
+     "d": 3.064,
+     "text": "Leo replies, \"Hang on, userRows sounds way cleaner!\""
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.378,
+   "t1": 27.194,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.378,
+     "d": 3.025,
+     "text": "Congrats, gorgeous names on a smoking dead server."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 27.194,
+   "t1": 30.173,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 27.194,
+     "d": 2.019,
+     "text": "Fix the leak before painting bikesheds."
+    }
+   ]
+  }
+ ]
+}

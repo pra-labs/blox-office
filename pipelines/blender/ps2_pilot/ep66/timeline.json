@@ -1,0 +1,109 @@
+{
+ "end": 28.419,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.732,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.932,
+     "text": "Urgent auth patch ready. Please check line twelve."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.732,
+   "t1": 7.849,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.732,
+     "d": 2.316,
+     "text": "Left forty-seven notes on trailing spaces."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.849,
+   "t1": 11.156,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.849,
+     "d": 2.507,
+     "text": "Line twelve skips password checks for admins!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.156,
+   "t1": 14.083,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.156,
+     "d": 2.127,
+     "text": "Sure, but his import order hurts my eyes."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.083,
+   "t1": 18.024,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.083,
+     "d": 3.141,
+     "text": "Staging is letting strangers log in from anywhere."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.024,
+   "t1": 21.199,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.024,
+     "d": 2.376,
+     "text": "Keyboard is smoking while you debate tabs!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.199,
+   "t1": 24.833,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.199,
+     "d": 2.833,
+     "text": "Closing your style lint thread. Blocking merge."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.833,
+   "t1": 28.419,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 24.833,
+     "d": 2.787,
+     "text": "Fine. Indentation looks crisp though. Line twelve?"
+    }
+   ]
+  }
+ ]
+}

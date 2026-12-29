@@ -1,0 +1,132 @@
+{
+ "title": "ep89-one-space-in-yaml",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Added one tiny Slack notify line to YAML.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Did you tap spacebar once on line forty?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Every build job just deployed our linter to prod!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Dropped my donut watching tests wipe staging!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Why is invisible whitespace even legal syntax?!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Handing you a literal magnifying glass for indentation.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Wiring strict YAML schema checks before push.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Fixed the indent. Just adding one tiny line.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  }
+ ]
+}

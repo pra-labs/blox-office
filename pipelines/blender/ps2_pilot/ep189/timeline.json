@@ -1,0 +1,109 @@
+{
+ "end": 31.713,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.088,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.018,
+     "text": "Finished action items keep the runes glowing bright."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.088,
+   "t1": 7.638,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.088,
+     "d": 2.63,
+     "text": "Sam files his slate beside the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.638,
+   "t1": 11.71,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.638,
+     "d": 3.152,
+     "text": "\"Never again!\" he swore, listing five bold fixes."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.71,
+   "t1": 16.141,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.71,
+     "d": 3.511,
+     "text": "Weeks passed, and nobody scheduled those Jira tickets."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 16.141,
+   "t1": 19.829,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 16.141,
+     "d": 2.768,
+     "text": "Three months later, the exact same deadlock strikes."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.829,
+   "t1": 24.292,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 19.829,
+     "d": 3.544,
+     "text": "Mia checks Leo's overhead tablet for recovery steps."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 24.292,
+   "t1": 27.822,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.292,
+     "d": 2.609,
+     "text": "\"Wait, didn't we fix that?\" Leo blinks blankly."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 27.822,
+   "t1": 31.713,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 27.822,
+     "d": 2.971,
+     "text": "Ignored postmortems guarantee repeat outages."
+    }
+   ]
+  }
+ ]
+}

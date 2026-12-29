@@ -1,0 +1,130 @@
+{
+ "title": "ep187-shadow-oncall-trap",
+ "season": "s3",
+ "seed": 1860990261,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia guides new hires near the monitor wall.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.75,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Monday morning, Leo offers to mentor Ravi cleanly.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ravi's gray tag hovers calmly over his cubicle.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Minutes later, checkout latency explodes across every graph.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Instantly, Ravi's light shadow turns into black iron.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "The monitor wall flashes red: MENTOR UNREACHABLE.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Leo lands texting: \"How did our shift go?\"",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Shadow means backup, not solo.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  }
+ ]
+}

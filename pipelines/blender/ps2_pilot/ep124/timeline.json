@@ -1,0 +1,109 @@
+{
+ "end": 29.379,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.562,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.372,
+     "text": "Useful work keeps your green bars full."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.562,
+   "t1": 7.118,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 3.562,
+     "d": 2.515,
+     "text": "Mia cancels meetings when one paragraph works."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.118,
+   "t1": 10.651,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.118,
+     "d": 2.494,
+     "text": "Ravi saves battery near the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.651,
+   "t1": 13.952,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.651,
+     "d": 2.261,
+     "text": "Then Leo booked an hour-long all-hands call."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.952,
+   "t1": 17.931,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.952,
+     "d": 2.939,
+     "text": "Minute five: Leo fumbled his HDMI cable."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.931,
+   "t1": 22.476,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.931,
+     "d": 3.335,
+     "text": "Minute twenty: Leo read aloud two terrible options."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.476,
+   "t1": 26.017,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.476,
+     "d": 2.501,
+     "text": "Leo stood alone holding his unplugged cable."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.017,
+   "t1": 29.379,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 26.017,
+     "d": 2.092,
+     "text": "If an email works, skip meetings."
+    }
+   ]
+  }
+ ]
+}

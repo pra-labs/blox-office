@@ -1,0 +1,109 @@
+{
+ "end": 26.354,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.229,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 2.559,
+     "text": "Two hot mugs from the cooler. Nailed it."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.229,
+   "t1": 7.035,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.229,
+     "d": 2.136,
+     "text": "Ravi, did the glass door just click locked?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.035,
+   "t1": 10.241,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.035,
+     "d": 2.536,
+     "text": "Wait. Where is my plastic keycard badge?"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.241,
+   "t1": 13.6,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 10.241,
+     "d": 2.688,
+     "text": "Waving from inside! Found it beside your mouse!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.6,
+   "t1": 16.863,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.6,
+     "d": 2.593,
+     "text": "Pointing the lobby monitor camera right outside."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.863,
+   "t1": 20.133,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 16.863,
+     "d": 2.601,
+     "text": "Please open the door, my hands are burning!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.133,
+   "t1": 22.692,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.133,
+     "d": 1.888,
+     "text": "Only if you smile for the hallway feed."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 22.692,
+   "t1": 26.354,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 22.692,
+     "d": 2.992,
+     "text": "Opening? Fine. Next time, two hot mugs."
+    }
+   ]
+  }
+ ]
+}

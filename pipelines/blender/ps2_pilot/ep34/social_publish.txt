@@ -1,0 +1,8 @@
+# status: pending review
+[INSTAGRAM REELS]
+Title: Unread Error Log
+Hook: Nobody noticed payments failed two hours.
+Caption:
+Nobody noticed payments failed two hours? Dashboard stayed green all day. A silent catch block swallowed the exception. The log literally screamed since noon.
+Hashtags: #ps2style #softwarehumor #devlife #techcomedy #shorts #officelife
+CTA: Follow for the next episode.

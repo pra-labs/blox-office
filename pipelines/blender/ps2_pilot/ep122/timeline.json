@@ -1,0 +1,109 @@
+{
+ "end": 28.549,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.728,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.468,
+     "text": "Sam skims headlines and stops at twelve percent."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.728,
+   "t1": 6.505,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.728,
+     "d": 1.977,
+     "text": "Leo jumps straight to the bottom."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.505,
+   "t1": 9.956,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 6.505,
+     "d": 2.501,
+     "text": "Then Mia shared a forty-page policy update."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.956,
+   "t1": 13.581,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 9.956,
+     "d": 2.675,
+     "text": "Leo chimed in: Great doc, totally aligned!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.581,
+   "t1": 17.981,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.581,
+     "d": 3.29,
+     "text": "Red letters flashed over cubicles: Two percent! Liar!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.981,
+   "t1": 21.667,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.981,
+     "d": 2.736,
+     "text": "Mia announced: Line forty promised free lunch."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.667,
+   "t1": 25.368,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.667,
+     "d": 2.751,
+     "text": "Mia locked edits and handed Ravi vouchers."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.368,
+   "t1": 28.549,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 25.368,
+     "d": 1.991,
+     "text": "Read the doc before approving it."
+    }
+   ]
+  }
+ ]
+}

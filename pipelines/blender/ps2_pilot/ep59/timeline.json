@@ -1,0 +1,109 @@
+{
+ "end": 29.65,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.748,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 3.938,
+     "text": "Yesterday: fixed auth. Today: tests. Zero blockers."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.748,
+   "t1": 8.809,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.748,
+     "d": 2.252,
+     "text": "Shipped caching patch. Zero blockers. Next?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.809,
+   "t1": 12.05,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.809,
+     "d": 2.431,
+     "text": "Quick context on my ticket before updates."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.05,
+   "t1": 15.224,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 12.05,
+     "d": 2.363,
+     "text": "Uh oh, he started with his morning train."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.224,
+   "t1": 18.852,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.224,
+     "d": 2.818,
+     "text": "So in two thousand nineteen, that utility class\u2014"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.852,
+   "t1": 22.501,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.852,
+     "d": 2.84,
+     "text": "Ten minutes gone. Lunch already started outside."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.501,
+   "t1": 26.406,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.501,
+     "d": 3.094,
+     "text": "Anyway, long story short, zero blockers today."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.406,
+   "t1": 29.65,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.406,
+     "d": 2.434,
+     "text": "Great standup. Same quick context tomorrow?"
+    }
+   ]
+  }
+ ]
+}

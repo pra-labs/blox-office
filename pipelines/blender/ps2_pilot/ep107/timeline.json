@@ -1,0 +1,109 @@
+{
+ "end": 29.393,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.137,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.947,
+     "text": "Gold dials mean normal daytime office hours."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.137,
+   "t1": 7.813,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.137,
+     "d": 2.636,
+     "text": "Midnight blue dials trigger instant pajama mode."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.813,
+   "t1": 11.443,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.813,
+     "d": 2.59,
+     "text": "Sam checks timezones twice inside his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.443,
+   "t1": 15.003,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.443,
+     "d": 2.35,
+     "text": "Ravi rushed a global invite from the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.003,
+   "t1": 18.37,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.003,
+     "d": 2.327,
+     "text": "Click! Every gold clock spun backward wildly."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.37,
+   "t1": 22.77,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.37,
+     "d": 3.19,
+     "text": "Leo's navy hoodie morphed into striped flannel pajamas."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.77,
+   "t1": 26.53,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.77,
+     "d": 2.549,
+     "text": "Mia blinked sleepily hugging a giant teddy bear."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.53,
+   "t1": 29.393,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.53,
+     "d": 1.763,
+     "text": "Check timezones before hitting send."
+    }
+   ]
+  }
+ ]
+}

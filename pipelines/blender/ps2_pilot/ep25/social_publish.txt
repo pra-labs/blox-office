@@ -2,6 +2,7 @@
 [INSTAGRAM REELS]
 Title: The N+1 Storm
 Hook: Checkout just froze in staging.
-Caption: It works fine for one user. The loop fires one query per row, and the database finds out the hard way. Add one JOIN and watch it breathe.
+Caption:
+It works fine for one user. The loop fires one query per row, and the database finds out the hard way. Add one JOIN and watch it breathe.
 Hashtags: #ps2style #softwarehumor #devlife #databases #sql #techcomedy #shorts
 CTA: Follow for the next episode, and tell us about the loop you shipped.

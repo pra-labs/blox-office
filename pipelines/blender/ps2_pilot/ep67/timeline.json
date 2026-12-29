@@ -1,0 +1,109 @@
+{
+ "end": 27.66,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.428,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.628,
+     "text": "Five sharp! Backpacks zipped. Weekend starts now."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.428,
+   "t1": 8.646,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.428,
+     "d": 3.418,
+     "text": "Hold on, just rebasing shared folders real quick."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.646,
+   "t1": 11.616,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 8.646,
+     "d": 2.17,
+     "text": "Ravi, did you just force-push to main?!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.616,
+   "t1": 14.889,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.616,
+     "d": 2.474,
+     "text": "One hundred eighty conflicts just lit the wall."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.889,
+   "t1": 17.892,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.889,
+     "d": 2.203,
+     "text": "Every open branch in the building is broken."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.892,
+   "t1": 21.113,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.892,
+     "d": 2.421,
+     "text": "Nervous laugh. Fix it Monday morning?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.113,
+   "t1": 23.952,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.113,
+     "d": 2.039,
+     "text": "Dropping a tray across the exit door."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.952,
+   "t1": 27.66,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.952,
+     "d": 2.908,
+     "text": "Nobody leaves till main compiles. Five sharp."
+    }
+   ]
+  }
+ ]
+}

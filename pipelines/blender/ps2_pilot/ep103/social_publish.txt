@@ -1,0 +1,4 @@
+The Missing Rollback
+
+Caption:
+I reject any deploy missing a reverse script. He leaves the down-migration blank to save time.

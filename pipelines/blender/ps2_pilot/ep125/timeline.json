@@ -1,0 +1,109 @@
+{
+ "end": 27.805,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.314,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.434,
+     "text": "Shipping real code keeps your balloon tiny."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.314,
+   "t1": 6.693,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 3.314,
+     "d": 2.649,
+     "text": "Mia fixes bugs quietly inside her cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.693,
+   "t1": 10.023,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 6.693,
+     "d": 2.6,
+     "text": "Sam inflates slightly sharing monitor wall charts."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.023,
+   "t1": 13.861,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.023,
+     "d": 2.988,
+     "text": "Then Leo tripped and spilled cold espresso everywhere."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.861,
+   "t1": 17.442,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 13.861,
+     "d": 2.731,
+     "text": "Twelve hashtags later, he smirked and clicked Post."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.442,
+   "t1": 21.112,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.442,
+     "d": 2.82,
+     "text": "He commented Agree?\u2014and floated right off the tile."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.112,
+   "t1": 24.733,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 21.112,
+     "d": 2.891,
+     "text": "Ravi photographed the puddle still untouched below."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.733,
+   "t1": 27.805,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.733,
+     "d": 2.072,
+     "text": "Mop the spill before posting lessons."
+    }
+   ]
+  }
+ ]
+}

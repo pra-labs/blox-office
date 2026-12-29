@@ -1,0 +1,109 @@
+{
+ "end": 27.688,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.938,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 3.138,
+     "text": "Auditing logs. Why is prod_final_key pinned in general?"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.938,
+   "t1": 8.377,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.938,
+     "d": 2.639,
+     "text": "Tell me nobody uses one shared root key."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.377,
+   "t1": 10.815,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.377,
+     "d": 1.639,
+     "text": "Revoking that leaked key right now."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.815,
+   "t1": 14.416,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.815,
+     "d": 2.801,
+     "text": "Twelve billing cron jobs just died on screen!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.416,
+   "t1": 17.63,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.416,
+     "d": 2.414,
+     "text": "Running out from the cooler! What broke payroll?!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.63,
+   "t1": 20.878,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.63,
+     "d": 2.449,
+     "text": "Wait\u2014the entire payroll ran on one Slack key?!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.878,
+   "t1": 23.848,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.878,
+     "d": 2.17,
+     "text": "It was super convenient to copy-paste!"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.848,
+   "t1": 27.688,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 23.848,
+     "d": 3.039,
+     "text": "Handing out personal keygen guides. Start auditing."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 28.967,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.051,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.831,
+     "text": "Answer fast, and your red badge stays tiny."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.051,
+   "t1": 7.487,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.051,
+     "d": 2.516,
+     "text": "Ravi panics whenever his climbs past three."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.487,
+   "t1": 10.531,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.487,
+     "d": 2.124,
+     "text": "Sam went \"heads-down\" for one sprint day."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.531,
+   "t1": 13.927,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 10.531,
+     "d": 2.326,
+     "text": "At ten, his red badge quietly read twelve."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.927,
+   "t1": 17.981,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.927,
+     "d": 2.985,
+     "text": "His badge swelled to ninety-nine, then four hundred."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.981,
+   "t1": 22.872,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.981,
+     "d": 3.821,
+     "text": "Nine thousand nine hundred ninety-nine blinked neon red."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.872,
+   "t1": 26.389,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.872,
+     "d": 2.446,
+     "text": "Pop! Every ping flooded Sam's screen at once."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.389,
+   "t1": 28.967,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 26.389,
+     "d": 1.558,
+     "text": "Do not mute sprint week."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "title": "ep53-testing-in-production",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Benchmarking ten thousand fake orders right now.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Did you check the endpoint URL first?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Sure, pasted the config straight from Slack.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Uh, live warehouse stock just hit zero.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Support phones are ringing across the floor.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Wait, staging.example.invalid charged real cards?!",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "You pasted prod.example.invalid instead.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Locking keys now. One more benchmark?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.08
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "title": "ep184-the-self-healing-myth",
+ "season": "s3",
+ "seed": 872899118,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia trusts real fixes over blind restart scripts.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.46,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Tired of waking up, Ravi writes one macro.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "His ring shines emerald as he leaves work.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Ravi's script fires, kicking every server offline.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.6
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Overhead, Ravi's halo turns into a screaming sawblade.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "The monitor wall flickers like a broken sign.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "\"Look! Zero gap between crashes!\" Ravi yells.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.6
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Restart loops only speed crashes.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.79
+  }
+ ]
+}

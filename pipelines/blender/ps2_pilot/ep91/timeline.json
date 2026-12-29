@@ -1,0 +1,109 @@
+{
+ "end": 31.744,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.32,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.51,
+     "text": "Deleting one spam row before morning standup."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.32,
+   "t1": 7.963,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.32,
+     "d": 2.833,
+     "text": "Wrap that SQL inside a safe transaction!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.963,
+   "t1": 12.397,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.963,
+     "d": 3.624,
+     "text": "Executed my highlighted query. Wait\u2014why zero rows?"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.397,
+   "t1": 15.55,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.397,
+     "d": 2.343,
+     "text": "You highlighted DELETE FROM users without the WHERE!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.55,
+   "t1": 20.039,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.55,
+     "d": 3.678,
+     "text": "Frozen holding milk. Customer profiles just vanished!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 20.039,
+   "t1": 23.713,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.039,
+     "d": 2.864,
+     "text": "Quick question: did nightly backups finish last night?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.713,
+   "t1": 28.177,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 23.713,
+     "d": 3.654,
+     "text": "Triggering point-in-time recovery. Revoking your write access."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 28.177,
+   "t1": 31.744,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 28.177,
+     "d": 2.757,
+     "text": "Users restored. Never run deletes before morning."
+    }
+   ]
+  }
+ ]
+}

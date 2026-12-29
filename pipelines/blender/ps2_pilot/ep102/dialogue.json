@@ -1,0 +1,138 @@
+{
+  "title": "ep102-timezone-chaos",
+  "season": "s2",
+  "seed": 1558024790,
+  "cast": {
+    "LEO": {
+      "archetype": "boss",
+      "kokoro": "am_adam",
+      "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+      "settings": [
+        0.4,
+        0.8,
+        0.45
+      ]
+    },
+    "MIA": {
+      "archetype": "young_woman",
+      "kokoro": "af_heart",
+      "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+      "settings": [
+        0.5,
+        0.8,
+        0.35
+      ]
+    },
+    "RAVI": {
+      "archetype": "jersey_guy",
+      "kokoro": "am_onyx",
+      "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+      "settings": [
+        0.55,
+        0.75,
+        0.15
+      ]
+    },
+    "SAM": {
+      "archetype": "office_guy",
+      "kokoro": "am_puck",
+      "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+      "settings": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    }
+  },
+  "shots": [
+    {
+      "name": "s01",
+      "lines": [
+        {
+          "who": "SAM",
+          "text": "I test midnight rollovers across five timezones.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.35,
+      "lead": 0.4
+    },
+    {
+      "name": "s02",
+      "lines": [
+        {
+          "who": "RAVI",
+          "text": "Leo builds a cheerful morning reminder email feature.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.7
+    },
+    {
+      "name": "s03",
+      "lines": [
+        {
+          "who": "MIA",
+          "text": "His dial looks calm walking toward the pantry.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.7
+    },
+    {
+      "name": "s04",
+      "lines": [
+        {
+          "who": "RAVI",
+          "text": "That night, users across the globe wake screaming.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.7
+    },
+    {
+      "name": "s05",
+      "lines": [
+        {
+          "who": "LEO",
+          "text": "Next morning, Leo's clock spins backward like crazy.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.7
+    },
+    {
+      "name": "s06",
+      "lines": [
+        {
+          "who": "RAVI",
+          "text": "Sam rubs red eyes beside the coffee machine.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.7
+    },
+    {
+      "name": "s07",
+      "lines": [
+        {
+          "who": "LEO",
+          "text": "Leo hides muttering something about daylight savings time.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.7
+    },
+    {
+      "name": "s08",
+      "lines": [
+        {
+          "who": "SAM",
+          "text": "Store UTC, display local time.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.79
+    }
+  ]
+}

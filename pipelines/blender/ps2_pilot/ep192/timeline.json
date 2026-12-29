@@ -1,0 +1,109 @@
+{
+ "end": 28.592,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.307,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 0.4,
+     "d": 2.357,
+     "text": "Honest updates keep the sphere smooth and clear."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.307,
+   "t1": 6.962,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.307,
+     "d": 2.855,
+     "text": "Sam watches live graphs beside the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.962,
+   "t1": 10.443,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 6.962,
+     "d": 2.681,
+     "text": "At noon, checkout crashes hard for every user."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.443,
+   "t1": 14.071,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.443,
+     "d": 2.828,
+     "text": "Leo blocks the banner and whispers, \"Hold steady.\""
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.071,
+   "t1": 18.908,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.071,
+     "d": 4.038,
+     "text": "Angry customers refresh nonstop, hammering the fake glass."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.908,
+   "t1": 22.552,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.908,
+     "d": 2.964,
+     "text": "Outage screenshots rain onto every cubicle desk."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.552,
+   "t1": 25.998,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.552,
+     "d": 2.766,
+     "text": "The monitor wall reads: DOWN FORTY-FIVE MINUTES."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.998,
+   "t1": 28.592,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 25.998,
+     "d": 1.744,
+     "text": "Honest status beats fake green."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "title": "ep91-the-unfiltered-delete",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Deleting one spam row before morning standup.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Wrap that SQL inside a safe transaction!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Executed my highlighted query. Wait\u2014why zero rows?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "You highlighted DELETE FROM users without the WHERE!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Frozen holding milk. Customer profiles just vanished!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Quick question: did nightly backups finish last night?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Triggering point-in-time recovery. Revoking your write access.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Users restored. Never run deletes before morning.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  }
+ ]
+}

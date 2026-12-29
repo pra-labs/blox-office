@@ -1,0 +1,8 @@
+# status: pending review
+[INSTAGRAM REELS]
+Title: Memory Leak Balloon
+Hook: Container seven just OOMKilled again.
+Caption:
+Container seven just OOMKilled again. We doubled the RAM last month. Adding RAM just buys a bigger balloon. An event listener is never unsubscribed.
+Hashtags: #ps2style #softwarehumor #devlife #techcomedy #shorts #officelife
+CTA: Follow for the next episode.

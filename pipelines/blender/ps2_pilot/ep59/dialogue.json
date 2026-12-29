@@ -1,0 +1,132 @@
+{
+ "title": "ep59-standup-monologue-tornado",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Yesterday: fixed auth. Today: tests. Zero blockers.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Shipped caching patch. Zero blockers. Next?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Quick context on my ticket before updates.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Uh oh, he started with his morning train.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "So in two thousand nineteen, that utility class\u2014",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Ten minutes gone. Lunch already started outside.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Anyway, long story short, zero blockers today.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Great standup. Same quick context tomorrow?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.81
+  }
+ ]
+}

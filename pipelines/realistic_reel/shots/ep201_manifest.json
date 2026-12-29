@@ -1,0 +1,21 @@
+{
+  "pack": "ep201-deleted-lockfile-explosion",
+  "title": "The Deleted Lockfile",
+  "primary_set": "pantry_cooler",
+  "shots": [
+    {
+      "shot": "s01",
+      "speaker": "MIA",
+      "line": "Locked links pin package versions steady across builds.",
+      "environment": "pantry_cooler",
+      "prompt": "Photorealistic 9:16 vertical DSLR photograph (1080x1920), candid filmic lighting, shallow depth of field. Environment: modern sunlit tech office pantry kitchen, stainless steel fridge, oat milk cartons, espresso machine, ceramic coffee mugs. Subject: sharp female engineer in her early 30s, dark hair in a ponytail, sage green cardigan, blue office badge lanyard. Action/beat: Locked links pin package versions steady across builds.. NO text overlays, NO watermarks."
+    },
+    {
+      "shot": "s02",
+      "speaker": "MIA",
+      "line": "I'm Mia, and repeatable builds keep tests sane.",
+      "environment": "pantry_cooler",
+      "prompt": "Photorealistic 9:16 vertical DSLR photograph (1080x1920), candid filmic lighting, shallow depth of field. Environment: modern sunlit tech office pantry kitchen, stainless steel fridge, oat milk cartons, espresso machine, ceramic coffee mugs. Subject: sharp female engineer in her early 30s, dark hair in a ponytail, sage green cardigan, blue office badge lanyard. Action/beat: I'm Mia, and repeatable builds keep tests sane.. NO text overlays, NO watermarks."
+    }
+  ]
+}

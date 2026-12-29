@@ -1,0 +1,109 @@
+{
+ "end": 25.945,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.311,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.401,
+     "text": "I reject any deploy missing a reverse script."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.311,
+   "t1": 6.836,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 3.311,
+     "d": 2.764,
+     "text": "He leaves the down-migration blank to save time."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.836,
+   "t1": 10.219,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 6.836,
+     "d": 2.733,
+     "text": "Leo grins, Why plan backwards moving forward?"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.219,
+   "t1": 13.554,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.219,
+     "d": 2.576,
+     "text": "He pushes the migration straight to live servers."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.554,
+   "t1": 16.768,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.554,
+     "d": 2.564,
+     "text": "Red checkout timeouts flood every office screen."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.768,
+   "t1": 20.13,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 16.768,
+     "d": 2.602,
+     "text": "His parachute pack pops open above his hair."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.13,
+   "t1": 23.603,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.13,
+     "d": 2.712,
+     "text": "Ravi winces as Leo's keyboard snaps in half."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.603,
+   "t1": 25.945,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 23.603,
+     "d": 1.522,
+     "text": "Never ship without an exit."
+    }
+   ]
+  }
+ ]
+}

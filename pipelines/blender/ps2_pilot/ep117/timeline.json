@@ -1,0 +1,109 @@
+{
+ "end": 29.018,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.687,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.557,
+     "text": "Mia ignores counters beside the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.687,
+   "t1": 7.816,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.687,
+     "d": 2.99,
+     "text": "Leo sticks to small DMs inside his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.816,
+   "t1": 11.243,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.816,
+     "d": 2.286,
+     "text": "He hit send and waited proudly for laughs."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.243,
+   "t1": 14.063,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.243,
+     "d": 1.84,
+     "text": "His counter ticked up: Seen by ten."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.063,
+   "t1": 19.025,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.063,
+     "d": 3.822,
+     "text": "Seen by twenty-five. Seen by forty-eight. Replies: zero."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.025,
+   "t1": 22.338,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.025,
+     "d": 2.333,
+     "text": "Digital tears poured straight onto his keyboard."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.338,
+   "t1": 25.758,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.338,
+     "d": 2.44,
+     "text": "Leo whispered, Delete it before fifty sees."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.758,
+   "t1": 29.018,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 25.758,
+     "d": 2.04,
+     "text": "Seen by forty-eight hurts every time."
+    }
+   ]
+  }
+ ]
+}

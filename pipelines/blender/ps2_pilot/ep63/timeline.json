@@ -1,0 +1,109 @@
+{
+ "end": 27.646,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.909,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 2.999,
+     "text": "Booked Monday off. Zero laptops, pure rest."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.909,
+   "t1": 7.603,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.909,
+     "d": 1.783,
+     "text": "Why is your Slack dot glowing green?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.603,
+   "t1": 10.755,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.603,
+     "d": 2.243,
+     "text": "Just answering one quick deploy question."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.755,
+   "t1": 13.969,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.755,
+     "d": 2.304,
+     "text": "You wrote three paragraphs from a beach chair."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.969,
+   "t1": 17.443,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.969,
+     "d": 2.564,
+     "text": "Awesome, since you're online, check staging logs?"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.443,
+   "t1": 21.486,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.443,
+     "d": 3.133,
+     "text": "Wait, I'm literally wearing sunglasses on PTO!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.486,
+   "t1": 24.235,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 21.486,
+     "d": 1.839,
+     "text": "Deleting Slack off your phone right now."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.235,
+   "t1": 27.646,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 24.235,
+     "d": 2.502,
+     "text": "Thanks. Offline forever. One quick question?"
+    }
+   ]
+  }
+ ]
+}

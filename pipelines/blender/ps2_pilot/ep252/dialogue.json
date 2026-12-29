@@ -1,0 +1,137 @@
+{
+ "title": "ep252-needs-new-premise",
+ "needs_new_premise": true,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "",
+     "pre": 0.0,
+     "needs_new_premise": true
+    }
+   ],
+   "after": 1.5
+  }
+ ]
+}

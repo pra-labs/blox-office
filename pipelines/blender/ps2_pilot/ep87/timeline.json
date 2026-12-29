@@ -1,0 +1,109 @@
+{
+ "end": 28.694,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.238,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 2.338,
+     "text": "Billing patch at one percent canary traffic."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.238,
+   "t1": 7.201,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.238,
+     "d": 2.063,
+     "text": "Wait, one percent of receipts just dropped."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.201,
+   "t1": 11.162,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.201,
+     "d": 3.062,
+     "text": "Probably transient noise. Pushing traffic to fifty!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.162,
+   "t1": 14.61,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.162,
+     "d": 2.548,
+     "text": "Leo, the canary literally just coughed blood!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.61,
+   "t1": 18.378,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.61,
+     "d": 2.868,
+     "text": "Half our live checkouts are throwing five-hundreds!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.378,
+   "t1": 21.917,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.378,
+     "d": 2.639,
+     "text": "Weak grin. Great observability metrics, right?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.917,
+   "t1": 25.566,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.917,
+     "d": 2.749,
+     "text": "Slamming rollback. Never mute a dying bird."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.566,
+   "t1": 28.694,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.566,
+     "d": 2.228,
+     "text": "Traffic safe. Ready to retry billing patch?"
+    }
+   ]
+  }
+ ]
+}

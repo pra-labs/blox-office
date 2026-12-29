@@ -1,0 +1,109 @@
+{
+ "end": 29.618,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.853,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.033,
+     "text": "Demo button hit a red CORS error!"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.853,
+   "t1": 8.117,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.853,
+     "d": 3.445,
+     "text": "Add staging.example.invalid to the strict allowlist."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.117,
+   "t1": 11.814,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.117,
+     "d": 2.876,
+     "text": "Too slow. Putting star wildcard on origins."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.814,
+   "t1": 15.466,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.814,
+     "d": 2.832,
+     "text": "Leo, you just opened our API to every site!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.466,
+   "t1": 19.752,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.466,
+     "d": 3.466,
+     "text": "Rogue scripts from nowhere are scraping customer tokens!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.752,
+   "t1": 22.789,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.752,
+     "d": 2.218,
+     "text": "Cheering! Hey, my demo button works now!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.789,
+   "t1": 26.32,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.789,
+     "d": 2.711,
+     "text": "Unplugging his Ethernet cable without blinking."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.32,
+   "t1": 29.618,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.32,
+     "d": 2.478,
+     "text": "Crisis contained. Still need that demo button?"
+    }
+   ]
+  }
+ ]
+}

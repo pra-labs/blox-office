@@ -1,0 +1,132 @@
+{
+ "title": "ep82-the-false-alarm-bell",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Alert bell chimed twice. Probably staging noise again.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Fix that noisy service before it hides fires.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Tuesday night duck noises. Ignored fifty pings.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Two AM Friday. Alarm chimed and Ravi snoozed.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Monitor wall just went black. Zero traffic served!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Wait, this false alarm actually had teeth?!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Running into the server room without shoes.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Muted fifty warnings. Ready to tune alerts?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  }
+ ]
+}

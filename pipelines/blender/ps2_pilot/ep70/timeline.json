@@ -1,0 +1,109 @@
+{
+ "end": 27.167,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.215,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.415,
+     "text": "Need this dashboard tweak merged before noon."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.215,
+   "t1": 7.787,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.215,
+     "d": 2.772,
+     "text": "Branch rules require a second reviewer, Leo."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.787,
+   "t1": 11.11,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.787,
+     "d": 2.523,
+     "text": "Ravi left his laptop unlocked by the cooler."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.11,
+   "t1": 13.618,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.11,
+     "d": 1.708,
+     "text": "Did you just approve your own PR?!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.618,
+   "t1": 16.882,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.618,
+     "d": 2.464,
+     "text": "Technically, two separate keyboards pressed enter!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.882,
+   "t1": 21.07,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 16.882,
+     "d": 3.389,
+     "text": "Audit wall just locked both accounts and logged IPs."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.07,
+   "t1": 24.058,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 21.07,
+     "d": 2.187,
+     "text": "Back with snacks. Why am I fired?!"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.058,
+   "t1": 27.167,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.058,
+     "d": 2.309,
+     "text": "Long story. Need a quick second review?"
+    }
+   ]
+  }
+ ]
+}

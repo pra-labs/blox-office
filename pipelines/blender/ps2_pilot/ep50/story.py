@@ -11,6 +11,8 @@ SHARED = os.path.join(HERE, "..", "_shared")
 sys.path.insert(0, os.path.join(SKILL, "scripts"))
 sys.path.insert(0, SHARED)
 import kit
+import os as _os
+TILT = float(_os.environ.get('PS2_TILT', '0.15'))   # framing polish: look-point shift for singles (m)
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 OUT, MODE = (argv + ["out", "build"])[:2]
@@ -18,6 +20,8 @@ END = json.load(open(os.path.join(HERE, "timeline.json")))["end"]
 kit.setup(end_t=END, out_dir=os.path.join(HERE, OUT), mode=MODE, aspect="9:16", resolution=(1080, 1920))
 from kit import *  # noqa
 import ps2, stage, sets
+_w, _d = stage.FRAMING['medium']
+stage.FRAMING['medium'] = (_w, _d + TILT)
 from punch_in import punch_in
 
 stage.load_timeline(os.path.join(HERE, "timeline.json"))

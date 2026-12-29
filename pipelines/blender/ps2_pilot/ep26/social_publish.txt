@@ -1,6 +1,7 @@
 [INSTAGRAM REELS]
 Title: The 3AM Pager Crown
 Hook: Who owns the 3AM pager crown?
-Caption: A canary alert keeps waking the on-call engineer, and the muted Slack is not the real problem. Silence the threshold, fix the alert, then pass the crown.
+Caption:
+A canary alert keeps waking the on-call engineer, and the muted Slack is not the real problem. Silence the threshold, fix the alert, then pass the crown.
 Hashtags: #ps2style #softwarehumor #devlife #oncall #sre #techcomedy #shorts
 CTA: Follow for more, and tag whoever is on call this week.

@@ -1,0 +1,130 @@
+{
+ "title": "ep198-tagging-everything-latest",
+ "season": "s3",
+ "seed": 337049017,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Pinned releases glow steady steel-blue across the floor.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "I'm Mia, and I refuse mystery builds.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ravi hates typing numbers near the pantry.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Too tired to check, he types colon latest.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.14
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Half see checkout; half see upside-down banners.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Ravi peeks out, \"Did my draft branch deploy?\"",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.14
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "I lock manifests to immutable commit hashes.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Pin every tag or gamble production.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.22
+  }
+ ]
+}

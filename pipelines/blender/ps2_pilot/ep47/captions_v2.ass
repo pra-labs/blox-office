@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lower,Arial,76,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:01.14,Lower,,0,0,0,,{\c&H004DE1FF&}LEO{\c&H00FFFFFF&} JUST DM'D
+Dialogue: 0,0:00:01.14,0:00:01.62,Lower,,0,0,0,,LEO {\c&H004DE1FF&}JUST{\c&H00FFFFFF&} DM'D
+Dialogue: 0,0:00:01.62,0:00:01.67,Lower,,0,0,0,,LEO JUST {\c&H004DE1FF&}DM'D{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.64,0:00:01.92,Lower,,0,0,0,,{\c&H004DE1FF&}ME{\c&H00FFFFFF&} ONE WORD:
+Dialogue: 0,0:00:01.92,0:00:02.06,Lower,,0,0,0,,ME {\c&H004DE1FF&}ONE{\c&H00FFFFFF&} WORD:
+Dialogue: 0,0:00:02.06,0:00:02.48,Lower,,0,0,0,,ME ONE {\c&H004DE1FF&}WORD:{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.48,0:00:02.70,Lower,,0,0,0,,{\c&H004DE1FF&}HI.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.18,0:00:04.66,Lower,,0,0,0,,{\c&H004DE1FF&}STARE{\c&H00FFFFFF&} BACK UNTIL
+Dialogue: 0,0:00:04.66,0:00:04.88,Lower,,0,0,0,,STARE {\c&H004DE1FF&}BACK{\c&H00FFFFFF&} UNTIL
+Dialogue: 0,0:00:04.88,0:00:05.12,Lower,,0,0,0,,STARE BACK {\c&H004DE1FF&}UNTIL{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.12,0:00:05.30,Lower,,0,0,0,,{\c&H004DE1FF&}HE{\c&H00FFFFFF&} ASKS THE
+Dialogue: 0,0:00:05.30,0:00:05.52,Lower,,0,0,0,,HE {\c&H004DE1FF&}ASKS{\c&H00FFFFFF&} THE
+Dialogue: 0,0:00:05.52,0:00:05.70,Lower,,0,0,0,,HE ASKS {\c&H004DE1FF&}THE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.70,0:00:06.06,Lower,,0,0,0,,{\c&H004DE1FF&}QUESTION.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.80,0:00:07.90,Lower,,0,0,0,,{\c&H004DE1FF&}ARE{\c&H00FFFFFF&} YOU GETTING
+Dialogue: 0,0:00:07.90,0:00:08.02,Lower,,0,0,0,,ARE {\c&H004DE1FF&}YOU{\c&H00FFFFFF&} GETTING
+Dialogue: 0,0:00:08.02,0:00:08.22,Lower,,0,0,0,,ARE YOU {\c&H004DE1FF&}GETTING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.22,0:00:08.72,Lower,,0,0,0,,{\c&H004DE1FF&}PROMOTED{\c&H00FFFFFF&} OR FIRED?
+Dialogue: 0,0:00:08.72,0:00:09.10,Lower,,0,0,0,,PROMOTED {\c&H004DE1FF&}OR{\c&H00FFFFFF&} FIRED?
+Dialogue: 0,0:00:09.10,0:00:09.48,Lower,,0,0,0,,PROMOTED OR {\c&H004DE1FF&}FIRED?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.30,0:00:11.40,Lower,,0,0,0,,{\c&H004DE1FF&}MY{\c&H00FFFFFF&} HEART RATE
+Dialogue: 0,0:00:11.40,0:00:11.62,Lower,,0,0,0,,MY {\c&H004DE1FF&}HEART{\c&H00FFFFFF&} RATE
+Dialogue: 0,0:00:11.62,0:00:11.78,Lower,,0,0,0,,MY HEART {\c&H004DE1FF&}RATE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.78,0:00:12.02,Lower,,0,0,0,,{\c&H004DE1FF&}JUST{\c&H00FFFFFF&} HIT ONE-TWENTY.
+Dialogue: 0,0:00:12.02,0:00:12.37,Lower,,0,0,0,,JUST {\c&H004DE1FF&}HIT{\c&H00FFFFFF&} ONE-TWENTY.
+Dialogue: 0,0:00:12.37,0:00:12.91,Lower,,0,0,0,,JUST HIT {\c&H004DE1FF&}ONE-TWENTY.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.40,0:00:14.64,Lower,,0,0,0,,{\c&H004DE1FF&}HEY,{\c&H00FFFFFF&} DO YOU
+Dialogue: 0,0:00:14.64,0:00:14.78,Lower,,0,0,0,,HEY, {\c&H004DE1FF&}DO{\c&H00FFFFFF&} YOU
+Dialogue: 0,0:00:14.78,0:00:14.88,Lower,,0,0,0,,HEY, DO {\c&H004DE1FF&}YOU{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.88,0:00:15.06,Lower,,0,0,0,,{\c&H004DE1FF&}HAVE{\c&H00FFFFFF&} THE STAGING
+Dialogue: 0,0:00:15.06,0:00:15.18,Lower,,0,0,0,,HAVE {\c&H004DE1FF&}THE{\c&H00FFFFFF&} STAGING
+Dialogue: 0,0:00:15.18,0:00:15.48,Lower,,0,0,0,,HAVE THE {\c&H004DE1FF&}STAGING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.48,0:00:15.86,Lower,,0,0,0,,{\c&H004DE1FF&}LINK?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.57,0:00:17.66,Lower,,0,0,0,,{\c&H004DE1FF&}COULD{\c&H00FFFFFF&} HAVE SENT
+Dialogue: 0,0:00:17.66,0:00:17.76,Lower,,0,0,0,,COULD {\c&H004DE1FF&}HAVE{\c&H00FFFFFF&} SENT
+Dialogue: 0,0:00:17.76,0:00:17.92,Lower,,0,0,0,,COULD HAVE {\c&H004DE1FF&}SENT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.92,0:00:18.14,Lower,,0,0,0,,{\c&H004DE1FF&}THAT{\c&H00FFFFFF&} IN ONE
+Dialogue: 0,0:00:18.14,0:00:18.30,Lower,,0,0,0,,THAT {\c&H004DE1FF&}IN{\c&H00FFFFFF&} ONE
+Dialogue: 0,0:00:18.30,0:00:18.48,Lower,,0,0,0,,THAT IN {\c&H004DE1FF&}ONE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.48,0:00:18.90,Lower,,0,0,0,,{\c&H004DE1FF&}MESSAGE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.62,0:00:20.80,Lower,,0,0,0,,{\c&H004DE1FF&}DON'T{\c&H00FFFFFF&} SAY HI
+Dialogue: 0,0:00:20.80,0:00:20.94,Lower,,0,0,0,,DON'T {\c&H004DE1FF&}SAY{\c&H00FFFFFF&} HI
+Dialogue: 0,0:00:20.94,0:00:21.12,Lower,,0,0,0,,DON'T SAY {\c&H004DE1FF&}HI{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.12,0:00:21.36,Lower,,0,0,0,,{\c&H004DE1FF&}WITHOUT{\c&H00FFFFFF&} CONTEXT.
+Dialogue: 0,0:00:21.36,0:00:21.86,Lower,,0,0,0,,WITHOUT {\c&H004DE1FF&}CONTEXT.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.46,0:00:23.94,Lower,,0,0,0,,{\c&H004DE1FF&}NO{\c&H00FFFFFF&} HELLO. ASK.
+Dialogue: 0,0:00:23.94,0:00:24.54,Lower,,0,0,0,,NO {\c&H004DE1FF&}HELLO.{\c&H00FFFFFF&} ASK.
+Dialogue: 0,0:00:24.54,0:00:24.76,Lower,,0,0,0,,NO HELLO. {\c&H004DE1FF&}ASK.{\c&H00FFFFFF&}

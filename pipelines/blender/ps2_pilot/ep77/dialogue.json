@@ -1,0 +1,132 @@
+{
+ "title": "ep77-sprint-point-inflation",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Thirty regression tests scored three story points.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Full login rewrite took five solid points.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Fixing that button typo feels like eighty-nine.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Eighty-nine?! It is literally one hex color!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Added three typos. Velocity just hit five hundred!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Our sprint graph just blasted off the monitor.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Executive dashboard thinks we cured technical debt.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Heroic quarter, team! Next typo: eighty-nine?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.85
+  }
+ ]
+}

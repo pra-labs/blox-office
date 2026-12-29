@@ -1,0 +1,109 @@
+{
+ "end": 26.734,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.612,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.662,
+     "text": "Ravi uses Best so his shield stays tiny."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.612,
+   "t1": 6.977,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.612,
+     "d": 2.686,
+     "text": "Sam stays gentle after visiting the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.977,
+   "t1": 10.295,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 6.977,
+     "d": 2.518,
+     "text": "Leo blamed Sam's data on the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.295,
+   "t1": 14.315,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.295,
+     "d": 3.22,
+     "text": "Sam fixed one formula, proving Leo completely wrong."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.315,
+   "t1": 17.354,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.315,
+     "d": 2.239,
+     "text": "He typed three icy words: Hope this helps!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.354,
+   "t1": 20.621,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.354,
+     "d": 2.587,
+     "text": "Ravi gasped behind a pantry cabinet watching."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.621,
+   "t1": 23.667,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.621,
+     "d": 2.367,
+     "text": "Leo whispered, Just yell next time, please."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.667,
+   "t1": 26.734,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.667,
+     "d": 2.096,
+     "text": "Hope this helps never actually helps."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 27.198,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.9,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.97,
+     "text": "Button animation flaked. Added sleep five seconds."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.9,
+   "t1": 8.274,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.9,
+     "d": 2.444,
+     "text": "Nice, I copied sleep onto three suites."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.274,
+   "t1": 11.133,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.274,
+     "d": 1.93,
+     "text": "I put sleep ten seconds on charts."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.133,
+   "t1": 14.178,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.133,
+     "d": 2.114,
+     "text": "Why is our CI queue three hours long?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.178,
+   "t1": 17.328,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.178,
+     "d": 2.22,
+     "text": "One comma typo stalled the whole pipeline."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.328,
+   "t1": 20.439,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.328,
+     "d": 2.181,
+     "text": "My coffee froze waiting for staging."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.439,
+   "t1": 23.982,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.439,
+     "d": 2.613,
+     "text": "Wait for DOM state, not wall clocks."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.982,
+   "t1": 27.198,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.982,
+     "d": 2.285,
+     "text": "Cool, swapping it now. Five seconds."
+    }
+   ]
+  }
+ ]
+}

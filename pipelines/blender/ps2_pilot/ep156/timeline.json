@@ -1,0 +1,109 @@
+{
+ "end": 28.47,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.761,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.501,
+     "text": "Ravi keeps his headset mic flipped straight up."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.761,
+   "t1": 7.459,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.761,
+     "d": 2.588,
+     "text": "Thinking he is muted, he opens kettle chips."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.459,
+   "t1": 11.988,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.459,
+     "d": 3.579,
+     "text": "Instantly, his decibel bar explodes neon magenta."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.988,
+   "t1": 15.929,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.988,
+     "d": 2.991,
+     "text": "Giant soundwaves rattle across the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.929,
+   "t1": 18.975,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.929,
+     "d": 2.096,
+     "text": "Everyone on the call covers both ears."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.975,
+   "t1": 22.385,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 18.975,
+     "d": 2.61,
+     "text": "Sam crunches louder pouring fizzy soda."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.385,
+   "t1": 25.454,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.385,
+     "d": 2.119,
+     "text": "Sam glances down seeing the red mic."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.454,
+   "t1": 28.47,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.454,
+     "d": 1.826,
+     "text": "Always double check your mute button."
+    }
+   ]
+  }
+ ]
+}

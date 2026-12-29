@@ -1,0 +1,138 @@
+{
+ "title": "ep111-late-join-domino-clocks",
+ "season": "s2",
+ "seed": 3453004602,
+ "cast": {
+  "LEO": {
+   "archetype": "boss",
+   "kokoro": "am_adam",
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "MIA": {
+   "archetype": "young_woman",
+   "kokoro": "af_heart",
+   "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "archetype": "jersey_guy",
+   "kokoro": "am_onyx",
+   "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  },
+  "SAM": {
+   "archetype": "office_guy",
+   "kokoro": "am_puck",
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Joining late spills extra minutes onto other desks.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.59,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Sam keeps his stopwatch sparkling at zero.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "At ten oh-seven, Leo sprinted from the pantry.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.84
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Bright orange numbers leaped off Leo's stopwatch.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Orange numbers ping-ponged across every cubicle fast.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "The monitor wall flashed red warnings everywhere.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Sam pointed at five and whispered, Tomorrow.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "End early so others start on time.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.11
+  }
+ ]
+}

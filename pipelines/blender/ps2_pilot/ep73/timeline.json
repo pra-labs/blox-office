@@ -1,0 +1,109 @@
+{
+ "end": 26.569,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.729,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.929,
+     "text": "Two PM chills. Cranking wall heat to seventy-eight."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.729,
+   "t1": 8.001,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.729,
+     "d": 2.472,
+     "text": "I am melting. Slamming it down to sixty."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.001,
+   "t1": 10.612,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.001,
+     "d": 1.811,
+     "text": "My fingers froze off on the keyboard!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.612,
+   "t1": 13.7,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.612,
+     "d": 2.288,
+     "text": "The cooler is literally warmer than my desk!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.7,
+   "t1": 17.202,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 13.7,
+     "d": 2.702,
+     "text": "Wearing three hoodies while holding an ice pack."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.202,
+   "t1": 20.422,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.202,
+     "d": 2.421,
+     "text": "Building vents are rattling like a freight train."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.422,
+   "t1": 23.356,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.422,
+     "d": 2.134,
+     "text": "Taping a plastic lockbox over the dial."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.356,
+   "t1": 26.569,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 23.356,
+     "d": 2.413,
+     "text": "Great. Who holds the key? Seventy-eight?"
+    }
+   ]
+  }
+ ]
+}

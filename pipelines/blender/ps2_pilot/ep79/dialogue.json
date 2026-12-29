@@ -1,0 +1,132 @@
+{
+ "title": "ep79-intern-miracle-fix",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Four days hunting this memory leak. Zero clues.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Six empty mugs and the wall is still red.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Stack traces cover the entire glass whiteboard.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Cracker break. Wait, did you close that loop?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Which loop? We checked every handler!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Typed three lines. Hit enter. Check the wall.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Memory dropped ninety percent. Everything is green!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Who hired this intern? Another cracker break?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  }
+ ]
+}

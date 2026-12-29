@@ -1,0 +1,109 @@
+{
+ "end": 26.619,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.649,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.659,
+     "text": "Joining late spills extra minutes onto other desks."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.649,
+   "t1": 7.009,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.649,
+     "d": 2.65,
+     "text": "Sam keeps his stopwatch sparkling at zero."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.009,
+   "t1": 10.38,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.009,
+     "d": 2.532,
+     "text": "At ten oh-seven, Leo sprinted from the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.38,
+   "t1": 13.645,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 10.38,
+     "d": 2.555,
+     "text": "Bright orange numbers leaped off Leo's stopwatch."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.645,
+   "t1": 17.556,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.645,
+     "d": 3.201,
+     "text": "Orange numbers ping-ponged across every cubicle fast."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.556,
+   "t1": 20.7,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.556,
+     "d": 2.433,
+     "text": "The monitor wall flashed red warnings everywhere."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.7,
+   "t1": 23.538,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.7,
+     "d": 2.129,
+     "text": "Sam pointed at five and whispered, Tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.538,
+   "t1": 26.619,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.538,
+     "d": 1.971,
+     "text": "End early so others start on time."
+    }
+   ]
+  }
+ ]
+}

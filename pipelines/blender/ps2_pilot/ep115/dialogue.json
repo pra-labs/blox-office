@@ -1,0 +1,138 @@
+{
+ "title": "ep115-hope-this-helps",
+ "season": "s2",
+ "seed": 2008445958,
+ "cast": {
+  "LEO": {
+   "archetype": "boss",
+   "kokoro": "am_adam",
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "MIA": {
+   "archetype": "young_woman",
+   "kokoro": "af_heart",
+   "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "archetype": "jersey_guy",
+   "kokoro": "am_onyx",
+   "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  },
+  "SAM": {
+   "archetype": "office_guy",
+   "kokoro": "am_puck",
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ravi uses Best so his shield stays tiny.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.55,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Sam stays gentle after visiting the pantry.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.68
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Leo blamed Sam's data on the monitor wall.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Sam fixed one formula, proving Leo completely wrong.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "He typed three icy words: Hope this helps!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Ravi gasped behind a pantry cabinet watching.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.68
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Leo whispered, Just yell next time, please.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.68
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Hope this helps never actually helps.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.97
+  }
+ ]
+}

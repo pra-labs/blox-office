@@ -1,0 +1,109 @@
+{
+ "end": 30.474,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.089,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 3.189,
+     "text": "Incredible year, Sam. Saved three major outages."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.089,
+   "t1": 8.946,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.089,
+     "d": 2.957,
+     "text": "Ninety-nine percent KPIs. Ready for that raise."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.946,
+   "t1": 12.185,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.946,
+     "d": 2.339,
+     "text": "Still room to grow on cross-team synergy."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.185,
+   "t1": 15.753,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 12.185,
+     "d": 2.668,
+     "text": "Wait, you rounded ninety-nine down to average?!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.753,
+   "t1": 19.538,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.753,
+     "d": 2.885,
+     "text": "Policy says nobody gets Exceeds without synergy."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.538,
+   "t1": 23.828,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.538,
+     "d": 3.389,
+     "text": "Closing Slack. Opening jobs.example.invalid right now."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.828,
+   "t1": 27.095,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.828,
+     "d": 2.367,
+     "text": "Confetti cannon literally squeaked and died."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 27.095,
+   "t1": 30.474,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 27.095,
+     "d": 2.479,
+     "text": "Great review, Sam! Same synergy next year?"
+    }
+   ]
+  }
+ ]
+}

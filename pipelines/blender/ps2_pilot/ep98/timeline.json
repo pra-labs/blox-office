@@ -1,0 +1,109 @@
+{
+ "end": 28.178,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.737,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 3.057,
+     "text": "Blocking one test bucket in live IAM JSON."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.737,
+   "t1": 7.532,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.737,
+     "d": 2.115,
+     "text": "Preview the diff before hitting deploy, Leo."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.532,
+   "t1": 11.049,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.532,
+     "d": 2.837,
+     "text": "Looks clean. Deny Action star on Resource star."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.049,
+   "t1": 15.114,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.049,
+     "d": 3.385,
+     "text": "My terminal just froze. Root console kicked us out!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.114,
+   "t1": 18.95,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.114,
+     "d": 3.155,
+     "text": "Holding a croissant. Even my read-only died."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.95,
+   "t1": 21.57,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.95,
+     "d": 1.94,
+     "text": "Fix the bucket policy right now, Leo!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.57,
+   "t1": 25.278,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.57,
+     "d": 3.028,
+     "text": "Small problem. I denied my own undo button."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.278,
+   "t1": 28.178,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 25.278,
+     "d": 2.22,
+     "text": "Great. Who wants to call cloud support?"
+    }
+   ]
+  }
+ ]
+}

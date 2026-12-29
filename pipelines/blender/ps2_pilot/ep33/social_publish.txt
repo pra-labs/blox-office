@@ -1,0 +1,8 @@
+# status: pending review
+[INSTAGRAM REELS]
+Title: Heisenbug Vanish
+Hook: It crashes every single time in prod.
+Caption:
+It crashes every single time in prod. Open the debugger and show me. Wait, it vanished after one log. So our fix is leaving it?
+Hashtags: #ps2style #softwarehumor #devlife #techcomedy #shorts #officelife
+CTA: Follow for the next episode.

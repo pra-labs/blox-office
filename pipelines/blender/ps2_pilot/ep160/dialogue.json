@@ -1,0 +1,130 @@
+{
+ "title": "ep160-the-birthday-cake-ambush",
+ "season": "s3",
+ "seed": 1122211147,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia recharges happily during loud team lunches.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.71,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Ravi saves fifty percent for quick coffee runs.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Leo hits his final ten percent at three.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.12
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Suddenly, lights flash as everyone yells Surprise!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Instantly, Leo's ring drops straight to zero.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "He stands stiff beside the pantry cooler.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Ravi slides cake into Leo's frozen hand.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Protect your afternoon social battery.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.05
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 29.653,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.728,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 2.878,
+     "text": "Thirty regression tests scored three story points."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.728,
+   "t1": 7.938,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.728,
+     "d": 2.36,
+     "text": "Full login rewrite took five solid points."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.938,
+   "t1": 11.476,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.938,
+     "d": 2.688,
+     "text": "Fixing that button typo feels like eighty-nine."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.476,
+   "t1": 14.978,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.476,
+     "d": 2.651,
+     "text": "Eighty-nine?! It is literally one hex color!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.978,
+   "t1": 19.072,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.978,
+     "d": 3.244,
+     "text": "Added three typos. Velocity just hit five hundred!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.072,
+   "t1": 22.384,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.072,
+     "d": 2.462,
+     "text": "Our sprint graph just blasted off the monitor."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.384,
+   "t1": 25.94,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.384,
+     "d": 2.707,
+     "text": "Executive dashboard thinks we cured technical debt."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.94,
+   "t1": 29.653,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.94,
+     "d": 2.862,
+     "text": "Heroic quarter, team! Next typo: eighty-nine?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 26.038,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.038,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.108,
+     "text": "Helpful feedback keeps the ring soft blue."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.038,
+   "t1": 6.02,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.038,
+     "d": 2.202,
+     "text": "Leo keeps reviews crisp from his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.02,
+   "t1": 9.454,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 6.02,
+     "d": 2.654,
+     "text": "Today, Ravi submits his first caching helper."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.454,
+   "t1": 13.111,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 9.454,
+     "d": 2.876,
+     "text": "Every reply adds thumbs-up beside sharper questions."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.111,
+   "t1": 16.182,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.111,
+     "d": 2.292,
+     "text": "A black storm cloud swallows his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.182,
+   "t1": 19.394,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 16.182,
+     "d": 2.432,
+     "text": "The monitor wall dims under indoor rainstorms."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 19.394,
+   "t1": 22.89,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 19.394,
+     "d": 2.586,
+     "text": "I pull up chairs, handing Ravi an umbrella."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 22.89,
+   "t1": 26.038,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.89,
+     "d": 2.108,
+     "text": "Kind reviews fix bugs without thunder."
+    }
+   ]
+  }
+ ]
+}

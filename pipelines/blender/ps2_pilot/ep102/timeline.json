@@ -1,0 +1,109 @@
+{
+ "end": 28.06,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.529,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.779,
+     "text": "I test midnight rollovers across five timezones."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.529,
+   "t1": 7.586,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.529,
+     "d": 3.356,
+     "text": "Leo builds a cheerful morning reminder email feature."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.586,
+   "t1": 10.683,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.586,
+     "d": 2.398,
+     "text": "His dial looks calm walking toward the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.683,
+   "t1": 14.077,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.683,
+     "d": 2.693,
+     "text": "That night, users across the globe wake screaming."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.077,
+   "t1": 17.774,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.077,
+     "d": 2.997,
+     "text": "Next morning, Leo's clock spins backward like crazy."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.774,
+   "t1": 21.325,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.774,
+     "d": 2.852,
+     "text": "Sam rubs red eyes beside the coffee machine."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.325,
+   "t1": 25.174,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.325,
+     "d": 3.148,
+     "text": "Leo hides muttering something about daylight savings time."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.174,
+   "t1": 28.06,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.174,
+     "d": 2.097,
+     "text": "Store UTC, display local time."
+    }
+   ]
+  }
+ ]
+}

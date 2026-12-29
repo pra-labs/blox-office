@@ -1,0 +1,109 @@
+{
+ "end": 29.638,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.115,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 3.315,
+     "text": "Built my new container from scratch! Deploying now!"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.115,
+   "t1": 8.358,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 5.115,
+     "d": 2.443,
+     "text": "Why are cluster nodes tipping over on deploy?!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.358,
+   "t1": 12.692,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 8.358,
+     "d": 3.534,
+     "text": "Ravi, your container image is four-point-eight gigabytes!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.692,
+   "t1": 15.786,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.692,
+     "d": 2.293,
+     "text": "You packed full compilers and old cat videos?!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.786,
+   "t1": 19.374,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.786,
+     "d": 2.789,
+     "text": "What if the production server needs inspiration?"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.374,
+   "t1": 22.453,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.374,
+     "d": 2.279,
+     "text": "Even the cooler has less bloat than that image."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.453,
+   "t1": 26.027,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.453,
+     "d": 2.774,
+     "text": "Handing him a thirty-megabyte multi-stage template."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.027,
+   "t1": 29.638,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 26.027,
+     "d": 2.812,
+     "text": "Sleek! Deploying my new container from scratch!"
+    }
+   ]
+  }
+ ]
+}

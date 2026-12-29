@@ -1,0 +1,109 @@
+{
+ "end": 29.887,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.368,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 3.498,
+     "text": "Payment endpoint threw one four-twenty-nine throttle error."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.368,
+   "t1": 9.284,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 5.368,
+     "d": 3.046,
+     "text": "Add exponential backoff before retrying, Ravi."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 9.284,
+   "t1": 12.575,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 9.284,
+     "d": 2.421,
+     "text": "Nah, wrote a tight while-true retry loop."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.575,
+   "t1": 16.323,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.575,
+     "d": 2.878,
+     "text": "Ten thousand requests per second just hit our gateway!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 16.323,
+   "t1": 19.672,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 16.323,
+     "d": 2.479,
+     "text": "Running in! We are under a massive cyberattack!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.672,
+   "t1": 22.776,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.672,
+     "d": 2.234,
+     "text": "No, that attack is coming from the cooler."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.776,
+   "t1": 25.867,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.776,
+     "d": 2.221,
+     "text": "Pointing straight at Ravi's sparking laptop."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.867,
+   "t1": 29.887,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 25.867,
+     "d": 3.149,
+     "text": "Oops. Killing loop. Wait\u2014another four-twenty-nine?"
+    }
+   ]
+  }
+ ]
+}

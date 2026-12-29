@@ -1,0 +1,109 @@
+{
+ "end": 28.364,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.866,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 0.4,
+     "d": 2.796,
+     "text": "Five gold rings launch bright fireworks overhead."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.866,
+   "t1": 7.069,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.866,
+     "d": 2.282,
+     "text": "Ravi watches from the pantry with popcorn."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.069,
+   "t1": 10.989,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.069,
+     "d": 3.001,
+     "text": "Thursday's ninety-minute All-Hands lit the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.989,
+   "t1": 14.235,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.989,
+     "d": 2.326,
+     "text": "Ring two flashed at, Lean and agile."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.235,
+   "t1": 17.883,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.235,
+     "d": 2.578,
+     "text": "Leo leaned in and whispered, One big family."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.883,
+   "t1": 21.79,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.883,
+     "d": 2.837,
+     "text": "Sparklers rained while his mic stayed wide open."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.79,
+   "t1": 25.44,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.79,
+     "d": 2.73,
+     "text": "Everyone turned toward his glowing firework crown."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.44,
+   "t1": 28.364,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.44,
+     "d": 1.913,
+     "text": "Mute before celebrating your bingo."
+    }
+   ]
+  }
+ ]
+}

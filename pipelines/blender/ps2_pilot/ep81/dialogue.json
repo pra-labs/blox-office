@@ -1,0 +1,132 @@
+{
+ "title": "ep81-runbook-rot",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Database stalled! Production reads are timing out!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Calling from home: run wiki step three now!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Pasted step three. Why are disks spinning down?!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Uh, step three just wiped our healthy replica.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Wait, didn't someone update that doc in twenty-twenty-four?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Last edit says Leo, two years ago!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Triggering emergency restore. Deleting stale runbooks.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Good call. Wait\u2014check step four first?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.8
+  }
+ ]
+}

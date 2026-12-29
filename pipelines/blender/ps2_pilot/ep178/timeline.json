@@ -1,0 +1,109 @@
+{
+ "end": 27.346,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 2.859,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 1.889,
+     "text": "Finish your queue, and you walk light."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 2.859,
+   "t1": 6.623,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 2.859,
+     "d": 2.804,
+     "text": "Sam had one messy refactor he kept delaying."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.623,
+   "t1": 10.007,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 6.623,
+     "d": 2.424,
+     "text": "Clank. One heavy black ball chained above him."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.007,
+   "t1": 14.458,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.007,
+     "d": 3.491,
+     "text": "Four iron orbs clanged loudly everywhere he walked."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.458,
+   "t1": 17.91,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.458,
+     "d": 2.492,
+     "text": "Their weight dragged Sam's heels across the carpet."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.91,
+   "t1": 21.267,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 17.91,
+     "d": 2.398,
+     "text": "His chair groaned rolling two inches per minute."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.267,
+   "t1": 24.754,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 21.267,
+     "d": 2.526,
+     "text": "\"Why not finish the first one?\" Ravi asked."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.754,
+   "t1": 27.346,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 24.754,
+     "d": 1.652,
+     "text": "Stop rolling debt into Monday."
+    }
+   ]
+  }
+ ]
+}

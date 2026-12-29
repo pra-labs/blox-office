@@ -1,0 +1,109 @@
+{
+ "end": 29.175,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.98,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.85,
+     "text": "Clear requirements stay short, crisp, and easy."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.98,
+   "t1": 7.285,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.98,
+     "d": 2.325,
+     "text": "He built half the dashboard before lunch."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.285,
+   "t1": 11.148,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.285,
+     "d": 2.884,
+     "text": "\"Small pivot! Make it mobile-first and real-time.\""
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.148,
+   "t1": 14.761,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.148,
+     "d": 2.793,
+     "text": "Tuesday's \"branding refresh\" unrolled thirty more."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.761,
+   "t1": 18.772,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.761,
+     "d": 2.871,
+     "text": "Ravi tripped twice carrying coffee from the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.772,
+   "t1": 23.192,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.772,
+     "d": 3.279,
+     "text": "Sam's glowing scroll flooded the entire office floor."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.192,
+   "t1": 26.621,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 23.192,
+     "d": 2.289,
+     "text": "Mia held one sticky note above the waves."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.621,
+   "t1": 29.175,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.621,
+     "d": 1.504,
+     "text": "Freeze the spec before building."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 29.187,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.337,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 3.297,
+     "text": "Minor typos burn like tiny blue birthday candles."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.337,
+   "t1": 8.257,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.337,
+     "d": 3.16,
+     "text": "Critical outages roar like giant red bonfires."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.257,
+   "t1": 11.908,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.257,
+     "d": 2.76,
+     "text": "I file a P0 and tag Leo immediately."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.908,
+   "t1": 15.386,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.908,
+     "d": 2.588,
+     "text": "So he quietly edits it to P3 cosmetic."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.386,
+   "t1": 18.974,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.386,
+     "d": 2.698,
+     "text": "Leo smiles calmly and walks toward the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.974,
+   "t1": 22.926,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.974,
+     "d": 3.062,
+     "text": "His tiny candle explodes into a roaring inferno."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.926,
+   "t1": 26.434,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.926,
+     "d": 2.618,
+     "text": "Sam grabs an extinguisher beside the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.434,
+   "t1": 29.187,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.434,
+     "d": 1.853,
+     "text": "Renaming fires won't cool them."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "ep128-wip-do-not-merge",
+ "season": "s2",
+ "seed": 177016974,
+ "cast": {
+  "LEO": {
+   "archetype": "boss",
+   "kokoro": "am_adam",
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "MIA": {
+   "archetype": "young_woman",
+   "kokoro": "af_heart",
+   "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "archetype": "jersey_guy",
+   "kokoro": "am_onyx",
+   "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  },
+  "SAM": {
+   "archetype": "office_guy",
+   "kokoro": "am_puck",
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Amber warns everyone off the merge button.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.68,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Mia opens a half-built prototype with raw hooks.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.09
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Then Ravi strolls past Mia's cubicle chasing wins.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.09
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Ravi smiles helpfully and hits Squash and Merge.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.09
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Klaxons rock the monitor wall as tables drop.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.09
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Fake profiles flood screens across the floor.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.93
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia stares back, clutching cold pantry coffee.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.93
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Read the title before hitting merge.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.18
+  }
+ ]
+}

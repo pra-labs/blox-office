@@ -1,0 +1,88 @@
+{
+ "ep_id": "ep201",
+ "lines": [
+  {
+   "shot": 1,
+   "speaker": "LEO",
+   "character": "old_man",
+   "text": "[dialogue line 1 for ep201]"
+  },
+  {
+   "shot": 2,
+   "speaker": "MIA",
+   "character": "grandma",
+   "text": "[dialogue line 2 for ep201]"
+  },
+  {
+   "shot": 3,
+   "speaker": "RAVI",
+   "character": "office_guy",
+   "text": "[dialogue line 3 for ep201]"
+  },
+  {
+   "shot": 4,
+   "speaker": "SAM",
+   "character": "young_woman",
+   "text": "[dialogue line 4 for ep201]"
+  },
+  {
+   "shot": 5,
+   "speaker": "LEO",
+   "character": "old_man",
+   "text": "[dialogue line 5 for ep201]"
+  },
+  {
+   "shot": 6,
+   "speaker": "MIA",
+   "character": "grandma",
+   "text": "[dialogue line 6 for ep201]"
+  },
+  {
+   "shot": 7,
+   "speaker": "RAVI",
+   "character": "office_guy",
+   "text": "[dialogue line 7 for ep201]"
+  },
+  {
+   "shot": 8,
+   "speaker": "SAM",
+   "character": "young_woman",
+   "text": "[dialogue line 8 for ep201]"
+  }
+ ],
+ "source": "cleanup_stub",
+ "cast": {
+  "LEO": {
+   "kokoro": "bf_emma",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "bm_george",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "am_puck",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "af_heart",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ }
+}

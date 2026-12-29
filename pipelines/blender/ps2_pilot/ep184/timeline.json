@@ -1,0 +1,109 @@
+{
+ "end": 27.685,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.074,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.213,
+     "text": "Mia trusts real fixes over blind restart scripts."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.074,
+   "t1": 7.24,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.074,
+     "d": 2.457,
+     "text": "Tired of waking up, Ravi writes one macro."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.24,
+   "t1": 10.433,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.24,
+     "d": 2.482,
+     "text": "His ring shines emerald as he leaves work."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.433,
+   "t1": 13.931,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 10.433,
+     "d": 2.898,
+     "text": "Ravi's script fires, kicking every server offline."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.931,
+   "t1": 18.082,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 13.931,
+     "d": 3.441,
+     "text": "Overhead, Ravi's halo turns into a screaming sawblade."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.082,
+   "t1": 21.203,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.082,
+     "d": 2.411,
+     "text": "The monitor wall flickers like a broken sign."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.203,
+   "t1": 24.903,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 21.203,
+     "d": 3.1,
+     "text": "\"Look! Zero gap between crashes!\" Ravi yells."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.903,
+   "t1": 27.685,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 24.903,
+     "d": 1.991,
+     "text": "Restart loops only speed crashes."
+    }
+   ]
+  }
+ ]
+}

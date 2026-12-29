@@ -1,0 +1,109 @@
+{
+ "end": 27.125,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.391,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 0.4,
+     "d": 2.451,
+     "text": "One real meeting gives one single doll."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.391,
+   "t1": 7.061,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.391,
+     "d": 2.88,
+     "text": "Prep calls pop open smaller dolls inside."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.061,
+   "t1": 10.546,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.061,
+     "d": 2.565,
+     "text": "Mia refuses prep syncs and keeps just one."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.546,
+   "t1": 14.025,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 10.546,
+     "d": 2.689,
+     "text": "On Monday, Leo wanted Friday's demo perfect."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.025,
+   "t1": 17.117,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.025,
+     "d": 2.302,
+     "text": "Pop! Two dolls hovered over every chair."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.117,
+   "t1": 19.863,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 17.117,
+     "d": 2.086,
+     "text": "Pop! Four wooden dolls rattled overhead."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 19.863,
+   "t1": 23.744,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.863,
+     "d": 2.961,
+     "text": "Sixteen tiny dolls orbited Sam like angry bees."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.744,
+   "t1": 27.125,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.744,
+     "d": 2.321,
+     "text": "Stop scheduling meetings to plan meetings."
+    }
+   ]
+  }
+ ]
+}

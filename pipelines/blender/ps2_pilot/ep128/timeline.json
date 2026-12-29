@@ -1,0 +1,109 @@
+{
+ "end": 28.997,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.17,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.09,
+     "text": "Amber warns everyone off the merge button."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.17,
+   "t1": 7.328,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.17,
+     "d": 3.068,
+     "text": "Mia opens a half-built prototype with raw hooks."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.328,
+   "t1": 11.391,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.328,
+     "d": 2.973,
+     "text": "Then Ravi strolls past Mia's cubicle chasing wins."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.391,
+   "t1": 15.117,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.391,
+     "d": 2.637,
+     "text": "Ravi smiles helpfully and hits Squash and Merge."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.117,
+   "t1": 18.981,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.117,
+     "d": 2.773,
+     "text": "Klaxons rock the monitor wall as tables drop."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.981,
+   "t1": 22.302,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 18.981,
+     "d": 2.391,
+     "text": "Fake profiles flood screens across the floor."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.302,
+   "t1": 26.081,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.302,
+     "d": 2.849,
+     "text": "Mia stares back, clutching cold pantry coffee."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.081,
+   "t1": 28.997,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.081,
+     "d": 1.736,
+     "text": "Read the title before hitting merge."
+    }
+   ]
+  }
+ ]
+}

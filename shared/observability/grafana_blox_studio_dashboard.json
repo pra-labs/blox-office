@@ -1,0 +1,87 @@
+{
+  "title": "Blox Studio — PS2 Pipeline & IG API",
+  "uid": "blox-studio-ps2-v1",
+  "schemaVersion": 39,
+  "version": 1,
+  "tags": ["blox-studio", "ps2", "instagram"],
+  "timezone": "browser",
+  "refresh": "1m",
+  "panels": [
+    {
+      "id": 1,
+      "type": "row",
+      "title": "Queue & Readiness",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 0 }
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "HOLD_NO_POST Count",
+      "gridPos": { "h": 4, "w": 12, "x": 0, "y": 1 },
+      "targets": [{ "expr": "blox_queue_hold_no_post_total" }]
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "READY_FOR_DEFERRED_RENDER Seasons",
+      "gridPos": { "h": 4, "w": 12, "x": 12, "y": 1 },
+      "targets": [{ "expr": "blox_seasons_ready_total" }]
+    },
+    {
+      "id": 5,
+      "type": "row",
+      "title": "Render & Audio SLOs",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 5 }
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "Render Duration p50 / p95 (s)",
+      "gridPos": { "h": 6, "w": 12, "x": 0, "y": 6 },
+      "targets": [
+        { "expr": "histogram_quantile(0.50, rate(blox_render_duration_seconds_bucket[1h]))", "legendFormat": "p50" },
+        { "expr": "histogram_quantile(0.95, rate(blox_render_duration_seconds_bucket[1h]))", "legendFormat": "p95" }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "timeseries",
+      "title": "Audio LUFS Drift & True Peak Violations",
+      "gridPos": { "h": 6, "w": 12, "x": 12, "y": 6 },
+      "targets": [
+        { "expr": "blox_audio_lufs - (-16.0)", "legendFormat": "LUFS drift" },
+        { "expr": "rate(blox_audio_true_peak_violations_total[1h])", "legendFormat": ">-2.0 dBTP" }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "row",
+      "title": "API & Quota Health",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 12 }
+    },
+    {
+      "id": 9,
+      "type": "timeseries",
+      "title": "Graph API 4xx / 5xx & Poll Latency",
+      "gridPos": { "h": 6, "w": 12, "x": 0, "y": 13 },
+      "targets": [
+        { "expr": "sum by (http_status) (rate(blox_ig_api_calls_total{http_status=~\"4..|5..\"}[15m]))", "legendFormat": "{{http_status}}" },
+        { "expr": "histogram_quantile(0.95, rate(blox_ig_poll_latency_seconds_bucket[15m]))", "legendFormat": "poll p95 (s)" }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "stat",
+      "title": "IG Token Expiry (days — alert <14d)",
+      "gridPos": { "h": 6, "w": 6, "x": 12, "y": 13 },
+      "targets": [{ "expr": "blox_ig_token_expiry_days" }]
+    },
+    {
+      "id": 11,
+      "type": "stat",
+      "title": "Quota Remaining (copilot / nemotron)",
+      "gridPos": { "h": 6, "w": 6, "x": 18, "y": 13 },
+      "targets": [{ "expr": "blox_ai_quota_remaining" }]
+    }
+  ]
+}

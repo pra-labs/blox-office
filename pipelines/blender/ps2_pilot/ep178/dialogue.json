@@ -1,0 +1,130 @@
+{
+ "title": "ep178-sprint-carryover-anchor",
+ "season": "s3",
+ "seed": 171557931,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Finish your queue, and you walk light.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.57,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Sam had one messy refactor he kept delaying.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Clank. One heavy black ball chained above him.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Four iron orbs clanged loudly everywhere he walked.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Their weight dragged Sam's heels across the carpet.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "His chair groaned rolling two inches per minute.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "\"Why not finish the first one?\" Ravi asked.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.96
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Stop rolling debt into Monday.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.94
+  }
+ ]
+}

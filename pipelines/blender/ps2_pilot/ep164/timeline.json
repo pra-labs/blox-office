@@ -1,0 +1,109 @@
+{
+ "end": 25.827,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.214,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.284,
+     "text": "Normal work caps everyone at two hourly."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.214,
+   "t1": 6.45,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.214,
+     "d": 2.456,
+     "text": "Mia glides smoothly past the glass room."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.45,
+   "t1": 10.048,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 6.45,
+     "d": 2.688,
+     "text": "Suddenly, Free Ice Cream flashes on the wall."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.048,
+   "t1": 13.598,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 10.048,
+     "d": 2.77,
+     "text": "Ten, fifteen, twenty-five miles down the aisle."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.598,
+   "t1": 16.251,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.598,
+     "d": 1.873,
+     "text": "Leo and Ravi dive through the doorway."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.251,
+   "t1": 19.808,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 16.251,
+     "d": 2.777,
+     "text": "Inside sits one tub marked Broccoli Puree."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 19.808,
+   "t1": 22.896,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.808,
+     "d": 2.308,
+     "text": "Nobody speaks for five very long seconds."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 22.896,
+   "t1": 25.827,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.896,
+     "d": 1.891,
+     "text": "Verify the treat before you sprint."
+    }
+   ]
+  }
+ ]
+}

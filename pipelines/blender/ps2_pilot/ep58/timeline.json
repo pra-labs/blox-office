@@ -1,0 +1,109 @@
+{
+ "end": 29.309,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.738,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.758,
+     "text": "Thanks for joining. Sixty minutes on footer fonts."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.738,
+   "t1": 7.284,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.738,
+     "d": 1.566,
+     "text": "Couldn't this be a two-line email?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.284,
+   "t1": 10.677,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.284,
+     "d": 2.413,
+     "text": "Slide twelve shows subtle kerning differences."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.677,
+   "t1": 13.841,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 10.677,
+     "d": 2.184,
+     "text": "We are literally twenty minutes into Helvetica."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.841,
+   "t1": 17.137,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 13.841,
+     "d": 2.316,
+     "text": "My chair sank three inches from boredom."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.137,
+   "t1": 20.415,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.137,
+     "d": 2.298,
+     "text": "Any strong opinions before slide thirty?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.415,
+   "t1": 25.343,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.415,
+     "d": 3.948,
+     "text": "Email leo@example.invalid with one sentence next time."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.343,
+   "t1": 29.309,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.343,
+     "d": 2.986,
+     "text": "Great feedback! Scheduling a follow-up. Sixty minutes."
+    }
+   ]
+  }
+ ]
+}

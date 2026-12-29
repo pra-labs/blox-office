@@ -1,0 +1,109 @@
+{
+ "end": 28.267,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.733,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.833,
+     "text": "Skipping prep. Sharing my entire desktop screen."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.733,
+   "t1": 7.922,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.733,
+     "d": 2.289,
+     "text": "Leo, never share full screen on demos."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.922,
+   "t1": 10.857,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.922,
+     "d": 2.035,
+     "text": "Relax, what could possibly pop up here?"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.857,
+   "t1": 13.885,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.857,
+     "d": 2.128,
+     "text": "Why does that tab say Best Resumes?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.885,
+   "t1": 17.468,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 13.885,
+     "d": 2.683,
+     "text": "And an open draft to jobs@example.invalid?"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.468,
+   "t1": 20.71,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.468,
+     "d": 2.342,
+     "text": "That is my cousin's browser window, I swear!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.71,
+   "t1": 24.488,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.71,
+     "d": 2.878,
+     "text": "Blanking the projector before HR walks past."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.488,
+   "t1": 28.267,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.488,
+     "d": 2.879,
+     "text": "Thanks. Switching windows cleanly. Sharing desktop."
+    }
+   ]
+  }
+ ]
+}

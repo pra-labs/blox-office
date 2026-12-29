@@ -1,0 +1,130 @@
+{
+ "title": "ep181-hackathon-vs-backlog",
+ "season": "s3",
+ "seed": 3114352588,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Flashy demos turn the whole halo blinding gold.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.79,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "His halo stayed duller than cubicle carpet.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.9
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Then company Hack Day began Friday morning.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.9
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "He wired a webcam to count leftover donuts.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.04
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ding! Ravi's halo erupted into sparkling twenty-four-karat gold.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.04
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Leo clapped wildly and handed over first prize.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.04
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "\"DonutAI doesn't handle refunds,\" Sam muttered.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.75
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Flashy demos always steal the trophy.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.15
+  }
+ ]
+}

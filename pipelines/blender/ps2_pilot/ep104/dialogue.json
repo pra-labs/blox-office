@@ -1,0 +1,138 @@
+{
+  "title": "ep104-console-log-cleanup",
+  "season": "s2",
+  "seed": 3576201148,
+  "cast": {
+    "LEO": {
+      "archetype": "boss",
+      "kokoro": "am_adam",
+      "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+      "settings": [
+        0.4,
+        0.8,
+        0.45
+      ]
+    },
+    "MIA": {
+      "archetype": "young_woman",
+      "kokoro": "af_heart",
+      "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+      "settings": [
+        0.5,
+        0.8,
+        0.35
+      ]
+    },
+    "RAVI": {
+      "archetype": "jersey_guy",
+      "kokoro": "am_onyx",
+      "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+      "settings": [
+        0.55,
+        0.75,
+        0.15
+      ]
+    },
+    "SAM": {
+      "archetype": "office_guy",
+      "kokoro": "am_puck",
+      "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+      "settings": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    }
+  },
+  "shots": [
+    {
+      "name": "s01",
+      "lines": [
+        {
+          "who": "MIA",
+          "text": "Clean structured logs keep the speaker muted small.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.46,
+      "lead": 0.4
+    },
+    {
+      "name": "s02",
+      "lines": [
+        {
+          "who": "SAM",
+          "text": "Leo spends all morning hunting a discount glitch.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.71
+    },
+    {
+      "name": "s03",
+      "lines": [
+        {
+          "who": "MIA",
+          "text": "He fixes the math and merges before lunch.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.71
+    },
+    {
+      "name": "s04",
+      "lines": [
+        {
+          "who": "SAM",
+          "text": "On deploy, ten thousand buyers hit that loop.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.71
+    },
+    {
+      "name": "s05",
+      "lines": [
+        {
+          "who": "RAVI",
+          "text": "Our logging server fills and crashes in seconds.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.71
+    },
+    {
+      "name": "s06",
+      "lines": [
+        {
+          "who": "MIA",
+          "text": "Sam drops his sandwich onto the pantry floor.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.71
+    },
+    {
+      "name": "s07",
+      "lines": [
+        {
+          "who": "LEO",
+          "text": "Leo blushes red and deletes line forty-two fast.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.71
+    },
+    {
+      "name": "s08",
+      "lines": [
+        {
+          "who": "SAM",
+          "text": "Remove debug logs before merging.",
+          "pre": 0.0
+        }
+      ],
+      "after": 0.79
+    }
+  ]
+}

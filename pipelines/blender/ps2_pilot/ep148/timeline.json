@@ -1,0 +1,109 @@
+{
+ "end": 29.046,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.746,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.556,
+     "text": "Mia's dial ticks cleanly through morning tasks."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.746,
+   "t1": 7.041,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 3.746,
+     "d": 2.255,
+     "text": "Sam's needle holds steady at his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.041,
+   "t1": 10.533,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.041,
+     "d": 2.452,
+     "text": "Ravi keeps pace beside the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.533,
+   "t1": 14.7,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 10.533,
+     "d": 2.957,
+     "text": "At eight-thirty, Leo finds one dark-roast scoop left."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.7,
+   "t1": 18.59,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.7,
+     "d": 2.85,
+     "text": "By nine-thirty, everyone pours their second mug."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.59,
+   "t1": 22.419,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.59,
+     "d": 2.788,
+     "text": "Needles freeze sideways like broken clock hands."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.419,
+   "t1": 25.855,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.419,
+     "d": 2.226,
+     "text": "Three heads drop onto desks in slow motion."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.855,
+   "t1": 29.046,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 25.855,
+     "d": 1.921,
+     "text": "Never swap the regular coffee pot."
+    }
+   ]
+  }
+ ]
+}

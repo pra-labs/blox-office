@@ -1,6 +1,7 @@
 [INSTAGRAM REELS]
 Title: The Live Schema Migration
 Hook: Running ALTER TABLE on prod right now.
-Caption: Without expand-and-contract, one migration locks the table and every checkout write queues behind it. Add the column as nullable, backfill in batches, and rehearse twice.
+Caption:
+Without expand-and-contract, one migration locks the table and every checkout write queues behind it. Add the column as nullable, backfill in batches, and rehearse twice.
 Hashtags: #ps2style #softwarehumor #devlife #databases #migrations #techcomedy #shorts
 CTA: Follow for the next episode, and save this before your next migration.

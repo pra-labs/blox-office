@@ -1,0 +1,109 @@
+{
+ "end": 30.17,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.37,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.02,
+     "text": "Save Urgent tags for disasters, and stay small."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.37,
+   "t1": 7.891,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.37,
+     "d": 2.491,
+     "text": "Ravi uses zero marks inside his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.891,
+   "t1": 11.74,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.891,
+     "d": 2.819,
+     "text": "Leo begs everyone to respect priority flags."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.74,
+   "t1": 15.743,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.74,
+     "d": 2.973,
+     "text": "Missing pantry spoons? Urgent with three sirens."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.743,
+   "t1": 19.264,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.743,
+     "d": 2.491,
+     "text": "Soon Sam's exclamation tower scraped the ceiling."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.264,
+   "t1": 23.358,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.264,
+     "d": 3.064,
+     "text": "Sam waved both arms, spamming Urgent everywhere."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.358,
+   "t1": 26.771,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 23.358,
+     "d": 2.383,
+     "text": "Smoke filled the cubicles before anyone checked."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.771,
+   "t1": 30.17,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 26.771,
+     "d": 2.139,
+     "text": "When everything is urgent, nothing is."
+    }
+   ]
+  }
+ ]
+}

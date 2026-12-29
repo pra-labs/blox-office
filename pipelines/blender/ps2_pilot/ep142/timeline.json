@@ -1,0 +1,109 @@
+{
+ "end": 30.344,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.94,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.65,
+     "text": "When code crashes, bubbles pop so devs notice."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.94,
+   "t1": 8.161,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.94,
+     "d": 3.241,
+     "text": "Sam logs crashes cleanly before requesting reviews."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.161,
+   "t1": 12.458,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.161,
+     "d": 3.157,
+     "text": "Today, Ravi's billing script fails during Leo's review."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.458,
+   "t1": 15.584,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.458,
+     "d": 2.307,
+     "text": "No logs, no alerts\u2014just empty brackets."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.584,
+   "t1": 19.088,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.584,
+     "d": 2.364,
+     "text": "The blimp bumps the ceiling above his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.088,
+   "t1": 22.679,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.088,
+     "d": 2.45,
+     "text": "When that purple blimp hits monitors, it bursts."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.679,
+   "t1": 26.659,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 22.679,
+     "d": 3.001,
+     "text": "Ravi shrugs, \"Hey, zero crashes showed onscreen!\""
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.659,
+   "t1": 30.344,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.659,
+     "d": 2.465,
+     "text": "Swallowed errors always explode twice harder."
+    }
+   ]
+  }
+ ]
+}

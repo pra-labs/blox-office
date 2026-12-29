@@ -1,0 +1,109 @@
+{
+ "end": 27.118,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.486,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 1.0,
+     "d": 2.686,
+     "text": "Tweaked a branch script. Walking to the cooler."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.486,
+   "t1": 7.464,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.486,
+     "d": 2.178,
+     "text": "Why are forty-nine builds stuck ahead of mine?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.464,
+   "t1": 11.055,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.464,
+     "d": 2.791,
+     "text": "Ravi's pipeline commits to itself on every run!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.055,
+   "t1": 14.692,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.055,
+     "d": 2.837,
+     "text": "Fifty phantom jobs just starved forty engineers!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.692,
+   "t1": 17.774,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.692,
+     "d": 2.282,
+     "text": "My one-line typo fix needs two hours?!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.774,
+   "t1": 20.618,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.774,
+     "d": 2.044,
+     "text": "At least our build runners feel busy?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.618,
+   "t1": 23.739,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.618,
+     "d": 2.321,
+     "text": "Yanking the webhook token right out of CI."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.739,
+   "t1": 27.118,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 23.739,
+     "d": 2.58,
+     "text": "Queue drained. Now nobody touch branch scripts."
+    }
+   ]
+  }
+ ]
+}

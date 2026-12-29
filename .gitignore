@@ -30,3 +30,7 @@ pipelines/_archive/
 
 # local review screenshots
 screenshots/
+
+# YouTube OAuth client and token (never commit)
+shared/tools/youtube_client_secret.json
+shared/tools/youtube_token.json

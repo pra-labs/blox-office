@@ -1,0 +1,109 @@
+{
+ "end": 29.162,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.401,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.37,
+     "text": "Booked four quick alignment blocks this morning."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.401,
+   "t1": 7.333,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.401,
+     "d": 1.902,
+     "text": "You double-booked right over sprint coding."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.333,
+   "t1": 11.499,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.333,
+     "d": 3.136,
+     "text": "My whole afternoon is solid red rectangles."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.499,
+   "t1": 15.397,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.499,
+     "d": 2.867,
+     "text": "Clicking decline on every unlabelled invite."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.397,
+   "t1": 19.008,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.397,
+     "d": 2.582,
+     "text": "Wait, one Urgent Alignment slot just freed up."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.008,
+   "t1": 22.098,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.008,
+     "d": 2.06,
+     "text": "That is my fifteen-minute lunch by the cooler."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.098,
+   "t1": 25.416,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.098,
+     "d": 2.288,
+     "text": "Awesome, dropping thirty minutes there. Ready?"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.416,
+   "t1": 29.162,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 25.416,
+     "d": 2.716,
+     "text": "Declined. Try booking tomorrow's alignment."
+    }
+   ]
+  }
+ ]
+}

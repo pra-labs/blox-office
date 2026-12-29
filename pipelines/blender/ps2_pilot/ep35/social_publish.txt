@@ -1,0 +1,8 @@
+# status: pending review
+[INSTAGRAM REELS]
+Title: Zero Edge Case API
+Hook: QA broke checkout in four seconds.
+Caption:
+QA broke checkout in four seconds. I literally just entered quantity zero. The discount engine divided by item count. Who orders zero of a shirt?
+Hashtags: #ps2style #softwarehumor #devlife #techcomedy #shorts #officelife
+CTA: Follow for the next episode.

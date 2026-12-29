@@ -1,0 +1,109 @@
+{
+ "end": 29.691,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.31,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.17,
+     "text": "Mia replies fast, keeping her scale perfectly level."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.31,
+   "t1": 8.1,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.31,
+     "d": 2.801,
+     "text": "Leo watches scales wobble near the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.1,
+   "t1": 11.229,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.1,
+     "d": 2.278,
+     "text": "Sam finally pinged him across the cubicles."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.229,
+   "t1": 15.13,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.229,
+     "d": 2.911,
+     "text": "Ravi felt zero guilt, munching a pantry cookie."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.13,
+   "t1": 19.419,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.13,
+     "d": 3.44,
+     "text": "Instantly, Ravi's overhead scale tipped violently sideways."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.419,
+   "t1": 23.15,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.419,
+     "d": 2.74,
+     "text": "The excuse pan overflowed with heavy red bricks."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.15,
+   "t1": 26.3,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.15,
+     "d": 2.45,
+     "text": "Ravi sighed and finally clicked Approve."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.3,
+   "t1": 29.691,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.3,
+     "d": 2.282,
+     "text": "The scale always spots fake apologies."
+    }
+   ]
+  }
+ ]
+}

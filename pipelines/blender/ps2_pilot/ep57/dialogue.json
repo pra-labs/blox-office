@@ -1,0 +1,132 @@
+{
+ "title": "ep57-calendar-tetris-blocks",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Booked four quick alignment blocks this morning.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "You double-booked right over sprint coding.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "My whole afternoon is solid red rectangles.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Clicking decline on every unlabelled invite.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Wait, one Urgent Alignment slot just freed up.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "That is my fifteen-minute lunch by the cooler.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Awesome, dropping thirty minutes there. Ready?",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Declined. Try booking tomorrow's alignment.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.03
+  }
+ ]
+}

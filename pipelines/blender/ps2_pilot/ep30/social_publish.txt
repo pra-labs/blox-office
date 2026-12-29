@@ -1,6 +1,7 @@
 [INSTAGRAM REELS]
 Title: 4:55 Release Train
 Hook: Five minutes left. Squeeze this PR in.
-Caption: The PR has not passed integration tests, the pipeline skipped half the checks, and the Friday clock is ticking. The train gets halted until Monday.
+Caption:
+The PR has not passed integration tests, the pipeline skipped half the checks, and the Friday clock is ticking. The train gets halted until Monday.
 Hashtags: #ps2style #softwarehumor #devlife #fridaydeploy #cicd #techcomedy #shorts
 CTA: Follow for more, and tell us what your last Friday deploy cost you.

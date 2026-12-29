@@ -1,0 +1,132 @@
+{
+ "title": "ep83-snooze-button-roulette",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Eleven PM alert: production disk ninety-nine percent full.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Tomorrow problem. Snoozing fifteen minutes.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Midnight chime. Leo snoozed it without looking.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Three AM. Logs ate the last ten megabytes.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Nine AM standup: every checkout queue corrupted.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Wait, why won't the database boot up?!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Because you snoozed an outage until morning.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Rough. Can I snooze standup fifteen minutes?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.87
+  }
+ ]
+}

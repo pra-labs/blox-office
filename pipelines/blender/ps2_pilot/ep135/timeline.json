@@ -1,0 +1,109 @@
+{
+ "end": 29.011,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.217,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.097,
+     "text": "Safe environment variables keep the heavy lock shut."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.217,
+   "t1": 8.029,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.217,
+     "d": 2.841,
+     "text": "Mia watches secret scanners on the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.029,
+   "t1": 11.84,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 8.029,
+     "d": 2.842,
+     "text": "He pastes our live admin key inside config."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.84,
+   "t1": 15.204,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.84,
+     "d": 2.394,
+     "text": "Leo sees two lines and approves from pantry."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.204,
+   "t1": 19.188,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.204,
+     "d": 3.154,
+     "text": "Instantly, Ravi's padlock shatters into red sirens."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.188,
+   "t1": 22.71,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 19.188,
+     "d": 2.692,
+     "text": "Alarms shriek while outside bots start knocking."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.71,
+   "t1": 25.83,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.71,
+     "d": 2.29,
+     "text": "Sam sprints across the floor yanking cables."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.83,
+   "t1": 29.011,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.83,
+     "d": 2.091,
+     "text": "Never commit secrets inside your diff."
+    }
+   ]
+  }
+ ]
+}

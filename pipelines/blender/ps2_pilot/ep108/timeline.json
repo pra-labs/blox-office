@@ -1,0 +1,109 @@
+{
+ "end": 25.659,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.721,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 2.781,
+     "text": "One blinking red pixel means your call froze."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.721,
+   "t1": 7.393,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 3.721,
+     "d": 2.882,
+     "text": "Mia spots flaky signals across the cubicles fast."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.393,
+   "t1": 10.283,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.393,
+     "d": 2.219,
+     "text": "Heavy silence fell over the office floor."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.283,
+   "t1": 13.357,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 10.283,
+     "d": 2.404,
+     "text": "He froze mid-sip with eyes wide open."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.357,
+   "t1": 16.273,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 13.357,
+     "d": 2.126,
+     "text": "Leo marched from the wall into the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.273,
+   "t1": 19.752,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 16.273,
+     "d": 2.689,
+     "text": "Then the coffee machine beeped loudly behind him."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 19.752,
+   "t1": 22.881,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 19.752,
+     "d": 2.34,
+     "text": "He grinned weakly, Oops, my audio cut out."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 22.881,
+   "t1": 25.659,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.881,
+     "d": 1.938,
+     "text": "Fake Wi-Fi never fools anyone."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "library": "~/.claude/skills/ps2-story-shorts/library/library.json",
+  "anchors": {
+    "LEO":  {"character": "boss",        "settings": [0.4, 0.8, 0.45]},
+    "SAM":  {"character": "office_guy",  "settings": [0.4, 0.8, 0.4]},
+    "MIA":  {"character": "young_woman", "settings": [0.5, 0.8, 0.35]},
+    "RAVI": {"character": "jersey_guy",  "settings": [0.55, 0.75, 0.15]}
+  },
+  "guest_speaker": "GUEST",
+  "guest_settings": [0.5, 0.8, 0.35],
+  "max_guests_per_episode": 1,
+  "guest_triggers": {
+    "cop":      {"character": "cop",      "pattern": "\\b(cop|cops|police|officer)\\b"},
+    "mom":      {"character": "mom",      "pattern": "\\b(mom|mum|mother)\\b"},
+    "grandma":  {"character": "grandma",  "pattern": "\\b(grandma|granny|grandmother)\\b"}
+  }
+}

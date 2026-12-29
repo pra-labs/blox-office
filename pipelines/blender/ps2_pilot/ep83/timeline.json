@@ -1,0 +1,109 @@
+{
+ "end": 29.665,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.761,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 3.891,
+     "text": "Eleven PM alert: production disk ninety-nine percent full."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.761,
+   "t1": 9.245,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 5.761,
+     "d": 2.614,
+     "text": "Tomorrow problem. Snoozing fifteen minutes."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 9.245,
+   "t1": 12.535,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 9.245,
+     "d": 2.42,
+     "text": "Midnight chime. Leo snoozed it without looking."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.535,
+   "t1": 16.783,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 12.535,
+     "d": 3.377,
+     "text": "Three AM. Logs ate the last ten megabytes."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 16.783,
+   "t1": 20.84,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 16.783,
+     "d": 3.187,
+     "text": "Nine AM standup: every checkout queue corrupted."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 20.84,
+   "t1": 23.621,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 20.84,
+     "d": 1.91,
+     "text": "Wait, why won't the database boot up?!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.621,
+   "t1": 26.521,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 23.621,
+     "d": 2.031,
+     "text": "Because you snoozed an outage until morning."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.521,
+   "t1": 29.665,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.521,
+     "d": 2.274,
+     "text": "Rough. Can I snooze standup fifteen minutes?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "end": 28.645,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.298,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 3.188,
+     "text": "Mia recharges happily during loud team lunches."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.298,
+   "t1": 8.143,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.298,
+     "d": 2.725,
+     "text": "Ravi saves fifty percent for quick coffee runs."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.143,
+   "t1": 11.486,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.143,
+     "d": 2.223,
+     "text": "Leo hits his final ten percent at three."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.486,
+   "t1": 15.54,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.486,
+     "d": 3.094,
+     "text": "Suddenly, lights flash as everyone yells Surprise!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.54,
+   "t1": 18.932,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.54,
+     "d": 2.432,
+     "text": "Instantly, Leo's ring drops straight to zero."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.932,
+   "t1": 22.144,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.932,
+     "d": 2.252,
+     "text": "He stands stiff beside the pantry cooler."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.144,
+   "t1": 25.538,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 22.144,
+     "d": 2.434,
+     "text": "Ravi slides cake into Leo's frozen hand."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.538,
+   "t1": 28.645,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.538,
+     "d": 2.057,
+     "text": "Protect your afternoon social battery."
+    }
+   ]
+  }
+ ]
+}

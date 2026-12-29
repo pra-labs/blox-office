@@ -88,3 +88,7 @@ Wave 3 (ep14 onward) is tracked in `STATUS.md`. The canonical v1 SHA-256 is now 
 ## Tools
 
 See `CLAUDE.md` → Setup.
+
+## Media location
+
+Rendered reel MP4s were moved off the Mac to save space. Copies live on `raspi` under `/data/Work/blox-office/` (paths preserved). See `CLAUDE.md` → Media storage.

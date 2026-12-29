@@ -1,0 +1,109 @@
+{
+ "end": 30.218,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.733,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.653,
+     "text": "Benchmarking ten thousand fake orders right now."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.733,
+   "t1": 8.031,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.733,
+     "d": 2.218,
+     "text": "Did you check the endpoint URL first?"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.031,
+   "t1": 11.47,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.031,
+     "d": 2.359,
+     "text": "Sure, pasted the config straight from Slack."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.47,
+   "t1": 15.145,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.47,
+     "d": 2.595,
+     "text": "Uh, live warehouse stock just hit zero."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.145,
+   "t1": 18.273,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 15.145,
+     "d": 2.048,
+     "text": "Support phones are ringing across the floor."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.273,
+   "t1": 22.849,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.273,
+     "d": 3.496,
+     "text": "Wait, staging.example.invalid charged real cards?!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.849,
+   "t1": 26.901,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 22.849,
+     "d": 2.972,
+     "text": "You pasted prod.example.invalid instead."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.901,
+   "t1": 30.218,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.901,
+     "d": 2.237,
+     "text": "Locking keys now. One more benchmark?"
+    }
+   ]
+  }
+ ]
+}

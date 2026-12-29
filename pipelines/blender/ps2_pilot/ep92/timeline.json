@@ -1,0 +1,109 @@
+{
+ "end": 28.505,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.47,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.67,
+     "text": "Adding one tiny column to live orders at noon."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.47,
+   "t1": 7.784,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.47,
+     "d": 2.513,
+     "text": "That ALTER grabs an exclusive table lock!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.784,
+   "t1": 11.309,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.784,
+     "d": 2.726,
+     "text": "Relax, Postgres finishes in two seconds flat."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.309,
+   "t1": 14.808,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.309,
+     "d": 2.699,
+     "text": "Five thousand checkout carts just timed out waiting!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.808,
+   "t1": 18.578,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.808,
+     "d": 2.97,
+     "text": "Every API worker is stacked behind your lock!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.578,
+   "t1": 21.639,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.578,
+     "d": 2.26,
+     "text": "Why is the entire company waiting on me?!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.639,
+   "t1": 25.653,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.639,
+     "d": 3.214,
+     "text": "Killing his migration query. Traffic flowing again."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.653,
+   "t1": 28.505,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.653,
+     "d": 2.052,
+     "text": "Crisis over. Wait\u2014is it noon already?"
+    }
+   ]
+  }
+ ]
+}

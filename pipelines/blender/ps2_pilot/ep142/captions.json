@@ -1,0 +1,42 @@
+[
+ [
+  0.35,
+  3.3,
+  "SAM: When code crashes, bubbles pop so devs notice."
+ ],
+ [
+  3.89,
+  7.43,
+  "MIA: Sam logs crashes cleanly before requesting reviews."
+ ],
+ [
+  8.11,
+  11.57,
+  "LEO: Today, Ravi's billing script fails during Leo's review."
+ ],
+ [
+  12.41,
+  15.01,
+  "SAM: No logs, no alerts\u2014just empty brackets."
+ ],
+ [
+  15.53,
+  18.2,
+  "LEO: The blimp bumps the ceiling above his cubicle."
+ ],
+ [
+  19.04,
+  21.79,
+  "SAM: When that purple blimp hits monitors, it bursts."
+ ],
+ [
+  22.63,
+  25.93,
+  "RAVI: Ravi shrugs, \"Hey, zero crashes showed onscreen!\""
+ ],
+ [
+  26.61,
+  29.37,
+  "LEO: Swallowed errors always explode twice harder."
+ ]
+]

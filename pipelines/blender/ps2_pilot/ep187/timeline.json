@@ -1,0 +1,109 @@
+{
+ "end": 31.662,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.617,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.467,
+     "text": "Mia guides new hires near the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.617,
+   "t1": 7.836,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 3.617,
+     "d": 3.219,
+     "text": "Monday morning, Leo offers to mentor Ravi cleanly."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.836,
+   "t1": 12.108,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.836,
+     "d": 3.272,
+     "text": "Ravi's gray tag hovers calmly over his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.108,
+   "t1": 16.808,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.108,
+     "d": 3.7,
+     "text": "Minutes later, checkout latency explodes across every graph."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 16.808,
+   "t1": 21.113,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 16.808,
+     "d": 3.305,
+     "text": "Instantly, Ravi's light shadow turns into black iron."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 21.113,
+   "t1": 25.204,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.113,
+     "d": 3.242,
+     "text": "The monitor wall flashes red: MENTOR UNREACHABLE."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 25.204,
+   "t1": 28.69,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.204,
+     "d": 2.486,
+     "text": "Leo lands texting: \"How did our shift go?\""
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 28.69,
+   "t1": 31.662,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 28.69,
+     "d": 2.012,
+     "text": "Shadow means backup, not solo."
+    }
+   ]
+  }
+ ]
+}

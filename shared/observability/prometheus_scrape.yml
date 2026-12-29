@@ -1,0 +1,17 @@
+# Redacted Prometheus / Alloy scrape snippet for https://analytics.pralabs.dev/
+# Replace <EXPORTER_HOST> and <DATASOURCE_UID> in Grafana provisioning.
+scrape_configs:
+  - job_name: blox_studio_pipeline
+    scrape_interval: 60s
+    static_configs:
+      - targets: ["<EXPORTER_HOST>:9105"]
+        labels:
+          service: blox-studio
+          env: prod
+
+  - job_name: blox_studio_node_disk
+    scrape_interval: 60s
+    static_configs:
+      - targets: ["<EXPORTER_HOST>:9100"]
+        labels:
+          service: blox-studio-host

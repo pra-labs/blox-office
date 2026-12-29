@@ -1,0 +1,109 @@
+{
+ "end": 27.699,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.018,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 3.218,
+     "text": "Typed BEGIN, patched one price, smelled fresh espresso."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.018,
+   "t1": 8.104,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.018,
+     "d": 2.286,
+     "text": "Did you leave an uncommitted transaction open?!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.104,
+   "t1": 12.026,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 8.104,
+     "d": 3.122,
+     "text": "Billing jobs just froze solid across every screen!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.026,
+   "t1": 15.405,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 12.026,
+     "d": 2.579,
+     "text": "Who is holding transaction forty-nine hostage?!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.405,
+   "t1": 18.308,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.405,
+     "d": 2.103,
+     "text": "Strolling back from the cooler with oat milk!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.308,
+   "t1": 21.456,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 18.308,
+     "d": 2.348,
+     "text": "You locked live billing for an oat latte?!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.456,
+   "t1": 24.852,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.456,
+     "d": 2.596,
+     "text": "Hitting ROLLBACK on his shell. Billing unlocked."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.852,
+   "t1": 27.699,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.852,
+     "d": 2.047,
+     "text": "Nice! Wait, did my price patch save?"
+    }
+   ]
+  }
+ ]
+}

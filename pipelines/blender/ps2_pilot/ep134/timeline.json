@@ -1,0 +1,109 @@
+{
+ "end": 27.182,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.045,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.4,
+     "d": 2.065,
+     "text": "Mia clears hers before sprints wrap up."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.045,
+   "t1": 5.826,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 3.045,
+     "d": 1.951,
+     "text": "Leo swears he cleans his next week."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 5.826,
+   "t1": 9.716,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 5.826,
+     "d": 2.921,
+     "text": "Ravi thinks one tiny yellow square looks harmless."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.716,
+   "t1": 12.964,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 9.716,
+     "d": 2.418,
+     "text": "Sam waves it through, \"Fix that Tuesday.\""
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 12.964,
+   "t1": 16.936,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 12.964,
+     "d": 3.142,
+     "text": "Instantly, Ravi's yellow note petrifies into amber."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.936,
+   "t1": 21.68,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 16.936,
+     "d": 3.775,
+     "text": "The oldest stone reads: SAM 2019 FIX FRIDAY."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.68,
+   "t1": 24.477,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 21.68,
+     "d": 1.967,
+     "text": "I hand them shovels and lock merges."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.477,
+   "t1": 27.182,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.477,
+     "d": 1.615,
+     "text": "Later never comes for a TODO."
+    }
+   ]
+  }
+ ]
+}

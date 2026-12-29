@@ -1,0 +1,109 @@
+{
+ "end": 30.484,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.239,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 3.599,
+     "text": "Built instant password resets! Writes primary, reads replica."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.239,
+   "t1": 8.223,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 5.239,
+     "d": 2.345,
+     "text": "Never read a replica right after writing!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.223,
+   "t1": 11.59,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 8.223,
+     "d": 2.726,
+     "text": "Replicas scale cleanly for zero extra cost."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.59,
+   "t1": 15.309,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.59,
+     "d": 3.079,
+     "text": "Bulk analytics just pushed replica lag to forty seconds."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.309,
+   "t1": 19.348,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.309,
+     "d": 3.399,
+     "text": "Users reset passwords, log in, and get locked out!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.348,
+   "t1": 23.023,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.348,
+     "d": 3.035,
+     "text": "Impossible! It literally saved two milliseconds ago!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.023,
+   "t1": 26.875,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 23.023,
+     "d": 3.213,
+     "text": "Routing post-write reads to primary. Queues clearing."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.875,
+   "t1": 30.484,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.875,
+     "d": 2.969,
+     "text": "Saved cleanly. Never trust an instant password reset."
+    }
+   ]
+  }
+ ]
+}

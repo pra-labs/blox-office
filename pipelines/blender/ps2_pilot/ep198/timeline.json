@@ -1,0 +1,109 @@
+{
+ "end": 29.976,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.359,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 0.4,
+     "d": 3.069,
+     "text": "Pinned releases glow steady steel-blue across the floor."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.359,
+   "t1": 7.798,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 4.359,
+     "d": 2.459,
+     "text": "I'm Mia, and I refuse mystery builds."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.798,
+   "t1": 11.502,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.798,
+     "d": 2.723,
+     "text": "Ravi hates typing numbers near the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.502,
+   "t1": 15.218,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.502,
+     "d": 2.576,
+     "text": "Too tired to check, he types colon latest."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.218,
+   "t1": 19.324,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 15.218,
+     "d": 3.126,
+     "text": "Half see checkout; half see upside-down banners."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.324,
+   "t1": 23.013,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.324,
+     "d": 2.548,
+     "text": "Ravi peeks out, \"Did my draft branch deploy?\""
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 23.013,
+   "t1": 26.806,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 23.013,
+     "d": 2.814,
+     "text": "I lock manifests to immutable commit hashes."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.806,
+   "t1": 29.976,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 26.806,
+     "d": 1.95,
+     "text": "Pin every tag or gamble production."
+    }
+   ]
+  }
+ ]
+}

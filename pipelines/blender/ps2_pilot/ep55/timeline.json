@@ -1,0 +1,109 @@
+{
+ "end": 29.162,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.626,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.646,
+     "text": "Tiny tax bug. Taping one quick hotfix."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.626,
+   "t1": 7.442,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 4.626,
+     "d": 1.837,
+     "text": "Hotfix one just broke shipping rates."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.442,
+   "t1": 11.457,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.442,
+     "d": 3.035,
+     "text": "Hotfix two fixed shipping, killed promo codes."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.457,
+   "t1": 15.025,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.457,
+     "d": 2.588,
+     "text": "Shipping hotfix three before anyone notices."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.025,
+   "t1": 18.389,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 15.025,
+     "d": 2.384,
+     "text": "Checkout is now paying customers to leave."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.389,
+   "t1": 21.781,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.389,
+     "d": 2.412,
+     "text": "Surely hotfix four stabilizes the math?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.781,
+   "t1": 25.691,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.781,
+     "d": 2.93,
+     "text": "Locking deploys. Rolling back to nine AM."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.691,
+   "t1": 29.162,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.691,
+     "d": 2.492,
+     "text": "Clean board again. Until one tiny tax bug."
+    }
+   ]
+  }
+ ]
+}

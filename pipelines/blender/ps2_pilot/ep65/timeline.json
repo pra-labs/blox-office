@@ -1,0 +1,109 @@
+{
+ "end": 28.255,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.083,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 3.213,
+     "text": "Prod database froze! Keep this outage thread clean."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.083,
+   "t1": 7.918,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.083,
+     "d": 1.964,
+     "text": "Tracing lock queues on node four now."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.918,
+   "t1": 11.032,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.918,
+     "d": 2.244,
+     "text": "Quick question here: any oat milk left?"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.032,
+   "t1": 14.715,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.032,
+     "d": 2.813,
+     "text": "Check the cooler bottom shelf. Almond too?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.715,
+   "t1": 17.649,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.715,
+     "d": 2.064,
+     "text": "Guys, buyers cannot check out right now!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.649,
+   "t1": 21.409,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.649,
+     "d": 2.89,
+     "text": "Also grabbing coffee filters. Prod still down?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.409,
+   "t1": 25.033,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.409,
+     "d": 2.754,
+     "text": "Unplugging the kettle until traffic recovers."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.033,
+   "t1": 28.255,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 25.033,
+     "d": 2.352,
+     "text": "Fair. Node four is clean. Oat milk?"
+    }
+   ]
+  }
+ ]
+}

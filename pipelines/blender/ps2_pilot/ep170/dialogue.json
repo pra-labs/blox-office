@@ -1,0 +1,130 @@
+{
+ "title": "ep170-living-spec-scroll",
+ "season": "s3",
+ "seed": 1641766064,
+ "cast": {
+  "LEO": {
+   "kokoro": "am_fenrir",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "kokoro": "af_sarah",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Clear requirements stay short, crisp, and easy.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.73,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "He built half the dashboard before lunch.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "\"Small pivot! Make it mobile-first and real-time.\"",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.98
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Tuesday's \"branding refresh\" unrolled thirty more.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.82
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ravi tripped twice carrying coffee from the pantry.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.14
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Sam's glowing scroll flooded the entire office floor.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.14
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia held one sticky note above the waves.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.14
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Freeze the spec before building.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.05
+  }
+ ]
+}

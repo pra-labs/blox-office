@@ -1,0 +1,132 @@
+{
+ "title": "ep93-the-stale-read-replica",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Built instant password resets! Writes primary, reads replica.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Never read a replica right after writing!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Replicas scale cleanly for zero extra cost.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Bulk analytics just pushed replica lag to forty seconds.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Users reset passwords, log in, and get locked out!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Impossible! It literally saved two milliseconds ago!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Routing post-write reads to primary. Queues clearing.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Saved cleanly. Never trust an instant password reset.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.64
+  }
+ ]
+}

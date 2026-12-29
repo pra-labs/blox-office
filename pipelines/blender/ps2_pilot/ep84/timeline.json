@@ -1,0 +1,109 @@
+{
+ "end": 26.281,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.549,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 2.749,
+     "text": "Shift over! Everything green, smooth sailing, Mia!"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.549,
+   "t1": 8.004,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.549,
+     "d": 2.654,
+     "text": "Catching the pager keys. Looks oddly quiet."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.004,
+   "t1": 10.568,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.004,
+     "d": 1.764,
+     "text": "Check the muted tab behind his chair."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.568,
+   "t1": 14.288,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 10.568,
+     "d": 2.92,
+     "text": "Three hidden pages! Auth queue has been dead an hour!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.288,
+   "t1": 17.924,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 14.288,
+     "d": 2.836,
+     "text": "Leo already put on noise-canceling headphones."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.924,
+   "t1": 20.595,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.924,
+     "d": 1.871,
+     "text": "Hey, it was green ten minutes ago!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.595,
+   "t1": 23.386,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 20.595,
+     "d": 1.992,
+     "text": "Handing the pager right back to you."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 23.386,
+   "t1": 26.281,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 23.386,
+     "d": 2.095,
+     "text": "Rule one: check logs before shift over."
+    }
+   ]
+  }
+ ]
+}

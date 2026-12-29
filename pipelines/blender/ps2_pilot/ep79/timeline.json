@@ -1,0 +1,109 @@
+{
+ "end": 28.343,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.571,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.771,
+     "text": "Four days hunting this memory leak. Zero clues."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.571,
+   "t1": 7.729,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.571,
+     "d": 2.358,
+     "text": "Six empty mugs and the wall is still red."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.729,
+   "t1": 11.413,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.729,
+     "d": 2.884,
+     "text": "Stack traces cover the entire glass whiteboard."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.413,
+   "t1": 14.975,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.413,
+     "d": 2.762,
+     "text": "Cracker break. Wait, did you close that loop?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.975,
+   "t1": 17.483,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 14.975,
+     "d": 1.708,
+     "text": "Which loop? We checked every handler!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.483,
+   "t1": 21.151,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.483,
+     "d": 2.867,
+     "text": "Typed three lines. Hit enter. Check the wall."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.151,
+   "t1": 24.993,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.151,
+     "d": 3.042,
+     "text": "Memory dropped ninety percent. Everything is green!"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.993,
+   "t1": 28.343,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 24.993,
+     "d": 2.55,
+     "text": "Who hired this intern? Another cracker break?"
+    }
+   ]
+  }
+ ]
+}

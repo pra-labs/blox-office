@@ -1,0 +1,109 @@
+{
+ "end": 29.887,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.633,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.493,
+     "text": "Today, Sam submits a clean thirty-line helper."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.633,
+   "t1": 7.319,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 3.633,
+     "d": 2.696,
+     "text": "His ring hits ninety-nine percent, nearly done."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.319,
+   "t1": 11.098,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 7.319,
+     "d": 2.79,
+     "text": "Leo comments, \"Split this into three classes.\""
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.098,
+   "t1": 14.617,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.098,
+     "d": 2.528,
+     "text": "Sam sighs, splits it, and requests review."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.617,
+   "t1": 18.457,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.617,
+     "d": 2.851,
+     "text": "He writes, \"Too complex\u2014inline into one helper!\""
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.457,
+   "t1": 22.669,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 18.457,
+     "d": 3.061,
+     "text": "Dizzy arrows spin above Sam's cubicle like tornadoes."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.669,
+   "t1": 26.721,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 22.669,
+     "d": 2.902,
+     "text": "Both match character for character down to brackets."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 26.721,
+   "t1": 29.887,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 26.721,
+     "d": 1.935,
+     "text": "Stop moving code in endless circles."
+    }
+   ]
+  }
+ ]
+}

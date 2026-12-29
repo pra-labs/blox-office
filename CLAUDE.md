@@ -41,6 +41,26 @@ Build, preview, mix and capture commands, the per-episode scaffold and the timin
 
 Studio rules (camera anchors, lighting `pcall`, rig format, place moves, callmeddy framing and cast rigs) are in `pipelines/roblox/RUNBOOK.md`. Read it before touching a place.
 
+## Media storage (moved to raspi)
+
+To save local disk, the rendered reel MP4s (55 files, ~1.3 GB, paths preserved) were copied to `raspi:/data/Work/blox-office/` on 2026-12-28. The copy was checked file by file for path and byte size. The repo clone on raspi is at `/data/Work/blox-office` (git clone of `pra-labs/blox-office`). Media is gitignored, so it never reaches git. Pull it from raspi when you need a local file.
+
 ## Instagram publishing (Reels)
 
 Workflow and tools live in the `instagram-reels-publish` skill. Never print `shared/tools/ig.env`. Do not post live from this Mac without the user's go-ahead.
+
+## PS2 / Blender render pipeline (S2–S5)
+
+- Season packs: `staging/scripts-bank/ps2_s2_s5_prep/{s2,s3,s4,s5}/` (read-only inputs; `beats_stub.json` `backend` decides the track: `ps2_reels`, `blender_roblox`, or `roblox_studio` = held).
+- PS2 episodes: build with `python3 pipelines/blender/ps2_pilot/batch/build_season.py <s2|s3|s4|s5> <epNNN>` (cast from the script's "Cast mapping" line, else a deterministic rotation; writes `cast_resolved.json`), then render with `batch/render_one.sh <epNNN>`. Renders run in `pipelines/blender/ps2_pilot/epNNN/`, and finishing (captions, loudnorm, frames deleted) is in `_shared/finish_ps2.py`.
+- blender_roblox packs render through `pipelines/blender/render_episode.py --pack <pack> --render`, which needs `preview/vo_timing.json`, `vo_norm.wav` and `captions.ass` in the pack.
+- Limits: at most 2 concurrent Blender workers (17 GB RAM). Delete intermediate `out/f_*.png` frames after each encode. Keep ~6 GB disk free before pausing.
+- Status and QA notes: `staging/scripts-bank/ps2_s2_s5_prep/s2/STATUS.md`.
+
+## YouTube uploads (Blox Office channel)
+
+- The uploader and the 30-minute public job run on OCI only, from `~/yt_queue/` (`yt_queue_upload.py`, `yt_queue_publish.py`, `queue.json`, logs under `~/yt_queue/logs/`). Credentials live in `~/.config/blox-office/youtube/` on OCI (`client_secret.json`, `token.json`); locally, `shared/tools/youtube_*.json` (gitignored).
+- Google's upload limit observed on this channel is about 9 uploads a day. Uploads are private until you publish them; the public job flips one uploaded reel to public every 30 minutes.
+- Re-sign-in weekly while the app is in Testing: `~/.roblox-shorts-venv/bin/python shared/tools/youtube_signin.py`, then copy `shared/tools/youtube_token.json` to OCI.
+- `shared/tools/youtube_publish.py` is a single-video dry-run-first uploader (used for ep01).
+- Never run the live upload or public steps without the user's go-ahead.

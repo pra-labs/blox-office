@@ -1,0 +1,109 @@
+{
+ "end": 28.757,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.862,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 1.0,
+     "d": 3.062,
+     "text": "Friday raid night. Muting PagerDuty till morning."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.862,
+   "t1": 8.803,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.862,
+     "d": 3.14,
+     "text": "Two AM: checkout latency just hit twelve seconds."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.803,
+   "t1": 12.706,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.803,
+     "d": 3.103,
+     "text": "Leo missed three escalations. Now our phones are screaming!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 12.706,
+   "t1": 16.268,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 12.706,
+     "d": 2.762,
+     "text": "Even the cooler rattled from backup sirens!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 16.268,
+   "t1": 19.433,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 16.268,
+     "d": 2.365,
+     "text": "Fixed the pool by four. Zero sleep."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.433,
+   "t1": 22.805,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.433,
+     "d": 2.572,
+     "text": "Morning team! Strolling in with iced matcha."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.805,
+   "t1": 25.421,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.805,
+     "d": 1.815,
+     "text": "Why did you mute on-call during peak?!"
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.421,
+   "t1": 28.757,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.421,
+     "d": 2.536,
+     "text": "Nice quiet night, right? Friday raid night."
+    }
+   ]
+  }
+ ]
+}

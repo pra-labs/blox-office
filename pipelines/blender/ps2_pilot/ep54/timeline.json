@@ -1,0 +1,109 @@
+{
+ "end": 28.139,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.58,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.76,
+     "text": "New PR review record. Approved in two seconds."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.58,
+   "t1": 7.548,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 4.58,
+     "d": 2.148,
+     "text": "It was three thousand lines of CSS."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.548,
+   "t1": 11.371,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 7.548,
+     "d": 3.003,
+     "text": "Styles looked crisp. Typed LGTM from the cooler."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.371,
+   "t1": 14.904,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.371,
+     "d": 2.713,
+     "text": "Funny joke inside line two thousand, right?"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.904,
+   "t1": 18.009,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.904,
+     "d": 2.285,
+     "text": "Why did every user profile just vanish?!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.009,
+   "t1": 21.486,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 18.009,
+     "d": 2.657,
+     "text": "Wait, nobody caught my DROP TABLE test?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.486,
+   "t1": 25.726,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.486,
+     "d": 3.42,
+     "text": "Restoring midnight backups. Two-person rule starts now."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.726,
+   "t1": 28.139,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.726,
+     "d": 1.593,
+     "text": "Totally fair. Looks good to me."
+    }
+   ]
+  }
+ ]
+}

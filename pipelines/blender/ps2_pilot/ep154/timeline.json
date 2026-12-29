@@ -1,0 +1,109 @@
+{
+ "end": 28.177,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.716,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 0.4,
+     "d": 2.396,
+     "text": "Sam plugs in only his laptop and phone."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.716,
+   "t1": 7.129,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.716,
+     "d": 2.414,
+     "text": "Leo wants a mini-cooler and neon sign."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.129,
+   "t1": 10.443,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.129,
+     "d": 2.313,
+     "text": "Then he unplugs Mia's monitor for space."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 10.443,
+   "t1": 14.341,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 10.443,
+     "d": 2.898,
+     "text": "Instantly, his bolt spikes past crimson one-twenty."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.341,
+   "t1": 17.712,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 14.341,
+     "d": 2.37,
+     "text": "Blue sparks crackle behind the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 17.712,
+   "t1": 21.597,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 17.712,
+     "d": 2.885,
+     "text": "Only the pantry microwave hums in darkness."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.597,
+   "t1": 24.472,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.597,
+     "d": 1.875,
+     "text": "Mia shines her phone at Leo's bolt."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.472,
+   "t1": 28.177,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 24.472,
+     "d": 2.465,
+     "text": "Never daisy-chain three office power strips."
+    }
+   ]
+  }
+ ]
+}

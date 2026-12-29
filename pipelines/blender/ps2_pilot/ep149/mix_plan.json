@@ -1,0 +1,73 @@
+{
+  "id": "B05-10",
+  "episode": "ep149-the-stolen-chair",
+  "track": "sdet_reels",
+  "season": "s2",
+  "backend": "blender_roblox",
+  "seed": 3885174827,
+  "duration_sec": 26.7,
+  "target_lufs": -16.0,
+  "target_true_peak_db": -2.0,
+  "true_peak_max_dbtp": -2.0,
+  "lra": 11,
+  "loudnorm": "I=-16.0:TP=-2.0:LRA=11",
+  "loudnorm_passes": 2,
+  "passes": 2,
+  "stems": [
+    "vo",
+    "sfx",
+    "ambience",
+    "music_bed"
+  ],
+  "vo_file": "vo_norm.wav",
+  "cues": [
+    {
+      "timestamp_sec": 0.0,
+      "sfx_id": "whoosh_in",
+      "beat": "s01",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 3.628,
+      "sfx_id": "pop_ui",
+      "beat": "s02",
+      "gain_db": -8.0
+    },
+    {
+      "timestamp_sec": 7.256,
+      "sfx_id": "alert_ping",
+      "beat": "s03",
+      "gain_db": -8.0
+    },
+    {
+      "timestamp_sec": 10.884,
+      "sfx_id": "tick_warn",
+      "beat": "s04",
+      "gain_db": -8.0
+    },
+    {
+      "timestamp_sec": 14.058,
+      "sfx_id": "alarm_rise",
+      "beat": "s05",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 17.232,
+      "sfx_id": "glitch_snap",
+      "beat": "s06",
+      "gain_db": -8.0
+    },
+    {
+      "timestamp_sec": 20.406,
+      "sfx_id": "impact_punch",
+      "beat": "s07",
+      "gain_db": -6.0
+    },
+    {
+      "timestamp_sec": 23.58,
+      "sfx_id": "end_card_sting",
+      "beat": "s08",
+      "gain_db": -6.0
+    }
+  ]
+}

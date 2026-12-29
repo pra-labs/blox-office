@@ -1,0 +1,109 @@
+{
+ "end": 28.618,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.288,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 1.0,
+     "d": 2.488,
+     "text": "Database stalled! Production reads are timing out!"
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.288,
+   "t1": 7.699,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.288,
+     "d": 2.612,
+     "text": "Calling from home: run wiki step three now!"
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.699,
+   "t1": 11.289,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 7.699,
+     "d": 2.79,
+     "text": "Pasted step three. Why are disks spinning down?!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.289,
+   "t1": 15.093,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.289,
+     "d": 3.004,
+     "text": "Uh, step three just wiped our healthy replica."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.093,
+   "t1": 18.846,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 15.093,
+     "d": 2.953,
+     "text": "Wait, didn't someone update that doc in twenty-twenty-four?"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.846,
+   "t1": 21.436,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.846,
+     "d": 1.791,
+     "text": "Last edit says Leo, two years ago!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.436,
+   "t1": 25.742,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.436,
+     "d": 3.506,
+     "text": "Triggering emergency restore. Deleting stale runbooks."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.742,
+   "t1": 28.618,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.742,
+     "d": 2.076,
+     "text": "Good call. Wait\u2014check step four first?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "ep134-todo-will-fix-later",
+ "season": "s2",
+ "seed": 3706483299,
+ "cast": {
+  "LEO": {
+   "archetype": "boss",
+   "kokoro": "am_adam",
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "MIA": {
+   "archetype": "young_woman",
+   "kokoro": "af_heart",
+   "elevenlabs": "FGY2WhTYpPnrIDTdsKH5",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "archetype": "jersey_guy",
+   "kokoro": "am_onyx",
+   "elevenlabs": "SOYHLrjzK2X1ezoPC6cr",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  },
+  "SAM": {
+   "archetype": "office_guy",
+   "kokoro": "am_puck",
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Mia clears hers before sprints wrap up.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.58,
+   "lead": 0.4
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Leo swears he cleans his next week.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.83
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Ravi thinks one tiny yellow square looks harmless.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.97
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Sam waves it through, \"Fix that Tuesday.\"",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.83
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Instantly, Ravi's yellow note petrifies into amber.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.83
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "The oldest stone reads: SAM 2019 FIX FRIDAY.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.97
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "I hand them shovels and lock merges.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.83
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Later never comes for a TODO.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.09
+  }
+ ]
+}

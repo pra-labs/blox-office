@@ -1,0 +1,109 @@
+{
+ "end": 27.971,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 3.352,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 0.4,
+     "d": 2.342,
+     "text": "Leo warns nobody to dodge blockers."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 3.352,
+   "t1": 6.679,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 3.352,
+     "d": 2.297,
+     "text": "She pointed at red alerts flashing overhead."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 6.679,
+   "t1": 9.813,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 6.679,
+     "d": 2.274,
+     "text": "Poof! White smoke swallowed his cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 9.813,
+   "t1": 13.167,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 9.813,
+     "d": 2.154,
+     "text": "Leo coughed and pointed straight at the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 13.167,
+   "t1": 16.84,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 13.167,
+     "d": 2.643,
+     "text": "Suddenly, his jammed lever snapped straight upward."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 16.84,
+   "t1": 20.903,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 16.84,
+     "d": 2.863,
+     "text": "Mia tapped the exact same error line silently."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 20.903,
+   "t1": 24.256,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 20.903,
+     "d": 2.153,
+     "text": "Sam sighed, pulled a chair, and opened logs."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 24.256,
+   "t1": 27.971,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 24.256,
+     "d": 2.455,
+     "text": "Taking it offline only delays fixes."
+    }
+   ]
+  }
+ ]
+}

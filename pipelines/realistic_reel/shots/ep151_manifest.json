@@ -1,0 +1,21 @@
+{
+  "pack": "ep151-oat-milk-shortage",
+  "title": "The Oat Milk Cartel",
+  "primary_set": "lobby_control",
+  "shots": [
+    {
+      "shot": "s01",
+      "speaker": "LEO",
+      "line": "Fresh stock keeps every droplet creamy white.",
+      "environment": "lobby_control",
+      "prompt": "Photorealistic 9:16 vertical DSLR photograph (1080x1920), candid filmic lighting, shallow depth of field. Environment: modern startup open-plan dev floor at dusk, dual monitors, MacBook Pro, mechanical keyboard, iced coffee cup, sticky notes. Subject: calm senior engineer in his mid 40s, tortoiseshell glasses, grey crewneck sweater, lanyard badge, deadpan expression. Action/beat: Fresh stock keeps every droplet creamy white.. NO text overlays, NO watermarks."
+    },
+    {
+      "shot": "s02",
+      "speaker": "RAVI",
+      "line": "Leo guards his iced coffee like royal treasure.",
+      "environment": "lobby_control",
+      "prompt": "Photorealistic 9:16 vertical DSLR photograph (1080x1920), candid filmic lighting, shallow depth of field. Environment: modern startup open-plan dev floor at dusk, dual monitors, MacBook Pro, mechanical keyboard, iced coffee cup, sticky notes. Subject: expressive young South Asian male developer in his late 20s, charcoal hoodie, blue office badge lanyard. Action/beat: Leo guards his iced coffee like royal treasure.. NO text overlays, NO watermarks."
+    }
+  ]
+}

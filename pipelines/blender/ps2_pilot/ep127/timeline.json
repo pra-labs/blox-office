@@ -1,0 +1,109 @@
+{
+ "end": 28.276,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 4.081,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 0.4,
+     "d": 3.041,
+     "text": "Unfixed bugs drift like bright orange balloons."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 4.081,
+   "t1": 7.688,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 4.081,
+     "d": 2.717,
+     "text": "Sam keeps clear skies; Ravi juggles five."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 7.688,
+   "t1": 11.292,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 7.688,
+     "d": 2.564,
+     "text": "I track every thread beside the monitor wall."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.292,
+   "t1": 14.783,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 11.292,
+     "d": 2.601,
+     "text": "Leo hates rewriting logic before snack break."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 14.783,
+   "t1": 18.114,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 14.783,
+     "d": 2.441,
+     "text": "Twelve heavy blocks slam onto Leo's shoulders."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 18.114,
+   "t1": 21.086,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 18.114,
+     "d": 2.082,
+     "text": "Ravi peeks from the pantry, counting weights."
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.086,
+   "t1": 25.198,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 21.086,
+     "d": 3.222,
+     "text": "Leo strains underneath, \"Zero open comments left!\""
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.198,
+   "t1": 28.276,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.198,
+     "d": 1.938,
+     "text": "Resolving a thread isn't fixing code."
+    }
+   ]
+  }
+ ]
+}

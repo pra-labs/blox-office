@@ -1,0 +1,132 @@
+{
+ "title": "ep51-jira-ping-pong",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Checkout just crashed again. Reopened ticket.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Marked it Cannot Reproduce. Looks fine.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Attached full video proof. Back to you.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Works as Designed. Closing for sprint.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Wait, bounced tickets are cloning on the board.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Cart drop rate just hit forty percent.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Fine, I see it now. Opening logs.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Good. Same ticket tomorrow? Reopened.",
+     "pre": 0.0
+    }
+   ],
+   "after": 1.0
+  }
+ ]
+}

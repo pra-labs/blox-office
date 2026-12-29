@@ -1,0 +1,109 @@
+{
+ "end": 28.646,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.151,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 3.221,
+     "text": "My video call froze mid-blink. Bandwidth vanished."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.151,
+   "t1": 8.311,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 5.151,
+     "d": 2.23,
+     "text": "Printers stalled and spreadsheets stopped saving."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.311,
+   "t1": 11.904,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 8.311,
+     "d": 2.663,
+     "text": "Why is one tablet pulling forty gigabytes?"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.904,
+   "t1": 15.554,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 11.904,
+     "d": 2.72,
+     "text": "Hiding behind the toaster. Nobody saw nothing."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.554,
+   "t1": 19.169,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 15.554,
+     "d": 2.685,
+     "text": "Leo, are you patching games on guest Wi-Fi?!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.169,
+   "t1": 22.416,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.169,
+     "d": 2.317,
+     "text": "Thought office fiber had unlimited headroom!"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 22.416,
+   "t1": 25.262,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 22.416,
+     "d": 1.915,
+     "text": "Killing his MAC address on the router."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.262,
+   "t1": 28.646,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 25.262,
+     "d": 2.454,
+     "text": "Hey! My download died at ninety-nine percent!"
+    }
+   ]
+  }
+ ]
+}

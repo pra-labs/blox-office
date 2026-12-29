@@ -1,0 +1,109 @@
+{
+ "end": 29.604,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.689,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 1.0,
+     "d": 3.799,
+     "text": "Staging passed zero errors. Promote exact build eight-one."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.689,
+   "t1": 8.797,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 5.689,
+     "d": 2.218,
+     "text": "Nah, running a fresh prod compile instead."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 8.797,
+   "t1": 11.9,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 8.797,
+     "d": 2.213,
+     "text": "A silent package bump snuck into your build!"
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 11.9,
+   "t1": 15.728,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 11.9,
+     "d": 2.939,
+     "text": "Checkout buttons vanished across live production!"
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 15.728,
+   "t1": 19.026,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 15.728,
+     "d": 2.408,
+     "text": "Staging hash eight-one does not match prod!"
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 19.026,
+   "t1": 21.995,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 19.026,
+     "d": 2.079,
+     "text": "Same branch, slightly different vibes?"
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 21.995,
+   "t1": 25.857,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 21.995,
+     "d": 2.973,
+     "text": "Locking fresh rebuilds behind a steel release gate."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 25.857,
+   "t1": 29.604,
+   "lines": [
+    {
+     "who": "SAM",
+     "t": 25.857,
+     "d": 2.856,
+     "text": "Build once, promote once. Staging passed zero."
+    }
+   ]
+  }
+ ]
+}

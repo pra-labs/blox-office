@@ -1,0 +1,4 @@
+The Empty Catch Block
+
+Caption:
+When code crashes, bubbles pop so devs notice. Sam logs crashes cleanly before requesting reviews.

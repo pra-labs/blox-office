@@ -1,0 +1,132 @@
+{
+ "title": "ep69-ai-hallucinated-package",
+ "cast": {
+  "LEO": {
+   "elevenlabs": "pNInz6obpgDQGcFmaJgB",
+   "kokoro": "am_adam",
+   "settings": [
+    0.4,
+    0.8,
+    0.45
+   ]
+  },
+  "SAM": {
+   "elevenlabs": "TX3LPaxmHKxFdv7VOQHJ",
+   "kokoro": "am_puck",
+   "settings": [
+    0.4,
+    0.8,
+    0.4
+   ]
+  },
+  "MIA": {
+   "elevenlabs": "hpp4J3VqNfWAUOO0d1Us",
+   "kokoro": "af_bella",
+   "settings": [
+    0.5,
+    0.8,
+    0.35
+   ]
+  },
+  "RAVI": {
+   "elevenlabs": "bIHbv24MWmeRgasZH58o",
+   "kokoro": "am_michael",
+   "settings": [
+    0.55,
+    0.75,
+    0.15
+   ]
+  }
+ },
+ "shots": [
+  {
+   "name": "s01",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Bot wrote my payment refactor in ten seconds!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89,
+   "lead": 1.0
+  },
+  {
+   "name": "s02",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "Syntax looks super clean. Approving right now.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  },
+  {
+   "name": "s03",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Did either of you read line one?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  },
+  {
+   "name": "s04",
+   "lines": [
+    {
+     "who": "SAM",
+     "text": "Staging crashed with four-oh-four package errors.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  },
+  {
+   "name": "s05",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Wait, the bot sounded one hundred percent confident!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  },
+  {
+   "name": "s06",
+   "lines": [
+    {
+     "who": "MIA",
+     "text": "Your bot invented a fake dependency from thin air.",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  },
+  {
+   "name": "s07",
+   "lines": [
+    {
+     "who": "LEO",
+     "text": "So who maintains turbo-pay-magic.example.invalid?",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  },
+  {
+   "name": "s08",
+   "lines": [
+    {
+     "who": "RAVI",
+     "text": "Nobody. Asking the bot for a fix!",
+     "pre": 0.0
+    }
+   ],
+   "after": 0.89
+  }
+ ]
+}
