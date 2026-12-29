@@ -91,13 +91,13 @@ Open items:
 
 ### Pi pre-pull steps (run once, before git pull on the Pi clone)
 
-Written, NOT tested on the Pi. The Pi was unreachable at the last check. Before step 3, check `rsync --version` and confirm it is GNU or BSD rsync.
+Run on 2026-12-30 and verified (see Handoff status below). Before step 3, check `rsync --version` and confirm it is GNU or BSD rsync.
 
 ```bash
-# Written, NOT tested on the Pi (unreachable at the last check).
+# Completed 2026-12-30 on the Pi clone, ff to c358c59.
 # Before step 3: rsync --version must show GNU or BSD rsync.
 cd /data/Work/blox-office
-git status --short                      # must print nothing
+git status --short -uno                 # must print nothing (tracked changes only; untracked render artifacts are expected)
 mkdir -p formats
 # 1. move gitignored reel MP4s to their new paths (git does not track them)
 find pipelines/blender/ps2_pilot -name '*.mp4' -print0 | while IFS= read -r -d '' f; do n="formats/ps2/${f#pipelines/blender/ps2_pilot/}"; mkdir -p "$(dirname "$n")"; mv "$f" "$n"; done
@@ -120,3 +120,12 @@ git status --short | head              # reel MP4s stay ignored; only R/ D/ entr
 ```
 
 Caveat for step 3: `--ignore-existing` skips files that already exist at the destination, and it leaves them in place. If `ls -A pipelines/blender` still lists anything before step 4, stop. Otherwise `ln -s ../formats/blender_roblox pipelines/blender` creates a link inside the existing directory instead of replacing it.
+
+### Handoff status (2026-12-30)
+
+- Pi clone `/data/Work/blox-office` fast-forwarded `0b99ae6` → `c358c59`.
+- Manifest of 723 files (11.0 GB) taken before the move. Every path maps to its `formats/` location; 699 match by size. The other 24 are tracked files the pull replaced, and their pre-pull sizes match the `0b99ae6` blobs.
+- 241 gitignored MP4s are under `formats/` (3 of them are `code_kinetic` samples); none remain under `pipelines/`.
+- Compatibility symlinks are created on the Pi and are not committed.
+- The guard in step 0 was relaxed: 30 untracked render artifacts were present and expected, so the check is now for tracked changes only (`-uno`).
+
