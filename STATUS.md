@@ -129,3 +129,14 @@ Caveat for step 3: `--ignore-existing` skips files that already exist at the des
 - Compatibility symlinks are created on the Pi and are not committed.
 - The guard in step 0 was relaxed: 30 untracked render artifacts were present and expected, so the check is now for tracked changes only (`-uno`).
 
+## Instagram batch (2026-12-30)
+
+- Queue state on OCI: `publish/queue.json` is stale (last written 2026-12-28). It showed 15 PENDING Reels that the receipts show as live. The receipts are the source of truth.
+- Batch: 83 unposted slots from the RENDERED table (45 PS2, 38 Roblox office blender). They are in `publish/ig_batch.json` on OCI, with captions in `publish/captions/`.
+- Poster: `shared/tools/ig_batch_post.py` on OCI, run hourly by cron. It posts through `ig_publish.py --live --confirm`. The poster is OCI-only and not committed.
+- First live post: `ps2-ep61` at 2026-12-30 13:01:04 UTC (media id 18109516529646207). Batch status at 13:28 UTC: 1 posted, 82 pending.
+- Expected finish: about 3 Jan 2027, 03:00 UTC, at one post per hour.
+- Captions are the generic channel description for every slot. Per-episode captions are not written yet.
+- Media: hard links in the blox-media folder, named by slot id. The disk is unchanged, and a copy would have taken about 2 GB of its 2.7 GB free.
+- Open: check `publish/run.log` for FAILED slots. Decide whether to commit the poster or keep it OCI-only.
+

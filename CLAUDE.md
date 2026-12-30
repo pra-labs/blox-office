@@ -69,6 +69,13 @@ Reels are gitignored and kept in three places:
 
 Workflow and tools live in the `instagram-reels-publish` skill. Never print `shared/tools/ig.env`. Do not post live from this Mac without the user's go-ahead.
 
+- Live posting runs on OCI only. The batch is `~/blox-office/publish/ig_batch.json` (83 slots queued 2026-12-30: PS2 first, then Roblox office). An OCI cron runs `shared/tools/ig_batch_post.py` at the top of each hour and posts one slot. Lock: `publish/ig_batch.lock`. Log: `publish/run.log`. The poster is OCI-only and not committed.
+- Progress is in `publish/publish-receipts.jsonl`: a live `PUBLISHED` receipt means posted. The batch file's status can lag, so trust the receipts.
+- To stop the batch, remove the cron line that contains `ig_batch_post`.
+- Batch captions are the generic channel description, not per-episode captions.
+- Batch videos are hard links in the blox-media folder, named by slot (for example `ps2-ep61.mp4`). Creating them needed `sudo` because that folder is root-owned.
+- As of 2026-12-30 13:28 UTC: 75 Instagram slots live, 82 queued.
+
 ## PS2 / Blender render pipeline (S2–S5)
 
 Current state (render, storage and posting counts): `formats/blender_roblox/RENDERED.md`. Keep it updated after each batch.
