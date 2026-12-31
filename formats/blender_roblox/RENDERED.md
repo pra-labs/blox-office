@@ -8,7 +8,7 @@ Reconciled 2026-12-30 against OCI (read-only; no OCI changes), the local `format
 - OCI `reels_backup`: 173 MP4s. 93 are finals, 1 is ambiguous (see review), 3 are code_kinetic samples, and 76 are intermediates. The intermediates are removed from this table.
 - OCI YouTube queue: `queue.json` has 96 entries after removing ep65 (9 public, 87 pending). The `ep65.mp4` file is still on disk. The media folder has 80 files.
 - The 74 queue/media-only finals were copied to `reels_backup/queue_only/` on OCI (`cp -n`, sizes verified). They are marked `queue_only` in the OCI Backup column.
-- Instagram: 75 slots live as of 2026-12-30 13:28 UTC (receipts). 82 more are queued in the OCI batch (see CLAUDE.md, Instagram publishing). This table does not track Instagram status per episode.
+- Instagram: 161 unique slots PUBLISHED as of 2026-12-31 13:42 UTC (receipts), matching the account's 161 media. The OCI batch of 83 is complete (83 of 83 PUBLISHED). This table does not track Instagram status per episode. See CLAUDE.md, Instagram publishing.
 - Local: no reel MP4s are stored on the Mac. `Local = scene` means the `.blend` scene is kept under `formats/ps2/<ep>/out/`.
 - Raspi copy: not re-verified in this pass (the Pi was unreachable).
 

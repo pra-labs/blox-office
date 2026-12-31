@@ -129,6 +129,22 @@ Caveat for step 3: `--ignore-existing` skips files that already exist at the des
 - Compatibility symlinks are created on the Pi and are not committed.
 - The guard in step 0 was relaxed: 30 untracked render artifacts were present and expected, so the check is now for tracked changes only (`-uno`).
 
+## Instagram: 2026-12-31 update (supersedes the 2026-12-30 notes below)
+
+- **Batch complete.** 83 of 83 slots PUBLISHED. The account shows 161 media, matching 161 unique PUBLISHED receipts (99 PS2, 38 Blender, 20 SDET `ep01`–`ep20`, 4 `backfill-*`).
+- **Unexplained burst posting.** Three runs posted outside the cron, one publish about a minute apart:
+  - 12:25–12:47 UTC: 22 Reels, PS2 `ep86`–`ep100` and others, with `blender-ep102`. Started by a `flock` + `for i in $(seq 1 70)` loop, parent PID 1. Stopped at 12:47; the in-flight Reel finished at 12:49.
+  - About 12:58–13:20 UTC: a second loop (`seq 1 60`), also parent PID 1. Stopped at 13:20; `blender-ep159` finished at 13:20:41.
+  - 13:28–13:42 UTC: a third run posted the remaining 15 Blender Reels (`ep161`–`ep199`) and ended with "batch complete". No process was running after that.
+  - Searches of OCI (cron, systemd user and system units, profile hooks, tmux/screen, `atq`, shell history) found no launcher. A crontab edit at 12:22:25 UTC (the YouTube/Shivie pause) came two minutes before the first burst, and is the only lead. An `sshd: ubuntu` session open since 2026-12-30 01:46 UTC has no TTY and no child processes; its client IP was not visible from the host.
+  - Both the 13:20 stop and the 12:47 stop were done by hand. Nothing else was touched.
+- **Cadence.** Cron throttled to 03:00 and 15:00 UTC (2 a day), backup `~/crontab.bak-20261231-pre-throttle`. The line is still active; with the batch complete it posts nothing.
+- **Captions.** The 15 pending Blender captions were written to OCI as slug-based drafts before the 13:28 run, with backups in `publish/captions/pre-approved-backup-20261231/`. Gemini is out of the tags; `@remotion` is out; `@BloxOffice24` is removed. The `POST /{media_id}?caption=` edit was tested on `ps2-ep102` and returned `(#3) Unknown method`. The caption was not changed.
+- **Receipts.** Four pre-logging Reels (15–17 Nov) were backfilled, with ids `17965716273248505`, `18075436256767537`, `18008092766991380`, `18129506590852886`.
+- **Token.** Regenerated 2026-12-31 through the Graph API Explorer, with `instagram_manage_insights`, `pages_show_list` and `pages_read_engagement`. Copied to OCI after tests. It holds 23 scopes, including the ads and business scopes, which the owner chose to keep. The Page linked to the account is "Chief Bug Officer". Insights, publishing and comments all return 200.
+- **Meta app.** `cheifbugofficer` (ID `1276375975316935`), Development mode. Privacy policy `https://pralabs.dev/privacy`. Contact `contact@pralabs.dev` (unverified). Business verification and App Review are not done and are not needed for the owner's own account. A submission is listed as in review, which blocks any new submission.
+- **Open.** Find the launcher of the three runs. Decide whether to comment out the cron line now that the batch is complete. Check whether the 15 slug-based Blender captions match their videos. The 2026-12-30 notes below are kept for history.
+
 ## Instagram batch (2026-12-30)
 
 - Queue state on OCI: `publish/queue.json` is stale (last written 2026-12-28). It showed 15 PENDING Reels that the receipts show as live. The receipts are the source of truth.
