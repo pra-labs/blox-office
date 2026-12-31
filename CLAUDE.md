@@ -21,6 +21,7 @@ Repo-local skills live in `.agents/skills/` (index: `.agents/skills/README.md`).
 
 - An episode is a **genre** (`genres/<name>/`: `genre.yaml`, `cast.json`, branding, base map) rendered through a **format** (`formats/<engine>/`, each with a `format.yaml`; index `formats/README.md`). Episode folders live under `episodes/<genre>/`.
 - Stages, in order: script and beats → timings (`shared/tools/sync_timings.py` writes `audio/cues.csv`) → voiceover (`roblox-story-shorts` skill) → render (Blender via `formats/blender_roblox/render_episode.py`, PS2 via `formats/ps2/batch/`, or Roblox Studio) → captions (`captions.ass`) → loudness-normalised mix → final MP4 (`*_final.mp4`) → OCI upload queue or Instagram publishing.
+- Instagram: OCI cron → `shared/tools/ig_batch_post.py` (next slot from `publish/ig_batch.json`, caption from `publish/captions/<slot>.txt`) → `shared/tools/ig_publish.py --live --confirm` (container, status poll, media_publish) → an entry in `publish/publish-receipts.jsonl`.
 
 ## Checks
 
@@ -67,19 +68,15 @@ Reels are gitignored and kept in three places:
 
 ## Instagram publishing (Reels)
 
-Workflow and tools live in the `instagram-reels-publish` skill. Never print `shared/tools/ig.env`. Do not post live from this Mac without the user's go-ahead.
-
-- Live posting runs on OCI only. The batch is `~/blox-office/publish/ig_batch.json`: 83 of 83 slots are PUBLISHED as of 2026-12-31 13:42 UTC. An OCI cron runs `shared/tools/ig_batch_post.py` at 03:00 and 15:00 UTC (2 a day, throttled from hourly on 2026-12-31; backup `~/crontab.bak-20261231-pre-throttle`). Lock: `publish/ig_batch.lock`. Log: `publish/run.log`. The poster is OCI-only and not committed.
-- Progress is in `publish/publish-receipts.jsonl`: a live `PUBLISHED` receipt means posted. The batch file's status can lag, so trust the receipts. As of 2026-12-31: 161 unique PUBLISHED slots (99 PS2, 38 Blender, 20 `ep01`–`ep20` SDET, 4 `backfill-*` for Reels posted before receipt logging on 15–17 Nov). The account shows 161 media, which matches.
-- Receipts are append-only. Backfills are written with `slot_id` `backfill-<media_id>` and a `note`.
-- Every live post in the 2026-12-31 burst (12:25–13:42 UTC) went out through runs nobody approved. The launcher is unidentified; see `STATUS.md` (2026-12-31). Do not start a fast loop. Stop cron-driven posting with the cron line that contains `ig_batch_post` if anything is posting unexpectedly.
-- Caption state: the 83 batch captions in `publish/captions/` are the generic channel text, except the 15 pending Blender slots (`ep161`–`ep199`), which now have slug-based hooks. Those 15 posted 13:28–13:42 UTC. Published Reels cannot be caption-edited: `POST /{media_id}?caption=` returns `(#3) Unknown method`. Do not attempt it. Only Reel delete and repost could change a live caption.
-- Pre-approval caption backups are in `publish/captions/pre-approved-backup-20261231/`.
-- Captions must not name `@BloxOffice24`. The account username is `cheifbugofficer`. Tool tags are `@claudeai` and `@blender.official` only (both checked on instagram.com); `@googlegemini` and `@remotion` are not used in the render or caption code.
-- Batch videos are hard links in the blox-media folder, named by slot (for example `ps2-ep61.mp4`). Creating them needed `sudo` because that folder is root-owned.
-- Token and access: `IG_ACCESS_TOKEN` is in `shared/tools/ig.env` on the Mac and on OCI. It was regenerated 2026-12-31 and copied to OCI after tests. It holds 23 scopes, including `instagram_manage_insights`. Its ads and business scopes are kept on purpose. The Facebook Page linked to the account is "Chief Bug Officer". Insights and publishing both work. The local copy is not to be printed.
-- Meta app: `cheifbugofficer` (ID `1276375975316935`), Development mode, not live. Privacy policy `https://pralabs.dev/privacy`. Contact `contact@pralabs.dev` (still unverified in the dashboard). Business verification and App Review are not done and are not needed for the owner's own account.
-- Read-only snapshot of the account: `publish/account_page_snapshot.json`. The live caption audit is `publish/live_captions_audit.json` (146 posts as of 2026-12-31 13:2x UTC, before the 15 new Reels).
+- Live posting runs on OCI only, from the OCI crontab entry that runs `shared/tools/ig_batch_post.py` (flock-wrapped, lock `publish/ig_batch.lock`, log `publish/run.log`). Do not run `ig_publish.py --live` or `ig_schedule.py run` from this Mac.
+- Posting cadence is set by that cron entry, not by this file. For current schedule and batch state, read the OCI crontab, `publish/ig_batch.json` and `publish/publish-receipts.jsonl`. Trust the receipts over the batch file's status.
+- Receipts are append-only. `ig_publish.py` refuses a slot with a PUBLISHED or UNKNOWN receipt. Backfills use `slot_id` `backfill-<media_id>` and a `note`.
+- To stop posting, remove the cron line that contains `ig_batch_post`. Do not start a fast loop.
+- Published Reels cannot be caption-edited through the Graph API (`POST /{media_id}?caption=` returns `(#3) Unknown method`). Fix captions before a slot posts.
+- Captions must not name `@BloxOffice24`; the account username is `cheifbugofficer`. Tag only tools that were used to make the video. Pre-approval caption backups live in `publish/captions/pre-approved-backup-*`.
+- Token: `IG_ACCESS_TOKEN` is in `shared/tools/ig.env` on the Mac and separately on OCI. The two copies can drift, so update both on purpose. Never print the file.
+- Batch videos are hard links in the blox-media folder, named by slot. That folder is root-owned, so creating links needs `sudo`.
+- Incident history, counts and open items: `STATUS.md` (2026-12-31 entry). Read-only audits: `publish/live_captions_audit.json`, `publish/account_page_snapshot.json`.
 
 ## PS2 / Blender render pipeline (S2–S5)
 
