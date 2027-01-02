@@ -105,7 +105,7 @@ Canonical rules (decided 2027-01-02). Format docs link here. Kokoro is the TTS e
 - Roblox ep01-22 are narrated by `am_michael` (Leo's quoted line in ep01: `am_onyx`). That is the existing cut, not the table above.
 
 ### VoiceStudio and clones
-- The `Abhinav` and `Abhipra` clones were deleted on 2027-01-02 (no recorded consent). Do not reference them.
+- Two voice clones without recorded consent were deleted on 2027-01-02. Use no cloned voice unless consent is recorded.
 - Other profiles (Hindi Narrator, boc-deadpan-hr and so on) are fallback or reference only. Hindi Narrator is a female design, so not for DoctorSahab.
 
 ### SFX and mixing
