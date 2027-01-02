@@ -20,16 +20,23 @@ Repo-local skills live in `.agents/skills/` (index: `.agents/skills/README.md`).
 ## How the pieces connect
 
 - An episode is a **genre** (`genres/<name>/`: `genre.yaml`, `cast.json`, branding, base map) rendered through a **format** (`formats/<engine>/`, each with a `format.yaml`; index `formats/README.md`). Episode folders live under `episodes/<genre>/`.
+- `formats/PLAYBOOK.md` is the brand-neutral short-form production playbook, mapped to this repo.
 - Stages, in order: script and beats → timings (`shared/tools/sync_timings.py` writes `audio/cues.csv`) → voiceover (`roblox-story-shorts` skill) → render (Blender via `formats/blender_roblox/render_episode.py`, PS2 via `formats/ps2/batch/`, or Roblox Studio) → captions (`captions.ass`) → loudness-normalised mix → final MP4 (`*_final.mp4`) → OCI upload queue or Instagram publishing.
-- Instagram: OCI cron → `shared/tools/ig_batch_post.py` (next slot from `publish/ig_batch.json`, caption from `publish/captions/<slot>.txt`) → `shared/tools/ig_publish.py --live --confirm` (container, status poll, media_publish) → an entry in `publish/publish-receipts.jsonl`.
+- Instagram: OCI cron → `shared/tools/ig_batch_post.py` (OCI only, not in this clone; next slot from `publish/ig_batch.json`, also OCI only; caption from `publish/captions/<slot>.txt`) → `shared/tools/ig_publish.py --live --confirm` (container, status poll, media_publish) → an entry in `publish/publish-receipts.jsonl`.
 
 ## Checks
 
 There is no build, lint or test suite (no `package.json`, `pyproject.toml` or `Makefile`). Useful checks:
 - Compile the renderer: `~/.roblox-shorts-venv/bin/python -m py_compile formats/blender_roblox/render_episode.py`
 - Base map unchanged: `shasum -a 256 base-map/office_base.rbxl` must start `b5cdd2ab`.
-- Timing check: `shared/tools/sync_timings.py --check` exits 1 for ep01 by design.
+- Timing check: `shared/tools/sync_timings.py episodes/sdet_reels/ep01-friday-deploy --check` exits 1 for ep01 by design.
 - Queue file is valid JSON (on OCI): `python3 -m json.tool ~/yt_queue/queue.json > /dev/null`.
+
+Build and render commands (there is no separate build step; these are the entry points, all present in the repo):
+- PS2 episode: `python3 formats/ps2/batch/build_season.py <s2|s3|s4|s5> <epNNN>`, then `formats/ps2/batch/render_one.sh <epNNN>` (log: `formats/ps2/batch/logs/<epNNN>.log`).
+- Blender/Roblox pack: `formats/blender_roblox/render_episode.py --pack <pack>` with `--sheet` (9-tile contact sheet only) or `--render` (full PNG sequence, encode, mix, captions).
+- Episode timings: `shared/tools/sync_timings.py <episode_dir>` writes `audio/cues.csv`, `cinematic/shots.md`, `cinematic/Timings.lua`; add `--check` to compare without writing.
+- Instagram: `shared/tools/ig_publish.py <video> --slot-id <id>` is a dry run unless both `--live --confirm` are given, and live runs happen on OCI only.
 
 ## Setup
 
@@ -68,12 +75,12 @@ Reels are gitignored and kept in three places:
 
 ## Instagram publishing (Reels)
 
-- Live posting runs on OCI only, from the OCI crontab entry that runs `shared/tools/ig_batch_post.py` (flock-wrapped, lock `publish/ig_batch.lock`, log `publish/run.log`). Do not run `ig_publish.py --live` or `ig_schedule.py run` from this Mac.
+- Live posting runs on OCI only, from the OCI crontab entry that runs `shared/tools/ig_batch_post.py` (not in this clone; flock-wrapped, lock `publish/ig_batch.lock`, log `publish/run.log`). Do not run `ig_publish.py --live` or `ig_schedule.py run` from this Mac.
 - Posting cadence is set by that cron entry, not by this file. For current schedule and batch state, read the OCI crontab, `publish/ig_batch.json` and `publish/publish-receipts.jsonl`. Trust the receipts over the batch file's status.
 - Receipts are append-only. `ig_publish.py` refuses a slot with a PUBLISHED or UNKNOWN receipt. Backfills use `slot_id` `backfill-<media_id>` and a `note`.
 - To stop posting, remove the cron line that contains `ig_batch_post`. Do not start a fast loop.
 - Published Reels cannot be caption-edited through the Graph API (`POST /{media_id}?caption=` returns `(#3) Unknown method`). Fix captions before a slot posts.
-- Captions must not name `@BloxOffice24`; the account username is `cheifbugofficer`. Tag only tools that were used to make the video. Pre-approval caption backups live in `publish/captions/pre-approved-backup-*`.
+- Captions must not name `@BloxOffice24`; the account username is `cheifbugofficer`. Tag only tools that were used to make the video. Pre-approval caption backups live in `publish/captions/pre-approved-backup-*` (not present in this clone; `publish/` is gitignored apart from its README).
 - Token: `IG_ACCESS_TOKEN` is in `shared/tools/ig.env` on the Mac and separately on OCI. The two copies can drift, so update both on purpose. Never print the file.
 - Batch videos are hard links in the blox-media folder, named by slot. That folder is root-owned, so creating links needs `sudo`.
 - Incident history, counts and open items: `STATUS.md` (2026-12-31 entry). Read-only audits: `publish/live_captions_audit.json`, `publish/account_page_snapshot.json`.
