@@ -1,0 +1,151 @@
+{
+ "end": 44.445,
+ "shots": [
+  {
+   "name": "s01",
+   "t0": 0.0,
+   "t1": 5.568,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 0.0,
+     "d": 2.794,
+     "text": "Locked links pin package versions steady across builds."
+    },
+    {
+     "who": "RAVI",
+     "t": 2.794,
+     "d": 2.525,
+     "text": "Sam's links gleam blue over his quiet cubicle."
+    }
+   ]
+  },
+  {
+   "name": "s02",
+   "t0": 5.568,
+   "t1": 11.97,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 5.568,
+     "d": 2.402,
+     "text": "I'm Mia, and repeatable builds keep tests sane."
+    },
+    {
+     "who": "SAM",
+     "t": 7.97,
+     "d": 3.75,
+     "text": "Ravi hates resolving merge conflicts in the pantry."
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "t0": 11.97,
+   "t1": 17.939,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 11.97,
+     "d": 3.092,
+     "text": "When his lockfile turns red with conflicts, Ravi sighs."
+    },
+    {
+     "who": "RAVI",
+     "t": 15.062,
+     "d": 2.627,
+     "text": "He deletes the lockfile and runs fresh install."
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "t0": 17.939,
+   "t1": 25.305,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 17.939,
+     "d": 2.945,
+     "text": "He pushes straight to staging without checking packages."
+    },
+    {
+     "who": "SAM",
+     "t": 20.885,
+     "d": 4.17,
+     "text": "Instantly, his chain explodes into spinning purple sprockets."
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "t0": 25.305,
+   "t1": 31.259,
+   "lines": [
+    {
+     "who": "MIA",
+     "t": 25.305,
+     "d": 2.736,
+     "text": "Forty packages jump to breaking major versions."
+    },
+    {
+     "who": "RAVI",
+     "t": 28.041,
+     "d": 2.969,
+     "text": "The monitor wall flashes red across frontend routes."
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "t0": 31.259,
+   "t1": 36.924,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 31.259,
+     "d": 2.578,
+     "text": "Sam ducks as loose bolts bounce off screens."
+    },
+    {
+     "who": "LEO",
+     "t": 33.837,
+     "d": 2.837,
+     "text": "Leo yells, \"Conflicts vanished, why is login dead?!\""
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "t0": 36.924,
+   "t1": 41.727,
+   "lines": [
+    {
+     "who": "RAVI",
+     "t": 36.924,
+     "d": 2.196,
+     "text": "Ravi grins, \"At least git looked clean!\""
+    },
+    {
+     "who": "MIA",
+     "t": 39.12,
+     "d": 2.357,
+     "text": "I restore the lockfile and hide delete keys."
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "t0": 41.727,
+   "t1": 44.445,
+   "lines": [
+    {
+     "who": "LEO",
+     "t": 41.727,
+     "d": 2.469,
+     "text": "Never delete the lockfile to fix merges."
+    }
+   ]
+  }
+ ]
+}

@@ -89,6 +89,32 @@ Current state (render, storage and posting counts): `formats/blender_roblox/REND
 - Limits: at most 2 concurrent Blender workers (17 GB RAM). Delete intermediate `out/f_*.png` frames after each encode. Keep ~6 GB disk free before pausing.
 - Status and QA notes: `staging/scripts-bank/ps2_s2_s5_prep/s2/STATUS.md`.
 
+## Audio & Voice Casting Spec
+
+Canonical rules (decided 2027-01-02). Format docs link here. Kokoro is the TTS engine.
+
+### Which voice
+- **PS2 (`ps2_reels`): the voice follows the on-screen body archetype**, whatever the speaker's name. `young_woman` `af_heart`, `skater_guy` `am_michael`, `jersey_guy` `am_onyx`, `boss` `am_adam`, `mom` `af_sarah`, `office_guy` `am_puck`, `cop` `am_fenrir`, `businesswoman` `af_bella`, `old_man` `bm_george`, `grandma` `bf_emma`. A guest never reuses an anchor voice in the same episode. Source: `~/.claude/skills/ps2-story-shorts/library/library.json`.
+- **Blender and Roblox (`blender_roblox`, `roblox_studio`): the voice follows the named character.** Leo `am_puck`, Mia `af_bella`, Sam `bm_daniel`, Ravi `am_fenrir`. Planned style-test trio: Alex `am_michael`, Maya `af_heart`, Owen `bm_george`.
+- **CallMeddy (`callmeddy_ai`, Hinglish, `lang: hi`):** Priya `hf_alpha`, DoctorSahab (dialogue alias `SAHAB`) `hm_omega`, Ramesh `hm_psi`, Sunita `hf_beta`. Not yet auditioned for pronunciation.
+- Rendered episodes stay as they are. Season-bank inputs stay read-only: apply overrides at build time.
+
+### Not applied yet
+- `genre.yaml`, `cast.json` and pack `dialogue.json` still carry the old voices, and no build script applies the named-character table. Do it before voicing a Blender pack: 19 already-rendered packs used PS2 archetype voices on the fixed bodies.
+- `dialogue.py` (ps2-story-shorts skill) hardcodes `en-us` and speed 1.0, so `lang: hi` and per-speaker speed have no effect.
+- Roblox ep01-22 are narrated by `am_michael` (Leo's quoted line in ep01: `am_onyx`). That is the existing cut, not the table above.
+
+### VoiceStudio and clones
+- The `Abhinav` and `Abhipra` clones were deleted on 2027-01-02 (no recorded consent). Do not reference them.
+- Other profiles (Hindi Narrator, boc-deadpan-hr and so on) are fallback or reference only. Hindi Narrator is a female design, so not for DoctorSahab.
+
+### SFX and mixing
+- Canonical SFX: `shared/sfx/`. WAVs are gitignored. `shared/sfx/synth_ps2_sfx.sh` recreates only `tick_warn` and `glitch_snap`. `pop_ui`, `alarm_rise`, `impact_punch`, `alert_ping`, `whoosh_in` and `end_card_sting` have no generator there: copy them from an episode's `audio/sfx/` on a fresh machine.
+- PS2 finishes (`formats/ps2/_shared/finish_ps2.py`) add the `mix_plan.json` cues at the named shot's start in `timeline.json`, and stop if a cue's WAV is missing. Blender mixes only through an episode's own `audio/mix.sh`.
+- VO target: -16.0 LUFS, -2.0 dBTP, 48 kHz mono `pcm_s16le`, each speaker normalised on its own. Current builders normalise the whole VO track, and `s3_blender_run.sh` still writes 24 kHz.
+
+Casting detail and the audition list are in `audio_audit/voice_casting/` (local, gitignored).
+
 ## YouTube uploads (Blox Office channel)
 
 - The uploader and the 30-minute public job run on OCI only, from `~/yt_queue/` (`yt_queue_upload.py`, `yt_queue_publish.py`, `queue.json`, logs under `~/yt_queue/logs/`). Credentials live in `~/.config/blox-office/youtube/` on OCI (`client_secret.json`, `token.json`); locally, `shared/tools/youtube_*.json` (gitignored).

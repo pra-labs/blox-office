@@ -39,3 +39,8 @@ screenshots/
 # YouTube OAuth client and token (never commit)
 shared/tools/youtube_client_secret.json
 shared/tools/youtube_token.json
+
+# Local audio audit (holds VoiceStudio text from other projects)
+audio_audit/
+shared/tools/ig.env.*
+!shared/tools/ig.env.example

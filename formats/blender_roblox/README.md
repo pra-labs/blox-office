@@ -22,3 +22,9 @@ Rules:
 - Never render over a locked episode (ep01, ep21, ep22).
 - `_colab_bench/colab_bench_ep24.py` still uses `blender-pilot/` paths for the remote Colab layout. Update them only when the bundle is rebuilt from `formats/blender_roblox/`.
 - Render outputs are media. Keep them out of git.
+
+## Audio & Voice Casting Spec
+
+Canonical rules: `CLAUDE.md`, "Audio & Voice Casting Spec". For this renderer:
+- Bodies are fixed per name, so cast by name: Leo `am_puck`, Mia `af_bella`, Sam `bm_daniel`, Ravi `am_fenrir`. Do not use the PS2 archetype voices in a pack's `dialogue.json` as they are; override at build time.
+- SFX are mixed only by the pack's `audio/mix.sh`. Without one, the render has voice only.

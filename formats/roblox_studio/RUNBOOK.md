@@ -19,6 +19,10 @@ Moved from CLAUDE.md. Owns the Roblox Studio track (ep01–ep22). The cm01 Roblo
 - It expects `Workspace.Cast.{Sam,Leo,Mia,Ravi}` and the office root (`Workspace.OfficeBase` on v1, `Workspace.OfficeV2` on v2), and writes only each cast member's `Bugs` attribute; the overhead `BugCounter` BillboardGui reacts to that. Missing monitor/checkout/login props are created as fallback parts under `Workspace.CineFX`.
 - Studio's `screen_capture` / `video_capture` do not draw BillboardGuis. To verify counters, record the Studio window with `shared/tools/capture_studio_window.sh` during Play (it captures BillboardGuis; `screen_capture` does not).
 
+## Audio & Voice Casting Spec
+
+Canonical rules: `CLAUDE.md`, "Audio & Voice Casting Spec". New voice work casts by named character. ep01-22 keep their narrated `am_michael` cut; do not re-voice them.
+
 ## callmeddy_ai (clinic Shorts)
 
 - Places: `base-map/clinic_base_v1.rbxl` is Studio-authored and hand-edited. `genres/callmeddy_ai/build_clinic_base.luau` no longer reproduces it, so do not regenerate the base from that script without reconciling the two. Episode places are clones of the base (`cp`, then `inject_cinematic.luau`, then validate). Cast names are `Priya`, `DoctorSahab`, `Ramesh` and `Sunita`.

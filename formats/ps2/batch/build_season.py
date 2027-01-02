@@ -41,7 +41,7 @@ def build(season, ep):
     F = subprocess.run([FF, "-hide_banner", "-i", os.path.join(dst, "vo.wav"), "-af", "loudnorm=I=-16:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
     m = json.loads(F[F.index("{"): F.rindex("}") + 1])
     lf = "loudnorm=I=-16:TP=-2:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true" % (m["input_i"], m["input_tp"], m["input_lra"], m["input_thresh"], m["target_offset"])
-    subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", os.path.join(dst, "vo.wav"), "-af", lf, "-ar", "24000", os.path.join(dst, "vo_norm.wav")], check=True)
+    subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", os.path.join(dst, "vo.wav"), "-af", lf, "-ar", "48000", os.path.join(dst, "vo_norm.wav")], check=True)
     tl = json.load(open(os.path.join(dst, "timeline.json"))); shutil.copy(os.path.join(src, "script.md"), os.path.join(dst, "script.md"))
     json.dump([["vo.wav", 0, 1.0]], open(os.path.join(dst, "mix.json"), "w"))
     rows = {r["shot_index"]: r for r in motion.plan_for(src)}; cuts = [s["t0"] for s in tl["shots"][1:]]

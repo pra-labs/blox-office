@@ -11,3 +11,7 @@ Rules:
 - Episode places are clones of `clinic_base_v1.rbxl`. Validate with `lune run shared/tools/validate_rbxl.luau <place> --cast Priya,DoctorSahab,Ramesh,Sunita`.
 - Audio: `audio/mix.sh` reads `audio/mix_plan.json`, not `cues.csv`.
 - Do not touch `genres/sdet_reels/`, `episodes/sdet_reels/` or the v1/v2 office bases from callmeddy work.
+
+## Audio & Voice Casting Spec
+
+Priya `hf_alpha`, DoctorSahab `hm_omega`, Ramesh `hm_psi`, Sunita `hf_beta`, all `lang: hi`. Limits and rules: `CLAUDE.md`, "Audio & Voice Casting Spec".
