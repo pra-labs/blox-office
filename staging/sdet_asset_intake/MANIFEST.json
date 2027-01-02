@@ -1,0 +1,216 @@
+{
+  "generated_at": "2026-12-30T18:07:00+05:30",
+  "scope": "sdet_reels / formats/ps2 / formats/blender_roblox (read-only intake, no locked dirs modified)",
+  "counts": {
+    "ready_cc0": 4,
+    "local_reuse": 9,
+    "blocked_auth_or_license": 8,
+    "skipped": 1,
+    "motion_shelf_reference_skills": 58
+  },
+  "items": [
+    {
+      "id": "local-ual1-standard",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/blender-story-shorts/assets/animations/UAL1_Standard.glb",
+      "license": "CC0 (Quaternius UAL; see UAL_LICENSE.txt)",
+      "format": ".glb",
+      "rig_compatibility": "ual (pelvis/spine_01/upperarm_l/thigh_l — native rig.py CANON)",
+      "sdet_reels_role": "hero_cast",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-coffeecart-01",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/shared/assets/3d/props/CoffeeCart_01.gltf",
+      "license": "local_repo_reuse",
+      "format": ".gltf + .bin + PBR",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "desk_prop",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-hdri-modern-buildings",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/shared/assets/3d/hdri/modern_buildings_2_1k.hdr",
+      "license": "local_repo_reuse",
+      "format": ".hdr (1K)",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "office_set",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-hdri-studio-small",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/shared/assets/3d/hdri/studio_small_09_1k.hdr",
+      "license": "local_repo_reuse",
+      "format": ".hdr (1K)",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "office_set",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-pbr-desk-wood",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/pipelines/blender/assets/desk_wood/",
+      "license": "local_repo_reuse",
+      "format": "PBR (Diffuse/Rough/nor_gl .jpg)",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "pbr_material",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-pbr-floor-wood",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/pipelines/blender/assets/floor_wood/",
+      "license": "local_repo_reuse",
+      "format": "PBR (Diffuse/Rough/nor_gl .jpg)",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "pbr_material",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-pbr-wall-plaster",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/pipelines/blender/assets/wall_plaster/",
+      "license": "local_repo_reuse",
+      "format": "PBR (Diffuse/Rough/nor_gl .jpg)",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "pbr_material",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-pbr-brushed-metal",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/pipelines/blender/assets/brushed_metal/",
+      "license": "local_repo_reuse",
+      "format": "PBR (Diffuse/Rough/nor_gl .jpg)",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "pbr_material",
+      "status": "local_reuse"
+    },
+    {
+      "id": "local-blender-roblox-scenes",
+      "source_url": "file:///Users/abhipro/Developer/Github/blox-office/formats/blender_roblox/",
+      "license": "local_repo_reuse",
+      "format": ".blend / scripts",
+      "rig_compatibility": "R15 / Blender",
+      "sdet_reels_role": "office_set",
+      "status": "local_reuse"
+    },
+    {
+      "id": "cc0-founden-free-rigged",
+      "source_url": "https://github.com/founden-bot/free-rigged-game-characters",
+      "license": "CC0-1.0",
+      "format": ".glb / .fbx",
+      "rig_compatibility": "Humanoid (verify bone map with rig.py)",
+      "sdet_reels_role": "hero_cast",
+      "status": "ready_cc0"
+    },
+    {
+      "id": "cc0-quaternius",
+      "source_url": "https://quaternius.com",
+      "license": "CC0-1.0",
+      "format": ".glb / .gltf / .fbx / .obj",
+      "rig_compatibility": "ual / universal humanoid",
+      "sdet_reels_role": "hero_cast",
+      "status": "ready_cc0"
+    },
+    {
+      "id": "cc0-kaykit",
+      "source_url": "https://kaykit.itch.io",
+      "license": "CC0-1.0",
+      "format": ".fbx / .obj",
+      "rig_compatibility": "Humanoid / stylised",
+      "sdet_reels_role": "cameo",
+      "status": "ready_cc0"
+    },
+    {
+      "id": "cc0-kenney",
+      "source_url": "https://kenney.nl",
+      "license": "CC0-1.0",
+      "format": ".gltf / .fbx / .obj",
+      "rig_compatibility": "static / universal",
+      "sdet_reels_role": "desk_prop",
+      "status": "ready_cc0"
+    },
+    {
+      "id": "blocked-opengame-db",
+      "source_url": "https://github.com/opengamehq/game-character-database",
+      "license": "mixed / verify per-asset",
+      "format": ".glb / .fbx",
+      "rig_compatibility": "Humanoid (varies)",
+      "sdet_reels_role": "cameo",
+      "status": "blocked_auth_or_license"
+    },
+    {
+      "id": "blocked-blender-studio",
+      "source_url": "https://cloud.blender.org",
+      "license": "CC-BY / Blender Studio",
+      "format": ".blend / .fbx",
+      "rig_compatibility": "Rigify (heavy)",
+      "sdet_reels_role": "hero_cast",
+      "status": "blocked_auth_or_license"
+    },
+    {
+      "id": "blocked-grab3d",
+      "source_url": "https://grab3d.com",
+      "license": "platform terms / verify per-model",
+      "format": ".glb / .fbx / .blend",
+      "rig_compatibility": "Humanoid (varies)",
+      "sdet_reels_role": "desk_prop",
+      "status": "blocked_auth_or_license"
+    },
+    {
+      "id": "blocked-sketchfab-free-glb",
+      "source_url": "https://api.sketchfab.com/v3/collections/055850660b4a458e99db89227066bc28",
+      "license": "mixed (by / st) + SKETCHFAB_API_TOKEN missing",
+      "format": ".glb",
+      "rig_compatibility": "unknown",
+      "sdet_reels_role": "cameo",
+      "status": "blocked_auth_or_license",
+      "model_count": 33
+    },
+    {
+      "id": "blocked-sketchfab-how-to-view",
+      "source_url": "https://api.sketchfab.com/v3/collections/118a7f2a8b274181a299a2d46190a0fc",
+      "license": "mixed (by / st) + SKETCHFAB_API_TOKEN missing",
+      "format": ".glb",
+      "rig_compatibility": "unknown",
+      "sdet_reels_role": "desk_prop",
+      "status": "blocked_auth_or_license",
+      "model_count": 33
+    },
+    {
+      "id": "blocked-sketchfab-glb-243",
+      "source_url": "https://api.sketchfab.com/v3/collections/1cd7ecf6894d4af6bb4987a4e92f5d8a",
+      "license": "mixed (by-nc / by) + SKETCHFAB_API_TOKEN missing",
+      "format": ".glb",
+      "rig_compatibility": "unknown",
+      "sdet_reels_role": "cameo",
+      "status": "blocked_auth_or_license",
+      "model_count": 243
+    },
+    {
+      "id": "blocked-sketchfab-glb-gltf",
+      "source_url": "https://api.sketchfab.com/v3/collections/88bd2d1f52b1423485394a3e0be66407",
+      "license": "mixed (by / free-st / by-nc) + SKETCHFAB_API_TOKEN missing",
+      "format": ".glb / .gltf",
+      "rig_compatibility": "static / prop packs",
+      "sdet_reels_role": "office_set",
+      "status": "blocked_auth_or_license",
+      "model_count": 142
+    },
+    {
+      "id": "blocked-sketchfab-oculus-home",
+      "source_url": "https://api.sketchfab.com/v3/collections/90519733b480496d8e9c516a57efcffa",
+      "license": "CC-BY + SKETCHFAB_API_TOKEN missing",
+      "format": ".glb",
+      "rig_compatibility": "static",
+      "sdet_reels_role": "desk_prop",
+      "status": "blocked_auth_or_license",
+      "model_count": 50
+    },
+    {
+      "id": "skipped-3dvalley",
+      "source_url": "https://3dvalley.com",
+      "license": "mixed third-party aggregator",
+      "format": "various",
+      "rig_compatibility": "varies",
+      "sdet_reels_role": "cameo",
+      "status": "skipped"
+    }
+  ]
+}

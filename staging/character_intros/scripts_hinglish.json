@@ -1,0 +1,192 @@
+{
+ "me": {
+  "role_tag": "LEAD SDET",
+  "voice": {
+   "engine": "kokoro",
+   "mix": {
+    "hm_psi": 0.6,
+    "am_michael": 0.4
+   },
+   "speed": 1.1,
+   "nudge_st": 1.4,
+   "eq": "highpass=f=130,equalizer=f=250:t=q:w=1:g=-3,treble=g=2.5:f=3500",
+   "label": "Kokoro {'hm_psi': 0.6, 'am_michael': 0.4} 1.1x +1.4 st, eq[highpass=f=130,equalizer=f=250:t=q:w=1:g=-3,treble=g=2.5:f=3500]",
+   "why": "round 3: lighter, brighter"
+  },
+  "cues": [
+   [
+    "laptop_shut",
+    "Sapne"
+   ]
+  ],
+  "sentences": [
+   {
+    "caption": "Meet the Lead SDET.",
+    "tts": "Meet the Lead एस-डी-ई-टी.",
+    "hindi_caption": "मिलिए लीड SDET से।",
+    "hindi_tts": "मिलिए लीड SDET से।",
+    "tts_deva": "मीट द लीड ऐस_डी_ई_टी."
+   },
+   {
+    "caption": "Developers bolte hain 'works on my machine'… aur main bolta hoon, 'prod pe dikha.'",
+    "tts": "Developers बोलते हैं 'works on my machine'… और मैं बोलता हूँ, 'prod पे दिखा।'",
+    "hindi_caption": "डेवलपर्स बोलते हैं 'वर्क्स ऑन माय मशीन'… और मैं बोलता हूँ, 'प्रोड पे दिखा।'",
+    "hindi_tts": "डेवलपर्स बोलते हैं 'वर्क्स ऑन माय मशीन'… और मैं बोलता हूँ, 'प्रोड पे दिखा।'",
+    "tts_deva": "डेवलपर्स बोलते हैं 'वर्क्स ऑन माय मशीन'… और मैं बोलता हूँ, 'प्रॉड पे दिखा।'"
+   },
+   {
+    "caption": "Friday deploy? Mere sign-off ke bina? Sapne mein bhi nahi.",
+    "tts": "Friday deploy? मेरे sign-off के बिना? सपने में भी नहीं।",
+    "hindi_caption": "फ्राइडे डिप्लॉय? मेरे साइन-ऑफ़ के बिना? सपने में भी नहीं।",
+    "hindi_tts": "फ्राइडे डिप्लॉय? मेरे साइन-ऑफ़ के बिना? सपने में भी नहीं।",
+    "tts_deva": "फ्राइडे डिप्लॉय? मेरे साइन-ऑफ़ के बिना? सपने में भी नहीं।"
+   }
+  ]
+ },
+ "alex": {
+  "role_tag": "SDET · CHAOS DETECTOR",
+  "voice": {
+   "engine": "kokoro",
+   "mix": {
+    "hm_psi": 0.85,
+    "am_puck": 0.15
+   },
+   "speed": 1.18,
+   "nudge_st": 2.0,
+   "eq": "highpass=f=130,equalizer=f=250:t=q:w=1:g=-3,treble=g=2.5:f=3500",
+   "label": "Kokoro hm_psi 0.85 + am_puck 0.15, 1.18x, +2.0 st (Y3)",
+   "why": "round 3 Y3, locked by user"
+  },
+  "cues": [
+   [
+    "mug_clink",
+    "coffee"
+   ],
+   [
+    "alert_ding",
+    "assert"
+   ]
+  ],
+  "sentences": [
+   {
+    "caption": "Main hoon Alex—subah coffee, shaam ko flaky CI tests.",
+    "tts": "मैं हूँ Alex—सुबह coffee, शाम को flaky CI tests.",
+    "hindi_caption": "मैं हूँ एलेक्स—सुबह कॉफ़ी, शाम को फ्लेकी CI टेस्ट्स।",
+    "hindi_tts": "मैं हूँ एलेक्स—सुबह कॉफ़ी, शाम को फ्लेकी CI टेस्ट्स।",
+    "tts_deva": "मैं हूँ एलेक्स—सुबह कॉफ़ी, शाम को फ्लेकी सी-आई टेस्ट्स।"
+   },
+   {
+    "caption": "Log bolte hain green build hai… maine file kholi toh har line mein assert true equals true tha.",
+    "tts": "लोग बोलते हैं green build है… मैंने file खोली तो हर line में assert true equals true था।",
+    "hindi_caption": "लोग बोलते हैं ग्रीन बिल्ड है… मैंने फ़ाइल खोली तो हर लाइन में असर्ट ट्रू इक्वल्स ट्रू था।",
+    "hindi_tts": "लोग बोलते हैं ग्रीन बिल्ड है… मैंने फ़ाइल खोली तो हर लाइन में असर्ट ट्रू इक्वल्स ट्रू था।",
+    "tts_deva": "लोग बोलते हैं ग्रीन बिल्ड, है… मैंने फ़ाइल खोली तो हर लाइन में असर्ट, ट्रू ईक्वल्स ट्रू था।"
+   },
+   {
+    "caption": "Bro, seriously?",
+    "tts": "Bro, seriously?",
+    "hindi_caption": "ब्रो, सीरियसली?",
+    "hindi_tts": "ब्रो, सीरियसली?",
+    "tts_deva": "ब्रो, सीरियसली?"
+   }
+  ]
+ },
+ "maya": {
+  "role_tag": "SENIOR ARCHITECT",
+  "voice": {
+   "engine": "kokoro",
+   "mix": {
+    "hf_alpha": 1.0
+   },
+   "speed": 1.0,
+   "nudge_st": 1.6,
+   "label": "Kokoro hf_alpha (Hindi female), +1.6 st formant-preserved",
+   "why": "native Hindi phonemes, composed; nudged from ~205 to ~225 Hz"
+  },
+  "cues": [
+   [
+    "pop",
+    "architecture"
+   ],
+   [
+    "whoosh",
+    "Shortcut"
+   ]
+  ],
+  "sentences": [
+   {
+    "caption": "Main Maya hoon, Senior Architect.",
+    "tts": "मैं Maya हूँ, Senior Architect.",
+    "hindi_caption": "मैं माया हूँ, सीनियर आर्किटेक्ट।",
+    "hindi_tts": "मैं माया हूँ, सीनियर आर्किटेक्ट।",
+    "tts_deva": "मैं माया हूँ, सीनियर आर्किटेक्ट।"
+   },
+   {
+    "caption": "Main chillati nahi—bas ek architecture diagram dikhati hoon aur poori meeting chup ho jaati hai.",
+    "tts": "मैं चिल्लाती नहीं—बस एक architecture diagram दिखाती हूँ और पूरी meeting चुप हो जाती है।",
+    "hindi_caption": "मैं चिल्लाती नहीं—बस एक आर्किटेक्चर डायग्राम दिखाती हूँ और पूरी मीटिंग चुप हो जाती है।",
+    "hindi_tts": "मैं चिल्लाती नहीं—बस एक आर्किटेक्चर डायग्राम दिखाती हूँ और पूरी मीटिंग चुप हो जाती है।",
+    "tts_deva": "मैं चिल्लाती नहीं—बस एक आर्किटेक्चर डायग्राम दिखाती हूँ और पूरी मीटिंग चुप हो जाती है।"
+   },
+   {
+    "caption": "Shortcut loge? Blast radius khud sambhalna.",
+    "tts": "Shortcut लोगे? Blast radius खुद संभालना।",
+    "hindi_caption": "शॉर्टकट लोगे? ब्लास्ट रेडियस खुद संभालना।",
+    "hindi_tts": "शॉर्टकट लोगे? ब्लास्ट रेडियस खुद संभालना।",
+    "tts_deva": "शॉर्टकट लोगे? ब्लास्ट रेडियस खुद संभालना।"
+   }
+  ]
+ },
+ "owen": {
+  "role_tag": "ENGINEERING MANAGER",
+  "voice": {
+   "engine": "kokoro",
+   "mix": {
+    "hm_omega": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 1.05,
+   "nudge_st": -1.5,
+   "label": "Kokoro blend hm_omega 60% + am_onyx 40% (Hindi phonemizer), -1.5 st formant-preserved",
+   "why": "deepest Hindi-phonemized option, ~109 Hz before nudge"
+  },
+  "cues": [
+   [
+    "pop",
+    "Hey"
+   ],
+   [
+    "pop",
+    "Hey",
+    0.22
+   ],
+   [
+    "alert_ding",
+    "prod"
+   ]
+  ],
+  "sentences": [
+   {
+    "caption": "Hey team, Owen here!",
+    "tts": "Hey team, Owen here!",
+    "hindi_caption": "हे टीम, ओवेन हियर!",
+    "hindi_tts": "हे टीम, ओवेन हियर!",
+    "tts_deva": "हे टीम, ओवेन हियर!"
+   },
+   {
+    "caption": "Bas ek quick five-minute sync… aur ek chhota sa Friday hotfix.",
+    "tts": "बस एक quick five-minute sync… और एक छोटा सा Friday hotfix.",
+    "hindi_caption": "बस एक क्विक फाइव-मिनट सिंक… और एक छोटा सा फ्राइडे हॉटफिक्स।",
+    "hindi_tts": "बस एक क्विक फाइव-मिनट सिंक… और एक छोटा सा फ्राइडे हॉटफिक्स।",
+    "tts_deva": "बस एक क्विक फ़ाइव-मिनट सिंक… और एक छोटा सा फ्राइडे हॉटफ़िक्स।"
+   },
+   {
+    "caption": "Tension mat lo, AI ne merge kar diya hai—wait, prod down kyun hai?!",
+    "tts": "Tension मत लो, AI ने merge कर दिया है—wait, prod down क्यों है?!",
+    "hindi_caption": "टेंशन मत लो, AI ने मर्ज कर दिया है—वेट, प्रोड डाउन क्यों है?!",
+    "hindi_tts": "टेंशन मत लो, AI ने मर्ज कर दिया है—वेट, प्रोड डाउन क्यों है?!",
+    "tts_deva": "टेंशन मत लो, ए-आई ने मर्ज कर दिया है—वेट, प्रॉड डाउन क्यों है?!"
+   }
+  ]
+ }
+}

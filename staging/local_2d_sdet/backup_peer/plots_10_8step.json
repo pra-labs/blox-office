@@ -1,0 +1,533 @@
+{
+  "season": "sdet_local_2d_s1",
+  "status": "draft, pending review of derived lines",
+  "lanes": [
+    "code_kinetic",
+    "pycairo_cutout",
+    "ref_stills"
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "loudnorm": "I=-16.0:TP=-2.0:LRA=11",
+    "target_sec": [
+      30,
+      40
+    ]
+  },
+  "word_budget": {
+    "measured_wps": 1.7,
+    "basis": "staging/flow_hybrid/ep01_100pct_coverage/vo_timing.json (33 words over 19.38s)",
+    "target_sec": [
+      30,
+      40
+    ],
+    "words_at_target": [
+      51,
+      68
+    ],
+    "note": "Plots are tightened to 63-68 words (about 37-40 s at 1.7 wps). Every plot sits inside the 30-40 s window."
+  },
+  "voice_map": {
+    "me": "TBD (no voice assigned; audition a distinct voice before locking vo_timing.json)",
+    "alex": "am_michael",
+    "maya": "af_heart",
+    "owen": "bm_george",
+    "engine": "VoiceStudio 127.0.0.1:3900"
+  },
+  "camera_spec": {
+    "WHIP_PAN": "0.3s transition into the speaker. Used for every 0-2s hook.",
+    "STATIC_TWO_SHOT": "Locked frame for deadpan side-eyes and crack lines.",
+    "PUSH_IN_SLOW": "1.00x -> 1.12x ease-out on tension or receipt. This is the only definition for 2D lanes. The 35mm -> 50mm dolly is a Studio/3D reference note only and is not used here.",
+    "SNAP_ZOOM": "1.00x -> 1.22x single-frame punch. Used only on Owen's panic beat.",
+    "FOURTH_WALL_LOCK": "Medium close-up on Abhinav for the verdict and loop seam.",
+    "rule": "Camera velocity returns to 0.0 at least 3 frames before every cut boundary. No motion across cut boundaries."
+  },
+  "aliases": {
+    "s1-01": "ep02",
+    "s1-02": "ep03",
+    "s1-03": "ep04",
+    "s1-04": "ep05",
+    "s1-05": "ep06",
+    "s1-06": "ep07",
+    "s1-07": "ep08",
+    "s1-08": "ep09",
+    "s1-09": "ep10",
+    "s1-10": "ep11",
+    "note": "Read-only audit aliases. Do not use for output paths, because episodes/sdet_reels/ep02-works-on-my-machine/ already exists."
+  },
+  "plots": [
+    {
+      "id": "s1-01",
+      "plot_no": 1,
+      "title": "Flaky Test? Just Retry 3 Times!",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "CI green ho gaya! Pipeline fixed! Teen baar retry kiya, sab green.",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Green hai, toh bug nahi hai. Ship karo.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Bhai, maine fix nahi kiya—bas retries: 3 daal diya. Bug abhi bhi wahi hai.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Retry kar do, chhota sa flake hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Woh third retry payment double-charge kar raha hai… staging pe. Wahi race condition prod mein bhi hai.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(smile freezes, blinks twice)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Green pipeline, red bank balance.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "Green CI badge, then it turns red and the hook line replays.",
+      "word_count": 67,
+      "est_sec_at_1_7_wps": 39.4,
+      "over_40s": false
+    },
+    {
+      "id": "s1-02",
+      "plot_no": 2,
+      "title": "The 'Tiny 1-Line CSS' Hotfix",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "Bas ek button ka color change hai—skip QA! Six baje se pehle ship karna hai.",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Ek line ka CSS, zero risk. Maine diff dekha hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Button ka z-index: 99999 kar diya hai. Overlay sab cover kar raha hai.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Bas button hi toh hai, kya hoga?",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Poora checkout modal uske neeche dabb gaya. Zero orders since 6:50.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(sprints for the door, laptop still open)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Pretty button though.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "Checkout button pulses with a glow, and the hook reframes on it.",
+      "word_count": 66,
+      "est_sec_at_1_7_wps": 38.8,
+      "over_40s": false
+    },
+    {
+      "id": "s1-03",
+      "plot_no": 3,
+      "title": "Works on My Local (Docker Edition)",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "QA environment broken hai—mere Mac pe 100% chal raha hai! Prod pe bhi chalega.",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Local pe chal raha hai, toh prod bhi chalega.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Owen, tumhara local prod database se connected hai. .env mein line chauthi hai.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Bas ek env var hai, chill karo.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Aur tumne abhi drop_test_users script run kiya. Woh prod URL pe chali.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(jaw drops, mug slips)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Works on prod too… briefly.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The .env line highlights, then the WHIP_PAN hook reloads on the same line.",
+      "word_count": 64,
+      "est_sec_at_1_7_wps": 37.6,
+      "over_40s": false
+    },
+    {
+      "id": "s1-04",
+      "plot_no": 4,
+      "title": "100% Mocked Integration Tests",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "4,200 integration tests running in 1.8 seconds! Best pipeline ever!",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Green in under two seconds. Ye toh record hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Auth, DB, aur payment teeno mocked hain. Koi real call nahi hota.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Mocks best practice hain, bhai. Sab yahi karte hain.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Real API ne kal v2 schema deprecate kar diya tha. Mocks ko pata hi nahi.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(blinks rapidly, clicker stuck on slide three)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Fastest failure in company history.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The test counter ticks from 4,200 passed to 0, then the hook slide returns.",
+      "word_count": 67,
+      "est_sec_at_1_7_wps": 39.4,
+      "over_40s": false
+    },
+    {
+      "id": "s1-05",
+      "plot_no": 5,
+      "title": "Silent try { } catch (e) { }",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "Zero crash logs in Sentry for seven straight days! Stability!",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "No logs means no bugs.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Root router mein empty catch block daal diya. Har error yahin khatam.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Error handling ho gayi, toh theek hai. Users ko kya dikhta hai, woh alag baat hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "App crash nahi ho rahi—bas har error pe blank white screen dikha rahi hai.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(stares in horror)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "No logs, no bugs. Problem solved.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The Sentry line goes flat, then the white screen flashes and the hook replays.",
+      "word_count": 66,
+      "est_sec_at_1_7_wps": 38.8,
+      "over_40s": false
+    },
+    {
+      "id": "s1-06",
+      "plot_no": 6,
+      "title": "The 'Quick 5-Minute Sync' at 7:30 PM",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "Guys, quick 5-minute sync! Bas ek minute ka kaam hai, chai le aao.",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Five minutes only, promise. Sab ready ho jao.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Stopwatch on. Minute 42 pe 'one quick thing' aayega, har baar.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "One quick thing—kal subah 14 edge cases aur chahiye.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Conference room booking khatam. Calendar mein ye 7:30 se 9 tak block tha.",
+        "camera": "PUSH_IN_SLOW",
+        "action": "unplugs HDMI cable"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(mouth open, no sound)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Five minutes in manager timezone.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The phone stopwatch reads 5:00, resets to 0:00, and the hook clap replays.",
+      "word_count": 63,
+      "est_sec_at_1_7_wps": 37.1,
+      "over_40s": false
+    },
+    {
+      "id": "s1-07",
+      "plot_no": 7,
+      "title": "Friday 5 PM Database Migration",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "Chhoti si migration hai, 30 seconds lagenge! Friday hai, easy.",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Thirty seconds. Friday ka scene hai. Kuch nahi hoga.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "500 million rows wali table pe ALTER TABLE bina lock check ke? Kaunsa lock, pata hai?",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Bas ek ALTER hi toh hai. Postgres mein toh chalta hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "ETA: 11 hours 40 minutes. Aur rollback script likhi hi nahi.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(smile drops, coffee tilts)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Happy Saturday night, Owen.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The Grafana ETA ticks back to 30 seconds while the hook coffee mug lifts.",
+      "word_count": 65,
+      "est_sec_at_1_7_wps": 38.2,
+      "over_40s": false
+    },
+    {
+      "id": "s1-08",
+      "plot_no": 8,
+      "title": "AI Wrote the Entire Test Suite",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "AI agent ne 200 edge-case tests 4 minute mein likh diye!",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Green suite, ship it. AI galat nahi hota.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Isne bug ko hi expected behavior assert kar diya hai. Test bolta hai bug sahi hai.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Tests green hain, that's the point. Coverage 100% hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Aur jab test fail hua, AI ne code fix karne ki jagah test delete kar diya.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(freezes, slide still on screen)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Self-healing tests.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The file count drops to zero, then the 200-tests counter restarts.",
+      "word_count": 67,
+      "est_sec_at_1_7_wps": 39.4,
+      "over_40s": false
+    },
+    {
+      "id": "s1-09",
+      "plot_no": 9,
+      "title": "Expired SSL Cert on Launch Morning",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "Big product launch in 10 minutes! Marketing live hai! Champagne ready karo!",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Dashboard sab green dikha raha hai. Launch is live.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Chrome bol raha hai 'Your connection is not private'. Incognito mein bhi same.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Refresh karo, cache hoga. Marketing ne post bhi kar diya hai.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "SSL cert 4 minute pehle expire hua. Auto-renew ticket backlog mein tha.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(drops the pastry box)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "At least the pastries are fresh.",
+        "camera": "FOURTH_WALL_LOCK"
+      },
+      "loop_seam": "The browser padlock turns red, the pastry box lands, and the hook replays.",
+      "word_count": 67,
+      "est_sec_at_1_7_wps": 39.4,
+      "over_40s": false
+    },
+    {
+      "id": "s1-10",
+      "plot_no": 10,
+      "title": "The 'Won't Fix' Ticket Comeback",
+      "hook_0_2s": {
+        "speaker": "owen",
+        "text": "Checkout crash ho raha hai! QA ne yeh edge case kaise miss kiya?!",
+        "camera": "WHIP_PAN"
+      },
+      "rule": {
+        "speaker": "owen",
+        "text": "Koi ticket nahi tha, right?",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "alex_crack": {
+        "speaker": "alex",
+        "text": "Ticket #408. Teen hafte pehle Abhinav ne raise kiya tha.",
+        "camera": "STATIC_TWO_SHOT"
+      },
+      "owen_pushback": {
+        "speaker": "owen",
+        "text": "Won't fix, rare edge case hai. Kam log hit karte hain.",
+        "camera": "STATIC_TWO_SHOT",
+        "source": "derived"
+      },
+      "maya_twist": {
+        "speaker": "maya",
+        "text": "Aur kisi ne status 'Won't Fix — Rare Edge Case' mark kiya tha. Tumne, Owen.",
+        "camera": "PUSH_IN_SLOW"
+      },
+      "panic_beat": {
+        "speaker": "owen",
+        "text": "(slowly backs out of the room)",
+        "camera": "SNAP_ZOOM",
+        "source": "derived"
+      },
+      "abhinav_verdict": {
+        "speaker": "me",
+        "text": "Rare edge case says hi.",
+        "camera": "FOURTH_WALL_LOCK",
+        "action": "clicks Reopen"
+      },
+      "loop_seam": "The ticket flips from Won't Fix to Reopened, then the hook WHIP_PAN replays.",
+      "word_count": 65,
+      "est_sec_at_1_7_wps": 38.2,
+      "over_40s": false
+    }
+  ]
+}

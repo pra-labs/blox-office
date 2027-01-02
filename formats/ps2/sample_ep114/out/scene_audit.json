@@ -1,0 +1,32 @@
+{
+  "scene": "Scene",
+  "engine": "BLENDER_EEVEE",
+  "resolution": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "frame_range": [
+    1,
+    842
+  ],
+  "view_transform": "Standard",
+  "camera": "Cam",
+  "lights_count": 25,
+  "meshes_count": 67,
+  "unapplied_scale_count": 49,
+  "unapplied_scale_sample": [
+    "Office_Floor",
+    "Office_Ceiling",
+    "Panel",
+    "Panel.001",
+    "Panel.002",
+    "Panel.003",
+    "Panel.004",
+    "Panel.005",
+    "Panel.006",
+    "Panel.007"
+  ],
+  "missing_images": [],
+  "warnings": []
+}

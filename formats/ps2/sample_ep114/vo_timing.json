@@ -1,0 +1,348 @@
+[
+ {
+  "shot": "s01",
+  "who": "MIA",
+  "text": "Reply fast, and three tiny dots vanish instantly.",
+  "words": [
+   [
+    "Reply",
+    0.0,
+    0.58
+   ],
+   [
+    "fast,",
+    0.58,
+    0.86
+   ],
+   [
+    "and",
+    0.86,
+    1.58
+   ],
+   [
+    "three",
+    1.58,
+    1.78
+   ],
+   [
+    "tiny",
+    1.78,
+    2.18
+   ],
+   [
+    "dots",
+    2.18,
+    2.46
+   ],
+   [
+    "vanish",
+    2.46,
+    2.74
+   ],
+   [
+    "instantly.",
+    2.74,
+    3.48
+   ]
+  ]
+ },
+ {
+  "shot": "s02",
+  "who": "SAM",
+  "text": "Mia hits enter cleanly inside her cubicle.",
+  "words": [
+   [
+    "Mia",
+    4.32,
+    4.66
+   ],
+   [
+    "hits",
+    4.66,
+    4.88
+   ],
+   [
+    "enter",
+    4.88,
+    5.16
+   ],
+   [
+    "cleanly",
+    5.16,
+    5.58
+   ],
+   [
+    "inside",
+    5.58,
+    5.94
+   ],
+   [
+    "her",
+    5.94,
+    6.16
+   ],
+   [
+    "cubicle.",
+    6.16,
+    6.62
+   ]
+  ]
+ },
+ {
+  "shot": "s03",
+  "who": "LEO",
+  "text": "Leo watches team updates on the monitor wall.",
+  "words": [
+   [
+    "Leo",
+    7.46,
+    7.8
+   ],
+   [
+    "watches",
+    7.8,
+    8.18
+   ],
+   [
+    "team",
+    8.18,
+    8.52
+   ],
+   [
+    "updates",
+    8.52,
+    8.94
+   ],
+   [
+    "on",
+    8.94,
+    9.24
+   ],
+   [
+    "the",
+    9.24,
+    9.36
+   ],
+   [
+    "monitor",
+    9.36,
+    9.62
+   ],
+   [
+    "wall.",
+    9.62,
+    10.02
+   ]
+  ]
+ },
+ {
+  "shot": "s04",
+  "who": "SAM",
+  "text": "Ravi wanted his reply to sound super chill.",
+  "words": [
+   [
+    "Ravi",
+    10.92,
+    11.22
+   ],
+   [
+    "wanted",
+    11.22,
+    11.5
+   ],
+   [
+    "his",
+    11.5,
+    11.68
+   ],
+   [
+    "reply",
+    11.68,
+    11.96
+   ],
+   [
+    "to",
+    11.96,
+    12.26
+   ],
+   [
+    "sound",
+    12.26,
+    12.46
+   ],
+   [
+    "super",
+    12.46,
+    12.72
+   ],
+   [
+    "chill.",
+    12.72,
+    13.06
+   ]
+  ]
+ },
+ {
+  "shot": "s05",
+  "who": "RAVI",
+  "text": "Five minutes passed. His dots swelled like basketballs.",
+  "words": [
+   [
+    "Five",
+    13.98,
+    14.36
+   ],
+   [
+    "minutes",
+    14.36,
+    14.6
+   ],
+   [
+    "passed.",
+    15.01,
+    15.49
+   ],
+   [
+    "His",
+    15.62,
+    15.7
+   ],
+   [
+    "dots",
+    15.7,
+    16.0
+   ],
+   [
+    "swelled",
+    16.0,
+    16.5
+   ],
+   [
+    "like",
+    16.5,
+    16.72
+   ],
+   [
+    "basketballs.",
+    16.93,
+    17.82
+   ]
+  ]
+ },
+ {
+  "shot": "s06",
+  "who": "LEO",
+  "text": "Ravi crawled out slowly and finally pressed enter.",
+  "words": [
+   [
+    "Ravi",
+    18.68,
+    18.92
+   ],
+   [
+    "crawled",
+    18.92,
+    19.1
+   ],
+   [
+    "out",
+    19.1,
+    19.38
+   ],
+   [
+    "slowly",
+    19.38,
+    19.68
+   ],
+   [
+    "and",
+    19.68,
+    20.24
+   ],
+   [
+    "finally",
+    20.24,
+    20.58
+   ],
+   [
+    "pressed",
+    20.58,
+    20.88
+   ],
+   [
+    "enter.",
+    20.88,
+    21.32
+   ]
+  ]
+ },
+ {
+  "shot": "s07",
+  "who": "MIA",
+  "text": "Mia's screen popped up: Sounds good!",
+  "words": [
+   [
+    "Mia's",
+    22.14,
+    22.64
+   ],
+   [
+    "screen",
+    22.64,
+    22.88
+   ],
+   [
+    "popped",
+    22.88,
+    23.14
+   ],
+   [
+    "up:",
+    23.14,
+    23.42
+   ],
+   [
+    "Sounds",
+    23.72,
+    23.96
+   ],
+   [
+    "good!",
+    23.96,
+    24.4
+   ]
+  ]
+ },
+ {
+  "shot": "s08",
+  "who": "SAM",
+  "text": "Never overthink a two-word reply.",
+  "words": [
+   [
+    "Never",
+    25.34,
+    25.64
+   ],
+   [
+    "overthink",
+    25.64,
+    26.06
+   ],
+   [
+    "a",
+    26.06,
+    26.18
+   ],
+   [
+    "two-word",
+    26.41,
+    26.85
+   ],
+   [
+    "reply.",
+    26.54,
+    26.86
+   ]
+  ]
+ }
+]

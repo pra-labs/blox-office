@@ -1,0 +1,114 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: C,Arial,70,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,300,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.10,C,,0,0,0,,{\c&H48BEFF&}If{\c&HFFFFFF&} you want to
+Dialogue: 0,0:00:00.10,0:00:00.22,C,,0,0,0,,If {\c&H48BEFF&}you{\c&HFFFFFF&} want to
+Dialogue: 0,0:00:00.22,0:00:00.36,C,,0,0,0,,If you {\c&H48BEFF&}want{\c&HFFFFFF&} to
+Dialogue: 0,0:00:00.36,0:00:00.48,C,,0,0,0,,If you want {\c&H48BEFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.48,0:00:00.64,C,,0,0,0,,{\c&H48BEFF&}show{\c&HFFFFFF&} a page of
+Dialogue: 0,0:00:00.64,0:00:00.80,C,,0,0,0,,show {\c&H48BEFF&}a{\c&HFFFFFF&} page of
+Dialogue: 0,0:00:00.80,0:00:00.98,C,,0,0,0,,show a {\c&H48BEFF&}page{\c&HFFFFFF&} of
+Dialogue: 0,0:00:00.98,0:00:01.14,C,,0,0,0,,show a page {\c&H48BEFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.14,0:00:01.82,C,,0,0,0,,{\c&H48BEFF&}orders,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.82,0:00:02.00,C,,0,0,0,,{\c&H48BEFF&}you{\c&HFFFFFF&} could just fetch
+Dialogue: 0,0:00:02.00,0:00:02.14,C,,0,0,0,,you {\c&H48BEFF&}could{\c&HFFFFFF&} just fetch
+Dialogue: 0,0:00:02.14,0:00:02.32,C,,0,0,0,,you could {\c&H48BEFF&}just{\c&HFFFFFF&} fetch
+Dialogue: 0,0:00:02.32,0:00:02.54,C,,0,0,0,,you could just {\c&H48BEFF&}fetch{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.54,0:00:02.76,C,,0,0,0,,{\c&H48BEFF&}the{\c&HFFFFFF&} list,
+Dialogue: 0,0:00:02.76,0:00:03.50,C,,0,0,0,,the {\c&H48BEFF&}list,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.50,0:00:03.64,C,,0,0,0,,{\c&H48BEFF&}then{\c&HFFFFFF&} ask for each
+Dialogue: 0,0:00:03.64,0:00:03.90,C,,0,0,0,,then {\c&H48BEFF&}ask{\c&HFFFFFF&} for each
+Dialogue: 0,0:00:03.90,0:00:04.08,C,,0,0,0,,then ask {\c&H48BEFF&}for{\c&HFFFFFF&} each
+Dialogue: 0,0:00:04.08,0:00:04.26,C,,0,0,0,,then ask for {\c&H48BEFF&}each{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.26,0:00:04.64,C,,0,0,0,,{\c&H48BEFF&}customer,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.64,0:00:04.88,C,,0,0,0,,{\c&H48BEFF&}one{\c&HFFFFFF&} at a time.
+Dialogue: 0,0:00:04.88,0:00:05.00,C,,0,0,0,,one {\c&H48BEFF&}at{\c&HFFFFFF&} a time.
+Dialogue: 0,0:00:05.00,0:00:05.10,C,,0,0,0,,one at {\c&H48BEFF&}a{\c&HFFFFFF&} time.
+Dialogue: 0,0:00:05.10,0:00:05.84,C,,0,0,0,,one at a {\c&H48BEFF&}time.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.84,0:00:05.98,C,,0,0,0,,{\c&H48BEFF&}But{\c&HFFFFFF&} every order fires
+Dialogue: 0,0:00:05.98,0:00:06.22,C,,0,0,0,,But {\c&H48BEFF&}every{\c&HFFFFFF&} order fires
+Dialogue: 0,0:00:06.22,0:00:06.46,C,,0,0,0,,But every {\c&H48BEFF&}order{\c&HFFFFFF&} fires
+Dialogue: 0,0:00:06.46,0:00:06.76,C,,0,0,0,,But every order {\c&H48BEFF&}fires{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.76,0:00:07.02,C,,0,0,0,,{\c&H48BEFF&}its{\c&HFFFFFF&} own query.
+Dialogue: 0,0:00:07.02,0:00:07.22,C,,0,0,0,,its {\c&H48BEFF&}own{\c&HFFFFFF&} query.
+Dialogue: 0,0:00:07.22,0:00:08.14,C,,0,0,0,,its own {\c&H48BEFF&}query.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.14,0:00:08.36,C,,0,0,0,,{\c&H48BEFF&}So{\c&HFFFFFF&} the requests pile
+Dialogue: 0,0:00:08.36,0:00:08.48,C,,0,0,0,,So {\c&H48BEFF&}the{\c&HFFFFFF&} requests pile
+Dialogue: 0,0:00:08.48,0:00:08.80,C,,0,0,0,,So the {\c&H48BEFF&}requests{\c&HFFFFFF&} pile
+Dialogue: 0,0:00:08.80,0:00:09.10,C,,0,0,0,,So the requests {\c&H48BEFF&}pile{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.10,0:00:09.30,C,,0,0,0,,{\c&H48BEFF&}up{\c&HFFFFFF&} in the pipe.
+Dialogue: 0,0:00:09.30,0:00:09.42,C,,0,0,0,,up {\c&H48BEFF&}in{\c&HFFFFFF&} the pipe.
+Dialogue: 0,0:00:09.42,0:00:09.52,C,,0,0,0,,up in {\c&H48BEFF&}the{\c&HFFFFFF&} pipe.
+Dialogue: 0,0:00:09.52,0:00:10.54,C,,0,0,0,,up in the {\c&H48BEFF&}pipe.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.54,0:00:10.70,C,,0,0,0,,{\c&H48BEFF&}Each{\c&HFFFFFF&} one grabs a
+Dialogue: 0,0:00:10.70,0:00:10.92,C,,0,0,0,,Each {\c&H48BEFF&}one{\c&HFFFFFF&} grabs a
+Dialogue: 0,0:00:10.92,0:00:11.14,C,,0,0,0,,Each one {\c&H48BEFF&}grabs{\c&HFFFFFF&} a
+Dialogue: 0,0:00:11.14,0:00:11.32,C,,0,0,0,,Each one grabs {\c&H48BEFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.32,0:00:11.58,C,,0,0,0,,{\c&H48BEFF&}connection{\c&HFFFFFF&} and holds it.
+Dialogue: 0,0:00:11.58,0:00:11.98,C,,0,0,0,,connection {\c&H48BEFF&}and{\c&HFFFFFF&} holds it.
+Dialogue: 0,0:00:11.98,0:00:12.20,C,,0,0,0,,connection and {\c&H48BEFF&}holds{\c&HFFFFFF&} it.
+Dialogue: 0,0:00:12.20,0:00:13.20,C,,0,0,0,,connection and holds {\c&H48BEFF&}it.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.20,0:00:13.38,C,,0,0,0,,{\c&H48BEFF&}Now{\c&HFFFFFF&} every slot in
+Dialogue: 0,0:00:13.38,0:00:13.66,C,,0,0,0,,Now {\c&H48BEFF&}every{\c&HFFFFFF&} slot in
+Dialogue: 0,0:00:13.66,0:00:13.88,C,,0,0,0,,Now every {\c&H48BEFF&}slot{\c&HFFFFFF&} in
+Dialogue: 0,0:00:13.88,0:00:14.02,C,,0,0,0,,Now every slot {\c&H48BEFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.02,0:00:14.16,C,,0,0,0,,{\c&H48BEFF&}your{\c&HFFFFFF&} pool glows red.
+Dialogue: 0,0:00:14.16,0:00:14.36,C,,0,0,0,,your {\c&H48BEFF&}pool{\c&HFFFFFF&} glows red.
+Dialogue: 0,0:00:14.36,0:00:14.66,C,,0,0,0,,your pool {\c&H48BEFF&}glows{\c&HFFFFFF&} red.
+Dialogue: 0,0:00:14.66,0:00:15.64,C,,0,0,0,,your pool glows {\c&H48BEFF&}red.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.64,0:00:15.86,C,,0,0,0,,{\c&H48BEFF&}New{\c&HFFFFFF&} requests wait in
+Dialogue: 0,0:00:15.86,0:00:16.18,C,,0,0,0,,New {\c&H48BEFF&}requests{\c&HFFFFFF&} wait in
+Dialogue: 0,0:00:16.18,0:00:16.48,C,,0,0,0,,New requests {\c&H48BEFF&}wait{\c&HFFFFFF&} in
+Dialogue: 0,0:00:16.48,0:00:16.68,C,,0,0,0,,New requests wait {\c&H48BEFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.68,0:00:17.18,C,,0,0,0,,{\c&H48BEFF&}line.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.18,0:00:17.32,C,,0,0,0,,{\c&H48BEFF&}The{\c&HFFFFFF&} line keeps growing
+Dialogue: 0,0:00:17.32,0:00:17.52,C,,0,0,0,,The {\c&H48BEFF&}line{\c&HFFFFFF&} keeps growing
+Dialogue: 0,0:00:17.52,0:00:17.74,C,,0,0,0,,The line {\c&H48BEFF&}keeps{\c&HFFFFFF&} growing
+Dialogue: 0,0:00:17.74,0:00:18.06,C,,0,0,0,,The line keeps {\c&H48BEFF&}growing{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.06,0:00:18.32,C,,0,0,0,,{\c&H48BEFF&}until{\c&HFFFFFF&} it overflows.
+Dialogue: 0,0:00:18.32,0:00:18.48,C,,0,0,0,,until {\c&H48BEFF&}it{\c&HFFFFFF&} overflows.
+Dialogue: 0,0:00:18.48,0:00:19.38,C,,0,0,0,,until it {\c&H48BEFF&}overflows.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.38,0:00:19.58,C,,0,0,0,,{\c&H48BEFF&}So{\c&HFFFFFF&} you stop asking
+Dialogue: 0,0:00:19.58,0:00:19.70,C,,0,0,0,,So {\c&H48BEFF&}you{\c&HFFFFFF&} stop asking
+Dialogue: 0,0:00:19.70,0:00:19.90,C,,0,0,0,,So you {\c&H48BEFF&}stop{\c&HFFFFFF&} asking
+Dialogue: 0,0:00:19.90,0:00:20.26,C,,0,0,0,,So you stop {\c&H48BEFF&}asking{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.26,0:00:20.48,C,,0,0,0,,{\c&H48BEFF&}one{\c&HFFFFFF&} by one.
+Dialogue: 0,0:00:20.48,0:00:20.60,C,,0,0,0,,one {\c&H48BEFF&}by{\c&HFFFFFF&} one.
+Dialogue: 0,0:00:20.60,0:00:21.12,C,,0,0,0,,one by {\c&H48BEFF&}one.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.12,0:00:21.26,C,,0,0,0,,{\c&H48BEFF&}You{\c&HFFFFFF&} join both tables
+Dialogue: 0,0:00:21.26,0:00:21.48,C,,0,0,0,,You {\c&H48BEFF&}join{\c&HFFFFFF&} both tables
+Dialogue: 0,0:00:21.48,0:00:21.70,C,,0,0,0,,You join {\c&H48BEFF&}both{\c&HFFFFFF&} tables
+Dialogue: 0,0:00:21.70,0:00:22.02,C,,0,0,0,,You join both {\c&H48BEFF&}tables{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.02,0:00:22.26,C,,0,0,0,,{\c&H48BEFF&}and{\c&HFFFFFF&} send a single
+Dialogue: 0,0:00:22.26,0:00:22.44,C,,0,0,0,,and {\c&H48BEFF&}send{\c&HFFFFFF&} a single
+Dialogue: 0,0:00:22.44,0:00:22.56,C,,0,0,0,,and send {\c&H48BEFF&}a{\c&HFFFFFF&} single
+Dialogue: 0,0:00:22.56,0:00:22.78,C,,0,0,0,,and send a {\c&H48BEFF&}single{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.78,0:00:23.70,C,,0,0,0,,{\c&H48BEFF&}query.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.70,0:00:23.86,C,,0,0,0,,{\c&H48BEFF&}The{\c&HFFFFFF&} database returns every
+Dialogue: 0,0:00:23.86,0:00:24.18,C,,0,0,0,,The {\c&H48BEFF&}database{\c&HFFFFFF&} returns every
+Dialogue: 0,0:00:24.18,0:00:24.58,C,,0,0,0,,The database {\c&H48BEFF&}returns{\c&HFFFFFF&} every
+Dialogue: 0,0:00:24.58,0:00:24.92,C,,0,0,0,,The database returns {\c&H48BEFF&}every{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.92,0:00:25.16,C,,0,0,0,,{\c&H48BEFF&}order{\c&HFFFFFF&} with its customer
+Dialogue: 0,0:00:25.16,0:00:25.34,C,,0,0,0,,order {\c&H48BEFF&}with{\c&HFFFFFF&} its customer
+Dialogue: 0,0:00:25.34,0:00:25.48,C,,0,0,0,,order with {\c&H48BEFF&}its{\c&HFFFFFF&} customer
+Dialogue: 0,0:00:25.48,0:00:25.82,C,,0,0,0,,order with its {\c&H48BEFF&}customer{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.82,0:00:26.06,C,,0,0,0,,{\c&H48BEFF&}in{\c&HFFFFFF&} one trip.
+Dialogue: 0,0:00:26.06,0:00:26.24,C,,0,0,0,,in {\c&H48BEFF&}one{\c&HFFFFFF&} trip.
+Dialogue: 0,0:00:26.24,0:00:27.04,C,,0,0,0,,in one {\c&H48BEFF&}trip.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.04,0:00:27.50,C,,0,0,0,,{\c&H48BEFF&}Now{\c&HFFFFFF&} the pool cools,
+Dialogue: 0,0:00:27.50,0:00:27.64,C,,0,0,0,,Now {\c&H48BEFF&}the{\c&HFFFFFF&} pool cools,
+Dialogue: 0,0:00:27.64,0:00:27.82,C,,0,0,0,,Now the {\c&H48BEFF&}pool{\c&HFFFFFF&} cools,
+Dialogue: 0,0:00:27.82,0:00:28.30,C,,0,0,0,,Now the pool {\c&H48BEFF&}cools,{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.30,0:00:28.30,C,,0,0,0,,{\c&H48BEFF&}the{\c&HFFFFFF&} line drains,
+Dialogue: 0,0:00:28.30,0:00:28.52,C,,0,0,0,,the {\c&H48BEFF&}line{\c&HFFFFFF&} drains,
+Dialogue: 0,0:00:28.52,0:00:28.78,C,,0,0,0,,the line {\c&H48BEFF&}drains,{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.78,0:00:29.02,C,,0,0,0,,{\c&H48BEFF&}and{\c&HFFFFFF&} your page loads.
+Dialogue: 0,0:00:29.02,0:00:29.14,C,,0,0,0,,and {\c&H48BEFF&}your{\c&HFFFFFF&} page loads.
+Dialogue: 0,0:00:29.14,0:00:29.34,C,,0,0,0,,and your {\c&H48BEFF&}page{\c&HFFFFFF&} loads.
+Dialogue: 0,0:00:29.34,0:00:30.00,C,,0,0,0,,and your page {\c&H48BEFF&}loads.{\c&HFFFFFF&}

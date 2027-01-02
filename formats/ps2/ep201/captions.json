@@ -1,0 +1,77 @@
+[
+ [
+  -0.05,
+  3.04,
+  "MIA: Locked links pin package versions steady across builds."
+ ],
+ [
+  2.74,
+  5.57,
+  "RAVI: Sam's links gleam blue over his quiet cubicle."
+ ],
+ [
+  5.52,
+  8.22,
+  "MIA: I'm Mia, and repeatable builds keep tests sane."
+ ],
+ [
+  7.92,
+  11.97,
+  "SAM: Ravi hates resolving merge conflicts in the pantry."
+ ],
+ [
+  11.92,
+  15.31,
+  "MIA: When his lockfile turns red with conflicts, Ravi sighs."
+ ],
+ [
+  15.01,
+  17.94,
+  "RAVI: He deletes the lockfile and runs fresh install."
+ ],
+ [
+  17.89,
+  21.13,
+  "LEO: He pushes straight to staging without checking packages."
+ ],
+ [
+  20.83,
+  25.3,
+  "SAM: Instantly, his chain explodes into spinning purple sprockets."
+ ],
+ [
+  25.25,
+  28.29,
+  "MIA: Forty packages jump to breaking major versions."
+ ],
+ [
+  27.99,
+  31.26,
+  "RAVI: The monitor wall flashes red across frontend routes."
+ ],
+ [
+  31.21,
+  34.09,
+  "LEO: Sam ducks as loose bolts bounce off screens."
+ ],
+ [
+  33.79,
+  36.92,
+  "LEO: Leo yells, \"Conflicts vanished, why is login dead?!\""
+ ],
+ [
+  36.87,
+  39.37,
+  "RAVI: Ravi grins, \"At least git looked clean!\""
+ ],
+ [
+  39.07,
+  41.73,
+  "MIA: I restore the lockfile and hide delete keys."
+ ],
+ [
+  41.68,
+  44.45,
+  "LEO: Never delete the lockfile to fix merges."
+ ]
+]

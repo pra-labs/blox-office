@@ -1,0 +1,202 @@
+{
+ "words": [
+  {
+   "word": "Zero",
+   "start": 1.36,
+   "end": 1.92,
+   "prob": 0.662
+  },
+  {
+   "word": "bugs.",
+   "start": 1.92,
+   "end": 2.28,
+   "prob": 0.965
+  },
+  {
+   "word": "100",
+   "start": 2.6,
+   "end": 3.06,
+   "prob": 0.788
+  },
+  {
+   "word": "%",
+   "start": 3.06,
+   "end": 3.38,
+   "prob": 0.926
+  },
+  {
+   "word": "coverage.",
+   "start": 3.38,
+   "end": 3.8,
+   "prob": 0.994
+  },
+  {
+   "word": "Owen,",
+   "start": 6.26,
+   "end": 6.82,
+   "prob": 0.948
+  },
+  {
+   "word": "did",
+   "start": 6.96,
+   "end": 7.2,
+   "prob": 0.995
+  },
+  {
+   "word": "you",
+   "start": 7.2,
+   "end": 7.34,
+   "prob": 1.0
+  },
+  {
+   "word": "read",
+   "start": 7.34,
+   "end": 7.52,
+   "prob": 0.999
+  },
+  {
+   "word": "the",
+   "start": 7.52,
+   "end": 7.64,
+   "prob": 0.999
+  },
+  {
+   "word": "tests?",
+   "start": 7.64,
+   "end": 7.9,
+   "prob": 0.993
+  },
+  {
+   "word": "Every",
+   "start": 8.16,
+   "end": 8.7,
+   "prob": 0.997
+  },
+  {
+   "word": "single",
+   "start": 8.7,
+   "end": 8.96,
+   "prob": 0.999
+  },
+  {
+   "word": "line",
+   "start": 8.96,
+   "end": 9.32,
+   "prob": 0.999
+  },
+  {
+   "word": "is",
+   "start": 9.32,
+   "end": 9.52,
+   "prob": 0.997
+  },
+  {
+   "word": "just",
+   "start": 9.52,
+   "end": 9.7,
+   "prob": 0.997
+  },
+  {
+   "word": "assert",
+   "start": 9.7,
+   "end": 10.06,
+   "prob": 0.406
+  },
+  {
+   "word": "true",
+   "start": 10.06,
+   "end": 10.5,
+   "prob": 0.974
+  },
+  {
+   "word": "equals",
+   "start": 10.5,
+   "end": 10.88,
+   "prob": 0.968
+  },
+  {
+   "word": "true.",
+   "start": 10.88,
+   "end": 11.28,
+   "prob": 0.999
+  },
+  {
+   "word": "And",
+   "start": 13.3,
+   "end": 13.86,
+   "prob": 0.993
+  },
+  {
+   "word": "the",
+   "start": 13.86,
+   "end": 13.98,
+   "prob": 0.999
+  },
+  {
+   "word": "AI",
+   "start": 13.98,
+   "end": 14.22,
+   "prob": 0.945
+  },
+  {
+   "word": "already",
+   "start": 14.22,
+   "end": 14.62,
+   "prob": 0.999
+  },
+  {
+   "word": "merged",
+   "start": 14.62,
+   "end": 15.04,
+   "prob": 0.999
+  },
+  {
+   "word": "it",
+   "start": 15.04,
+   "end": 15.22,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 15.22,
+   "end": 15.36,
+   "prob": 0.999
+  },
+  {
+   "word": "main.",
+   "start": 15.36,
+   "end": 15.52,
+   "prob": 0.773
+  },
+  {
+   "word": "Two",
+   "start": 15.68,
+   "end": 16.12,
+   "prob": 0.985
+  },
+  {
+   "word": "minutes",
+   "start": 16.12,
+   "end": 16.3,
+   "prob": 0.999
+  },
+  {
+   "word": "ago.",
+   "start": 16.3,
+   "end": 16.52,
+   "prob": 1.0
+  },
+  {
+   "word": "Happy",
+   "start": 18.48,
+   "end": 19.04,
+   "prob": 0.994
+  },
+  {
+   "word": "Friday.",
+   "start": 19.04,
+   "end": 19.38,
+   "prob": 0.996
+  }
+ ]
+}

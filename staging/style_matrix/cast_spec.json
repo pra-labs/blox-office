@@ -1,0 +1,20 @@
+{
+ "reference": "staging/flow_hybrid/ep01_100pct_coverage/contact_sheet.jpg",
+ "size": [540, 960],
+ "cast": {
+  "me":   {"rig": "office_guy.glb",    "role": "Lead SDET / anchor", "look": "South Asian man, late 20s, dark wavy hair, light beard, modern glasses", "colors": {"skin": "#b07a55", "hair": "#17110f", "polo": "#1f2a44", "pants": "#2a2a30", "glasses": "#3a3a3a"}, "lock": "navy polo in all six frames"},
+  "alex": {"rig": "skater_guy.glb",    "role": "Fellow SDET", "look": "man, late 20s, messy brown hair, light stubble, open zip hoodie over tee, blue lanyard badge, coffee mug", "colors": {"skin": "#e0ac8a", "hair": "#4a3020", "hoodie": "#3a3d42", "tee": "#6b6f4a", "lanyard": "#2456c8", "mug": "#f2f0ea", "pants": "#25272c"}},
+  "maya": {"rig": "businesswoman.glb", "role": "Senior architect", "look": "woman, early 30s, shoulder-length dark hair, tortoiseshell glasses", "colors": {"skin": "#d39c78", "hair": "#2b1b14", "blazer": "#6d7480", "top": "#121214", "glasses": "#7a4a22", "pants": "#1c1d22"}},
+  "owen": {"rig": "boss.glb",          "role": "Engineering manager", "look": "man, late 30s to 40s, salt-and-pepper side-parted hair, button-down shirt with rolled sleeves", "colors": {"skin": "#dba583", "hair": "#6f6a66", "shirt": "#a9c6e8", "chinos": "#202a40", "belt": "#5a3a22"}}
+ },
+ "frames": [
+  {"id": 1, "beat": "Owen standing at the desk bay, clapping and announcing; me and alex seated, looking at him", "caption": "ZERO BUGS! 100% COVERAGE!"},
+  {"id": 2, "beat": "medium close-up: alex (holding mug) and me exchange a frozen side-eye", "caption": ""},
+  {"id": 3, "beat": "alex seated, pointing at a monitor full of green checkmarks; owen leans in, smiling", "caption": ""},
+  {"id": 4, "beat": "close-up of owen's frozen panic stare, wide eyes", "caption": "JUST ASSERT TRUE == TRUE"},
+  {"id": 5, "beat": "me seated at laptop, owen seated beside looking back up; maya standing calmly behind both", "caption": "AND THE AI ALREADY MERGED IT"},
+  {"id": 6, "beat": "me closing the laptop, deadpan straight to camera; maya calm behind; no owen", "caption": "HAPPY FRIDAY."}
+ ],
+ "caption_style": {"note": "bold white sans, black outline, bottom centre, baseline box 150 px above the bottom at 540x960 (MarginV=300 at 1080x1920), max 2 lines, keep 45 px side margins"},
+ "styles": ["01_soft_clay","02_cel_anime","03_pixel_quest","04_clean_vector","05_ink_comic","06_feature_3d","07_sunday_toon","08_polygon_pop","09_watercolor_tale","10_brick_town"]
+}

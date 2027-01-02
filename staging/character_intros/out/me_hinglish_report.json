@@ -1,0 +1,22 @@
+[
+ {
+  "file": "me_ink_comic_hinglish.mp4",
+  "style": "ink_comic",
+  "voice": "Kokoro {'hm_psi': 0.6, 'am_michael': 0.4} 1.1x +1.4 st, eq[highpass=f=130,equalizer=f=250:t=q:w=1:g=-3,treble=g=2.5:f=3500], speed 1.1",
+  "duration": 11.766667,
+  "lufs": -16,
+  "tp": -2.5,
+  "ok": true,
+  "render_s": 6.8
+ },
+ {
+  "file": "me_clean_vector_hinglish.mp4",
+  "style": "clean_vector",
+  "voice": "Kokoro {'hm_psi': 0.6, 'am_michael': 0.4} 1.1x +1.4 st, eq[highpass=f=130,equalizer=f=250:t=q:w=1:g=-3,treble=g=2.5:f=3500], speed 1.1",
+  "duration": 11.766667,
+  "lufs": -16,
+  "tp": -2.5,
+  "ok": true,
+  "render_s": 3.5
+ }
+]

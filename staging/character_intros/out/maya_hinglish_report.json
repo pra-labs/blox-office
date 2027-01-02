@@ -1,0 +1,22 @@
+[
+ {
+  "file": "maya_ink_comic_hinglish.mp4",
+  "style": "ink_comic",
+  "voice": "Kokoro hf_alpha (Hindi female), +1.6 st formant-preserved, speed 1.0",
+  "duration": 13,
+  "lufs": -16,
+  "tp": -4.5,
+  "ok": true,
+  "render_s": 7.8
+ },
+ {
+  "file": "maya_clean_vector_hinglish.mp4",
+  "style": "clean_vector",
+  "voice": "Kokoro hf_alpha (Hindi female), +1.6 st formant-preserved, speed 1.0",
+  "duration": 13,
+  "lufs": -16,
+  "tp": -4.5,
+  "ok": true,
+  "render_s": 3.9
+ }
+]

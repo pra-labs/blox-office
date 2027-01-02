@@ -1,0 +1,11 @@
+If you want to show a page of orders, you could just fetch the list, then ask for each customer, one at a time.
+But every order fires its own query.
+So the requests pile up in the pipe.
+Each one grabs a connection and holds it.
+Now every slot in your pool glows red.
+New requests wait in line.
+The line keeps growing until it overflows.
+So you stop asking one by one.
+You join both tables and send a single query.
+The database returns every order with its customer in one trip.
+Now the pool cools, the line drains, and your page loads.

@@ -1,0 +1,110 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: C,Arial,70,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,80,80,300,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.12,C,,0,0,0,,{\c&H48BEFF&}If{\c&HFFFFFF&} you want to
+Dialogue: 0,0:00:00.12,0:00:00.20,C,,0,0,0,,If {\c&H48BEFF&}you{\c&HFFFFFF&} want to
+Dialogue: 0,0:00:00.20,0:00:00.34,C,,0,0,0,,If you {\c&H48BEFF&}want{\c&HFFFFFF&} to
+Dialogue: 0,0:00:00.34,0:00:00.50,C,,0,0,0,,If you want {\c&H48BEFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.50,0:00:00.64,C,,0,0,0,,{\c&H48BEFF&}lift{\c&HFFFFFF&} an elevator,
+Dialogue: 0,0:00:00.64,0:00:00.82,C,,0,0,0,,lift {\c&H48BEFF&}an{\c&HFFFFFF&} elevator,
+Dialogue: 0,0:00:00.82,0:00:01.46,C,,0,0,0,,lift an {\c&H48BEFF&}elevator,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.46,0:00:01.48,C,,0,0,0,,{\c&H48BEFF&}you{\c&HFFFFFF&} could just bolt
+Dialogue: 0,0:00:01.48,0:00:01.60,C,,0,0,0,,you {\c&H48BEFF&}could{\c&HFFFFFF&} just bolt
+Dialogue: 0,0:00:01.60,0:00:01.78,C,,0,0,0,,you could {\c&H48BEFF&}just{\c&HFFFFFF&} bolt
+Dialogue: 0,0:00:01.78,0:00:02.00,C,,0,0,0,,you could just {\c&H48BEFF&}bolt{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.00,0:00:02.20,C,,0,0,0,,{\c&H48BEFF&}a{\c&HFFFFFF&} motor on top
+Dialogue: 0,0:00:02.20,0:00:02.36,C,,0,0,0,,a {\c&H48BEFF&}motor{\c&HFFFFFF&} on top
+Dialogue: 0,0:00:02.36,0:00:02.60,C,,0,0,0,,a motor {\c&H48BEFF&}on{\c&HFFFFFF&} top
+Dialogue: 0,0:00:02.60,0:00:02.80,C,,0,0,0,,a motor on {\c&H48BEFF&}top{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.80,0:00:03.02,C,,0,0,0,,{\c&H48BEFF&}and{\c&HFFFFFF&} pull.
+Dialogue: 0,0:00:03.02,0:00:03.56,C,,0,0,0,,and {\c&H48BEFF&}pull.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.56,0:00:03.78,C,,0,0,0,,{\c&H48BEFF&}But{\c&HFFFFFF&} the motor hauls
+Dialogue: 0,0:00:03.78,0:00:03.90,C,,0,0,0,,But {\c&H48BEFF&}the{\c&HFFFFFF&} motor hauls
+Dialogue: 0,0:00:03.90,0:00:04.16,C,,0,0,0,,But the {\c&H48BEFF&}motor{\c&HFFFFFF&} hauls
+Dialogue: 0,0:00:04.16,0:00:04.44,C,,0,0,0,,But the motor {\c&H48BEFF&}hauls{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.44,0:00:04.62,C,,0,0,0,,{\c&H48BEFF&}the{\c&HFFFFFF&} entire cabin,
+Dialogue: 0,0:00:04.62,0:00:04.92,C,,0,0,0,,the {\c&H48BEFF&}entire{\c&HFFFFFF&} cabin,
+Dialogue: 0,0:00:04.92,0:00:05.36,C,,0,0,0,,the entire {\c&H48BEFF&}cabin,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.36,0:00:05.78,C,,0,0,0,,{\c&H48BEFF&}every{\c&HFFFFFF&} single trip.
+Dialogue: 0,0:00:05.78,0:00:06.10,C,,0,0,0,,every {\c&H48BEFF&}single{\c&HFFFFFF&} trip.
+Dialogue: 0,0:00:06.10,0:00:06.82,C,,0,0,0,,every single {\c&H48BEFF&}trip.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.82,0:00:06.92,C,,0,0,0,,{\c&H48BEFF&}It{\c&HFFFFFF&} strains,
+Dialogue: 0,0:00:06.92,0:00:07.62,C,,0,0,0,,It {\c&H48BEFF&}strains,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.62,0:00:07.70,C,,0,0,0,,{\c&H48BEFF&}it{\c&HFFFFFF&} glows hot,
+Dialogue: 0,0:00:07.70,0:00:08.00,C,,0,0,0,,it {\c&H48BEFF&}glows{\c&HFFFFFF&} hot,
+Dialogue: 0,0:00:08.00,0:00:08.52,C,,0,0,0,,it glows {\c&H48BEFF&}hot,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.52,0:00:08.68,C,,0,0,0,,{\c&H48BEFF&}and{\c&HFFFFFF&} it stalls.
+Dialogue: 0,0:00:08.68,0:00:08.80,C,,0,0,0,,and {\c&H48BEFF&}it{\c&HFFFFFF&} stalls.
+Dialogue: 0,0:00:08.80,0:00:09.76,C,,0,0,0,,and it {\c&H48BEFF&}stalls.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.76,0:00:09.88,C,,0,0,0,,{\c&H48BEFF&}So{\c&HFFFFFF&} you loop steel
+Dialogue: 0,0:00:09.88,0:00:10.00,C,,0,0,0,,So {\c&H48BEFF&}you{\c&HFFFFFF&} loop steel
+Dialogue: 0,0:00:10.00,0:00:10.18,C,,0,0,0,,So you {\c&H48BEFF&}loop{\c&HFFFFFF&} steel
+Dialogue: 0,0:00:10.18,0:00:10.54,C,,0,0,0,,So you loop {\c&H48BEFF&}steel{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.54,0:00:10.94,C,,0,0,0,,{\c&H48BEFF&}cables{\c&HFFFFFF&} over a grooved
+Dialogue: 0,0:00:10.94,0:00:11.30,C,,0,0,0,,cables {\c&H48BEFF&}over{\c&HFFFFFF&} a grooved
+Dialogue: 0,0:00:11.30,0:00:11.48,C,,0,0,0,,cables over {\c&H48BEFF&}a{\c&HFFFFFF&} grooved
+Dialogue: 0,0:00:11.48,0:00:11.84,C,,0,0,0,,cables over a {\c&H48BEFF&}grooved{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.84,0:00:12.54,C,,0,0,0,,{\c&H48BEFF&}wheel.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.54,0:00:12.72,C,,0,0,0,,{\c&H48BEFF&}On{\c&HFFFFFF&} the far end,
+Dialogue: 0,0:00:12.72,0:00:12.86,C,,0,0,0,,On {\c&H48BEFF&}the{\c&HFFFFFF&} far end,
+Dialogue: 0,0:00:12.86,0:00:13.08,C,,0,0,0,,On the {\c&H48BEFF&}far{\c&HFFFFFF&} end,
+Dialogue: 0,0:00:13.08,0:00:13.58,C,,0,0,0,,On the far {\c&H48BEFF&}end,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.58,0:00:13.72,C,,0,0,0,,{\c&H48BEFF&}you{\c&HFFFFFF&} hang a stack
+Dialogue: 0,0:00:13.72,0:00:13.90,C,,0,0,0,,you {\c&H48BEFF&}hang{\c&HFFFFFF&} a stack
+Dialogue: 0,0:00:13.90,0:00:14.10,C,,0,0,0,,you hang {\c&H48BEFF&}a{\c&HFFFFFF&} stack
+Dialogue: 0,0:00:14.10,0:00:14.34,C,,0,0,0,,you hang a {\c&H48BEFF&}stack{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.34,0:00:14.58,C,,0,0,0,,{\c&H48BEFF&}of{\c&HFFFFFF&} iron blocks.
+Dialogue: 0,0:00:14.58,0:00:14.80,C,,0,0,0,,of {\c&H48BEFF&}iron{\c&HFFFFFF&} blocks.
+Dialogue: 0,0:00:14.80,0:00:15.66,C,,0,0,0,,of iron {\c&H48BEFF&}blocks.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.66,0:00:15.80,C,,0,0,0,,{\c&H48BEFF&}You{\c&HFFFFFF&} match the empty
+Dialogue: 0,0:00:15.80,0:00:16.08,C,,0,0,0,,You {\c&H48BEFF&}match{\c&HFFFFFF&} the empty
+Dialogue: 0,0:00:16.08,0:00:16.30,C,,0,0,0,,You match {\c&H48BEFF&}the{\c&HFFFFFF&} empty
+Dialogue: 0,0:00:16.30,0:00:16.62,C,,0,0,0,,You match the {\c&H48BEFF&}empty{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.62,0:00:17.02,C,,0,0,0,,{\c&H48BEFF&}cabin,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.02,0:00:17.42,C,,0,0,0,,{\c&H48BEFF&}plus{\c&HFFFFFF&} about half a
+Dialogue: 0,0:00:17.42,0:00:17.70,C,,0,0,0,,plus {\c&H48BEFF&}about{\c&HFFFFFF&} half a
+Dialogue: 0,0:00:17.70,0:00:17.98,C,,0,0,0,,plus about {\c&H48BEFF&}half{\c&HFFFFFF&} a
+Dialogue: 0,0:00:17.98,0:00:18.14,C,,0,0,0,,plus about half {\c&H48BEFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.14,0:00:18.40,C,,0,0,0,,{\c&H48BEFF&}full{\c&HFFFFFF&} load.
+Dialogue: 0,0:00:18.40,0:00:19.16,C,,0,0,0,,full {\c&H48BEFF&}load.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.16,0:00:19.24,C,,0,0,0,,{\c&H48BEFF&}Now{\c&HFFFFFF&} one side sinks
+Dialogue: 0,0:00:19.24,0:00:19.52,C,,0,0,0,,Now {\c&H48BEFF&}one{\c&HFFFFFF&} side sinks
+Dialogue: 0,0:00:19.52,0:00:19.88,C,,0,0,0,,Now one {\c&H48BEFF&}side{\c&HFFFFFF&} sinks
+Dialogue: 0,0:00:19.88,0:00:20.32,C,,0,0,0,,Now one side {\c&H48BEFF&}sinks{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.32,0:00:20.64,C,,0,0,0,,{\c&H48BEFF&}while{\c&HFFFFFF&} the other climbs.
+Dialogue: 0,0:00:20.64,0:00:20.80,C,,0,0,0,,while {\c&H48BEFF&}the{\c&HFFFFFF&} other climbs.
+Dialogue: 0,0:00:20.80,0:00:21.00,C,,0,0,0,,while the {\c&H48BEFF&}other{\c&HFFFFFF&} climbs.
+Dialogue: 0,0:00:21.00,0:00:21.92,C,,0,0,0,,while the other {\c&H48BEFF&}climbs.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.92,0:00:22.10,C,,0,0,0,,{\c&H48BEFF&}But{\c&HFFFFFF&} a packed cabin
+Dialogue: 0,0:00:22.10,0:00:22.22,C,,0,0,0,,But {\c&H48BEFF&}a{\c&HFFFFFF&} packed cabin
+Dialogue: 0,0:00:22.22,0:00:22.46,C,,0,0,0,,But a {\c&H48BEFF&}packed{\c&HFFFFFF&} cabin
+Dialogue: 0,0:00:22.46,0:00:22.84,C,,0,0,0,,But a packed {\c&H48BEFF&}cabin{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.84,0:00:23.12,C,,0,0,0,,{\c&H48BEFF&}still{\c&HFFFFFF&} tips the balance.
+Dialogue: 0,0:00:23.12,0:00:23.40,C,,0,0,0,,still {\c&H48BEFF&}tips{\c&HFFFFFF&} the balance.
+Dialogue: 0,0:00:23.40,0:00:23.56,C,,0,0,0,,still tips {\c&H48BEFF&}the{\c&HFFFFFF&} balance.
+Dialogue: 0,0:00:23.56,0:00:24.34,C,,0,0,0,,still tips the {\c&H48BEFF&}balance.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.34,0:00:24.54,C,,0,0,0,,{\c&H48BEFF&}So{\c&HFFFFFF&} your motor turns
+Dialogue: 0,0:00:24.54,0:00:24.68,C,,0,0,0,,So {\c&H48BEFF&}your{\c&HFFFFFF&} motor turns
+Dialogue: 0,0:00:24.68,0:00:24.92,C,,0,0,0,,So your {\c&H48BEFF&}motor{\c&HFFFFFF&} turns
+Dialogue: 0,0:00:24.92,0:00:25.24,C,,0,0,0,,So your motor {\c&H48BEFF&}turns{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.24,0:00:25.44,C,,0,0,0,,{\c&H48BEFF&}the{\c&HFFFFFF&} wheel against only
+Dialogue: 0,0:00:25.44,0:00:25.66,C,,0,0,0,,the {\c&H48BEFF&}wheel{\c&HFFFFFF&} against only
+Dialogue: 0,0:00:25.66,0:00:25.98,C,,0,0,0,,the wheel {\c&H48BEFF&}against{\c&HFFFFFF&} only
+Dialogue: 0,0:00:25.98,0:00:26.32,C,,0,0,0,,the wheel against {\c&H48BEFF&}only{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.32,0:00:26.56,C,,0,0,0,,{\c&H48BEFF&}that{\c&HFFFFFF&} difference.
+Dialogue: 0,0:00:26.56,0:00:26.94,C,,0,0,0,,that {\c&H48BEFF&}difference.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.94,0:00:27.38,C,,0,0,0,,{\c&H48BEFF&}And{\c&HFFFFFF&} that is how
+Dialogue: 0,0:00:27.38,0:00:27.70,C,,0,0,0,,And {\c&H48BEFF&}that{\c&HFFFFFF&} is how
+Dialogue: 0,0:00:27.70,0:00:27.94,C,,0,0,0,,And that {\c&H48BEFF&}is{\c&HFFFFFF&} how
+Dialogue: 0,0:00:27.94,0:00:28.16,C,,0,0,0,,And that is {\c&H48BEFF&}how{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.16,0:00:28.36,C,,0,0,0,,{\c&H48BEFF&}you{\c&HFFFFFF&} lift a heavy
+Dialogue: 0,0:00:28.36,0:00:28.58,C,,0,0,0,,you {\c&H48BEFF&}lift{\c&HFFFFFF&} a heavy
+Dialogue: 0,0:00:28.58,0:00:28.80,C,,0,0,0,,you lift {\c&H48BEFF&}a{\c&HFFFFFF&} heavy
+Dialogue: 0,0:00:28.80,0:00:29.04,C,,0,0,0,,you lift a {\c&H48BEFF&}heavy{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.04,0:00:30.00,C,,0,0,0,,{\c&H48BEFF&}elevator.{\c&HFFFFFF&}

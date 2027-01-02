@@ -1,0 +1,22 @@
+[
+ {
+  "file": "owen_ink_comic_hinglish.mp4",
+  "style": "ink_comic",
+  "voice": "Kokoro blend hm_omega 60% + am_onyx 40% (Hindi phonemizer), -1.5 st formant-preserved, speed 1.05",
+  "duration": 10.666667,
+  "lufs": -16,
+  "tp": -2.5,
+  "ok": true,
+  "render_s": 6.9
+ },
+ {
+  "file": "owen_clean_vector_hinglish.mp4",
+  "style": "clean_vector",
+  "voice": "Kokoro blend hm_omega 60% + am_onyx 40% (Hindi phonemizer), -1.5 st formant-preserved, speed 1.05",
+  "duration": 10.666667,
+  "lufs": -16,
+  "tp": -2.5,
+  "ok": true,
+  "render_s": 3.5
+ }
+]

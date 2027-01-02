@@ -1,0 +1,22 @@
+[
+ {
+  "file": "alex_ink_comic_hinglish.mp4",
+  "style": "ink_comic",
+  "voice": "Kokoro hm_psi 0.85 + am_puck 0.15, 1.18x, +2.0 st (Y3), speed 1.18",
+  "duration": 11.333333,
+  "lufs": -16.1,
+  "tp": -2.5,
+  "ok": true,
+  "render_s": 6.8
+ },
+ {
+  "file": "alex_clean_vector_hinglish.mp4",
+  "style": "clean_vector",
+  "voice": "Kokoro hm_psi 0.85 + am_puck 0.15, 1.18x, +2.0 st (Y3), speed 1.18",
+  "duration": 11.333333,
+  "lufs": -16.1,
+  "tp": -2.5,
+  "ok": true,
+  "render_s": 3.6
+ }
+]
